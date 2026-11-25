@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 2.5.0
+Document version: 2.5.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -25,7 +25,14 @@ poster `/project-homepage/project-cartofolio.webp`) render from one shared helpe
 across the homepage `#projects` section, the `/projects/` directory, and each
 project's `/projects/{slug}/` detail page so demos stay synchronized
 everywhere. iOS OTA and Nodus use the original 1920×1080 compositions with Apple’s photographic
-iPhone 18 Pro Max Silver bezel (1470×3000, 1320×2868 screen aperture). Cartofolio’s
+iPhone 18 Pro Max Silver bezel (1470×3000, 1320×2868 screen aperture).
+In the Nodus composition, the second phone from the left plays the complete
+11.5-second conversation and model-selection recording from November 25
+(`ScreenRecording_11-25-2026 14-34-15_1.mov`). The other three phones finish
+their original sequence and hold their closing frame until the loop restarts.
+The poster and all three video versions share the new composition.
+
+Cartofolio’s
 1080p rendition is captured directly from the live Shanghai showcase at 1920×1080.
 The three project demos ship as silent, faststart 30 fps MP4s. The compact version
 is the existing 720p H.264 encode. Large players choose one 1080p encode, using

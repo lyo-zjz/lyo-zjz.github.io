@@ -11,7 +11,7 @@ const projects = [
       poster: "/project-homepage/project-nodus.webp",
       width: 1280,
       height: 720,
-      label: "Four iPhone 18 Pro Max views of Nodus: multi-project sidebar, live agent event stream, multi-device fleet telemetry, and Liquid Glass model controls"
+      label: "Four iPhone 18 Pro Max views of Nodus: project sidebar, an agent conversation with model and reasoning controls, device telemetry, and a model picker"
     },
     subtitle: "Multi-Device Agent Control Plane",
     detail: "A mobile app for orchestrating multi-agent workloads across personal machines\u00A0– without sitting at a desktop. Supporting Gemini, Claude, and Codex. Nodus puts hardware-aware task dispatch in your hands: send GPU-heavy jobs to a Windows rig, route lighter tasks to a Mac, and keep persistent agents running in parallel. Wrapped in a minimalist interface, it combines a custom agent event stream with remote file control, project management, and live usage tracking."
