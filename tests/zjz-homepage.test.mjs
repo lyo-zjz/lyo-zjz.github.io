@@ -1,0 +1,192 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { createHandler } from '../src/handler.mjs';
+import { prepareUIAssets } from '../src/ui-assets.mjs';
+import { staticAssetResponse } from '../src/static-asset.mjs';
+
+const uiFiles = [
+  'index.html', 'projects.html', 'directory.mjs', 'signature-font.css', 'style.css',
+  'detail.css', 'app.mjs', 'lenis.mjs', 'top-bar.mjs', 'bar-backdrop.mjs',
+  'glasswork/material.css', 'glasswork/lens.mjs', 'glasswork/refract.mjs',
+];
+const paintingPath = '/project-homepage/soft-horizon.webp';
+const painting = await readFile(new URL(`../src/public${paintingPath}`, import.meta.url));
+const visionMedia = [
+  ['/project-homepage/vision-orchestration.webp', 'image/webp'],
+  ['/project-homepage/vision-compute-stack.webp', 'image/webp'],
+  ['/project-homepage/vision-compute-stack.mp4', 'video/mp4'],
+  ['/project-homepage/vision-agent-trace.webp', 'image/webp'],
+  ['/project-homepage/vision-control-plane.webp', 'image/webp'],
+  ['/project-homepage/vision-control-plane.mp4', 'video/mp4'],
+];
+const projectDemoMedia = [
+  ['/project-homepage/project-ios-ota.webp', 'image/webp'],
+  ['/project-homepage/project-ios-ota.mp4', 'video/mp4'],
+];
+const mediaBytes = new Map(await Promise.all([...visionMedia, ...projectDemoMedia].map(async ([path, type]) => [
+  path, { body: await readFile(new URL(`../src/public${path}`, import.meta.url)), type },
+])));
+const fontFiles = ['regular', 'medium', 'semibold', 'bold'].map((w) => `openai-sans-v2-${w}.woff2`);
+const faviconPath = '/project-homepage/favicon.svg';
+const favicon = await readFile(new URL(`../src/public${faviconPath}`, import.meta.url));
+
+const source = new Map(await Promise.all(uiFiles.map(async (name) => [
+  `/project-homepage/${name}`,
+  {
+    body: await readFile(new URL(`../src/public/project-homepage/${name}`, import.meta.url)),
+    type: name.endsWith('.html') ? 'text/html; charset=utf-8'
+      : name.endsWith('.css') ? 'text/css; charset=utf-8'
+      : 'text/javascript; charset=utf-8',
+  },
+])));
+source.set('/project-homepage/detail.html', {
+  body: await readFile(new URL('../src/public/project-homepage/detail.html', import.meta.url)),
+  type: 'text/html; charset=utf-8',
+});
+source.set(paintingPath, { body: painting, type: 'image/webp' });
+source.set(faviconPath, { body: favicon, type: 'image/svg+xml' });
+for (const [path, asset] of mediaBytes) source.set(path, asset);
+for (const name of fontFiles) {
+  const path = `/project-homepage/${name}`;
+  source.set(path, { body: await readFile(new URL(`../src/public${path}`, import.meta.url)), type: 'font/woff2' });
+}
+
+const { assets, revision } = prepareUIAssets(source);
+const handler = createHandler();
+const env = { ASSETS: { fetch: (request) => staticAssetResponse(request, assets.get(new URL(request.url).pathname)) } };
+const fetchPage = (path, method = 'GET', origin = 'https://zjz.one') => handler.fetch(new Request(origin + path, { method }), env);
+
+const pages = ['/', '/project/pass-base', '/project/pass-base/'];
+const directories = ['/projects/', '/projects', '/project/', '/project'];
+const details = [
+  ['manitoba-student-archives', 'Manitoba Student Archives'],
+  ['nodus', 'Nodus'],
+  ['auvren', 'Auvren'],
+  ['viarc', 'Viarc'],
+  ['ios-ota', 'iOS OTA'],
+  ['logos', 'Logos'],
+  ['cartofolio', 'Cartofolio'],
+  ['swiftui-ios', 'SwiftUI iOS'],
+  ['cards', 'Cards'],
+  ['roven', 'Roven'],
+  ['rag', 'RAG'],
+];
+
+test('all Homepage paths serve the same document with synced project demos and self-contained assets', async () => {
+  for (const path of pages.flatMap((p) => [p, p + '?from=homepage'])) {
+    const response = await fetchPage(path);
+    assert.equal(response.status, 200, path);
+    assert.equal(response.headers.get('cache-control'), 'no-store');
+    const csp = response.headers.get('content-security-policy');
+    assert.match(csp, /font-src 'self' https:\/\/cdn\.prod\.website-files\.com;/);
+    assert.match(csp, /img-src 'self' data:;/);
+    assert.match(csp, /frame-src 'self' https:\/\/vuelibre\.com;/);
+    assert.match(csp, /frame-ancestors 'none'/);
+    const html = await response.text();
+    assert.match(html, /<title>ZJZ<\/title>/);
+    assert.match(html, new RegExp(`/project-homepage/style\\.css\\?ui=${revision}`));
+    assert.match(html, new RegExp(`/project-homepage/app\\.mjs\\?ui=${revision}`));
+    assert.match(html, new RegExp(`<link rel="icon" href="/project-homepage/favicon\\.svg\\?ui=${revision}" type="image/svg\\+xml">`));
+    for (const [mediaPath] of [...visionMedia, ...projectDemoMedia]) {
+      assert.ok(html.includes(mediaPath), `HTML includes ${mediaPath}`);
+    }
+    assert.ok(html.includes('src="https://vuelibre.com/logos/?embed=showcase"'), 'homepage syncs Logos live embed');
+    const head = await fetchPage(path, 'HEAD');
+    assert.equal(head.status, 200);
+    assert.equal(await head.text(), '');
+  }
+});
+
+test('Projects aliases deliver the full directory directly with synced demos', async () => {
+  const canonical = await (await fetchPage('/projects/')).text();
+  for (const path of directories.flatMap((p) => [p, p + '?from=index'])) {
+    const response = await fetchPage(path);
+    assert.equal(response.status, 200);
+    assert.equal(response.headers.get('cache-control'), 'no-store');
+    assert.equal(await response.text(), canonical);
+  }
+  assert.match(canonical, /<link rel="canonical" href="https:\/\/zjz\.one\/projects\/">/);
+  assert.match(canonical, /<title>ZJZ - Projects<\/title>/);
+  assert.equal([...canonical.matchAll(/class="project-preview-embed"/g)].length, 1);
+  assert.equal([...canonical.matchAll(/class="project-preview-video"/g)].length, 1);
+  assert.ok(canonical.includes('src="https://vuelibre.com/logos/?embed=showcase"'));
+  assert.ok(canonical.includes('/project-homepage/project-ios-ota.mp4'));
+  assert.ok(canonical.includes('/project-homepage/project-ios-ota.webp'));
+  for (const [slug] of details) assert.ok(canonical.includes(`href="/projects/${slug}/"`), slug);
+});
+
+test('each project detail has both route prefixes, slash forms, and synced demo', async () => {
+  for (const [slug, name] of details) {
+    const expected = await (await fetchPage(`/projects/${slug}/`)).text();
+    assert.match(expected, new RegExp(`<title>ZJZ - Projects - ${name}<\\/title>`));
+    assert.ok(expected.includes(`<link rel="canonical" href="https://zjz.one/projects/${slug}/">`));
+    assert.doesNotMatch(expected, /<!-- detail-/);
+    assert.match(expected, new RegExp(`/project-homepage/detail\\.css\\?ui=${revision}`));
+    assert.doesNotMatch(expected, /\/logos\/fonts\//);
+    if (slug === 'logos') assert.ok(expected.includes('src="https://vuelibre.com/logos/?embed=showcase"'));
+    if (slug === 'ios-ota') {
+      assert.ok(expected.includes('/project-homepage/project-ios-ota.mp4'));
+      assert.ok(expected.includes('/project-homepage/project-ios-ota.webp'));
+    }
+    for (const prefix of ['project', 'projects']) {
+      for (const suffix of ['', '/']) {
+        const path = `/${prefix}/${slug}${suffix}`;
+        const response = await fetchPage(path);
+        assert.equal(response.status, 200, path);
+        assert.match(response.headers.get('content-security-policy'), /frame-src 'self' https:\/\/vuelibre\.com;/);
+        assert.equal(await response.text(), expected, path);
+        assert.equal((await fetchPage(path, 'GET', 'https://vuelibre.com')).status, 404, path);
+      }
+    }
+  }
+});
+
+test('legacy school-records routes permanently redirect to manitoba-student-archives', async () => {
+  for (const prefix of ['project', 'projects']) {
+    for (const suffix of ['', '/']) {
+      const response = await fetchPage(`/${prefix}/school-records${suffix}?from=legacy`);
+      assert.equal(response.status, 308);
+      assert.equal(response.headers.get('location'), 'https://zjz.one/projects/manitoba-student-archives/?from=legacy');
+    }
+  }
+});
+
+test('allowlist, host boundary, bundled fonts, glasswork, favicon, and MP4 byte-ranges work cleanly', async () => {
+  for (const bad of ['/project/unknown', '/project-homepage/detail.html', '/project-homepage/private.mjs', '/logos/']) {
+    assert.equal((await fetchPage(bad)).status, 404, bad);
+  }
+  assert.equal((await fetchPage('/', 'GET', 'https://vuelibre.com')).status, 404);
+  assert.equal((await fetchPage('/', 'POST')).status, 405);
+
+  for (const path of ['/favicon.svg', '/project-homepage/favicon.svg']) {
+    const res = await fetchPage(path);
+    assert.equal(res.status, 200, path);
+    assert.equal(res.headers.get('content-type'), 'image/svg+xml');
+    assert.equal(res.headers.get('cache-control'), 'no-store');
+    assert.deepEqual(Buffer.from(await res.arrayBuffer()), favicon);
+  }
+  for (const name of uiFiles) {
+    const res = await fetchPage(`/project-homepage/${name}`);
+    assert.equal(res.status, 200, name);
+    assert.equal(res.headers.get('cache-control'), 'no-store');
+  }
+  for (const name of fontFiles) {
+    const res = await fetchPage(`/project-homepage/${name}`);
+    assert.equal(res.status, 200, name);
+    assert.equal(res.headers.get('content-type'), 'font/woff2');
+    assert.equal(res.headers.get('cache-control'), 'public, max-age=86400');
+  }
+  for (const [path, { body, type }] of mediaBytes) {
+    const res = await fetchPage(path);
+    assert.equal(res.status, 200, path);
+    assert.equal(res.headers.get('content-type'), type, path);
+    if (type === 'video/mp4') {
+      assert.equal(res.headers.get('accept-ranges'), 'bytes', path);
+      const partial = await handler.fetch(new Request('https://zjz.one' + path, { headers: { range: 'bytes=0-1023' } }), env);
+      assert.equal(partial.status, 206, path);
+      assert.equal(partial.headers.get('content-range'), `bytes 0-1023/${body.length}`, path);
+      assert.deepEqual(Buffer.from(await partial.arrayBuffer()), body.subarray(0, 1024), path);
+    }
+  }
+});

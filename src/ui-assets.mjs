@@ -1,0 +1,62 @@
+import { createHash } from 'node:crypto';
+import { detailSlugs, renderProjectDetail, renderProjectPage } from './project-pages.mjs';
+
+export function isMutableUI(path) {
+  return path === '/project-homepage/favicon.svg'
+    || /^\/project-homepage\/.+\.(?:html|css|mjs)$/.test(path);
+}
+
+// Compile the local UI resource graph under one content revision so HTML,
+// stylesheets, glasswork modules, and scripts always stay synchronized.
+export function prepareUIAssets(input) {
+  const source = new Map(input);
+  for (const name of ['index', 'projects']) {
+    const path = '/project-homepage/' + name + '.html';
+    const template = source.get(path);
+    if (template) {
+      source.set(path, {
+        ...template,
+        body: Buffer.from(renderProjectPage(template.body.toString(), name === 'projects')),
+      });
+    }
+  }
+  const detail = source.get('/project-homepage/detail.html');
+  if (detail) {
+    for (const slug of detailSlugs) {
+      const path = `/project-homepage/detail-${slug}.html`;
+      source.set(path, {
+        ...detail,
+        body: Buffer.from(renderProjectDetail(detail.body.toString(), slug)),
+      });
+    }
+  }
+  const mutable = [...source]
+    .filter(([path]) => isMutableUI(path))
+    .sort(([a], [b]) => a.localeCompare(b));
+  const hash = createHash('sha256');
+  for (const [path, asset] of mutable) hash.update(path).update('\0').update(asset.body).update('\0');
+  const revision = hash.digest('hex').slice(0, 20);
+  const assets = new Map(source);
+  for (const [path, asset] of mutable) {
+    if (path.endsWith('.svg')) {
+      assets.set(path, { ...asset, revision });
+      continue;
+    }
+    const versionURL = (value) => {
+      if (!value.startsWith('/') && !value.startsWith('./') && !value.startsWith('../')) return value;
+      const url = new URL(value, 'https://zjz.invalid' + path);
+      if (url.origin !== 'https://zjz.invalid' || !source.has(url.pathname) || !isMutableUI(url.pathname)) return value;
+      url.searchParams.delete('v');
+      url.searchParams.set('ui', revision);
+      return url.pathname + url.search + url.hash;
+    };
+    let text = asset.body
+      .toString()
+      .replace(/(["'])([^"'\r\n]+)\1/g, (_, quote, value) => quote + versionURL(value) + quote);
+    if (path.endsWith('.html')) {
+      text = text.replace('</head>', `  <meta name="zjz-homepage-ui-revision" content="${revision}">\n</head>`);
+    }
+    assets.set(path, { ...asset, body: Buffer.from(text), revision });
+  }
+  return { assets, revision };
+}

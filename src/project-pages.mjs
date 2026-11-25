@@ -1,0 +1,139 @@
+const projects = [
+  {
+    name: "Manitoba Student Archives", slug: "manitoba-student-archives", homepage: "featured",
+    subtitle: "Multi-Format Document Digitization Pipeline",
+    detail: "An end-to-end digitization pipeline built to process legacy student records across three distinct formats. I engineered tailored preprocessing programs\u00A0– covering raw .dat decoding and multi-file cross-validation, PDF cropping and cleanup, and automated template classification\u00A0– before routing everything through Document Intelligence and the Power Platform for full workflow automation."
+  },
+  {
+    name: "Nodus", slug: "nodus", homepage: "featured",
+    subtitle: "Multi-Device Agent Control Plane",
+    detail: "A mobile app for orchestrating multi-agent workloads across personal machines\u00A0– without sitting at a desktop. Supporting Gemini, Claude, and Codex. Nodus puts hardware-aware task dispatch in your hands: send GPU-heavy jobs to a Windows rig, route lighter tasks to a Mac, and keep persistent agents running in parallel. Wrapped in a minimalist interface, it combines a custom agent event stream with remote file control, project management, and live usage tracking."
+  },
+  {
+    name: "Auvren", slug: "auvren", homepage: "featured",
+    subtitle: "Zero-Exposure Credential Vault & Agent Access Layer",
+    detail: "The identity and authorization backbone of the personal AI infrastructure. On the surface, Auvren is a minimalist iOS 27 vault for logins, API keys, bank cards, and bills\u00A0– complete with cash-flow analytics, a custom spending evaluation algorithm, and unified vector brand iconography. Underneath, a multi-worker, zero-plaintext architecture mediates agent access across nearly 1,000 pre-configured API request header formats without ever exposing raw secrets."
+  },
+  {
+    name: "Viarc", slug: "viarc", homepage: "featured",
+    subtitle: "Sovereign network and remote control",
+    detail: "The foundational networking layer beneath the personal AI infrastructure. Built on Tailscale, Viarc establishes a strictly isolated private mesh where only authorized devices and VPS nodes can communicate. Beyond secure transport, it integrates per-window remote control adapted specifically for mobile screens and virtual location via simulated Bluetooth broadcasts\u00A0– completing a self-contained personal infrastructure alongside Nodus and Auvren."
+  },
+  {
+    name: "iOS OTA", slug: "ios-ota", homepage: "additional",
+    previewVideo: {
+      src: "/project-homepage/project-ios-ota.mp4",
+      poster: "/project-homepage/project-ios-ota.webp",
+      width: 1920,
+      height: 1080,
+      label: "iPhone on 5G+ installing a signed Nodus build remotely via iOS OTA"
+    },
+    subtitle: "Cross-Network iOS App Deployment Bridge",
+    detail: "A specialized deployment bridge built to break iOS development free from cables and local Wi-Fi. Normally, installing a signed iOS build requires a direct tether or the same LAN. By maintaining a persistent, authenticated Apple RemotePairing tunnel over Tailscale\u00A0– resilient even as an iPhone roams from Wi-Fi to 5G\u00A0– iOS OTA enables real-time remote installation and verified build readback anywhere, extending the mobile-first, desk-free workflow."
+  },
+  {
+    name: "Logos", slug: "logos", homepage: "additional",
+    previewEmbed: "https://vuelibre.com/logos/?embed=showcase",
+    subtitle: "Vector Brand Identity Atlas",
+    detail: "Built to solve a gap no existing directory closes: maintaining current brand guidelines, media assets, and customizable vector logos across the entire web. Where crowdsourced archives fall behind and lack a unified global ranking, Logos pairs a continuously refined acquisition and review workflow with custom optical-centering and geometry-fitting algorithms\u00A0– establishing a verified, consistent SVG icon system spanning nearly 1.4 million of the internet’s top websites."
+  },
+  {
+    name: "Cartofolio", slug: "cartofolio",
+    subtitle: "Global Curated Hospitality & Culture Atlas",
+    detail: "A global directory of authentic stays, dining, and cultural landmarks\u00A0– starting with a complete China edition. Because China’s distinct coordinate datum introduces severe positional drift between international and domestic map providers, Cartofolio reconciles multi-provider geolocation to pin every venue with exact accuracy. Covering boutique hotels, curated restaurants, and algorithmically graded cultural sites, it strips away booking clutter in favor of clean, direct discovery."
+  },
+  {
+    name: "SwiftUI iOS", slug: "swiftui-ios",
+    subtitle: "Native iOS SDK Encyclopedia for Humans & Agents",
+    detail: "Most coding agents still struggle to produce truly native iOS interfaces. SwiftUI iOS catalogs the full Xcode 27 and iOS 27 UI surface\u00A0– spanning SwiftUI, UIKit, MapKit, Swift Charts, and peer native frameworks\u00A0– as compiled, inspectable building blocks backed by actual SDK declarations. Acting as a living encyclopedia for both humans and agents, it lifts baseline app completion toward 80% while accelerating migration from legacy interfaces to modern native design."
+  },
+  {
+    name: "Cards", slug: "cards",
+    subtitle: "Tokenized Bank Card Face Encyclopedia",
+    detail: "Apple Wallet set a high bar for digital cards, yet countless products and standout card designs remain unsupported or stuck with low-resolution artwork. Cards addresses this by building a systematic encyclopedia and design reference for bank cards across global issuers. By tokenizing card faces into reusable vector modules and structured assembly layers, it scales effortlessly across variants and feeds crisp, high-definition artwork directly into Auvren."
+  },
+  {
+    name: "Roven", slug: "roven",
+    subtitle: "Lifelong Global Movement & Milestone Archive",
+    detail: "An application built to record a lifetime of movement across the globe without draining the battery. Carefully tuned background sampling and accuracy filtering capture durable trajectories at minimal energy cost, while external APIs, transport detection, and user input cleanly separate flights, rail journeys, and everyday travel. Multi-layered milestones turn years of raw coordinates into a legible, extensible personal geography."
+  },
+  {
+    name: "RAG", slug: "rag",
+    subtitle: "Three-Tier Agent Retrieval Architecture",
+    detail: "An agent-focused retrieval system extending OpenViking with a three-tier hierarchy, three-level weighting, and custom decay algorithms that pushed Top-3 hit rates to 90%. Yet long-term production use exposed a deeper architectural truth: with Git and a clean modular codebase, modern models already orient themselves effortlessly. Cached engineering fixes quickly turn stale and constrain stronger foundation models, while personal-assistant memory is increasingly solved natively by frontier platforms\u00A0– leading to a deliberate decision to stop building and archive the experiment."
+  }
+];
+
+// Official Apple SF Symbol "arrow.up.right" (Semibold, Medium scale) extracted from CoreGlyphs.
+const REDIRECT_SYMBOL = '<svg class="project-redirect-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.99 3.73 L22.00 16.82 C22.00 17.78 21.26 18.51 20.38 18.51 C19.50 18.51 18.80 17.76 18.80 16.86 L18.80 11.93 L19.01 7.12 L17.10 9.19 L4.83 21.46 C4.09 22.17 3.17 22.13 2.52 21.50 C1.88 20.87 1.77 19.93 2.54 19.16 L14.80 6.88 L16.84 5.00 L11.88 5.19 L7.15 5.19 C6.24 5.19 5.50 4.49 5.50 3.63 C5.50 2.75 6.20 2.02 7.17 2.02 L20.27 2.02 C21.32 2.02 21.99 2.72 21.99 3.73 Z"/></svg>';
+
+function text(value) {
+  return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;').replaceAll("'", '&#39;');
+}
+
+function previewMedia(project, interactive = false) {
+  if (project.previewEmbed) {
+    const attrs = interactive ? '' : ' tabindex="-1" aria-hidden="true"';
+    return `<iframe class="project-preview-embed" src="${text(project.previewEmbed)}" title="${text(project.name)} live preview" loading="lazy"${attrs}></iframe>`;
+  }
+  if (project.previewVideo) {
+    const v = project.previewVideo;
+    return `<video class="project-preview-video" src="${text(v.src)}" poster="${text(v.poster)}" width="${v.width}" height="${v.height}" autoplay muted loop playsinline preload="metadata" aria-label="${text(v.label)}"></video>`;
+  }
+  return '';
+}
+
+function projectRow(project, heading) {
+  const label = text(project.name).replace('Student Archives', '<span>Student Archives</span>');
+  const href = `/projects/${project.slug}/`;
+  const media = previewMedia(project, false);
+  return `<li class="project-item">
+    <div class="project-copy">
+      <div class="project-caption">
+        <${heading} class="project-name"><a href="${href}">${label}</a></${heading}>
+        ${project.subtitle ? `<p class="project-subtitle">${text(project.subtitle)}</p>` : ''}
+      </div>
+      ${project.detail ? `<p class="project-detail">${text(project.detail)}</p>` : ''}
+    </div>
+    <div class="project-preview">${media}<a class="project-preview-link" href="${href}" aria-label="Open ${text(project.name)}"><span class="project-redirect" aria-hidden="true">${REDIRECT_SYMBOL}</span></a></div>
+  </li>`;
+}
+
+export const detailSlugs = projects.filter(project => project.slug).map(project => project.slug);
+
+export function renderProjectDetail(html, slug) {
+  const project = projects.find(item => item.slug === slug);
+  if (!project) throw new Error('Unknown project detail: ' + slug);
+  const media = previewMedia(project, true);
+  const demo = media ? `<section class="detail-demo" aria-label="${text(project.name)} demo"><div class="detail-demo-frame">${media}</div></section>` : '';
+  return html
+    .replace('<!-- detail-title -->', `<title>ZJZ - Projects - ${text(project.name)}</title>`)
+    .replace('<!-- detail-canonical -->', `<link rel="canonical" href="https://zjz.one/projects/${slug}/">`)
+    .replace('<!-- detail-description -->', text(project.subtitle))
+    .replace('<!-- detail-name -->', text(project.name))
+    .replace('<!-- detail-subtitle -->', text(project.subtitle))
+    .replace('<!-- detail-demo -->', demo)
+    .replace('<!-- detail-copy -->', text(project.detail));
+}
+
+function navigation() {
+  const group = labels => '<div class="top-bar-group">' + labels.map(label => {
+    const id = label.toLowerCase();
+    return `<a href="#${id}"><span class="top-bar-label"><span>${label}</span><span aria-hidden="true">${label}</span></span></a>`;
+  }).join('\n') + '</div>';
+  return `<nav class="top-bar" aria-label="Sections">
+    <div class="top-bar-frost-mask" aria-hidden="true"><div class="top-bar-frost"></div></div>
+    <div class="top-bar-glass-mask" aria-hidden="true"><div class="top-bar-glass"></div></div>
+    ${group(['About', 'Vision', 'Projects'])}
+    ${group(['Story', 'Index'])}
+  </nav>`;
+}
+
+export function renderProjectPage(html, directory) {
+  if (directory) return html.replace('<!-- all-projects -->', projects.map(p => projectRow(p, 'h2')).join('\n'));
+  return html.replace('<!-- site-navigation -->', navigation())
+    .replace('<!-- featured-projects -->', projects.filter(p => p.homepage === 'featured').map(p => projectRow(p, 'h3')).join('\n'))
+    .replace('<!-- additional-projects -->', projects.filter(p => p.homepage === 'additional').map(p =>
+      `<li><div class="project-thumbnail">${previewMedia(p, false)}<a class="project-preview-link" href="/projects/${p.slug}/" aria-label="Open ${text(p.name)}"></a></div><h3><a href="/projects/${p.slug}/">${text(p.name)}</a></h3></li>`).join('\n'));
+}

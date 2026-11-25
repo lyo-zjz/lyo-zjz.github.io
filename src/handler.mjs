@@ -1,0 +1,83 @@
+import { isMutableUI } from './ui-assets.mjs';
+import { detailSlugs } from './project-pages.mjs';
+
+const files = new Set([
+  '/project-homepage/favicon.svg',
+  '/project-homepage/signature-font.css',
+  '/project-homepage/projects.html',
+  '/project-homepage/directory.mjs',
+  '/project-homepage/detail.css',
+  ...detailSlugs.map((slug) => `/project-homepage/detail-${slug}.html`),
+  '/project-homepage/index.html',
+  '/project-homepage/style.css',
+  '/project-homepage/app.mjs',
+  '/project-homepage/lenis.mjs',
+  '/project-homepage/top-bar.mjs',
+  '/project-homepage/bar-backdrop.mjs',
+  '/project-homepage/glasswork/material.css',
+  '/project-homepage/glasswork/lens.mjs',
+  '/project-homepage/glasswork/refract.mjs',
+  '/project-homepage/soft-horizon.webp',
+  '/project-homepage/vision-orchestration.webp',
+  '/project-homepage/vision-compute-stack.webp',
+  '/project-homepage/vision-compute-stack.mp4',
+  '/project-homepage/vision-agent-trace.webp',
+  '/project-homepage/vision-control-plane.webp',
+  '/project-homepage/vision-control-plane.mp4',
+  '/project-homepage/project-ios-ota.webp',
+  '/project-homepage/project-ios-ota.mp4',
+  '/project-homepage/openai-sans-v2-regular.woff2',
+  '/project-homepage/openai-sans-v2-medium.woff2',
+  '/project-homepage/openai-sans-v2-semibold.woff2',
+  '/project-homepage/openai-sans-v2-bold.woff2',
+]);
+
+const homepagePaths = new Set(['/', '/project/pass-base']);
+
+export function createHandler() {
+  return {
+    async fetch(request, env) {
+      const url = new URL(request.url);
+      if (url.hostname !== 'zjz.one') return new Response('Not found', { status: 404 });
+      if (request.method !== 'GET' && request.method !== 'HEAD') {
+        return new Response('Method not allowed', { status: 405, headers: { allow: 'GET, HEAD' } });
+      }
+      const page = url.pathname.replace(/\/$/, '') || '/';
+      const detail = page.match(/^\/projects?\/([^/]+)$/);
+      if (page === '/project/school-records' || page === '/projects/school-records') {
+        return Response.redirect('https://zjz.one/projects/manitoba-student-archives/' + url.search, 308);
+      }
+      if (url.pathname === '/favicon.svg') url.pathname = '/project-homepage/favicon.svg';
+      else if (page === '/project' || page === '/projects') url.pathname = '/project-homepage/projects.html';
+      else if (detail && detailSlugs.includes(detail[1])) url.pathname = `/project-homepage/detail-${detail[1]}.html`;
+      else if (homepagePaths.has(page)) url.pathname = '/project-homepage/index.html';
+
+      if (!files.has(url.pathname)) return new Response('Not found', { status: 404 });
+      const asset = await env.ASSETS.fetch(new Request(url, request));
+      const response = new Response(asset.body, asset);
+      response.headers.set(
+        'cache-control',
+        isMutableUI(url.pathname) ? 'no-store' : url.pathname.endsWith('.woff2') ? 'public, max-age=86400' : 'no-cache'
+      );
+      response.headers.set('x-content-type-options', 'nosniff');
+      response.headers.set('referrer-policy', 'strict-origin-when-cross-origin');
+      const imageSource = ['/project-homepage/index.html', '/project-homepage/projects.html'].includes(url.pathname)
+        ? "'self' data:"
+        : "'self'";
+      const fontSource = url.pathname === '/project-homepage/index.html'
+        ? "'self' https://cdn.prod.website-files.com"
+        : "'self'";
+      const frameSource =
+        url.pathname === '/project-homepage/index.html' ||
+        url.pathname === '/project-homepage/projects.html' ||
+        url.pathname.startsWith('/project-homepage/detail-')
+          ? " frame-src 'self' https://vuelibre.com;"
+          : '';
+      response.headers.set(
+        'content-security-policy',
+        `default-src 'self'; script-src 'self'; style-src 'self'; font-src ${fontSource}; img-src ${imageSource}; object-src 'none';${frameSource} base-uri 'self'; frame-ancestors 'none'`
+      );
+      return response;
+    },
+  };
+}
