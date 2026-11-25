@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 2.1.0
+Document version: 2.2.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -14,7 +14,7 @@ favicon, and `/project-homepage/` asset routes in `src/handler.mjs` and
 `src/server.mjs`. Serve the published ZJZ circle favicon at
 `/project-homepage/favicon.svg` (and on `zjz.one/favicon.svg`) and link it from
 the homepage, projects directory, and project detail pages. Project demos
-defined in `src/project-pages.mjs` (`previewEmbed` such as Logos and
+defined in `src/project-pages.mjs` (`previewEmbed` such as Logos and Cartofolio, and
 `previewVideo` such as Nodus's 16:9 4-device iPhone 18 Pro Max showcase
 `/project-homepage/project-nodus.mp4` with poster
 `/project-homepage/project-nodus.webp` and iOS OTA's 16:9 iPhone 18 Pro Max 5G
@@ -402,22 +402,27 @@ top bar. Every directory row stays fully expanded in normal flow with its 61.8vw
 preview anchored on the right on desktop.
 On narrow screens, show the title, full-width preview, subtitle and detail in that order.
 
-On `/projects/`, the **Logos** preview embeds the live VueLibre Logos showcase
+On `/projects/` and `/projects/logos/`, the **Logos** preview embeds the live VueLibre Logos showcase
 (`https://vuelibre.com/logos/?embed=showcase`) inside a lazy-loaded, non-interactive
-`<iframe>` (`pointer-events: none`, `tabindex="-1"`, `aria-hidden="true"`), while
+`<iframe>` (`pointer-events: none`, `tabindex="-1"`, `aria-hidden="true"` on directory rows), while
 the full-bleed `.project-preview-link` and top-right concentric glass redirect badge
 navigate to `/projects/logos/` without intercepting Lenis wheel or touch scrolling.
-In `worker.mjs`, relax CSP minimally and exclusively for this pair: set
-`frame-ancestors 'self' https://zjz.one` on `/logos/index.html` (all other
-documents keep `frame-ancestors 'none'`) and add `frame-src 'self' https://vuelibre.com`
-on `/project-homepage/projects.html`. When `embed=showcase` is active on
+Likewise, on `/projects/` and `/projects/cartofolio/` (in `.detail-demo-frame`), the **Cartofolio**
+preview embeds `https://vuelibre.com/cartofolio/chinois/?embed=showcase` (served by the standalone
+`cartofolio-chinois` service with `frame-ancestors 'self' https://zjz.one` on its HTML document),
+scaling its 16:9 desktop Shanghai atlas proportionally to the frame width and cycling smoothly
+between **Hotels** and **Dining** with a progressive fade ("渐进隐去") cross-dissolve across map
+pins, toolbar chrome, and directory rows while keeping the shared Shanghai map steady underneath.
+In `src/handler.mjs`, `frame-src 'self' https://vuelibre.com` covers the homepage, `/projects/`,
+and all `/projects/{slug}/` detail pages. When `embed=showcase` is active on
 `/logos/`, hide `#demoGlassBar`, skip search-bar lens initialization, scale layout
 metrics proportionally to the iframe width (`--unit: calc(100vw / 1440)` without
 mobile floor clamps), and smoothly auto-scroll the catalogue via
 `requestAnimationFrame` so brands and native SVG previews cycle live. Pause
-auto-scrolling when offscreen (via `IntersectionObserver` + `postMessage` from
+embedded showcases when offscreen (via `IntersectionObserver` + `postMessage` from
 `directory.mjs`), when the document is hidden, or when `prefers-reduced-motion: reduce`
-is active.
+is active; on standalone detail pages without `directory.mjs`, the Cartofolio showcase
+auto-activates cleanly after its initial parent-controller handshake window.
 
 Use the homepage’s Lenis wheel damping and native touch scrolling. As input
 settles close to a row’s reading position, ease that row to the center of the
