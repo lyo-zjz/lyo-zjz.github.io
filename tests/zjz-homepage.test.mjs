@@ -20,12 +20,17 @@ const visionMedia = [
   ['/project-homepage/vision-control-plane.webp', 'image/webp'],
   ['/project-homepage/vision-control-plane.mp4', 'video/mp4'],
 ];
-const projectDemoMedia = [
+const homepageDemoMedia = [
   ['/project-homepage/project-nodus.webp', 'image/webp'],
   ['/project-homepage/project-nodus.mp4', 'video/mp4'],
   ['/project-homepage/project-ios-ota.webp', 'image/webp'],
   ['/project-homepage/project-ios-ota.mp4', 'video/mp4'],
 ];
+const directoryOnlyDemoMedia = [
+  ['/project-homepage/project-cartofolio.webp', 'image/webp'],
+  ['/project-homepage/project-cartofolio.mp4', 'video/mp4'],
+];
+const projectDemoMedia = [...homepageDemoMedia, ...directoryOnlyDemoMedia];
 const mediaBytes = new Map(await Promise.all([...visionMedia, ...projectDemoMedia].map(async ([path, type]) => [
   path, { body: await readFile(new URL(`../src/public${path}`, import.meta.url)), type },
 ])));
@@ -90,7 +95,7 @@ test('all Homepage paths serve the same document with synced project demos and s
     assert.match(html, new RegExp(`/project-homepage/style\\.css\\?ui=${revision}`));
     assert.match(html, new RegExp(`/project-homepage/app\\.mjs\\?ui=${revision}`));
     assert.match(html, new RegExp(`<link rel="icon" href="/project-homepage/favicon\\.svg\\?ui=${revision}" type="image/svg\\+xml">`));
-    for (const [mediaPath] of [...visionMedia, ...projectDemoMedia]) {
+    for (const [mediaPath] of [...visionMedia, ...homepageDemoMedia]) {
       const digest = mediaVersions.get(mediaPath);
       assert.ok(html.includes(`${mediaPath}?v=${digest}`), `HTML includes hashed ${mediaPath}`);
     }
@@ -113,10 +118,11 @@ test('Projects aliases deliver the full directory directly with synced demos', a
   }
   assert.match(canonical, /<link rel="canonical" href="https:\/\/zjz\.one\/projects\/">/);
   assert.match(canonical, /<title>ZJZ - Projects<\/title>/);
-  assert.equal([...canonical.matchAll(/class="project-preview-embed"/g)].length, 2);
-  assert.equal([...canonical.matchAll(/class="project-preview-video"/g)].length, 2);
+  assert.equal([...canonical.matchAll(/class="project-preview-embed"/g)].length, 1);
+  assert.equal([...canonical.matchAll(/class="project-preview-video"/g)].length, 3);
   assert.ok(canonical.includes('src="https://vuelibre.com/logos/?embed=showcase"'));
-  assert.ok(canonical.includes('src="https://vuelibre.com/cartofolio/chinois/?embed=showcase"'));
+  assert.ok(canonical.includes(`/project-homepage/project-cartofolio.mp4?v=${mediaVersions.get('/project-homepage/project-cartofolio.mp4')}`));
+  assert.ok(canonical.includes(`/project-homepage/project-cartofolio.webp?v=${mediaVersions.get('/project-homepage/project-cartofolio.webp')}`));
   assert.ok(canonical.includes('/project-homepage/project-nodus.mp4'));
   assert.ok(canonical.includes('/project-homepage/project-nodus.webp'));
   assert.ok(canonical.includes('/project-homepage/project-ios-ota.mp4'));
@@ -133,7 +139,10 @@ test('each project detail has both route prefixes, slash forms, and synced demo'
     assert.match(expected, new RegExp(`/project-homepage/detail\\.css\\?ui=${revision}`));
     assert.doesNotMatch(expected, /\/logos\/fonts\//);
     if (slug === 'logos') assert.ok(expected.includes('src="https://vuelibre.com/logos/?embed=showcase"'));
-    if (slug === 'cartofolio') assert.ok(expected.includes('src="https://vuelibre.com/cartofolio/chinois/?embed=showcase"'));
+    if (slug === 'cartofolio') {
+      assert.ok(expected.includes('/project-homepage/project-cartofolio.mp4'));
+      assert.ok(expected.includes('/project-homepage/project-cartofolio.webp'));
+    }
     if (slug === 'nodus') {
       assert.ok(expected.includes('/project-homepage/project-nodus.mp4'));
       assert.ok(expected.includes('/project-homepage/project-nodus.webp'));

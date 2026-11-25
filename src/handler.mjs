@@ -29,6 +29,8 @@ const files = new Set([
   '/project-homepage/project-nodus.mp4',
   '/project-homepage/project-ios-ota.webp',
   '/project-homepage/project-ios-ota.mp4',
+  '/project-homepage/project-cartofolio.webp',
+  '/project-homepage/project-cartofolio.mp4',
   '/project-homepage/openai-sans-v2-regular.woff2',
   '/project-homepage/openai-sans-v2-medium.woff2',
   '/project-homepage/openai-sans-v2-semibold.woff2',

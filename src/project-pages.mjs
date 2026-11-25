@@ -46,7 +46,13 @@ const projects = [
   },
   {
     name: "Cartofolio", slug: "cartofolio",
-    previewEmbed: "https://vuelibre.com/cartofolio/chinois/?embed=showcase",
+    previewVideo: {
+      src: "/project-homepage/project-cartofolio.mp4",
+      poster: "/project-homepage/project-cartofolio.webp",
+      width: 1280,
+      height: 720,
+      label: "Desktop Cartofolio Shanghai atlas smoothly cross-dissolving between Hotels and Michelin Dining"
+    },
     subtitle: "Global Curated Hospitality & Culture Atlas",
     detail: "A global directory of authentic stays, dining, and cultural landmarks\u00A0– starting with a complete China edition. Because China’s distinct coordinate datum introduces severe positional drift between international and domestic map providers, Cartofolio reconciles multi-provider geolocation to pin every venue with exact accuracy. Covering boutique hotels, curated restaurants, and algorithmically graded cultural sites, it strips away booking clutter in favor of clean, direct discovery."
   },

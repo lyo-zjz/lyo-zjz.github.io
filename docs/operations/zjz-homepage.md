@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 2.3.0
+Document version: 2.4.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -14,12 +14,14 @@ favicon, and `/project-homepage/` asset routes in `src/handler.mjs` and
 `src/server.mjs`. Serve the published ZJZ circle favicon at
 `/project-homepage/favicon.svg` (and on `zjz.one/favicon.svg`) and link it from
 the homepage, projects directory, and project detail pages. Project demos
-defined in `src/project-pages.mjs` (`previewEmbed` such as Logos and Cartofolio, and
+defined in `src/project-pages.mjs` (`previewEmbed` such as Logos, and
 `previewVideo` such as Nodus's 16:9 4-device iPhone 18 Pro Max showcase
 `/project-homepage/project-nodus.mp4` with poster
-`/project-homepage/project-nodus.webp` and iOS OTA's 16:9 iPhone 18 Pro Max 5G
+`/project-homepage/project-nodus.webp`, iOS OTA's 16:9 iPhone 18 Pro Max 5G
 remote installation recording `/project-homepage/project-ios-ota.mp4` with
-poster `/project-homepage/project-ios-ota.webp`) render from one shared helper
+poster `/project-homepage/project-ios-ota.webp`, and Cartofolio's 16:9 zero-latency
+desktop Shanghai atlas showcase `/project-homepage/project-cartofolio.mp4` with
+poster `/project-homepage/project-cartofolio.webp`) render from one shared helper
 across the homepage `#projects` section, the `/projects/` directory, and each
 project's `/projects/{slug}/` detail page so demos stay synchronized
 everywhere. All iPhone product demos use Apple's photographic iPhone 18 Pro Max
@@ -416,12 +418,15 @@ On `/projects/` and `/projects/logos/`, the **Logos** preview embeds the live Vu
 `<iframe>` (`pointer-events: none`, `tabindex="-1"`, `aria-hidden="true"` on directory rows), while
 the full-bleed `.project-preview-link` and top-right concentric glass redirect badge
 navigate to `/projects/logos/` without intercepting Lenis wheel or touch scrolling.
-Likewise, on `/projects/` and `/projects/cartofolio/` (in `.detail-demo-frame`), the **Cartofolio**
-preview embeds `https://vuelibre.com/cartofolio/chinois/?embed=showcase` (served by the standalone
-`cartofolio-chinois` service with `frame-ancestors 'self' https://zjz.one` on its HTML document),
-scaling its 16:9 desktop Shanghai atlas proportionally to the frame width and cycling smoothly
-between **Hotels** and **Dining** with a progressive fade ("渐进隐去") cross-dissolve across map
-pins, toolbar chrome, and directory rows while keeping the shared Shanghai map steady underneath.
+On `/projects/` and `/projects/cartofolio/` (in `.detail-demo-frame`), the **Cartofolio**
+preview plays a pre-recorded, zero-latency seamless looping 16:9 video
+(`/project-homepage/project-cartofolio.mp4`, `1280×720` @ 30fps H.264 High + `faststart`,
+paired with `/project-homepage/project-cartofolio.webp` poster) captured from the live
+`1710×962` desktop Cartofolio Chinois showcase (`--dir-width: 30%`, unified right-panel
+Liquid Glass across every surface) **only after** all AMap vector road tiles, Shanghai street
+labels, Hotels & Dining map pins, and list/room thumbnails have fully loaded, cycling smoothly
+between **Hotels** and **Dining** with a simultaneous progressive fade ("渐进隐去") cross-dissolve
+and lazy-loading cleanly on viewport approach via `media-loader.mjs` (honoring `prefers-reduced-motion`).
 In `src/handler.mjs`, `frame-src 'self' https://vuelibre.com` covers the homepage, `/projects/`,
 and all `/projects/{slug}/` detail pages. When `embed=showcase` is active on
 `/logos/`, hide `#demoGlassBar`, skip search-bar lens initialization, scale layout
