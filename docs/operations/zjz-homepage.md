@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 2.5.1
+Document version: 2.5.2
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -26,10 +26,12 @@ across the homepage `#projects` section, the `/projects/` directory, and each
 project's `/projects/{slug}/` detail page so demos stay synchronized
 everywhere. iOS OTA and Nodus use the original 1920×1080 compositions with Apple’s photographic
 iPhone 18 Pro Max Silver bezel (1470×3000, 1320×2868 screen aperture).
-In the Nodus composition, the second phone from the left plays the complete
-11.5-second conversation and model-selection recording from November 25
-(`ScreenRecording_11-25-2026 14-34-15_1.mov`). The other three phones finish
-their original sequence and hold their closing frame until the loop restarts.
+The four Nodus phones show, from left to right, the project sidebar, the
+original live event stream, device telemetry, and the agent conversation
+with model and reasoning controls. Only the fourth phone plays the November 25
+recording (`ScreenRecording_11-25-2026 14-34-15_1.mov`) for its full
+11.5 seconds. The first three retain their original sequence and hold their
+closing frame until the loop restarts.
 The poster and all three video versions share the new composition.
 
 Cartofolio’s
