@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 2.0.0
+Document version: 2.1.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -15,12 +15,15 @@ favicon, and `/project-homepage/` asset routes in `src/handler.mjs` and
 `/project-homepage/favicon.svg` (and on `zjz.one/favicon.svg`) and link it from
 the homepage, projects directory, and project detail pages. Project demos
 defined in `src/project-pages.mjs` (`previewEmbed` such as Logos and
-`previewVideo` such as iOS OTA's 16:9 5G remote installation recording
-`/project-homepage/project-ios-ota.mp4` with poster
-`/project-homepage/project-ios-ota.webp`) render from one shared helper across
-the homepage `#projects` section, the `/projects/` directory, and each
+`previewVideo` such as Nodus's 16:9 4-device iPhone 18 Pro Max showcase
+`/project-homepage/project-nodus.mp4` with poster
+`/project-homepage/project-nodus.webp` and iOS OTA's 16:9 iPhone 18 Pro Max 5G
+remote installation recording `/project-homepage/project-ios-ota.mp4` with
+poster `/project-homepage/project-ios-ota.webp`) render from one shared helper
+across the homepage `#projects` section, the `/projects/` directory, and each
 project's `/projects/{slug}/` detail page so demos stay synchronized
-everywhere. The self-contained `src/ui-assets.mjs` content revision and
+everywhere. All iPhone product demos use Apple's photographic iPhone 18 Pro Max
+Silver bezel (`1470×3000` with exact `1320×2868` screen aperture). The self-contained `src/ui-assets.mjs` content revision and
 no-store policy cover all mutable HTML, CSS, ESM, glasswork, and SVG favicon
 assets. Serve WebP images and silent MP4 loops as unmodified static assets
 (`image/webp` and single-range `video/mp4`) with `no-cache`, and serve bundled

@@ -24,6 +24,8 @@ const files = new Set([
   '/project-homepage/vision-agent-trace.webp',
   '/project-homepage/vision-control-plane.webp',
   '/project-homepage/vision-control-plane.mp4',
+  '/project-homepage/project-nodus.webp',
+  '/project-homepage/project-nodus.mp4',
   '/project-homepage/project-ios-ota.webp',
   '/project-homepage/project-ios-ota.mp4',
   '/project-homepage/openai-sans-v2-regular.woff2',
