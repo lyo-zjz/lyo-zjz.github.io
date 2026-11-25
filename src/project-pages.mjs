@@ -86,6 +86,15 @@ function text(value) {
     .replaceAll('"', '&quot;').replaceAll("'", '&#39;');
 }
 
+function videoSources(video) {
+  const stem = video.src.slice(0, -'.mp4'.length);
+  return { compact: video.src, hd: stem + '-1080p.mp4', av1: stem + '-1080p-av1.mp4' };
+}
+
+export const projectMediaPaths = projects.flatMap(({ previewVideo }) =>
+  previewVideo ? [previewVideo.poster, ...Object.values(videoSources(previewVideo))] : []
+);
+
 function previewMedia(project, interactive = false) {
   if (project.previewEmbed) {
     const attrs = interactive ? '' : ' tabindex="-1" aria-hidden="true"';
@@ -93,7 +102,8 @@ function previewMedia(project, interactive = false) {
   }
   if (project.previewVideo) {
     const v = project.previewVideo;
-    return `<video class="project-preview-video" data-src="${text(v.src)}" poster="${text(v.poster)}" width="${v.width}" height="${v.height}" muted loop playsinline preload="none" aria-label="${text(v.label)}"></video>`;
+    const sources = videoSources(v);
+    return `<video class="project-preview-video" data-src="${text(sources.compact)}" data-hd="${text(sources.hd)}" data-av1="${text(sources.av1)}" poster="${text(v.poster)}" width="${v.width}" height="${v.height}" muted loop playsinline preload="none" aria-label="${text(v.label)}"></video>`;
   }
   return '';
 }

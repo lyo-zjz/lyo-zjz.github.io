@@ -20,16 +20,15 @@ const visionMedia = [
   ['/project-homepage/vision-control-plane.webp', 'image/webp'],
   ['/project-homepage/vision-control-plane.mp4', 'video/mp4'],
 ];
-const homepageDemoMedia = [
-  ['/project-homepage/project-nodus.webp', 'image/webp'],
-  ['/project-homepage/project-nodus.mp4', 'video/mp4'],
-  ['/project-homepage/project-ios-ota.webp', 'image/webp'],
-  ['/project-homepage/project-ios-ota.mp4', 'video/mp4'],
-];
-const directoryOnlyDemoMedia = [
-  ['/project-homepage/project-cartofolio.webp', 'image/webp'],
-  ['/project-homepage/project-cartofolio.mp4', 'video/mp4'],
-];
+function demoMedia(slug) {
+  const stem = '/project-homepage/project-' + slug;
+  return [
+    [stem + '.webp', 'image/webp'], [stem + '.mp4', 'video/mp4'],
+    [stem + '-1080p.mp4', 'video/mp4'], [stem + '-1080p-av1.mp4', 'video/mp4'],
+  ];
+}
+const homepageDemoMedia = ['nodus', 'ios-ota'].flatMap(demoMedia);
+const directoryOnlyDemoMedia = demoMedia('cartofolio');
 const projectDemoMedia = [...homepageDemoMedia, ...directoryOnlyDemoMedia];
 const mediaBytes = new Map(await Promise.all([...visionMedia, ...projectDemoMedia].map(async ([path, type]) => [
   path, { body: await readFile(new URL(`../src/public${path}`, import.meta.url)), type },
@@ -130,6 +129,13 @@ test('Projects aliases deliver the full directory directly with synced demos', a
   for (const [slug] of details) assert.ok(canonical.includes(`href="/projects/${slug}/"`), slug);
 });
 
+test('the 1080p AV1 project demos fit within each existing 720p transfer budget', () => {
+  for (const slug of ['nodus', 'ios-ota', 'cartofolio']) {
+    const stem = '/project-homepage/project-' + slug;
+    assert.ok(mediaBytes.get(stem + '-1080p-av1.mp4').body.length <= mediaBytes.get(stem + '.mp4').body.length, slug);
+  }
+});
+
 test('each project detail has both route prefixes, slash forms, and synced demo', async () => {
   for (const [slug, name] of details) {
     const expected = await (await fetchPage(`/projects/${slug}/`)).text();
@@ -139,6 +145,11 @@ test('each project detail has both route prefixes, slash forms, and synced demo'
     assert.match(expected, new RegExp(`/project-homepage/detail\\.css\\?ui=${revision}`));
     assert.doesNotMatch(expected, /\/logos\/fonts\//);
     if (slug === 'logos') assert.ok(expected.includes('src="https://vuelibre.com/logos/?embed=showcase"'));
+    if (['nodus', 'ios-ota', 'cartofolio'].includes(slug)) {
+      for (const [path] of demoMedia(slug)) {
+        assert.ok(expected.includes(path + '?v=' + mediaVersions.get(path)), 'Detail rendition ' + path);
+      }
+    }
     if (slug === 'cartofolio') {
       assert.ok(expected.includes('/project-homepage/project-cartofolio.mp4'));
       assert.ok(expected.includes('/project-homepage/project-cartofolio.webp'));

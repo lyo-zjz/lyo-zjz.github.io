@@ -1,5 +1,5 @@
 import { isImmutableStatic, isMutableUI } from './ui-assets.mjs';
-import { detailSlugs } from './project-pages.mjs';
+import { detailSlugs, projectMediaPaths } from './project-pages.mjs';
 
 const files = new Set([
   '/project-homepage/favicon.svg',
@@ -25,12 +25,7 @@ const files = new Set([
   '/project-homepage/vision-agent-trace.webp',
   '/project-homepage/vision-control-plane.webp',
   '/project-homepage/vision-control-plane.mp4',
-  '/project-homepage/project-nodus.webp',
-  '/project-homepage/project-nodus.mp4',
-  '/project-homepage/project-ios-ota.webp',
-  '/project-homepage/project-ios-ota.mp4',
-  '/project-homepage/project-cartofolio.webp',
-  '/project-homepage/project-cartofolio.mp4',
+  ...projectMediaPaths,
   '/project-homepage/openai-sans-v2-regular.woff2',
   '/project-homepage/openai-sans-v2-medium.woff2',
   '/project-homepage/openai-sans-v2-semibold.woff2',

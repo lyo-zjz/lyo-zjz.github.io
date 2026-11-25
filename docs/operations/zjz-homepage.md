@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 2.4.0
+Document version: 2.5.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -24,15 +24,23 @@ desktop Shanghai atlas showcase `/project-homepage/project-cartofolio.mp4` with
 poster `/project-homepage/project-cartofolio.webp`) render from one shared helper
 across the homepage `#projects` section, the `/projects/` directory, and each
 project's `/projects/{slug}/` detail page so demos stay synchronized
-everywhere. All iPhone product demos use Apple's photographic iPhone 18 Pro Max
-Silver bezel (`1470×3000` with exact `1320×2868` screen aperture) and are
-encoded for web delivery (`1280×720` @ 30fps H.264 High Profile with B-frames
-and `faststart`, `< 1 MB` per clip) paired with lightweight 720p WebP posters.
-Every Vision and Project `<video>` renders with `data-src` and `preload="none"`
-and is hydrated and played strictly on viewport approach via the shared
-`media-loader.mjs` `IntersectionObserver` (pausing off-screen and honoring
-`prefers-reduced-motion: reduce`), keeping initial page-load MP4 transfer at
-zero bytes as more project demos are added. The self-contained
+everywhere. iOS OTA and Nodus use the original 1920×1080 compositions with Apple’s photographic
+iPhone 18 Pro Max Silver bezel (1470×3000, 1320×2868 screen aperture). Cartofolio’s
+1080p rendition is captured directly from the live Shanghai showcase at 1920×1080.
+The three project demos ship as silent, faststart 30 fps MP4s. The compact version
+is the existing 720p H.264 encode. Large players choose one 1080p encode, using
+AV1 where the browser reports smooth decoding and H.264 elsewhere. Small previews
+and connections reporting reduced data usage or 3G or slower use the compact
+encode. Each 1080p AV1 file fits within its 720p transfer budget. On devices
+without smooth AV1 decoding, large players use the higher-bitrate 1080p H.264
+file. Logos continues rendering live at its display size.
+
+Keep the existing 720p WebP posters. Project demos start fetching after page load
+when the player enters the viewport. Choose the resolution from its rendered size
+(including screen density), and upgrade once if an active player expands. Resume
+from its current time after an upgrade. Preserve viewport-based pausing, static
+posters for reduced motion, and the existing near-viewport loading for Vision.
+The self-contained
 `src/ui-assets.mjs` content revision and `no-store` policy cover mutable HTML,
 CSS, ESM, glasswork, and SVG favicon assets, while static media and font assets
 (`.webp`, `.mp4`, `.woff2`) receive per-file content hashes (`?v=<sha256-12>`)
@@ -420,8 +428,8 @@ the full-bleed `.project-preview-link` and top-right concentric glass redirect b
 navigate to `/projects/logos/` without intercepting Lenis wheel or touch scrolling.
 On `/projects/` and `/projects/cartofolio/` (in `.detail-demo-frame`), the **Cartofolio**
 preview plays a pre-recorded, zero-latency seamless looping 16:9 video
-(`/project-homepage/project-cartofolio.mp4`, `1280×720` @ 30fps H.264 High + `faststart`,
-paired with `/project-homepage/project-cartofolio.webp` poster) captured from the live
+(720p and 1080p renditions, 30fps + `faststart`,
+paired with `/project-homepage/project-cartofolio.webp` poster) rendered from the live
 `1710×962` desktop Cartofolio Chinois showcase (`--dir-width: 30%`, unified right-panel
 Liquid Glass across every surface) **only after** all AMap vector road tiles, Shanghai street
 labels, Hotels & Dining map pins, and list/room thumbnails have fully loaded, cycling smoothly
