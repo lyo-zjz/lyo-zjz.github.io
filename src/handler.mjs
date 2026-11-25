@@ -1,4 +1,4 @@
-import { isMutableUI } from './ui-assets.mjs';
+import { isImmutableStatic, isMutableUI } from './ui-assets.mjs';
 import { detailSlugs } from './project-pages.mjs';
 
 const files = new Set([
@@ -6,6 +6,7 @@ const files = new Set([
   '/project-homepage/signature-font.css',
   '/project-homepage/projects.html',
   '/project-homepage/directory.mjs',
+  '/project-homepage/media-loader.mjs',
   '/project-homepage/detail.css',
   ...detailSlugs.map((slug) => `/project-homepage/detail-${slug}.html`),
   '/project-homepage/index.html',
@@ -57,10 +58,12 @@ export function createHandler() {
       if (!files.has(url.pathname)) return new Response('Not found', { status: 404 });
       const asset = await env.ASSETS.fetch(new Request(url, request));
       const response = new Response(asset.body, asset);
-      response.headers.set(
-        'cache-control',
-        isMutableUI(url.pathname) ? 'no-store' : url.pathname.endsWith('.woff2') ? 'public, max-age=86400' : 'no-cache'
-      );
+      const cacheControl = isMutableUI(url.pathname)
+        ? 'no-store'
+        : isImmutableStatic(url.pathname)
+          ? (url.searchParams.has('v') ? 'public, max-age=31536000, immutable' : 'public, max-age=3600')
+          : 'no-cache';
+      response.headers.set('cache-control', cacheControl);
       response.headers.set('x-content-type-options', 'nosniff');
       response.headers.set('referrer-policy', 'strict-origin-when-cross-origin');
       const imageSource = ['/project-homepage/index.html', '/project-homepage/projects.html'].includes(url.pathname)

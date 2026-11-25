@@ -6,8 +6,14 @@ export function isMutableUI(path) {
     || /^\/project-homepage\/.+\.(?:html|css|mjs)$/.test(path);
 }
 
+export function isImmutableStatic(path) {
+  return /^\/project-homepage\/.+\.(?:webp|mp4|woff2)$/.test(path);
+}
+
 // Compile the local UI resource graph under one content revision so HTML,
-// stylesheets, glasswork modules, and scripts always stay synchronized.
+// stylesheets, glasswork modules, and scripts stay synchronized, while each
+// static media/font file carries its own content hash (?v=) for long-lived
+// immutable caching across browser and CDN edge layers.
 export function prepareUIAssets(input) {
   const source = new Map(input);
   for (const name of ['index', 'projects']) {
@@ -30,6 +36,13 @@ export function prepareUIAssets(input) {
       });
     }
   }
+  const mediaVersions = new Map();
+  for (const [path, asset] of source) {
+    if (isImmutableStatic(path)) {
+      const digest = createHash('sha256').update(asset.body).digest('hex').slice(0, 12);
+      mediaVersions.set(path, digest);
+    }
+  }
   const mutable = [...source]
     .filter(([path]) => isMutableUI(path))
     .sort(([a], [b]) => a.localeCompare(b));
@@ -37,6 +50,9 @@ export function prepareUIAssets(input) {
   for (const [path, asset] of mutable) hash.update(path).update('\0').update(asset.body).update('\0');
   const revision = hash.digest('hex').slice(0, 20);
   const assets = new Map(source);
+  for (const [path, digest] of mediaVersions) {
+    assets.set(path, { ...assets.get(path), mediaVersion: digest });
+  }
   for (const [path, asset] of mutable) {
     if (path.endsWith('.svg')) {
       assets.set(path, { ...asset, revision });
@@ -45,10 +61,18 @@ export function prepareUIAssets(input) {
     const versionURL = (value) => {
       if (!value.startsWith('/') && !value.startsWith('./') && !value.startsWith('../')) return value;
       const url = new URL(value, 'https://zjz.invalid' + path);
-      if (url.origin !== 'https://zjz.invalid' || !source.has(url.pathname) || !isMutableUI(url.pathname)) return value;
-      url.searchParams.delete('v');
-      url.searchParams.set('ui', revision);
-      return url.pathname + url.search + url.hash;
+      if (url.origin !== 'https://zjz.invalid' || !source.has(url.pathname)) return value;
+      if (isMutableUI(url.pathname)) {
+        url.searchParams.delete('v');
+        url.searchParams.set('ui', revision);
+        return url.pathname + url.search + url.hash;
+      }
+      const digest = mediaVersions.get(url.pathname);
+      if (digest) {
+        url.searchParams.set('v', digest);
+        return url.pathname + url.search + url.hash;
+      }
+      return value;
     };
     let text = asset.body
       .toString()
@@ -58,5 +82,5 @@ export function prepareUIAssets(input) {
     }
     assets.set(path, { ...asset, body: Buffer.from(text), revision });
   }
-  return { assets, revision };
+  return { assets, revision, mediaVersions };
 }

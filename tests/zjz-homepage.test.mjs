@@ -6,7 +6,7 @@ import { prepareUIAssets } from '../src/ui-assets.mjs';
 import { staticAssetResponse } from '../src/static-asset.mjs';
 
 const uiFiles = [
-  'index.html', 'projects.html', 'directory.mjs', 'signature-font.css', 'style.css',
+  'index.html', 'projects.html', 'directory.mjs', 'media-loader.mjs', 'signature-font.css', 'style.css',
   'detail.css', 'app.mjs', 'lenis.mjs', 'top-bar.mjs', 'bar-backdrop.mjs',
   'glasswork/material.css', 'glasswork/lens.mjs', 'glasswork/refract.mjs',
 ];
@@ -54,7 +54,7 @@ for (const name of fontFiles) {
   source.set(path, { body: await readFile(new URL(`../src/public${path}`, import.meta.url)), type: 'font/woff2' });
 }
 
-const { assets, revision } = prepareUIAssets(source);
+const { assets, revision, mediaVersions } = prepareUIAssets(source);
 const handler = createHandler();
 const env = { ASSETS: { fetch: (request) => staticAssetResponse(request, assets.get(new URL(request.url).pathname)) } };
 const fetchPage = (path, method = 'GET', origin = 'https://zjz.one') => handler.fetch(new Request(origin + path, { method }), env);
@@ -91,8 +91,11 @@ test('all Homepage paths serve the same document with synced project demos and s
     assert.match(html, new RegExp(`/project-homepage/app\\.mjs\\?ui=${revision}`));
     assert.match(html, new RegExp(`<link rel="icon" href="/project-homepage/favicon\\.svg\\?ui=${revision}" type="image/svg\\+xml">`));
     for (const [mediaPath] of [...visionMedia, ...projectDemoMedia]) {
-      assert.ok(html.includes(mediaPath), `HTML includes ${mediaPath}`);
+      const digest = mediaVersions.get(mediaPath);
+      assert.ok(html.includes(`${mediaPath}?v=${digest}`), `HTML includes hashed ${mediaPath}`);
     }
+    assert.doesNotMatch(html, /<video[^>]*\bautoplay\b/, 'videos must lazy-load rather than eager-autoplay');
+    assert.match(html, /<video[^>]*\bdata-src="\/project-homepage\/project-nodus\.mp4\?v=[0-9a-f]{12}"[^>]*preload="none"/);
     assert.ok(html.includes('src="https://vuelibre.com/logos/?embed=showcase"'), 'homepage syncs Logos live embed');
     const head = await fetchPage(path, 'HEAD');
     assert.equal(head.status, 200);
@@ -182,15 +185,23 @@ test('allowlist, host boundary, bundled fonts, glasswork, favicon, and MP4 byte-
     assert.equal(res.headers.get('cache-control'), 'no-store');
   }
   for (const name of fontFiles) {
-    const res = await fetchPage(`/project-homepage/${name}`);
+    const path = `/project-homepage/${name}`;
+    const res = await fetchPage(path);
     assert.equal(res.status, 200, name);
     assert.equal(res.headers.get('content-type'), 'font/woff2');
-    assert.equal(res.headers.get('cache-control'), 'public, max-age=86400');
+    assert.equal(res.headers.get('cache-control'), 'public, max-age=3600');
+    const hashed = await fetchPage(`${path}?v=${mediaVersions.get(path)}`);
+    assert.equal(hashed.status, 200, name);
+    assert.equal(hashed.headers.get('cache-control'), 'public, max-age=31536000, immutable');
   }
   for (const [path, { body, type }] of mediaBytes) {
     const res = await fetchPage(path);
     assert.equal(res.status, 200, path);
     assert.equal(res.headers.get('content-type'), type, path);
+    assert.equal(res.headers.get('cache-control'), 'public, max-age=3600', path);
+    const hashed = await fetchPage(`${path}?v=${mediaVersions.get(path)}`);
+    assert.equal(hashed.status, 200, path);
+    assert.equal(hashed.headers.get('cache-control'), 'public, max-age=31536000, immutable', path);
     if (type === 'video/mp4') {
       assert.equal(res.headers.get('accept-ranges'), 'bytes', path);
       const partial = await handler.fetch(new Request('https://zjz.one' + path, { headers: { range: 'bytes=0-1023' } }), env);

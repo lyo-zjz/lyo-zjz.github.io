@@ -9,8 +9,8 @@ const projects = [
     previewVideo: {
       src: "/project-homepage/project-nodus.mp4",
       poster: "/project-homepage/project-nodus.webp",
-      width: 1920,
-      height: 1080,
+      width: 1280,
+      height: 720,
       label: "Four iPhone 18 Pro Max views of Nodus: multi-project sidebar, live agent event stream, multi-device fleet telemetry, and Liquid Glass model controls"
     },
     subtitle: "Multi-Device Agent Control Plane",
@@ -31,8 +31,8 @@ const projects = [
     previewVideo: {
       src: "/project-homepage/project-ios-ota.mp4",
       poster: "/project-homepage/project-ios-ota.webp",
-      width: 1920,
-      height: 1080,
+      width: 1280,
+      height: 720,
       label: "iPhone on 5G+ installing a signed Nodus build remotely via iOS OTA"
     },
     subtitle: "Cross-Network iOS App Deployment Bridge",
@@ -87,7 +87,7 @@ function previewMedia(project, interactive = false) {
   }
   if (project.previewVideo) {
     const v = project.previewVideo;
-    return `<video class="project-preview-video" src="${text(v.src)}" poster="${text(v.poster)}" width="${v.width}" height="${v.height}" autoplay muted loop playsinline preload="metadata" aria-label="${text(v.label)}"></video>`;
+    return `<video class="project-preview-video" data-src="${text(v.src)}" poster="${text(v.poster)}" width="${v.width}" height="${v.height}" muted loop playsinline preload="none" aria-label="${text(v.label)}"></video>`;
   }
   return '';
 }

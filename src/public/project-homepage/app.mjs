@@ -1,13 +1,13 @@
 import Lenis from './lenis.mjs';
 import { nativeRim } from '/project-homepage/glasswork/refract.mjs';
 import { mountTopBar } from './top-bar.mjs';
+import './media-loader.mjs';
 
 const opening = document.querySelector('.opening');
 const aboutLetters = document.querySelector('#about-letters');
 const visionIntro = document.querySelector('.vision-intro');
 const visionMasthead = visionIntro.querySelector('.vision-masthead');
 const visionParagraph = visionIntro.querySelector('.vision-macro');
-const visionVideos = [...document.querySelectorAll('.vision-frame video')];
 const signature = document.querySelector('.index-signature');
 const projectTrack = document.querySelector('.projects-featured');
 const projectList = projectTrack.querySelector('.project-list');
@@ -236,18 +236,6 @@ function layout() {
   schedule();
 }
 
-function syncVisionVideos() {
-  for (const video of visionVideos) {
-    video.autoplay = !reducedMotion.matches;
-    if (reducedMotion.matches) {
-      video.pause();
-      if (video.readyState >= 1) video.currentTime = 0;
-    } else {
-      video.play().catch(() => {});
-    }
-  }
-}
-
 function configureScrolling() {
   wheelScroll?.destroy();
   wheelScroll = reducedMotion.matches ? null : new Lenis();
@@ -257,7 +245,6 @@ function configureScrolling() {
     if (wheelScroll.isScrolling !== 'smooth') wheelScroll.raf(performance.now());
     schedule();
   });
-  syncVisionVideos();
   layout();
 }
 

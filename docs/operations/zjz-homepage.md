@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 2.2.0
+Document version: 2.3.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -23,13 +23,22 @@ poster `/project-homepage/project-ios-ota.webp`) render from one shared helper
 across the homepage `#projects` section, the `/projects/` directory, and each
 project's `/projects/{slug}/` detail page so demos stay synchronized
 everywhere. All iPhone product demos use Apple's photographic iPhone 18 Pro Max
-Silver bezel (`1470×3000` with exact `1320×2868` screen aperture). The self-contained `src/ui-assets.mjs` content revision and
-no-store policy cover all mutable HTML, CSS, ESM, glasswork, and SVG favicon
-assets. Serve WebP images and silent MP4 loops as unmodified static assets
-(`image/webp` and single-range `video/mp4`) with `no-cache`, and serve bundled
-OpenAI Sans weights (`regular`, `medium`, `semibold`, `bold`) directly under
-`/project-homepage/` with `public, max-age=86400` and zero runtime dependency
-on `vuelibre-logos` or `/logos/`. All routes are exclusive to `zjz.one`.
+Silver bezel (`1470×3000` with exact `1320×2868` screen aperture) and are
+encoded for web delivery (`1280×720` @ 30fps H.264 High Profile with B-frames
+and `faststart`, `< 1 MB` per clip) paired with lightweight 720p WebP posters.
+Every Vision and Project `<video>` renders with `data-src` and `preload="none"`
+and is hydrated and played strictly on viewport approach via the shared
+`media-loader.mjs` `IntersectionObserver` (pausing off-screen and honoring
+`prefers-reduced-motion: reduce`), keeping initial page-load MP4 transfer at
+zero bytes as more project demos are added. The self-contained
+`src/ui-assets.mjs` content revision and `no-store` policy cover mutable HTML,
+CSS, ESM, glasswork, and SVG favicon assets, while static media and font assets
+(`.webp`, `.mp4`, `.woff2`) receive per-file content hashes (`?v=<sha256-12>`)
+and are served as unmodified static bytes (`image/webp`, single-range
+`video/mp4`, `font/woff2`) with `public, max-age=31536000, immutable` when
+version-matched (and `public, max-age=3600` unversioned) and zero runtime
+dependency on `vuelibre-logos` or `/logos/`. All routes are exclusive to
+`zjz.one`.
 
 Deploy to Oracle Chicago at `/opt/zjz-homepage` under the dedicated
 `zjz-homepage` systemd unit (`127.0.0.1:18895`), retaining root-owned
