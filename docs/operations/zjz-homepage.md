@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 2.8.1
+Document version: 2.8.2
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -458,10 +458,10 @@ On narrow screens, show the title, full-width preview, subtitle and detail in th
 The Agentic Memory System (`slug: "rag"`) directory preview and project detail show the supplied agent-memory
 Mermaid flowchart from `docs/operations/rag-memory.mmd` as the full-bleed landscape
 artwork `src/public/project-homepage/project-rag.svg` (no top title banner or legend,
-filling the 16:9 canvas edge-to-edge in a Swiss/Apple architectural schematic style:
-subtle studio dot-matrix canvas, ceramic white SQLite/queue cards with monospace table
-rows, obsidian worker pills with domain accent dots, and refined translucent optical
-routing). The SVG uses the Mermaid
+filling the 16:9 canvas edge-to-edge in Nodus Usage’s Apple P3 multi-color telemetry style:
+pure white canvas-first ground, soft `#F5F6FA` iOS 27 rounded store tiles with vibrant
+domain gradient bars and dotted telemetry rows, pastel domain-tinted worker capsules with
+circular P3 gradient icon medallions, and smooth color-coded Bezier/rounded routing). The SVG uses the Mermaid
 node and group IDs and an `edge-SOURCE-TARGET` ID for each connection.
 Keep the editable source and the artwork in sync. Preserve every node, storage group,
 and directed relationship. Fit the full diagram within
