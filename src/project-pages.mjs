@@ -1,6 +1,13 @@
 const projects = [
   {
     name: "Student Archives", slug: "manitoba-student-archives", homepage: "featured",
+    previewVideo: {
+      src: "/project-homepage/project-student-archives.mp4",
+      poster: "/project-homepage/project-student-archives.webp",
+      width: 1280,
+      height: 720,
+      label: "Student Archives workflow: Black Hole decoding legacy fixed-width DAT files into DOCX and CSV, followed by Saved Paper Files classifying 18 learned archival templates live"
+    },
     subtitle: "Multi-Format Document Digitization Pipeline",
     detail: "An end-to-end digitization pipeline built to process legacy student records across three distinct formats. I engineered tailored preprocessing programs\u00A0– covering raw .dat decoding and multi-file cross-validation, PDF cropping and cleanup, and automated template classification\u00A0– before routing everything through Document Intelligence and the Power Platform for full workflow automation."
   },

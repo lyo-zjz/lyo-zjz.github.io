@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 2.8.2
+Document version: 2.9.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -15,7 +15,9 @@ favicon, and `/project-homepage/` asset routes in `src/handler.mjs` and
 `/project-homepage/favicon.svg` (and on `zjz.one/favicon.svg`) and link it from
 the homepage, projects directory, and project detail pages. Project demos
 defined in `src/project-pages.mjs` (`previewEmbed` such as Logos, and
-`previewVideo` such as Nodus's 16:9 4-device iPhone 18 Pro Max showcase
+`previewVideo` such as Student Archives’s 16:9 combined Black Hole + Saved Paper Files
+workflow showcase `/project-homepage/project-student-archives.mp4` with poster
+`/project-homepage/project-student-archives.webp`, Nodus's 16:9 4-device iPhone 18 Pro Max showcase
 `/project-homepage/project-nodus.mp4` with poster
 `/project-homepage/project-nodus.webp`, iOS OTA's 16:9 iPhone 18 Pro Max 5G
 remote installation recording `/project-homepage/project-ios-ota.mp4` with
@@ -61,7 +63,7 @@ release digests in Git:
 
 Cartofolio’s
 1080p rendition is captured directly from the live Shanghai showcase at 1920×1080.
-The four project demos ship as silent, faststart 30 fps MP4s. The compact version
+The five project demos ship as silent, faststart 30 fps MP4s. The compact version
 is the existing 720p H.264 encode. Large players choose one 1080p encode, using
 AV1 where the browser reports smooth decoding and H.264 elsewhere. Small previews
 and connections reporting reduced data usage or 3G or slower use the compact

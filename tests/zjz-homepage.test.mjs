@@ -27,7 +27,7 @@ function demoMedia(slug) {
     [stem + '-1080p.mp4', 'video/mp4'], [stem + '-1080p-av1.mp4', 'video/mp4'],
   ];
 }
-const homepageDemoMedia = ['nodus', 'auvren', 'ios-ota'].flatMap(demoMedia);
+const homepageDemoMedia = ['student-archives', 'nodus', 'auvren', 'ios-ota'].flatMap(demoMedia);
 const ragDiagram = '/project-homepage/project-rag.svg';
 const directoryOnlyDemoMedia = [...demoMedia('cartofolio'), [ragDiagram, 'image/svg+xml']];
 const projectDemoMedia = [...homepageDemoMedia, ...directoryOnlyDemoMedia];
@@ -119,7 +119,8 @@ test('Projects aliases deliver the full directory directly with synced demos', a
   assert.match(canonical, /<link rel="canonical" href="https:\/\/zjz\.one\/projects\/">/);
   assert.match(canonical, /<title>ZJZ - Projects<\/title>/);
   assert.equal([...canonical.matchAll(/class="project-preview-embed"/g)].length, 1);
-  assert.equal([...canonical.matchAll(/class="project-preview-video"/g)].length, 4);
+  assert.equal([...canonical.matchAll(/class="project-preview-video"/g)].length, 5);
+  for (const [path] of demoMedia('student-archives')) assert.ok(canonical.includes(path + '?v=' + mediaVersions.get(path)));
   assert.ok(canonical.includes('src="https://vuelibre.com/logos/?embed=showcase"'));
   assert.ok(canonical.includes(`/project-homepage/project-cartofolio.mp4?v=${mediaVersions.get('/project-homepage/project-cartofolio.mp4')}`));
   assert.ok(canonical.includes(`/project-homepage/project-cartofolio.webp?v=${mediaVersions.get('/project-homepage/project-cartofolio.webp')}`));
@@ -160,7 +161,7 @@ test('RAG serves the full 16:9 diagram with the supplied Mermaid topology', asyn
 });
 
 test('the 1080p AV1 project demos fit within each existing 720p transfer budget', () => {
-  for (const slug of ['nodus', 'auvren', 'ios-ota', 'cartofolio']) {
+  for (const slug of ['student-archives', 'nodus', 'auvren', 'ios-ota', 'cartofolio']) {
     const stem = '/project-homepage/project-' + slug;
     assert.ok(mediaBytes.get(stem + '-1080p-av1.mp4').body.length <= mediaBytes.get(stem + '.mp4').body.length, slug);
   }
@@ -175,6 +176,11 @@ test('each project detail has both route prefixes, slash forms, and synced demo'
     assert.match(expected, new RegExp(`/project-homepage/detail\\.css\\?ui=${revision}`));
     assert.doesNotMatch(expected, /\/logos\/fonts\//);
     if (slug === 'logos') assert.ok(expected.includes('src="https://vuelibre.com/logos/?embed=showcase"'));
+    if (slug === 'manitoba-student-archives') {
+      for (const [path] of demoMedia('student-archives')) {
+        assert.ok(expected.includes(path + '?v=' + mediaVersions.get(path)), 'Detail rendition ' + path);
+      }
+    }
     if (['nodus', 'auvren', 'ios-ota', 'cartofolio'].includes(slug)) {
       for (const [path] of demoMedia(slug)) {
         assert.ok(expected.includes(path + '?v=' + mediaVersions.get(path)), 'Detail rendition ' + path);
