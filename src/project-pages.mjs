@@ -1,6 +1,6 @@
 const projects = [
   {
-    name: "Manitoba Student Archives", slug: "manitoba-student-archives", homepage: "featured",
+    name: "Student Archives", slug: "manitoba-student-archives", homepage: "featured",
     subtitle: "Multi-Format Document Digitization Pipeline",
     detail: "An end-to-end digitization pipeline built to process legacy student records across three distinct formats. I engineered tailored preprocessing programs\u00A0– covering raw .dat decoding and multi-file cross-validation, PDF cropping and cleanup, and automated template classification\u00A0– before routing everything through Document Intelligence and the Power Platform for full workflow automation."
   },

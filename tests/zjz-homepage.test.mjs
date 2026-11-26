@@ -66,7 +66,7 @@ const fetchPage = (path, method = 'GET', origin = 'https://zjz.one') => handler.
 const pages = ['/', '/project/pass-base', '/project/pass-base/'];
 const directories = ['/projects/', '/projects', '/project/', '/project'];
 const details = [
-  ['manitoba-student-archives', 'Manitoba Student Archives'],
+  ['manitoba-student-archives', 'Student Archives'],
   ['nodus', 'Nodus'],
   ['auvren', 'Auvren'],
   ['viarc', 'Viarc'],

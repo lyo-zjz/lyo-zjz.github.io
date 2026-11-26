@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 2.5.2
+Document version: 2.5.3
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -288,7 +288,7 @@ with its opening rule and four divided rows. Set the lowercase heading “projec
 in OpenAI Sans Semibold without a section number. Projects uses light gray
 #F0F1F4 and #091423 ink.
 Use OpenAI Sans for the project names, subtitles and supplied descriptions.
-Feature Manitoba Student Archives, Nodus, Auvren and Viarc in that order.
+Feature Student Archives, Nodus, Auvren and Viarc in that order.
 Keep each name at its expanded size throughout the fold at a given viewport.
 Use the reference’s uppercase Medium subtitle with 1.5 line height and normal
 tracking. Below 1024 px it is 14 px with 10 px top spacing. On desktop it
@@ -351,14 +351,14 @@ as homepage strips fold via `--band`); on touch / non-hover devices, keep the
 badge lightly visible (`opacity: 0.84`). In each compact half, size the preview from the row’s
 inner height and derive its width at 16:9. Give the caption the remaining
 space. Keep the natural width and size of the title lettering. Reserve enough
-space for the longest word in Manitoba Student Archives, and keep “Student Archives”
+space for the longest word in the first title, and keep “Student Archives”
 together when the row has room for fewer than three title lines. Hide its subtitle
 as the desktop cell reaches half the viewport width and restore it on expansion.
 When the caption needs more room, use the largest 16:9 preview that fits beside it.
 Starting at 1024 px, pin the featured rows at the lower edge of the top bar,
 including its safe-area offset. Release the compact pair of rows when the fourth fold
 completes. Keep the footer in document flow immediately below the two rows.
-Use a viewport of scroll for each project’s stage. Manitoba Student Archives and
+Use a viewport of scroll for each project’s stage. Student Archives and
 Auvren settle on the left.
 Nodus and Viarc narrow toward the right and rise beside their partners as
 they clear the left cell. All movement follows scroll progress in either
@@ -394,7 +394,7 @@ All eleven projects have dedicated minimalist detail pages using canonical URLs
 `/projects/{slug}/` rendered from the shared `detail.html` template during UI asset
 preparation:
 
-- `manitoba-student-archives` (`Manitoba Student Archives`)
+- `manitoba-student-archives` (`Student Archives`)
 - `nodus` (`Nodus`)
 - `auvren` (`Auvren`)
 - `viarc` (`Viarc`)
