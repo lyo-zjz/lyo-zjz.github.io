@@ -1,253 +1,261 @@
-<!-- Landscape rendering of docs/operations/rag-memory.mmd. -->
+<!-- Full-bleed landscape rendering of docs/operations/rag-memory.mmd. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1680" height="945" viewBox="0 0 1680 945" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif" fill="#22394c">
-  <title id="title">Agent memory architecture</title>
-  <desc id="desc">The agent retrieves and writes records through memory-mcp. Follow the arrows between workers, database tables and the vector server. The two dotted lines supply raw logs to the completion layer.</desc>
+  <title id="title">Agentic Memory System</title>
+  <desc id="desc">Async capture, six-worker pipeline, SQLite stores, and vector server architecture for the Agentic Memory System.</desc>
   <defs>
-    <marker id="arrow-read" viewBox="0 0 8 8" refX="7.5" refY="4" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto">
+    <marker id="arrow-read" viewBox="0 0 8 8" refX="7.5" refY="4" markerUnits="userSpaceOnUse" markerWidth="7.5" markerHeight="7.5" orient="auto">
       <path d="M0 0L8 4L0 8Z" fill="#497b9b"/>
     </marker>
-    <marker id="arrow-write" viewBox="0 0 8 8" refX="7.5" refY="4" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto">
+    <marker id="arrow-write" viewBox="0 0 8 8" refX="7.5" refY="4" markerUnits="userSpaceOnUse" markerWidth="7.5" markerHeight="7.5" orient="auto">
       <path d="M0 0L8 4L0 8Z" fill="#ac694e"/>
     </marker>
-    <marker id="arrow-semantic" viewBox="0 0 8 8" refX="7.5" refY="4" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto">
+    <marker id="arrow-semantic" viewBox="0 0 8 8" refX="7.5" refY="4" markerUnits="userSpaceOnUse" markerWidth="7.5" markerHeight="7.5" orient="auto">
       <path d="M0 0L8 4L0 8Z" fill="#468078"/>
     </marker>
-    <marker id="arrow-govern" viewBox="0 0 8 8" refX="7.5" refY="4" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto">
+    <marker id="arrow-govern" viewBox="0 0 8 8" refX="7.5" refY="4" markerUnits="userSpaceOnUse" markerWidth="7.5" markerHeight="7.5" orient="auto">
       <path d="M0 0L8 4L0 8Z" fill="#837196"/>
     </marker>
   </defs>
   <rect width="1680" height="945" fill="#f6f7f8"/>
-  <text x="48" y="62" font-size="37" letter-spacing="-1.2" font-weight="600">Agent memory architecture</text>
-  <g font-size="15.5" fill="#394950">
-    <path d="M830 47h23" stroke="#497b9b" stroke-width="3"/>
-    <text x="862" y="52">Retrieval</text>
-    <path d="M985 47h23" stroke="#ac694e" stroke-width="3"/>
-    <text x="1017" y="52">Capture &amp; review</text>
-    <path d="M1211 47h23" stroke="#468078" stroke-width="3"/>
-    <text x="1243" y="52">Promotion &amp; ingest</text>
-    <path d="M1439 47h23" stroke="#837196" stroke-width="3"/>
-    <text x="1471" y="52">Audit &amp; feedback</text>
-  </g>
-  <path d="M48 83H1632" stroke="#c9d2d8"/>
-  <path id="edge-A-CI" d="M226 195L243 195Q248 195 248 190L248 159Q248 154 253 154L270 154" fill="none" stroke="#497b9b" stroke-width="1.65" marker-end="url(#arrow-read)"/>
-  <path id="edge-CI-MCP" d="M422 154L447 154Q452 154 452 159L452 190Q452 195 457 195L492 195" fill="none" stroke="#497b9b" stroke-width="1.65" marker-end="url(#arrow-read)"/>
-  <path id="edge-MCP-S2" d="M570.5 216L570.5 498.5Q570.5 503.5 575.5 503.5L632 503.5" fill="none" stroke="#497b9b" stroke-width="1.65" marker-end="url(#arrow-read)"/>
-  <path id="edge-MCP-P2" d="M570.5 216L570.5 692.5Q570.5 697.5 565.5 697.5L285 697.5" fill="none" stroke="#497b9b" stroke-width="1.65" marker-end="url(#arrow-read)"/>
-  <path id="edge-MCP-P3" d="M570.5 216L570.5 579.5Q570.5 584.5 565.5 584.5L347.33 584.5Q342.33 584.5 342.33 589.5L342.33 721.5Q342.33 726.5 337.33 726.5L285 726.5" fill="none" stroke="#497b9b" stroke-width="1.65" marker-end="url(#arrow-read)"/>
-  <path id="edge-MCP-OV" d="M570.5 216L570.5 330Q570.5 335 565.5 335L46 335Q41 335 41 340L41 427Q41 432 46 432L53 432" fill="none" stroke="#497b9b" stroke-width="1.65" marker-end="url(#arrow-read)"/>
-  <path id="edge-OV-MCP" d="M210 432L248 432Q253 432 253 427L253 335Q253 330 258 330L452 330Q457 330 457 325L457 167Q457 162 462 162L565.5 162Q570.5 162 570.5 167L570.5 174" fill="none" stroke="#497b9b" stroke-width="1.65" marker-end="url(#arrow-read)"/>
-  <path id="edge-MCP-A" d="M570.5 174L570.5 126Q570.5 121 565.5 121L142 121Q137 121 137 126L137 174" fill="none" stroke="#497b9b" stroke-width="1.65" marker-end="url(#arrow-read)"/>
-  <path id="edge-A-WR" d="M226 195L243 195Q248 195 248 200L248 228Q248 233 253 233L270 233" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)"/>
-  <path id="edge-WR-MCP" d="M422 233L457 233Q462 233 462 228L462 200Q462 195 467 195L492 195" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)"/>
-  <path id="edge-MCP-I1" d="M649 195L673 195Q678 195 678 190L678 167.5Q678 162.5 683 162.5L707 162.5" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)"/>
-  <path id="edge-I1-CL" d="M957 162.5L974.5 162.5Q979.5 162.5 979.5 167.5L979.5 190Q979.5 195 984.5 195L1002 195" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)"/>
-  <path id="edge-RAW1-CL" d="M957 284.5L972 284.5Q977 284.5 977 279.5L977 200Q977 195 982 195L1002 195" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)" stroke-dasharray="2 5" stroke-linecap="round"/>
-  <path id="edge-RAW2-CL" d="M957 313.5L977 313.5Q982 313.5 982 308.5L982 200Q982 195 987 195L1002 195" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)" stroke-dasharray="2 5" stroke-linecap="round"/>
-  <path id="edge-CL-W" d="M1179 195L1251.5 195Q1256.5 195 1256.5 200L1256.5 277" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)"/>
-  <path id="edge-W-R1" d="M1332 298L1359 298Q1364 298 1364 293L1364 167.5Q1364 162.5 1369 162.5L1401 162.5" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)"/>
-  <path id="edge-W-R2" d="M1332 298L1364 298Q1369 298 1369 293L1369 196.5Q1369 191.5 1374 191.5L1401 191.5" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)"/>
-  <path id="edge-W-R3" d="M1332 298L1369 298Q1374 298 1374 293L1374 225.5Q1374 220.5 1379 220.5L1401 220.5" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)"/>
-  <path id="edge-W-R4" d="M1332 298L1374 298Q1379 298 1379 293L1379 254.5Q1379 249.5 1384 249.5L1401 249.5" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)"/>
-  <path id="edge-W-R5" d="M1332 298L1379 298Q1384 298 1384 293L1384 283.5Q1384 278.5 1389 278.5L1401 278.5" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)"/>
-  <path id="edge-W-R6" d="M1332 298L1349.25 298Q1354 298 1354 302.75L1354 302.75Q1354 307.5 1358.75 307.5L1401 307.5" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)"/>
-  <path id="edge-W-R7" d="M1332 298L1344 298Q1349 298 1349 303L1349 331.5Q1349 336.5 1354 336.5L1401 336.5" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)"/>
-  <path id="edge-R1-RV" d="M1631 162.5L1663 162.5Q1668 162.5 1668 167.5L1668 392.5Q1668 397.5 1663 397.5L1507 397.5Q1502 397.5 1502 402.5L1502 411" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)"/>
-  <path id="edge-R2-RV" d="M1631 191.5L1658 191.5Q1663 191.5 1663 196.5L1663 387.5Q1663 392.5 1658 392.5L1507 392.5Q1502 392.5 1502 397.5L1502 411" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)"/>
-  <path id="edge-R3-RV" d="M1631 220.5L1653 220.5Q1658 220.5 1658 225.5L1658 382.5Q1658 387.5 1653 387.5L1507 387.5Q1502 387.5 1502 392.5L1502 411" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)"/>
-  <path id="edge-R4-RV" d="M1631 249.5L1648 249.5Q1653 249.5 1653 254.5L1653 377.5Q1653 382.5 1648 382.5L1507 382.5Q1502 382.5 1502 387.5L1502 411" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)"/>
-  <path id="edge-R5-RV" d="M1631 278.5L1643 278.5Q1648 278.5 1648 283.5L1648 372.5Q1648 377.5 1643 377.5L1507 377.5Q1502 377.5 1502 382.5L1502 411" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)"/>
-  <path id="edge-R6-RV" d="M1631 307.5L1638 307.5Q1643 307.5 1643 312.5L1643 367.5Q1643 372.5 1638 372.5L1507 372.5Q1502 372.5 1502 377.5L1502 411" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)"/>
-  <path id="edge-RV-S1" d="M1502 453L1502 460Q1502 465 1497 465L1302 465Q1297 465 1297 460L1297 410Q1297 405 1292 405L625 405Q620 405 620 410L620 469.5Q620 474.5 625 474.5L632 474.5" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)"/>
-  <path id="edge-RV-Q1" d="M1502 453L1502 504Q1502 509 1507 509L1618 509Q1623 509 1623 514L1623 616.5Q1623 621.5 1618 621.5L1606 621.5" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)"/>
-  <path id="edge-S1-PR" d="M830 474.5L900.5 474.5Q905.5 474.5 905.5 469.5L905.5 448Q905.5 443 910.5 443L981 443" fill="none" stroke="#468078" stroke-width="1.65" marker-end="url(#arrow-semantic)"/>
-  <path id="edge-G4-PR" d="M1275 786.5L1282 786.5Q1287 786.5 1287 781.5L1287 415Q1287 410 1282 410L1079.5 410Q1074.5 410 1074.5 415L1074.5 422" fill="none" stroke="#837196" stroke-width="1.65" marker-end="url(#arrow-govern)"/>
-  <path id="edge-PR-S2" d="M1074.5 464L1074.5 492.5Q1074.5 497.5 1069.5 497.5L912 497.5Q907 497.5 907 502.5L907 567Q907 572 902 572L620 572Q615 572 615 567L615 508.5Q615 503.5 620 503.5L632 503.5" fill="none" stroke="#468078" stroke-width="1.65" marker-end="url(#arrow-semantic)"/>
-  <path id="edge-PR-S3" d="M1074.5 464L1074.5 487.5Q1074.5 492.5 1069.5 492.5L907 492.5Q902 492.5 902 497.5L902 562Q902 567 897 567L625 567Q620 567 620 562L620 537.5Q620 532.5 625 532.5L632 532.5" fill="none" stroke="#468078" stroke-width="1.65" marker-end="url(#arrow-semantic)"/>
-  <path id="edge-PR-P1" d="M1074.5 464L1074.5 497.5Q1074.5 502.5 1069.5 502.5L917 502.5Q912 502.5 912 507.5L912 604.5Q912 609.5 907 609.5L580.5 609.5Q575.5 609.5 575.5 614.5L575.5 663.5Q575.5 668.5 570.5 668.5L285 668.5" fill="none" stroke="#468078" stroke-width="1.65" marker-end="url(#arrow-semantic)"/>
-  <path id="edge-PR-CM" d="M1074.5 464L1074.5 496.75Q1074.5 497.5 1075.25 497.5L1075.25 497.5Q1076 497.5 1076 498.25L1076 531" fill="none" stroke="#468078" stroke-width="1.65" marker-end="url(#arrow-semantic)"/>
-  <path id="edge-PR-Q1" d="M1168 443L1287 443Q1292 443 1292 448L1292 616.5Q1292 621.5 1297 621.5L1397 621.5" fill="none" stroke="#468078" stroke-width="1.65" marker-end="url(#arrow-semantic)"/>
-  <path id="edge-P1-IN" d="M285 668.5L292 668.5Q297 668.5 297 663.5L297 540Q297 535 292 535L289 535Q284 535 284 530L284 404Q284 399 289 399L373 399Q378 399 378 404L378 411" fill="none" stroke="#468078" stroke-width="1.65" marker-end="url(#arrow-semantic)"/>
-  <path id="edge-S2-IN" d="M632 503.5L383 503.5Q378 503.5 378 498.5L378 453" fill="none" stroke="#468078" stroke-width="1.65" marker-end="url(#arrow-semantic)"/>
-  <path id="edge-IN-OV" d="M296 432L210 432" fill="none" stroke="#468078" stroke-width="1.65" marker-end="url(#arrow-semantic)"/>
-  <path id="edge-IN-S2" d="M460 432L570.5 432Q575.5 432 575.5 437L575.5 498.5Q575.5 503.5 580.5 503.5L632 503.5" fill="none" stroke="#468078" stroke-width="1.65" marker-end="url(#arrow-semantic)"/>
-  <path id="edge-IN-Q1" d="M378 453L378 616.5Q378 621.5 383 621.5L1397 621.5" fill="none" stroke="#468078" stroke-width="1.65" marker-end="url(#arrow-semantic)"/>
-  <path id="edge-S2-AU" d="M830 503.5L870 503.5Q875 503.5 875 508.5L875 664" fill="none" stroke="#837196" stroke-width="1.65" marker-end="url(#arrow-govern)"/>
-  <path id="edge-AU-G1" d="M958 685L1006 685Q1011 685 1011 690L1011 694.5Q1011 699.5 1016 699.5L1044 699.5" fill="none" stroke="#837196" stroke-width="1.65" marker-end="url(#arrow-govern)"/>
-  <path id="edge-AU-G2" d="M958 685L1001 685Q1006 685 1006 690L1006 723.5Q1006 728.5 1011 728.5L1044 728.5" fill="none" stroke="#837196" stroke-width="1.65" marker-end="url(#arrow-govern)"/>
-  <path id="edge-AU-G3" d="M958 685L996 685Q1001 685 1001 690L1001 752.5Q1001 757.5 1006 757.5L1044 757.5" fill="none" stroke="#837196" stroke-width="1.65" marker-end="url(#arrow-govern)"/>
-  <path id="edge-AU-G4" d="M958 685L991 685Q996 685 996 690L996 781.5Q996 786.5 1001 786.5L1044 786.5" fill="none" stroke="#837196" stroke-width="1.65" marker-end="url(#arrow-govern)"/>
-  <path id="edge-AU-G5" d="M958 685L986 685Q991 685 991 690L991 810.5Q991 815.5 996 815.5L1044 815.5" fill="none" stroke="#837196" stroke-width="1.65" marker-end="url(#arrow-govern)"/>
-  <path id="edge-AU-Q1" d="M875 664L875 626.5Q875 621.5 880 621.5L1397 621.5" fill="none" stroke="#837196" stroke-width="1.65" marker-end="url(#arrow-govern)"/>
-  <path id="edge-P2-LP" d="M285 697.5L342.33 697.5Q347.33 697.5 347.33 702.5L347.33 732Q347.33 737 352.33 737L403 737" fill="none" stroke="#837196" stroke-width="1.65" marker-end="url(#arrow-govern)"/>
-  <path id="edge-P3-LP" d="M285 726.5L337.33 726.5Q342.33 726.5 342.33 731.5L342.33 732Q342.33 737 347.33 737L403 737" fill="none" stroke="#837196" stroke-width="1.65" marker-end="url(#arrow-govern)"/>
-  <path id="edge-P4-LP" d="M285 755.5L339 755.5Q344 755.5 344 750.5L344 742Q344 737 349 737L403 737" fill="none" stroke="#837196" stroke-width="1.65" marker-end="url(#arrow-govern)"/>
-  <path id="edge-LP-G4" d="M558 737L801 737Q806 737 806 742L806 781.5Q806 786.5 811 786.5L1044 786.5" fill="none" stroke="#837196" stroke-width="1.65" marker-end="url(#arrow-govern)"/>
-  <path id="edge-LP-G5" d="M558 737L796 737Q801 737 801 742L801 810.5Q801 815.5 806 815.5L1044 815.5" fill="none" stroke="#837196" stroke-width="1.65" marker-end="url(#arrow-govern)"/>
-  <path id="edge-LP-G6" d="M558 737L791 737Q796 737 796 742L796 839.5Q796 844.5 801 844.5L1044 844.5" fill="none" stroke="#837196" stroke-width="1.65" marker-end="url(#arrow-govern)"/>
-  <path id="edge-LP-S2" d="M480.5 716L480.5 508.5Q480.5 503.5 485.5 503.5L632 503.5" fill="none" stroke="#837196" stroke-width="1.65" marker-end="url(#arrow-govern)"/>
-  <path id="edge-LP-Q1" d="M480.5 758L480.5 765Q480.5 770 485.5 770L670 770Q675 770 675 765L675 626.5Q675 621.5 680 621.5L1397 621.5" fill="none" stroke="#837196" stroke-width="1.65" marker-end="url(#arrow-govern)"/>
-  <path id="edge-Q1-W" d="M1606 621.5L1613 621.5Q1618 621.5 1618 616.5L1618 519Q1618 514 1613 514L1364 514Q1359 514 1359 509L1359 270Q1359 265 1354 265L1261.5 265Q1256.5 265 1256.5 270L1256.5 277" fill="none" stroke="#ac694e" stroke-width="1.65" marker-end="url(#arrow-write)"/>
-  <g id="node-A" transform="translate(48 174)">
-    <rect width="178" height="42" rx="21" fill="#24333b" stroke="#24333b"/>
-    <text x="89" y="26.8" text-anchor="middle" font-size="17" font-weight="600" fill="white">Agent / Subagent</text>
-  </g>
-  <g id="node-CI" transform="translate(270 133)">
-    <rect width="152" height="42" rx="7" fill="#fff" stroke="#b9c5cd"/>
-    <text x="76" y="26.8" text-anchor="middle" font-size="17" font-weight="500" fill="#22394c">context_index</text>
-  </g>
-  <g id="node-WR" transform="translate(270 212)">
-    <rect width="152" height="42" rx="7" fill="#fff" stroke="#b9c5cd"/>
-    <text x="76" y="26.8" text-anchor="middle" font-size="17" font-weight="500" fill="#22394c">write_record</text>
-  </g>
-  <g id="node-MCP" transform="translate(492 174)">
-    <rect width="157" height="42" rx="7" fill="#274d69" stroke="#274d69"/>
-    <text x="78.5" y="26.8" text-anchor="middle" font-size="17" font-weight="600" fill="white">memory-mcp</text>
-  </g>
-  <g id="group-I" transform="translate(707 111)">
-    <rect x="0" y="0" width="250" height="74" rx="8" fill="#ffffff" stroke="#b9c5cd"/>
-    <path d="M8 0.5 H242 Q249.5 .5 249.5 8 V37 H.5 V8 Q.5 .5 8 .5Z" fill="#f2eae5"/>
-    <text x="14" y="24" font-size="16" font-weight="700" fill="#7c4b37">incomplete-write-record.db</text>
+  <path id="edge-MCP-I1" d="M182 54L204 54Q210 54 210 60L210 60.5Q210 66.5 216 66.5L238 66.5" fill="none" stroke="#ac694e" stroke-width="1.5" marker-end="url(#arrow-write)"/>
+  <path id="edge-I1-CL" d="M494 66.5L522 66.5Q528 66.5 528 60.5L528 60Q528 54 534 54L562 54" fill="none" stroke="#ac694e" stroke-width="1.5" marker-end="url(#arrow-write)"/>
+  <path id="edge-CL-W" d="M746 54L830 54" fill="none" stroke="#ac694e" stroke-width="1.5" marker-end="url(#arrow-write)"/>
+  <path id="edge-RV-Q1" d="M462 254L462 134Q462 128 468 128L1328 128Q1334 128 1334 122L1334 70.5Q1334 64.5 1340 64.5L1362 64.5" fill="none" stroke="#ac694e" stroke-width="1.5" marker-end="url(#arrow-write)"/>
+  <path id="edge-PR-Q1" d="M1176 326L1176 120Q1176 114 1182 114L1336 114Q1342 114 1342 108L1342 74.5Q1342 68.5 1348 68.5L1362 68.5" fill="none" stroke="#468078" stroke-width="1.5" marker-end="url(#arrow-semantic)"/>
+  <path id="edge-IN-Q1" d="M550 545L562 545Q568 545 568 551L568 560Q568 566 574 566L1342 566Q1348 566 1348 560L1348 77.5Q1348 71.5 1354 71.5L1362 71.5" fill="none" stroke="#468078" stroke-width="1.5" marker-end="url(#arrow-semantic)"/>
+  <path id="edge-AU-Q1" d="M1176 672L1176 604Q1176 598 1182 598L1349 598Q1355 598 1355 592L1355 78Q1355 74.5 1358.5 74.5L1362 74.5" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <path id="edge-LP-Q1" d="M462 794L462 910Q462 916 468 916L1662 916Q1668 916 1668 910L1668 72.5Q1668 66.5 1662 66.5L1644 66.5" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <path id="edge-Q1-W" d="M1362 60.5L1033.25 60.5Q1030 60.5 1030 57.25L1030 57.25Q1030 54 1026.75 54L994 54" fill="none" stroke="#ac694e" stroke-width="1.5" marker-end="url(#arrow-write)"/>
+  <path id="edge-R1-RV" d="M280 200.5L298 200.5Q304 200.5 304 206.5L304 256Q304 262 310 262L374 262" fill="none" stroke="#ac694e" stroke-width="1.5" marker-end="url(#arrow-write)"/>
+  <path id="edge-R2-RV" d="M280 229.5L305 229.5Q311 229.5 311 235.5L311 260.8Q311 266.8 317 266.8L374 266.8" fill="none" stroke="#ac694e" stroke-width="1.5" marker-end="url(#arrow-write)"/>
+  <path id="edge-R3-RV" d="M280 258.5L312 258.5Q318 258.5 318 264.5L318 265.6Q318 271.6 324 271.6L374 271.6" fill="none" stroke="#ac694e" stroke-width="1.5" marker-end="url(#arrow-write)"/>
+  <path id="edge-R4-RV" d="M280 287.5L319.45 287.5Q325 287.5 325 281.95L325 281.95Q325 276.4 330.55 276.4L374 276.4" fill="none" stroke="#ac694e" stroke-width="1.5" marker-end="url(#arrow-write)"/>
+  <path id="edge-R5-RV" d="M280 316.5L326 316.5Q332 316.5 332 310.5L332 287.2Q332 281.2 338 281.2L374 281.2" fill="none" stroke="#ac694e" stroke-width="1.5" marker-end="url(#arrow-write)"/>
+  <path id="edge-R6-RV" d="M280 345.5L333 345.5Q339 345.5 339 339.5L339 292Q339 286 345 286L374 286" fill="none" stroke="#ac694e" stroke-width="1.5" marker-end="url(#arrow-write)"/>
+  <path id="edge-RV-S1" d="M550 262L582 262Q588 262 588 256L588 206.5Q588 200.5 594 200.5L668 200.5" fill="none" stroke="#ac694e" stroke-width="1.5" marker-end="url(#arrow-write)"/>
+  <path id="edge-RV-S2" d="M550 270L591 270Q597 270 597 264L597 235.5Q597 229.5 603 229.5L668 229.5" fill="none" stroke="#ac694e" stroke-width="1.5" marker-end="url(#arrow-write)"/>
+  <path id="edge-RV-S3" d="M550 278L600 278Q606 278 606 272L606 264.5Q606 258.5 612 258.5L668 258.5" fill="none" stroke="#ac694e" stroke-width="1.5" marker-end="url(#arrow-write)"/>
+  <path id="edge-RV-S4" d="M550 286L614.25 286Q615 286 615 286.75L615 286.75Q615 287.5 615.75 287.5L668 287.5" fill="none" stroke="#ac694e" stroke-width="1.5" marker-end="url(#arrow-write)"/>
+  <path id="edge-S2-PR" d="M964 229.5L988 229.5Q994 229.5 994 235.5L994 327Q994 333 1000 333L1084 333" fill="none" stroke="#468078" stroke-width="1.5" marker-end="url(#arrow-semantic)"/>
+  <path id="edge-S3-PR" d="M964 258.5L997 258.5Q1003 258.5 1003 264.5L1003 332Q1003 338 1009 338L1084 338" fill="none" stroke="#468078" stroke-width="1.5" marker-end="url(#arrow-semantic)"/>
+  <path id="edge-S4-PR" d="M964 287.5L1006 287.5Q1012 287.5 1012 293.5L1012 337Q1012 343 1018 343L1084 343" fill="none" stroke="#468078" stroke-width="1.5" marker-end="url(#arrow-semantic)"/>
+  <path id="edge-G4-PR" d="M1644 749.5L1652 749.5Q1658 749.5 1658 743.5L1658 352Q1658 346 1652 346L1268 346" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <path id="edge-PR-S5" d="M1084 350L1060 350Q1054 350 1054 344L1054 322.5Q1054 316.5 1048 316.5L964 316.5" fill="none" stroke="#468078" stroke-width="1.5" marker-end="url(#arrow-semantic)"/>
+  <path id="edge-PR-S6" d="M1112 366L1112 374Q1112 380 1106 380L1052 380Q1046 380 1046 374L1046 351.5Q1046 345.5 1040 345.5L964 345.5" fill="none" stroke="#468078" stroke-width="1.5" marker-end="url(#arrow-semantic)"/>
+  <path id="edge-PR-S7" d="M1126 366L1126 380Q1126 386 1120 386L1043.75 386Q1038 386 1038 380.25L1038 380.25Q1038 374.5 1032.25 374.5L964 374.5" fill="none" stroke="#468078" stroke-width="1.5" marker-end="url(#arrow-semantic)"/>
+  <path id="edge-PR-S8" d="M1140 366L1140 386Q1140 392 1134 392L1035.75 392Q1030 392 1030 397.75L1030 397.75Q1030 403.5 1024.25 403.5L964 403.5" fill="none" stroke="#468078" stroke-width="1.5" marker-end="url(#arrow-semantic)"/>
+  <path id="edge-PR-S9" d="M1154 366L1154 392Q1154 398 1148 398L1028 398Q1022 398 1022 404L1022 426.5Q1022 432.5 1016 432.5L964 432.5" fill="none" stroke="#468078" stroke-width="1.5" marker-end="url(#arrow-semantic)"/>
+  <path id="edge-PR-S10" d="M1168 366L1168 398Q1168 404 1162 404L1020 404Q1014 404 1014 410L1014 455.5Q1014 461.5 1008 461.5L964 461.5" fill="none" stroke="#468078" stroke-width="1.5" marker-end="url(#arrow-semantic)"/>
+  <path id="edge-PR-S11" d="M1182 366L1182 404Q1182 410 1176 410L1012 410Q1006 410 1006 416L1006 484.5Q1006 490.5 1000 490.5L964 490.5" fill="none" stroke="#468078" stroke-width="1.5" marker-end="url(#arrow-semantic)"/>
+  <path id="edge-PR-S12" d="M1196 366L1196 410Q1196 416 1190 416L1004 416Q998 416 998 422L998 513.5Q998 519.5 992 519.5L964 519.5" fill="none" stroke="#468078" stroke-width="1.5" marker-end="url(#arrow-semantic)"/>
+  <path id="edge-PR-P1" d="M1230 366L1230 578Q1230 584 1224 584L18 584Q12 584 12 590L12 686.5Q12 692.5 18 692.5L24 692.5" fill="none" stroke="#468078" stroke-width="1.5" marker-end="url(#arrow-semantic)"/>
+  <path id="edge-PR-G5" d="M1268 356L1316 356Q1322 356 1322 362L1322 772.5Q1322 778.5 1328 778.5L1362 778.5" fill="none" stroke="#468078" stroke-width="1.5" marker-end="url(#arrow-semantic)"/>
+  <path id="edge-P1-IN" d="M280 692.5L310 692.5Q316 692.5 316 686.5L316 614Q316 608 322 608L456 608Q462 608 462 602L462 552" fill="none" stroke="#468078" stroke-width="1.5" marker-end="url(#arrow-semantic)"/>
+  <path id="edge-IN-OV" d="M374 532L188 532" fill="none" stroke="#468078" stroke-width="1.5" marker-end="url(#arrow-semantic)"/>
+  <path id="edge-IN-S7" d="M550 521L576 521Q582 521 582 515L582 380.5Q582 374.5 588 374.5L668 374.5" fill="none" stroke="#468078" stroke-width="1.5" marker-end="url(#arrow-semantic)"/>
+  <path id="edge-IN-S8" d="M550 528L585 528Q591 528 591 522L591 409.5Q591 403.5 597 403.5L668 403.5" fill="none" stroke="#468078" stroke-width="1.5" marker-end="url(#arrow-semantic)"/>
+  <path id="edge-IN-S9" d="M550 535L594 535Q600 535 600 529L600 438.5Q600 432.5 606 432.5L668 432.5" fill="none" stroke="#468078" stroke-width="1.5" marker-end="url(#arrow-semantic)"/>
+  <path id="edge-AU-G1" d="M1268 679L1278 679Q1284 679 1284 673L1284 666.5Q1284 660.5 1290 660.5L1362 660.5" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <path id="edge-AU-G2" d="M1268 685.5L1289 685.5Q1291 685.5 1291 687.5L1291 687.5Q1291 689.5 1293 689.5L1362 689.5" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <path id="edge-AU-G3" d="M1268 692L1292 692Q1298 692 1298 698L1298 712.5Q1298 718.5 1304 718.5L1362 718.5" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <path id="edge-AU-G4" d="M1268 698.5L1299 698.5Q1305 698.5 1305 704.5L1305 741.5Q1305 747.5 1311 747.5L1362 747.5" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <path id="edge-AU-G5" d="M1268 705L1306 705Q1312 705 1312 711L1312 770.5Q1312 776.5 1318 776.5L1362 776.5" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <path id="edge-P2-LP" d="M280 721.5L298 721.5Q304 721.5 304 727.5L304 756Q304 762 310 762L374 762" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <path id="edge-P3-LP" d="M280 750.5L305 750.5Q311 750.5 311 756.5L311 760.8Q311 766.8 317 766.8L374 766.8" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <path id="edge-P4-LP" d="M280 779.5L314.05 779.5Q318 779.5 318 775.55L318 775.55Q318 771.6 321.95 771.6L374 771.6" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <path id="edge-P5-LP" d="M280 808.5L319 808.5Q325 808.5 325 802.5L325 782.4Q325 776.4 331 776.4L374 776.4" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <path id="edge-P6-LP" d="M280 837.5L326 837.5Q332 837.5 332 831.5L332 787.2Q332 781.2 338 781.2L374 781.2" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <path id="edge-P7-LP" d="M280 866.5L333 866.5Q339 866.5 339 860.5L339 792Q339 786 345 786L374 786" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <path id="edge-LP-G4" d="M550 761L635.75 761Q640 761 640 756.75L640 756.75Q640 752.5 644.25 752.5L1362 752.5" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <path id="edge-LP-G5" d="M550 767.5L648 767.5Q654 767.5 654 773.5L654 775.5Q654 781.5 660 781.5L1362 781.5" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <path id="edge-LP-G6" d="M550 774L662 774Q668 774 668 780L668 804.5Q668 810.5 674 810.5L1362 810.5" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <path id="edge-LP-G7" d="M550 780.5L676 780.5Q682 780.5 682 786.5L682 833.5Q682 839.5 688 839.5L1362 839.5" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <path id="edge-LP-G8" d="M550 787L690 787Q696 787 696 793L696 862.5Q696 868.5 702 868.5L1362 868.5" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <path id="edge-LP-S7" d="M430 754L430 632Q430 626 436 626L614 626Q620 626 620 620L620 384.5Q620 378.5 626 378.5L668 378.5" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <path id="edge-LP-S8" d="M444 754L444 639Q444 633 450 633L624 633Q630 633 630 627L630 413.5Q630 407.5 636 407.5L668 407.5" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <path id="edge-LP-S9" d="M458 754L458 646Q458 640 464 640L634 640Q640 640 640 634L640 442.5Q640 436.5 646 436.5L668 436.5" fill="none" stroke="#837196" stroke-width="1.5" marker-end="url(#arrow-govern)"/>
+  <g id="group-I" transform="translate(238 18)">
+    <rect x="0" y="0" width="256" height="71" rx="8" fill="#ffffff" stroke="#b9c5cd"/>
+    <path d="M8 0.5 H248 Q255.5 .5 255.5 8 V32 H.5 V8 Q.5 .5 8 .5Z" fill="#f2eae5"/>
+    <text x="13" y="21.5" font-size="14.5" font-weight="700" fill="#7c4b37">incomplete-write-record.db</text>
     <g id="node-I1">
-      <text x="14" y="56.9" font-size="16">incomplete_write_records</text>
+      <text x="13" y="53" font-size="13.5">incomplete_write_records</text>
     </g>
   </g>
-  <g id="group-RAW" transform="translate(707 233)">
-    <rect x="0" y="0" width="250" height="103" rx="8" fill="#ffffff" stroke="#b9c5cd"/>
-    <path d="M8 0.5 H242 Q249.5 .5 249.5 8 V37 H.5 V8 Q.5 .5 8 .5Z" fill="#f2eae5"/>
-    <text x="14" y="24" font-size="16" font-weight="700" fill="#7c4b37">raw log files</text>
-    <g id="node-RAW1">
-      <text x="14" y="56.9" font-size="16">codex session logs</text>
-    </g>
-    <g id="node-RAW2">
-      <text x="14" y="85.9" font-size="16">cli proxy request logs</text>
-    </g>
-  </g>
-  <g id="node-CL" transform="translate(1002 174)">
-    <rect width="177" height="42" rx="7" fill="#7c4b37" stroke="#7c4b37"/>
-    <text x="88.5" y="26.8" text-anchor="middle" font-size="17" font-weight="600" fill="white">completion layer</text>
-  </g>
-  <g id="node-W" transform="translate(1181 277)">
-    <rect width="151" height="42" rx="7" fill="#7c4b37" stroke="#7c4b37"/>
-    <text x="75.5" y="26.8" text-anchor="middle" font-size="17" font-weight="600" fill="white">write-worker</text>
-  </g>
-  <g id="group-R" transform="translate(1401 111)">
-    <rect x="0" y="0" width="230" height="248" rx="8" fill="#ffffff" stroke="#b9c5cd"/>
-    <path d="M8 0.5 H222 Q229.5 .5 229.5 8 V37 H.5 V8 Q.5 .5 8 .5Z" fill="#f2eae5"/>
-    <text x="14" y="24" font-size="16" font-weight="700" fill="#7c4b37">runtime.db</text>
-    <g id="node-R1">
-      <text x="14" y="56.9" font-size="16">sessions</text>
-    </g>
-    <g id="node-R2">
-      <text x="14" y="85.9" font-size="16">messages</text>
-    </g>
-    <g id="node-R3">
-      <text x="14" y="114.9" font-size="16">runtime_turns</text>
-    </g>
-    <g id="node-R4">
-      <text x="14" y="143.9" font-size="16">runtime_turn_events</text>
-    </g>
-    <g id="node-R5">
-      <text x="14" y="172.9" font-size="16">session_reviews</text>
-    </g>
-    <g id="node-R6">
-      <text x="14" y="201.9" font-size="16">runtime_turn_reviews</text>
-    </g>
-    <g id="node-R7">
-      <text x="14" y="230.9" font-size="16">write_record_runs</text>
-    </g>
-  </g>
-  <g id="node-RV" transform="translate(1414 411)">
-    <rect width="176" height="42" rx="7" fill="#7c4b37" stroke="#7c4b37"/>
-    <text x="88" y="26.8" text-anchor="middle" font-size="17" font-weight="600" fill="white">review-worker</text>
-  </g>
-  <g id="node-OV" transform="translate(53 411)">
-    <rect width="157" height="42" rx="7" fill="#fff" stroke="#b9c5cd"/>
-    <text x="78.5" y="26.8" text-anchor="middle" font-size="17" font-weight="500" fill="#22394c">vector server</text>
-  </g>
-  <g id="node-IN" transform="translate(296 411)">
-    <rect width="164" height="42" rx="7" fill="#285d57" stroke="#285d57"/>
-    <text x="82" y="26.8" text-anchor="middle" font-size="17" font-weight="600" fill="white">ingest-worker</text>
-  </g>
-  <g id="group-S" transform="translate(632 423)">
-    <rect x="0" y="0" width="198" height="132" rx="8" fill="#ffffff" stroke="#b9c5cd"/>
-    <path d="M8 0.5 H190 Q197.5 .5 197.5 8 V37 H.5 V8 Q.5 .5 8 .5Z" fill="#e3eeea"/>
-    <text x="14" y="24" font-size="16" font-weight="700" fill="#285d57">semantic.db</text>
-    <g id="node-S1">
-      <text x="14" y="56.9" font-size="16">candidates</text>
-    </g>
-    <g id="node-S2">
-      <text x="14" y="85.9" font-size="16">formal items</text>
-    </g>
-    <g id="node-S3">
-      <text x="14" y="114.9" font-size="16">canonical_*</text>
-    </g>
-  </g>
-  <g id="node-PR" transform="translate(981 422)">
-    <rect width="187" height="42" rx="7" fill="#285d57" stroke="#285d57"/>
-    <text x="93.5" y="26.8" text-anchor="middle" font-size="17" font-weight="600" fill="white">promotion-worker</text>
-  </g>
-  <g id="node-CM" transform="translate(984 531)">
-    <rect width="184" height="42" rx="7" fill="#fff" stroke="#b9c5cd"/>
-    <text x="92" y="26.8" text-anchor="middle" font-size="17" font-weight="500" fill="#22394c">codex skill mirror</text>
-  </g>
-  <g id="group-Q" transform="translate(1397 570)">
-    <rect x="0" y="0" width="209" height="103" rx="8" fill="#ffffff" stroke="#b9c5cd"/>
-    <path d="M8 0.5 H201 Q208.5 .5 208.5 8 V37 H.5 V8 Q.5 .5 8 .5Z" fill="#e5edf3"/>
-    <text x="14" y="24" font-size="16" font-weight="700" fill="#274d69">runtime-ops</text>
+  <g id="group-Q" transform="translate(1362 18)">
+    <rect x="0" y="0" width="282" height="100" rx="8" fill="#ffffff" stroke="#b9c5cd"/>
+    <path d="M8 0.5 H274 Q281.5 .5 281.5 8 V32 H.5 V8 Q.5 .5 8 .5Z" fill="#e5edf3"/>
+    <text x="13" y="21.5" font-size="14.5" font-weight="700" fill="#274d69">runtime-ops</text>
     <g id="node-Q1">
-      <text x="14" y="56.9" font-size="16">inbox</text>
+      <text x="13" y="53" font-size="13.5">inbox</text>
     </g>
     <g id="node-Q2">
-      <text x="14" y="85.9" font-size="16">processing</text>
+      <text x="13" y="82" font-size="13.5">processing</text>
     </g>
-    <path id="edge-Q1-Q2" d="M65 51.5h48v29H103" fill="none" stroke="#6c7d89" stroke-width="1.45" marker-end="url(#arrow-read)"/>
+    <path id="edge-Q1-Q2" d="M68 48.5h46v29H104" fill="none" stroke="#497b9b" stroke-width="1.45" marker-end="url(#arrow-read)"/>
   </g>
-  <g id="group-P" transform="translate(52 617)">
-    <rect x="0" y="0" width="233" height="161" rx="8" fill="#ffffff" stroke="#b9c5cd"/>
-    <path d="M8 0.5 H225 Q232.5 .5 232.5 8 V37 H.5 V8 Q.5 .5 8 .5Z" fill="#e5edf3"/>
-    <text x="14" y="24" font-size="16" font-weight="700" fill="#274d69">projection_eval.db</text>
+  <g id="group-R" transform="translate(24 152)">
+    <rect x="0" y="0" width="256" height="303" rx="8" fill="#ffffff" stroke="#b9c5cd"/>
+    <path d="M8 0.5 H248 Q255.5 .5 255.5 8 V32 H.5 V8 Q.5 .5 8 .5Z" fill="#f2eae5"/>
+    <text x="13" y="21.5" font-size="14.5" font-weight="700" fill="#7c4b37">runtime.db</text>
+    <g id="node-R1">
+      <text x="13" y="53" font-size="13.5">sessions</text>
+    </g>
+    <g id="node-R2">
+      <text x="13" y="82" font-size="13.5">messages</text>
+    </g>
+    <g id="node-R3">
+      <text x="13" y="111" font-size="13.5">runtime_turns</text>
+    </g>
+    <g id="node-R4">
+      <text x="13" y="140" font-size="13.5">runtime_turn_events</text>
+    </g>
+    <g id="node-R5">
+      <text x="13" y="169" font-size="13.5">session_reviews</text>
+    </g>
+    <g id="node-R6">
+      <text x="13" y="198" font-size="13.5">runtime_turn_reviews</text>
+    </g>
+    <g id="node-R7">
+      <text x="13" y="227" font-size="13.5">write_record_runs</text>
+    </g>
+    <g id="node-R8">
+      <text x="13" y="256" font-size="13.5">sync_objects</text>
+    </g>
+    <g id="node-R9">
+      <text x="13" y="285" font-size="13.5">messages_fts*</text>
+    </g>
+  </g>
+  <g id="group-S" transform="translate(668 152)">
+    <rect x="0" y="0" width="296" height="390" rx="8" fill="#ffffff" stroke="#b9c5cd"/>
+    <path d="M8 0.5 H288 Q295.5 .5 295.5 8 V32 H.5 V8 Q.5 .5 8 .5Z" fill="#e3eeea"/>
+    <text x="13" y="21.5" font-size="14.5" font-weight="700" fill="#285d57">semantic.db</text>
+    <g id="node-S1">
+      <text x="13" y="53" font-size="13.5">review_jobs</text>
+    </g>
+    <g id="node-S2">
+      <text x="13" y="82" font-size="13.5">memory_candidates</text>
+    </g>
+    <g id="node-S3">
+      <text x="13" y="111" font-size="13.5">skill_candidates</text>
+    </g>
+    <g id="node-S4">
+      <text x="13" y="140" font-size="13.5">knowledge_candidates</text>
+    </g>
+    <g id="node-S5">
+      <text x="13" y="169" font-size="13.5">promotion_log</text>
+    </g>
+    <g id="node-S6">
+      <text x="13" y="198" font-size="13.5">promotion_first_round_results</text>
+    </g>
+    <g id="node-S7">
+      <text x="13" y="227" font-size="13.5">memory_items</text>
+    </g>
+    <g id="node-S8">
+      <text x="13" y="256" font-size="13.5">skill_items</text>
+    </g>
+    <g id="node-S9">
+      <text x="13" y="285" font-size="13.5">knowledge_items</text>
+    </g>
+    <g id="node-S10">
+      <text x="13" y="314" font-size="13.5">canonical_*</text>
+    </g>
+    <g id="node-S11">
+      <text x="13" y="343" font-size="13.5">skill_bindings</text>
+    </g>
+    <g id="node-S12">
+      <text x="13" y="372" font-size="13.5">*_revisions</text>
+    </g>
+  </g>
+  <g id="group-P" transform="translate(24 644)">
+    <rect x="0" y="0" width="256" height="245" rx="8" fill="#ffffff" stroke="#b9c5cd"/>
+    <path d="M8 0.5 H248 Q255.5 .5 255.5 8 V32 H.5 V8 Q.5 .5 8 .5Z" fill="#e5edf3"/>
+    <text x="13" y="21.5" font-size="14.5" font-weight="700" fill="#274d69">projection_eval.db</text>
     <g id="node-P1">
-      <text x="14" y="56.9" font-size="16">projection_events</text>
+      <text x="13" y="53" font-size="13.5">projection_events</text>
     </g>
     <g id="node-P2">
-      <text x="14" y="85.9" font-size="16">recall_events</text>
+      <text x="13" y="82" font-size="13.5">recall_events</text>
     </g>
     <g id="node-P3">
-      <text x="14" y="114.9" font-size="16">selection_events</text>
+      <text x="13" y="111" font-size="13.5">recall_*_items</text>
     </g>
     <g id="node-P4">
-      <text x="14" y="143.9" font-size="16">answer / usage events</text>
+      <text x="13" y="140" font-size="13.5">selection_events</text>
+    </g>
+    <g id="node-P5">
+      <text x="13" y="169" font-size="13.5">selection_*_items</text>
+    </g>
+    <g id="node-P6">
+      <text x="13" y="198" font-size="13.5">answer_eval_events</text>
+    </g>
+    <g id="node-P7">
+      <text x="13" y="227" font-size="13.5">*_usage_events</text>
     </g>
   </g>
-  <g id="node-LP" transform="translate(403 716)">
-    <rect width="155" height="42" rx="7" fill="#5f4f73" stroke="#5f4f73"/>
-    <text x="77.5" y="26.8" text-anchor="middle" font-size="17" font-weight="600" fill="white">loop-worker</text>
-  </g>
-  <g id="node-AU" transform="translate(792 664)">
-    <rect width="166" height="42" rx="7" fill="#5f4f73" stroke="#5f4f73"/>
-    <text x="83" y="26.8" text-anchor="middle" font-size="17" font-weight="600" fill="white">audit-worker</text>
-  </g>
-  <g id="group-G" transform="translate(1044 648)">
-    <rect x="0" y="0" width="231" height="219" rx="8" fill="#ffffff" stroke="#b9c5cd"/>
-    <path d="M8 0.5 H223 Q230.5 .5 230.5 8 V37 H.5 V8 Q.5 .5 8 .5Z" fill="#ede8f0"/>
-    <text x="14" y="24" font-size="16" font-weight="700" fill="#5f4f73">governance.db</text>
+  <g id="group-G" transform="translate(1362 614)">
+    <rect x="0" y="0" width="282" height="274" rx="8" fill="#ffffff" stroke="#b9c5cd"/>
+    <path d="M8 0.5 H274 Q281.5 .5 281.5 8 V32 H.5 V8 Q.5 .5 8 .5Z" fill="#ede8f0"/>
+    <text x="13" y="21.5" font-size="14.5" font-weight="700" fill="#5f4f73">governance.db</text>
     <g id="node-G1">
-      <text x="14" y="56.9" font-size="16">audit_jobs</text>
+      <text x="13" y="53" font-size="13.5">audit_jobs</text>
     </g>
     <g id="node-G2">
-      <text x="14" y="85.9" font-size="16">audit_findings</text>
+      <text x="13" y="82" font-size="13.5">audit_findings</text>
     </g>
     <g id="node-G3">
-      <text x="14" y="114.9" font-size="16">audit_actions</text>
+      <text x="13" y="111" font-size="13.5">audit_actions</text>
     </g>
     <g id="node-G4">
-      <text x="14" y="143.9" font-size="16">redecision_jobs</text>
+      <text x="13" y="140" font-size="13.5">redecision_jobs</text>
     </g>
     <g id="node-G5">
-      <text x="14" y="172.9" font-size="16">worker_runs</text>
+      <text x="13" y="169" font-size="13.5">worker_runs</text>
     </g>
     <g id="node-G6">
-      <text x="14" y="201.9" font-size="16">rollups / falsification</text>
+      <text x="13" y="198" font-size="13.5">report_*</text>
     </g>
+    <g id="node-G7">
+      <text x="13" y="227" font-size="13.5">*_rollups</text>
+    </g>
+    <g id="node-G8">
+      <text x="13" y="256" font-size="13.5">*_falsification_events</text>
+    </g>
+  </g>
+  <g id="node-MCP" transform="translate(24 34)">
+    <rect width="158" height="40" rx="7" fill="#274d69" stroke="#274d69"/>
+    <text x="79" y="25" text-anchor="middle" font-size="15.5" font-weight="600" fill="#ffffff">memory-mcp</text>
+  </g>
+  <g id="node-CL" transform="translate(562 34)">
+    <rect width="184" height="40" rx="7" fill="#7c4b37" stroke="#7c4b37"/>
+    <text x="92" y="25" text-anchor="middle" font-size="15.5" font-weight="600" fill="#ffffff">completion layer</text>
+  </g>
+  <g id="node-W" transform="translate(830 34)">
+    <rect width="164" height="40" rx="7" fill="#7c4b37" stroke="#7c4b37"/>
+    <text x="82" y="25" text-anchor="middle" font-size="15.5" font-weight="600" fill="#ffffff">write-worker</text>
+  </g>
+  <g id="node-RV" transform="translate(374 254)">
+    <rect width="176" height="40" rx="7" fill="#7c4b37" stroke="#7c4b37"/>
+    <text x="88" y="25" text-anchor="middle" font-size="15.5" font-weight="600" fill="#ffffff">review-worker</text>
+  </g>
+  <g id="node-OV" transform="translate(24 512)">
+    <rect width="164" height="40" rx="7" fill="#ffffff" stroke="#b9c5cd"/>
+    <text x="82" y="25" text-anchor="middle" font-size="15.5" font-weight="500" fill="#22394c">vector server</text>
+  </g>
+  <g id="node-IN" transform="translate(374 512)">
+    <rect width="176" height="40" rx="7" fill="#285d57" stroke="#285d57"/>
+    <text x="88" y="25" text-anchor="middle" font-size="15.5" font-weight="600" fill="#ffffff">ingest-worker</text>
+  </g>
+  <g id="node-PR" transform="translate(1084 326)">
+    <rect width="184" height="40" rx="7" fill="#285d57" stroke="#285d57"/>
+    <text x="92" y="25" text-anchor="middle" font-size="15.5" font-weight="600" fill="#ffffff">promotion-worker</text>
+  </g>
+  <g id="node-AU" transform="translate(1084 672)">
+    <rect width="184" height="40" rx="7" fill="#5f4f73" stroke="#5f4f73"/>
+    <text x="92" y="25" text-anchor="middle" font-size="15.5" font-weight="600" fill="#ffffff">audit-worker</text>
+  </g>
+  <g id="node-LP" transform="translate(374 754)">
+    <rect width="176" height="40" rx="7" fill="#5f4f73" stroke="#5f4f73"/>
+    <text x="88" y="25" text-anchor="middle" font-size="15.5" font-weight="600" fill="#ffffff">loop-worker</text>
   </g>
 </svg>

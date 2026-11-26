@@ -77,7 +77,7 @@ const details = [
   ['swiftui-ios', 'SwiftUI iOS'],
   ['cards', 'Cards'],
   ['roven', 'Roven'],
-  ['rag', 'RAG'],
+  ['rag', 'Agentic Memory System'],
 ];
 
 test('all Homepage paths serve the same document with synced project demos and self-contained assets', async () => {

@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 2.7.0
+Document version: 2.8.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -455,12 +455,13 @@ top bar. Every directory row stays fully expanded in normal flow with its 61.8vw
 preview anchored on the right on desktop.
 On narrow screens, show the title, full-width preview, subtitle and detail in that order.
 
-The RAG directory preview and project detail show the supplied agent-memory
-Mermaid flowchart from `docs/operations/rag-memory.mmd` as the landscape
-artwork `src/public/project-homepage/project-rag.svg`. The SVG uses the Mermaid
+The Agentic Memory System (`slug: "rag"`) directory preview and project detail show the supplied agent-memory
+Mermaid flowchart from `docs/operations/rag-memory.mmd` as the full-bleed landscape
+artwork `src/public/project-homepage/project-rag.svg` (no top title banner or legend,
+filling the 16:9 canvas edge-to-edge). The SVG uses the Mermaid
 node and group IDs and an `edge-SOURCE-TARGET` ID for each connection.
 Keep the editable source and the artwork in sync. Preserve every node, storage group,
-directed relationship and dotted raw-log input. Fit the full diagram within
+and directed relationship. Fit the full diagram within
 the frame at every viewport width. On the detail page, the diagram links to its
 full-size SVG for reading small labels. Serve the diagram from the site so a
 visit requires no diagramming library.

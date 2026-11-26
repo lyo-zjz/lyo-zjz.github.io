@@ -79,14 +79,14 @@ const projects = [
     detail: "An application built to record a lifetime of movement across the globe without draining the battery. Carefully tuned background sampling and accuracy filtering capture durable trajectories at minimal energy cost, while external APIs, transport detection, and user input cleanly separate flights, rail journeys, and everyday travel. Multi-layered milestones turn years of raw coordinates into a legible, extensible personal geography."
   },
   {
-    name: "RAG", slug: "rag",
+    name: "Agentic Memory System", slug: "rag",
     previewImage: {
       src: "/project-homepage/project-rag.svg",
-      alt: "Agent memory architecture showing retrieval, record capture, promotion, ingestion, audit and feedback",
+      alt: "Agentic Memory System architecture showing memory-mcp, completion layer, six-worker pipeline, SQLite stores, and vector server",
       width: 1680, height: 945,
     },
     subtitle: "Three-Tier Agent Retrieval Architecture",
-    detail: "An agent-focused retrieval system extending OpenViking with a three-tier hierarchy, three-level weighting, and custom decay algorithms that pushed Top-3 hit rates to 90%. Yet long-term production use exposed a deeper architectural truth: with Git and a clean modular codebase, modern models already orient themselves effortlessly. Cached engineering fixes quickly turn stale and constrain stronger foundation models, while personal-assistant memory is increasingly solved natively by frontier platforms\u00A0– leading to a deliberate decision to stop building and archive the experiment."
+    detail: "Extending OpenViking’s three-tier retrieval and multi-tenant core, this system separates memory, knowledge, and skill while eliminating write-blocking through an async writer. A six-worker pipeline handles promotion, invocation auditing, decay, and adaptive down-ranking, pushing Top-3 retrieval accuracy past 90%. Yet long-term production use exposed a deeper architectural truth: with Git and a clean modular codebase, modern models already orient themselves effortlessly. Cached engineering fixes quickly turn stale and constrain stronger foundation models, while personal-assistant memory is increasingly solved natively by frontier platforms\u00A0– leading to a deliberate decision to stop building and archive the experiment."
   }
 ];
 
