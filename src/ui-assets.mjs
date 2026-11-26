@@ -7,7 +7,7 @@ export function isMutableUI(path) {
 }
 
 export function isImmutableStatic(path) {
-  return /^\/project-homepage\/.+\.(?:webp|mp4|woff2)$/.test(path);
+  return /^\/project-homepage\/.+\.(?:webp|mp4|woff2|svg)$/.test(path) && !isMutableUI(path);
 }
 
 // Compile the local UI resource graph under one content revision so HTML,

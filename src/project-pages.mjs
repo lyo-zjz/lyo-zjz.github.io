@@ -80,6 +80,11 @@ const projects = [
   },
   {
     name: "RAG", slug: "rag",
+    previewImage: {
+      src: "/project-homepage/project-rag.svg",
+      alt: "Agent memory architecture showing retrieval, record capture, promotion, ingestion, audit and feedback",
+      width: 1680, height: 945,
+    },
     subtitle: "Three-Tier Agent Retrieval Architecture",
     detail: "An agent-focused retrieval system extending OpenViking with a three-tier hierarchy, three-level weighting, and custom decay algorithms that pushed Top-3 hit rates to 90%. Yet long-term production use exposed a deeper architectural truth: with Git and a clean modular codebase, modern models already orient themselves effortlessly. Cached engineering fixes quickly turn stale and constrain stronger foundation models, while personal-assistant memory is increasingly solved natively by frontier platforms\u00A0– leading to a deliberate decision to stop building and archive the experiment."
   }
@@ -98,9 +103,10 @@ function videoSources(video) {
   return { compact: video.src, hd: stem + '-1080p.mp4', av1: stem + '-1080p-av1.mp4' };
 }
 
-export const projectMediaPaths = projects.flatMap(({ previewVideo }) =>
-  previewVideo ? [previewVideo.poster, ...Object.values(videoSources(previewVideo))] : []
-);
+export const projectMediaPaths = projects.flatMap(({ previewVideo, previewImage }) => {
+  if (previewVideo) return [previewVideo.poster, ...Object.values(videoSources(previewVideo))];
+  return previewImage ? [previewImage.src] : [];
+});
 
 function previewMedia(project, interactive = false) {
   if (project.previewEmbed) {
@@ -111,6 +117,12 @@ function previewMedia(project, interactive = false) {
     const v = project.previewVideo;
     const sources = videoSources(v);
     return `<video class="project-preview-video" data-src="${text(sources.compact)}" data-hd="${text(sources.hd)}" data-av1="${text(sources.av1)}" poster="${text(v.poster)}" width="${v.width}" height="${v.height}" muted loop playsinline preload="none" aria-label="${text(v.label)}"></video>`;
+  }
+  if (project.previewImage) {
+    const { src, alt, width, height } = project.previewImage;
+    const image = `<img class="project-preview-image" src="${text(src)}" alt="${text(alt)}" width="${width}" height="${height}" loading="lazy" decoding="async">`;
+    if (!interactive) return image;
+    return `<a class="detail-diagram" href="${text(src)}" aria-label="Open ${text(project.name)} diagram at full size">${image}<span class="diagram-expand" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></span></a>`;
   }
   return '';
 }

@@ -584,6 +584,7 @@ main { isolation: isolate; }
   text-decoration: none;
 }
 .project-preview-embed,
+.project-preview-image,
 .project-preview-video {
   position: absolute;
   inset: 0;
@@ -592,6 +593,7 @@ main { isolation: isolate; }
   border: 0;
   pointer-events: none;
 }
+.project-preview-image { display: block; object-fit: contain; }
 .project-preview-embed {
   background: #f2f2f2;
 }

@@ -28,7 +28,8 @@ function demoMedia(slug) {
   ];
 }
 const homepageDemoMedia = ['nodus', 'auvren', 'ios-ota'].flatMap(demoMedia);
-const directoryOnlyDemoMedia = demoMedia('cartofolio');
+const ragDiagram = '/project-homepage/project-rag.svg';
+const directoryOnlyDemoMedia = [...demoMedia('cartofolio'), [ragDiagram, 'image/svg+xml']];
 const projectDemoMedia = [...homepageDemoMedia, ...directoryOnlyDemoMedia];
 const mediaBytes = new Map(await Promise.all([...visionMedia, ...projectDemoMedia].map(async ([path, type]) => [
   path, { body: await readFile(new URL(`../src/public${path}`, import.meta.url)), type },
@@ -128,6 +129,34 @@ test('Projects aliases deliver the full directory directly with synced demos', a
   assert.ok(canonical.includes('/project-homepage/project-ios-ota.mp4'));
   assert.ok(canonical.includes('/project-homepage/project-ios-ota.webp'));
   for (const [slug] of details) assert.ok(canonical.includes(`href="/projects/${slug}/"`), slug);
+});
+
+test('RAG serves the full 16:9 diagram with the supplied Mermaid topology', async () => {
+  const mermaid = await readFile(new URL('../docs/operations/rag-memory.mmd', import.meta.url), 'utf8');
+  const svg = mediaBytes.get(ragDiagram).body.toString();
+  assert.match(svg, /viewBox="0 0 1680 945"/);
+  for (const [prefix, pattern] of [
+    ['group', /^\s*subgraph (\w+)\["([^"]+)"\]/gm],
+    ['node', /^\s*(\w+)\["([^"]+)"\]/gm],
+  ]) {
+    const definitions = [...mermaid.matchAll(pattern)];
+    const ids = [...svg.matchAll(new RegExp(`id="${prefix}-(\\w+)"`, 'g'))].map(m => m[1]);
+    assert.deepEqual(ids.sort(), definitions.map(m => m[1]).sort());
+    for (const [, , label] of definitions) assert.ok(svg.includes('>' + label + '</text>'), label);
+  }
+  const connections = [...mermaid.matchAll(/^\s*(\w+) (-->|-\.->) (\w+)$/gm)];
+  const paths = [...svg.matchAll(/<path id="edge-(\w+-\w+)"[^>]*>/g)];
+  assert.deepEqual(paths.map(m => m[1]).sort(), connections.map(([, a, , b]) => a + '-' + b).sort());
+  for (const [, a, arrow, b] of connections) {
+    const path = paths.find(m => m[1] === a + '-' + b)[0];
+    assert.ok(path.includes('marker-end'), path);
+    assert.equal(path.includes('stroke-dasharray'), arrow === '-.->', path);
+  }
+  const url = ragDiagram + '?v=' + mediaVersions.get(ragDiagram);
+  const detail = await (await fetchPage('/projects/rag/')).text();
+  const directory = await (await fetchPage('/projects/')).text();
+  assert.ok(detail.includes('class="detail-diagram" href="' + url + '"'));
+  assert.ok([directory, detail].every(html => html.includes('class="project-preview-image" src="' + url + '"')));
 });
 
 test('the 1080p AV1 project demos fit within each existing 720p transfer budget', () => {

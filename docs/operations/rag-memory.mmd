@@ -1,0 +1,128 @@
+flowchart TD
+    A["Agent / Subagent"]
+    CI["context_index"]
+    WR["write_record"]
+    MCP["memory-mcp"]
+    CL["completion layer"]
+    W["write-worker"]
+    RV["review-worker"]
+    PR["promotion-worker"]
+    IN["ingest-worker"]
+    AU["audit-worker"]
+    LP["loop-worker"]
+    OV["vector server"]
+    CM["codex skill mirror"]
+
+    subgraph RAW["raw log files"]
+        RAW1["codex session logs"]
+        RAW2["cli proxy request logs"]
+    end
+
+    subgraph I["incomplete-write-record.db"]
+        I1["incomplete_write_records"]
+    end
+
+    subgraph Q["runtime-ops"]
+        Q1["inbox"]
+        Q2["processing"]
+    end
+
+    subgraph R["runtime.db"]
+        R1["sessions"]
+        R2["messages"]
+        R3["runtime_turns"]
+        R4["runtime_turn_events"]
+        R5["session_reviews"]
+        R6["runtime_turn_reviews"]
+        R7["write_record_runs"]
+    end
+
+    subgraph S["semantic.db"]
+        S1["candidates"]
+        S2["formal items"]
+        S3["canonical_*"]
+    end
+
+    subgraph P["projection_eval.db"]
+        P1["projection_events"]
+        P2["recall_events"]
+        P3["selection_events"]
+        P4["answer / usage events"]
+    end
+
+    subgraph G["governance.db"]
+        G1["audit_jobs"]
+        G2["audit_findings"]
+        G3["audit_actions"]
+        G4["redecision_jobs"]
+        G5["worker_runs"]
+        G6["rollups / falsification"]
+    end
+
+    A --> CI
+    CI --> MCP
+    MCP --> S2
+    MCP --> P2
+    MCP --> P3
+    MCP --> OV
+    OV --> MCP
+    MCP --> A
+
+    A --> WR
+    WR --> MCP
+    MCP --> I1
+    I1 --> CL
+    RAW1 -.-> CL
+    RAW2 -.-> CL
+    CL --> W
+
+    W --> R1
+    W --> R2
+    W --> R3
+    W --> R4
+    W --> R5
+    W --> R6
+    W --> R7
+
+    R1 --> RV
+    R2 --> RV
+    R3 --> RV
+    R4 --> RV
+    R5 --> RV
+    R6 --> RV
+    RV --> S1
+    RV --> Q1
+
+    S1 --> PR
+    G4 --> PR
+    PR --> S2
+    PR --> S3
+    PR --> P1
+    PR --> CM
+    PR --> Q1
+
+    P1 --> IN
+    S2 --> IN
+    IN --> OV
+    IN --> S2
+    IN --> Q1
+
+    S2 --> AU
+    AU --> G1
+    AU --> G2
+    AU --> G3
+    AU --> G4
+    AU --> G5
+    AU --> Q1
+
+    P2 --> LP
+    P3 --> LP
+    P4 --> LP
+    LP --> G4
+    LP --> G5
+    LP --> G6
+    LP --> S2
+    LP --> Q1
+
+    Q1 --> W
+    Q1 --> Q2
