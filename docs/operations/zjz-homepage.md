@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 2.5.3
+Document version: 2.6.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -34,9 +34,34 @@ recording (`ScreenRecording_11-25-2026 14-34-15_1.mov`) for its full
 closing frame until the loop restarts.
 The poster and all three video versions share the new composition.
 
+Auvren plays the approved 16.53-second Agent Access demo on its detail page,
+the Projects directory, and the homepage. The center phone follows the Google
+access request from the notification through confirmation and Face ID, then
+returns to the opening frame. The password list and Chexy flank it. The shared
+player loops this silent recording while visible and shows the poster for
+reduced motion. The poster and three MP4 renditions are published together.
+
+For a fresh checkout, restore the Auvren media before running the site or its
+integration tests. From the repository root, use the published assets and the
+release digests in Git:
+
+```sh
+(
+  set -eu
+  cd src/public/project-homepage
+  manifest=../../../docs/operations/auvren-demo.sha256
+  while read -r digest file; do
+    version=$(printf '%.12s' "$digest")
+    curl -fsSL "https://zjz.one/project-homepage/$file?v=$version" -o "$file"
+  done < "$manifest"
+  shasum -a 256 -c "$manifest"
+)
+```
+
+
 Cartofolio’s
 1080p rendition is captured directly from the live Shanghai showcase at 1920×1080.
-The three project demos ship as silent, faststart 30 fps MP4s. The compact version
+The four project demos ship as silent, faststart 30 fps MP4s. The compact version
 is the existing 720p H.264 encode. Large players choose one 1080p encode, using
 AV1 where the browser reports smooth decoding and H.264 elsewhere. Small previews
 and connections reporting reduced data usage or 3G or slower use the compact

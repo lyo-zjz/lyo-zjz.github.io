@@ -18,6 +18,13 @@ const projects = [
   },
   {
     name: "Auvren", slug: "auvren", homepage: "featured",
+    previewVideo: {
+      src: "/project-homepage/project-auvren.mp4",
+      poster: "/project-homepage/project-auvren.webp",
+      width: 1280,
+      height: 720,
+      label: "An Auvren access request opens from an iPhone notification and is approved with Face ID"
+    },
     subtitle: "Zero-Exposure Credential Vault & Agent Access Layer",
     detail: "The identity and authorization backbone of the personal AI infrastructure. On the surface, Auvren is a minimalist iOS 27 vault for logins, API keys, bank cards, and bills\u00A0– complete with cash-flow analytics, a custom spending evaluation algorithm, and unified vector brand iconography. Underneath, a multi-worker, zero-plaintext architecture mediates agent access across nearly 1,000 pre-configured API request header formats without ever exposing raw secrets."
   },
