@@ -1023,8 +1023,8 @@ main { isolation: isolate; }
   --index-gap: min(var(--project-inset), .035 * var(--index-height));
   --index-clearance: max(var(--index-gap), var(--bar-bottom) - (100dvh - var(--index-height)));
   --index-room: calc(var(--index-height) - var(--index-clearance) - var(--index-gap));
-  /* Five lines at 1.05 leading with four half-line gaps use 7.35em. */
-  --links-fit-size: max(min(3.625svh, var(--index-room) / 12), (var(--index-room) - .25 * (100vw - 2 * var(--project-inset))) / 7.35);
+  /* Four lines at 1.05 leading with three half-line gaps use 5.775em. */
+  --links-fit-size: max(min(3.625svh, var(--index-room) / 12), (var(--index-room) - .25 * (100vw - 2 * var(--project-inset))) / 5.775);
   height: var(--index-height);
   overflow: clip;
   display: grid;

@@ -102,6 +102,10 @@ test('all Homepage paths serve the same document with synced project demos and s
     assert.doesNotMatch(html, /<video[^>]*\bautoplay\b/, 'videos must lazy-load rather than eager-autoplay');
     assert.match(html, /<video[^>]*\bdata-src="\/project-homepage\/project-nodus\.mp4\?v=[0-9a-f]{12}"[^>]*preload="none"/);
     assert.ok(html.includes('src="https://vuelibre.com/logos/?embed=showcase"'), 'homepage syncs Logos live embed');
+    const indexBlock = html.match(/<ul class="index-links">([\s\S]*?)<\/ul>/);
+    assert.ok(indexBlock, 'homepage renders #index link list');
+    assert.equal([...indexBlock[1].matchAll(/<li>/g)].length, 4, '#index has 4 destination links');
+    assert.ok(!indexBlock[1].includes('https://zjz.one/workspace/logos/'), '#index omits workspace link');
     const head = await fetchPage(path, 'HEAD');
     assert.equal(head.status, 200);
     assert.equal(await head.text(), '');
@@ -138,6 +142,7 @@ test('RAG serves the full 16:9 diagram with the supplied Mermaid topology', asyn
   const mermaid = await readFile(new URL('../docs/operations/rag-memory.mmd', import.meta.url), 'utf8');
   const svg = mediaBytes.get(ragDiagram).body.toString();
   assert.match(svg, /viewBox="0 0 1680 945"/);
+  assert.match(svg, /dur="18s"/);
   for (const [prefix, pattern] of [
     ['group', /^\s*subgraph (\w+)\["([^"]+)"\]/gm],
     ['node', /^\s*(\w+)\["([^"]+)"\]/gm],

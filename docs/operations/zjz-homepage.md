@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.3.0
+Document version: 3.4.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -480,7 +480,7 @@ Adaptive Decay / Redecision Governance) as the full-bleed 16:9 artwork
 canvas, warm-paper `#F7F6F3` Notion callout zones, white `#FFFFFF` architectural cards with subtle
 `#ECEAE4` offset paper edges, bespoke 1.4 px monochrome Notion line icons, inline `#F1F1EF` mono
 code chips, smooth rounded monochrome routing with zero heavy dark bricks or table-wiring clutter,
-and a CSP-safe pure SVG SMIL 9.6-second closed-loop electrical current animation tracing the full
+and a CSP-safe pure SVG SMIL 18.0-second closed-loop electrical current animation tracing the full
 lifecycle sequentially from online L0→L1→L2 retrieval and hydration through non-blocking capture,
 the six-worker pipeline, vector projection, audit/telemetry, and decay/redecision feedback.
 The SVG uses the Mermaid node and group IDs and an `edge-SOURCE-TARGET` ID for each connection.
@@ -607,7 +607,7 @@ size, center it between those gutters. Align using the visible bounds of
 the capitals and reserve a gap between the links and signature.
 
 Give each link an upward-right arrow immediately after its label, with a
-nonbreaking space so the arrow stays with the trailing word. Open all five
+nonbreaking space so the arrow stays with the trailing word. Open all four
 destinations in a new tab. Disable text selection on the links. On hover
 use L’Étude’s orange-red #EE382B highlight and beige #F6E9D9 text on the
 inline label and arrow. Shift the label and arrow right by up to 24 px using
@@ -620,7 +620,6 @@ focus outline on all devices. For reduced motion, apply the state immediately.
 | --- | --- |
 | project deep dives | `https://zjz.one/projects/` |
 | lyo – personal agentic infrastructure | `https://lyo.dev/` |
-| logos' open agentic workspace | `https://zjz.one/workspace/logos/` |
 | vuelibre logos collection | `https://vuelibre.com/logos/` |
 | master resume | `https://zjz.one/master-resume/` |
 
