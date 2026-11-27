@@ -99,7 +99,7 @@ const projects = [
       height: 720,
       label: "Minimalist light world map showing 3D dashed flight arcs from Vancouver to Shanghai and Chengdu paired with accelerated street-level urban GPS trails"
     },
-    subtitle: "Lifelong Global Movement & Milestone Archive",
+    subtitle: "Lifelong Footprint & Milestones",
     detail: "An application built to record a lifetime of movement across the globe without draining the battery. Carefully tuned background sampling and accuracy filtering capture durable trajectories at minimal energy cost, while external APIs, transport detection, and user input cleanly separate flights, rail journeys, and everyday travel. Multi-layered milestones turn years of raw coordinates into a legible, extensible personal geography."
   }
 ];

@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.2.0
+Document version: 3.2.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
