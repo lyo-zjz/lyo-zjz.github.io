@@ -1,358 +1,365 @@
-<!-- Full-bleed Apple P3 multi-color telemetry diagram (Nodus Usage aesthetic) of docs/operations/rag-memory.mmd. -->
-<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="945" viewBox="0 0 1680 945" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Rounded', 'SF Pro Display', 'SF Pro Text', 'Inter', sans-serif" fill="#000000">
+<!-- Full-bleed monochrome Notion / academic systems architecture diagram of docs/operations/rag-memory.mmd. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="945" viewBox="0 0 1680 945" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', 'SF Pro Text', sans-serif" fill="#191918">
   <title id="title">Agentic Memory System</title>
   <desc id="desc">Async capture, six-worker pipeline, SQLite stores, and vector server architecture for the Agentic Memory System.</desc>
   <defs>
-    <linearGradient id="grad-amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FF8C0A"/><stop offset="100%" stop-color="#FFBA26"/></linearGradient>
-    <linearGradient id="grad-azure" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2B7DF9"/><stop offset="100%" stop-color="#33C7FC"/></linearGradient>
-    <linearGradient id="grad-emerald" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1CC26A"/><stop offset="100%" stop-color="#1FD6B5"/></linearGradient>
-    <linearGradient id="grad-rose" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FF4D77"/><stop offset="100%" stop-color="#FF7C5C"/></linearGradient>
-    <linearGradient id="grad-orchid" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#964BF5"/><stop offset="100%" stop-color="#C864FF"/></linearGradient>
-    <linearGradient id="grad-indigo" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#5A69FA"/><stop offset="100%" stop-color="#7A87FF"/></linearGradient>
-    <marker id="arr-amber" viewBox="0 0 8 8" refX="6.8" refY="4" markerUnits="userSpaceOnUse" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1.2L7 4L1 6.8L2.5 4Z" fill="#F58A07"/></marker>
-    <marker id="arr-azure" viewBox="0 0 8 8" refX="6.8" refY="4" markerUnits="userSpaceOnUse" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1.2L7 4L1 6.8L2.5 4Z" fill="#2B7DF9"/></marker>
-    <marker id="arr-emerald" viewBox="0 0 8 8" refX="6.8" refY="4" markerUnits="userSpaceOnUse" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1.2L7 4L1 6.8L2.5 4Z" fill="#17B565"/></marker>
-    <marker id="arr-rose" viewBox="0 0 8 8" refX="6.8" refY="4" markerUnits="userSpaceOnUse" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1.2L7 4L1 6.8L2.5 4Z" fill="#F54771"/></marker>
-    <marker id="arr-orchid" viewBox="0 0 8 8" refX="6.8" refY="4" markerUnits="userSpaceOnUse" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1.2L7 4L1 6.8L2.5 4Z" fill="#9D4DF2"/></marker>
-    <marker id="arr-indigo" viewBox="0 0 8 8" refX="6.8" refY="4" markerUnits="userSpaceOnUse" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1.2L7 4L1 6.8L2.5 4Z" fill="#5C6BFA"/></marker>
+    <pattern id="paper-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.7" fill="#DFDED8" fill-opacity="0.65"/>
+    </pattern>
+    <marker id="arr-strong" viewBox="0 0 8 8" refX="7" refY="4" markerUnits="userSpaceOnUse" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0.8 1.2L7.2 4L0.8 6.8L2.2 4Z" fill="#191918"/></marker>
+    <marker id="arr-main" viewBox="0 0 8 8" refX="7" refY="4" markerUnits="userSpaceOnUse" markerWidth="7" markerHeight="7" orient="auto"><path d="M0.8 1.2L7.2 4L0.8 6.8L2.2 4Z" fill="#2E2D2A"/></marker>
+    <marker id="arr-loop" viewBox="0 0 8 8" refX="7" refY="4" markerUnits="userSpaceOnUse" markerWidth="7" markerHeight="7" orient="auto"><path d="M0.8 1.2L7.2 4L0.8 6.8L2.2 4Z" fill="#4A4843"/></marker>
+    <marker id="arr-ops" viewBox="0 0 8 8" refX="7" refY="4" markerUnits="userSpaceOnUse" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0.8 1.2L7.2 4L0.8 6.8L2.2 4Z" fill="#86847C"/></marker>
   </defs>
-  <rect width="1680" height="945" fill="#ffffff"/>
-  <path id="edge-RV-Q1" d="M475 244L475 140Q475 126 489 126L1292 126Q1306 126 1306 112L1306 95.75Q1306 81.75 1320 81.75L1344 81.75" fill="none" stroke="#5C6BFA" stroke-opacity="0.48" stroke-width="1.4" stroke-linecap="round" marker-end="url(#arr-indigo)"/>
-  <path id="edge-PR-Q1" d="M1187 360L1187 128Q1187 114 1201 114L1300 114Q1314 114 1314 100L1314 99.75Q1314 85.75 1328 85.75L1344 85.75" fill="none" stroke="#5C6BFA" stroke-opacity="0.48" stroke-width="1.4" stroke-linecap="round" marker-end="url(#arr-indigo)"/>
-  <path id="edge-IN-Q1" d="M568.44 534L582.22 534Q596 534 596 547.78L596 560Q596 574 610 574L1307 574Q1321 574 1321 560L1321 101.25Q1321 89.75 1332.5 89.75L1344 89.75" fill="none" stroke="#5C6BFA" stroke-opacity="0.48" stroke-width="1.4" stroke-linecap="round" marker-end="url(#arr-indigo)"/>
-  <path id="edge-AU-Q1" d="M1169 658L1169 622Q1169 608 1183 608L1314 608Q1328 608 1328 594L1328 101.75Q1328 93.75 1336 93.75L1344 93.75" fill="none" stroke="#5C6BFA" stroke-opacity="0.48" stroke-width="1.4" stroke-linecap="round" marker-end="url(#arr-indigo)"/>
-  <path id="edge-LP-Q1" d="M475 768L475 900Q475 916 491 916L1652 916Q1668 916 1668 900L1668 98.75Q1668 82.75 1652 82.75L1630 82.75" fill="none" stroke="#5C6BFA" stroke-opacity="0.48" stroke-width="1.4" stroke-linecap="round" marker-end="url(#arr-indigo)"/>
-  <path id="edge-Q1-W" d="M1344 76.75L1119.38 76.75Q1114 76.75 1114 71.38L1114 71.38Q1114 66 1108.63 66L1060 66" fill="none" stroke="#5C6BFA" stroke-opacity="0.8" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-indigo)"/>
-  <path id="edge-MCP-I1" d="M200 66C228 66 228 82.75 256 82.75" fill="none" stroke="#F58A07" stroke-opacity="0.88" stroke-width="2" stroke-linecap="round" marker-end="url(#arr-amber)"/>
-  <path id="edge-I1-CL" d="M544 82.75C574 82.75 574 66 604 66" fill="none" stroke="#F58A07" stroke-opacity="0.88" stroke-width="2" stroke-linecap="round" marker-end="url(#arr-amber)"/>
-  <path id="edge-CL-W" d="M808 66L874 66" fill="none" stroke="#F58A07" stroke-opacity="0.88" stroke-width="2" stroke-linecap="round" marker-end="url(#arr-amber)"/>
-  <path id="edge-R1-RV" d="M298 206.75C339.62 206.75 339.62 254.5 381.25 254.5" fill="none" stroke="#2B7DF9" stroke-opacity="0.85" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-azure)"/>
-  <path id="edge-R2-RV" d="M298 236.25C338.56 236.25 338.56 259.1 379.11 259.1" fill="none" stroke="#2B7DF9" stroke-opacity="0.85" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-azure)"/>
-  <path id="edge-R3-RV" d="M298 265.75C338.06 265.75 338.06 263.7 378.12 263.7" fill="none" stroke="#2B7DF9" stroke-opacity="0.85" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-azure)"/>
-  <path id="edge-R4-RV" d="M298 295.25C338.06 295.25 338.06 268.3 378.12 268.3" fill="none" stroke="#2B7DF9" stroke-opacity="0.85" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-azure)"/>
-  <path id="edge-R5-RV" d="M298 324.75C338.56 324.75 338.56 272.9 379.11 272.9" fill="none" stroke="#2B7DF9" stroke-opacity="0.85" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-azure)"/>
-  <path id="edge-R6-RV" d="M298 354.25C339.62 354.25 339.62 277.5 381.25 277.5" fill="none" stroke="#2B7DF9" stroke-opacity="0.85" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-azure)"/>
-  <path id="edge-RV-S1" d="M568.75 254.5C615.38 254.5 615.38 206.75 662 206.75" fill="none" stroke="#2B7DF9" stroke-opacity="0.85" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-azure)"/>
-  <path id="edge-RV-S2" d="M571.65 262.1C616.83 262.1 616.83 236.25 662 236.25" fill="none" stroke="#2B7DF9" stroke-opacity="0.85" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-azure)"/>
-  <path id="edge-RV-S3" d="M571.69 269.7C616.84 269.7 616.84 265.75 662 265.75" fill="none" stroke="#2B7DF9" stroke-opacity="0.85" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-azure)"/>
-  <path id="edge-RV-S4" d="M568.88 277.3C615.44 277.3 615.44 295.25 662 295.25" fill="none" stroke="#2B7DF9" stroke-opacity="0.85" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-azure)"/>
-  <path id="edge-S2-PR" d="M986 236.25C1036.31 236.25 1036.31 368.5 1086.63 368.5" fill="none" stroke="#17B565" stroke-opacity="0.84" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-emerald)"/>
-  <path id="edge-S3-PR" d="M986 265.75C1034.96 265.75 1034.96 373 1083.93 373" fill="none" stroke="#17B565" stroke-opacity="0.84" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-emerald)"/>
-  <path id="edge-S4-PR" d="M986 295.25C1034.23 295.25 1034.23 377.5 1082.47 377.5" fill="none" stroke="#17B565" stroke-opacity="0.84" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-emerald)"/>
-  <path id="edge-G4-PR" d="M1630 739.25L1643.5 739.25Q1657 739.25 1657 725.75L1657 391Q1657 377 1643 377L1291.42 377" fill="none" stroke="#9D4DF2" stroke-opacity="0.8" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-orchid)"/>
-  <path id="edge-PR-S5" d="M1082.01 382.5C1032.08 382.5 1035.92 324.75 986 324.75" fill="none" stroke="#17B565" stroke-opacity="0.84" stroke-width="1.65" stroke-linecap="round" marker-end="url(#arr-emerald)"/>
-  <path id="edge-PR-S6" d="M1082.16 384.65C1032.16 384.65 1036 354.25 986 354.25" fill="none" stroke="#17B565" stroke-opacity="0.84" stroke-width="1.65" stroke-linecap="round" marker-end="url(#arr-emerald)"/>
-  <path id="edge-PR-S7" d="M1082.53 386.8C1032.33 386.8 1036.2 383.75 986 383.75" fill="none" stroke="#17B565" stroke-opacity="0.84" stroke-width="1.65" stroke-linecap="round" marker-end="url(#arr-emerald)"/>
-  <path id="edge-PR-S8" d="M1083.13 388.95C1032.62 388.95 1036.51 413.25 986 413.25" fill="none" stroke="#17B565" stroke-opacity="0.84" stroke-width="1.65" stroke-linecap="round" marker-end="url(#arr-emerald)"/>
-  <path id="edge-PR-S9" d="M1083.97 391.1C1033.03 391.1 1036.94 442.75 986 442.75" fill="none" stroke="#17B565" stroke-opacity="0.84" stroke-width="1.65" stroke-linecap="round" marker-end="url(#arr-emerald)"/>
-  <path id="edge-PR-S10" d="M1085.09 393.25C1033.57 393.25 1037.53 472.25 986 472.25" fill="none" stroke="#17B565" stroke-opacity="0.84" stroke-width="1.65" stroke-linecap="round" marker-end="url(#arr-emerald)"/>
-  <path id="edge-PR-S11" d="M1086.55 395.4C1034.26 395.4 1038.29 501.75 986 501.75" fill="none" stroke="#17B565" stroke-opacity="0.84" stroke-width="1.65" stroke-linecap="round" marker-end="url(#arr-emerald)"/>
-  <path id="edge-PR-S12" d="M1088.44 397.55C1035.17 397.55 1039.27 531.25 986 531.25" fill="none" stroke="#17B565" stroke-opacity="0.84" stroke-width="1.65" stroke-linecap="round" marker-end="url(#arr-emerald)"/>
-  <path id="edge-PR-P1" d="M1179 404L1179 574Q1179 588 1165 588L338 588Q324 588 324 602L324 647.75Q324 660.75 311 660.75L298 660.75" fill="none" stroke="#17B565" stroke-opacity="0.84" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-emerald)"/>
-  <path id="edge-PR-G5" d="M1291.42 387L1632 387Q1646 387 1646 401L1646 760.75Q1646 768.75 1638 768.75L1630 768.75" fill="none" stroke="#17B565" stroke-opacity="0.84" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-emerald)"/>
-  <path d="M298 669.75L338 669.75Q350 669.75 350 657.75L350 578Q350 566 362 566L464 566Q475 566 475 555L475 544" fill="none" stroke="#ffffff" stroke-width="5.9" stroke-linecap="round"/>
-  <path id="edge-P1-IN" d="M298 669.75L338 669.75Q350 669.75 350 657.75L350 578Q350 566 362 566L464 566Q475 566 475 555L475 544" fill="none" stroke="#F54771" stroke-opacity="0.86" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr-rose)"/>
-  <path id="edge-IN-OV" d="M378 522L210 522" fill="none" stroke="#F54771" stroke-opacity="0.86" stroke-width="2" stroke-linecap="round" marker-end="url(#arr-rose)"/>
-  <path id="edge-IN-S7" d="M569.05 511C615.53 511 615.53 380.25 662 380.25" fill="none" stroke="#F54771" stroke-opacity="0.86" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-rose)"/>
-  <path id="edge-IN-S8" d="M571.82 519.2C616.91 519.2 616.91 409.75 662 409.75" fill="none" stroke="#F54771" stroke-opacity="0.86" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-rose)"/>
-  <path id="edge-IN-S9" d="M571.33 527.4C616.66 527.4 616.66 439.25 662 439.25" fill="none" stroke="#F54771" stroke-opacity="0.86" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-rose)"/>
-  <path id="edge-AU-G1" d="M1262.1 667.5C1303.05 667.5 1303.05 648.25 1344 648.25" fill="none" stroke="#9D4DF2" stroke-opacity="0.8" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-orchid)"/>
-  <path id="edge-AU-G2" d="M1265.08 673.7C1304.54 673.7 1304.54 677.75 1344 677.75" fill="none" stroke="#9D4DF2" stroke-opacity="0.8" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-orchid)"/>
-  <path id="edge-AU-G3" d="M1266 679.9C1305 679.9 1305 707.25 1344 707.25" fill="none" stroke="#9D4DF2" stroke-opacity="0.8" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-orchid)"/>
-  <path id="edge-AU-G4" d="M1265.14 686.1C1304.57 686.1 1304.57 736.75 1344 736.75" fill="none" stroke="#9D4DF2" stroke-opacity="0.8" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-orchid)"/>
-  <path id="edge-AU-G5" d="M1262.24 692.3C1303.12 692.3 1303.12 766.25 1344 766.25" fill="none" stroke="#9D4DF2" stroke-opacity="0.8" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-orchid)"/>
-  <path id="edge-P2-LP" d="M298 694.25C339.95 694.25 339.95 733.5 381.9 733.5" fill="none" stroke="#9D4DF2" stroke-opacity="0.8" stroke-width="1.7" stroke-linecap="round" marker-end="url(#arr-orchid)"/>
-  <path id="edge-P3-LP" d="M298 723.75C338.66 723.75 338.66 738.5 379.32 738.5" fill="none" stroke="#9D4DF2" stroke-opacity="0.8" stroke-width="1.7" stroke-linecap="round" marker-end="url(#arr-orchid)"/>
-  <path id="edge-P4-LP" d="M298 753.25C338.07 753.25 338.07 743.5 378.14 743.5" fill="none" stroke="#9D4DF2" stroke-opacity="0.8" stroke-width="1.7" stroke-linecap="round" marker-end="url(#arr-orchid)"/>
-  <path id="edge-P5-LP" d="M298 782.75C338.07 782.75 338.07 748.5 378.14 748.5" fill="none" stroke="#9D4DF2" stroke-opacity="0.8" stroke-width="1.7" stroke-linecap="round" marker-end="url(#arr-orchid)"/>
-  <path id="edge-P6-LP" d="M298 812.25C338.66 812.25 338.66 753.5 379.32 753.5" fill="none" stroke="#9D4DF2" stroke-opacity="0.8" stroke-width="1.7" stroke-linecap="round" marker-end="url(#arr-orchid)"/>
-  <path id="edge-P7-LP" d="M298 841.75C339.95 841.75 339.95 758.5 381.9 758.5" fill="none" stroke="#9D4DF2" stroke-opacity="0.8" stroke-width="1.7" stroke-linecap="round" marker-end="url(#arr-orchid)"/>
-  <path id="edge-LP-G4" d="M568.44 734L913.88 734Q918 734 918 738.13L918 738.13Q918 742.25 922.13 742.25L1344 742.25" fill="none" stroke="#9D4DF2" stroke-opacity="0.8" stroke-width="1.65" stroke-linecap="round" marker-end="url(#arr-orchid)"/>
-  <path id="edge-LP-G5" d="M571.17 740L866.13 740Q882 740 882 755.88L882 755.88Q882 771.75 897.88 771.75L1344 771.75" fill="none" stroke="#9D4DF2" stroke-opacity="0.8" stroke-width="1.65" stroke-linecap="round" marker-end="url(#arr-orchid)"/>
-  <path id="edge-LP-G6" d="M572 746L828 746Q846 746 846 764L846 783.25Q846 801.25 864 801.25L1344 801.25" fill="none" stroke="#9D4DF2" stroke-opacity="0.8" stroke-width="1.65" stroke-linecap="round" marker-end="url(#arr-orchid)"/>
-  <path id="edge-LP-G7" d="M571.17 752L792 752Q810 752 810 770L810 812.75Q810 830.75 828 830.75L1344 830.75" fill="none" stroke="#9D4DF2" stroke-opacity="0.8" stroke-width="1.65" stroke-linecap="round" marker-end="url(#arr-orchid)"/>
-  <path id="edge-LP-G8" d="M568.44 758L756 758Q774 758 774 776L774 842.25Q774 860.25 792 860.25L1344 860.25" fill="none" stroke="#9D4DF2" stroke-opacity="0.8" stroke-width="1.65" stroke-linecap="round" marker-end="url(#arr-orchid)"/>
-  <path id="edge-LP-S7" d="M446 724L446 638Q446 626 458 626L608 626Q620 626 620 614L620 399.25Q620 387.25 632 387.25L662 387.25" fill="none" stroke="#9D4DF2" stroke-opacity="0.8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-orchid)"/>
-  <path id="edge-LP-S8" d="M464 724L464 647Q464 635 476 635L617 635Q629 635 629 623L629 428.75Q629 416.75 641 416.75L662 416.75" fill="none" stroke="#9D4DF2" stroke-opacity="0.8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-orchid)"/>
-  <path id="edge-LP-S9" d="M482 724L482 656Q482 644 494 644L626 644Q638 644 638 632L638 458.25Q638 446.25 650 446.25L662 446.25" fill="none" stroke="#9D4DF2" stroke-opacity="0.8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-orchid)"/>
-  <g id="group-I" transform="translate(256 22)">
-    <rect x="0" y="0" width="288" height="85.5" rx="18" fill="#f5f6fa" stroke="#eaedf5" stroke-width="1"/>
-    <g transform="translate(16 13.5)" fill="none" stroke="#FF9500" stroke-width="1.7" stroke-linecap="round"><ellipse cx="7" cy="2.8" rx="6" ry="2.3"/><path d="M1 2.8v8.4c0 1.28 2.68 2.3 6 2.3s6-1.02 6-2.3V2.8"/><path d="M1 7c0 1.28 2.68 2.3 6 2.3s6-1.02 6-2.3"/></g>
-    <text x="38" y="25.5" font-size="15" font-weight="700" letter-spacing="-0.25" fill="#000000">incomplete-write-record.db</text>
-    <rect x="16" y="36.5" width="256" height="4.5" rx="2.25" fill="url(#grad-amber)"/>
+  <rect width="1680" height="945" fill="#FBFBF9"/>
+  <rect width="1680" height="945" fill="url(#paper-grid)"/>
+  <path id="edge-RV-Q1" d="M475 248L475 129Q475 124 480 124L1301 124Q1306 124 1306 119L1306 78.5Q1306 73.5 1311 73.5L1344 73.5" fill="none" stroke="#86847C" stroke-opacity="0.82" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-ops)"/>
+  <path id="edge-PR-Q1" d="M1220 360L1220 117Q1220 112 1225 112L1309 112Q1314 112 1314 107L1314 82.5Q1314 77.5 1319 77.5L1344 77.5" fill="none" stroke="#86847C" stroke-opacity="0.82" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-ops)"/>
+  <path id="edge-IN-Q1" d="M568 535L581 535Q586 535 586 540L586 567Q586 572 591 572L1316 572Q1321 572 1321 567L1321 86.5Q1321 81.5 1326 81.5L1344 81.5" fill="none" stroke="#86847C" stroke-opacity="0.82" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-ops)"/>
+  <path id="edge-AU-Q1" d="M1173 656L1173 613Q1173 608 1178 608L1323 608Q1328 608 1328 603L1328 90.5Q1328 85.5 1333 85.5L1344 85.5" fill="none" stroke="#86847C" stroke-opacity="0.82" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-ops)"/>
+  <path id="edge-LP-Q1" d="M475 764L475 910Q475 916 481 916L1662 916Q1668 916 1668 910L1668 80.5Q1668 74.5 1662 74.5L1630 74.5" fill="none" stroke="#86847C" stroke-opacity="0.82" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-ops)"/>
+  <path id="edge-MCP-I1" d="M200 62L222 62Q227 62 227 67L227 69.5Q227 74.5 232 74.5L254 74.5" fill="none" stroke="#191918" stroke-opacity="0.96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-strong)"/>
+  <path id="edge-I1-CL" d="M542 74.5L568 74.5Q573 74.5 573 69.5L573 67Q573 62 578 62L604 62" fill="none" stroke="#191918" stroke-opacity="0.96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-strong)"/>
+  <path id="edge-CL-W" d="M808 62L874 62" fill="none" stroke="#191918" stroke-opacity="0.96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-strong)"/>
+  <path id="edge-Q1-W" d="M1344 68.5L1117.25 68.5Q1114 68.5 1114 65.25L1114 65.25Q1114 62 1110.75 62L1060 62" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-R1-RV" d="M298 198.5L350 198.5Q354 198.5 354 202.5L354 251.5Q354 255.5 358 255.5L382 255.5" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-R2-RV" d="M298 227.5L340 227.5Q344 227.5 344 231.5L344 256.5Q344 260.5 348 260.5L382 260.5" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-R3-RV" d="M298 256.5L330 256.5Q334 256.5 334 260.5L334 261.5Q334 265.5 338 265.5L382 265.5" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-R4-RV" d="M298 285.5L330 285.5Q334 285.5 334 281.5L334 274.5Q334 270.5 338 270.5L382 270.5" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-R5-RV" d="M298 314.5L340 314.5Q344 314.5 344 310.5L344 279.5Q344 275.5 348 275.5L382 275.5" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-R6-RV" d="M298 343.5L350 343.5Q354 343.5 354 339.5L354 284.5Q354 280.5 358 280.5L382 280.5" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-RV-S1" d="M568 254.5L596 254.5Q600 254.5 600 250.5L600 202.5Q600 198.5 604 198.5L662 198.5" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-RV-S2" d="M568 261.5L610 261.5Q614 261.5 614 257.5L614 231.5Q614 227.5 618 227.5L662 227.5" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-RV-S3" d="M568 256.5L662 256.5" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-RV-S4" d="M568 282L606.25 282Q608 282 608 283.75L608 283.75Q608 285.5 609.75 285.5L662 285.5" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-S2-PR" d="M984 227.5L1149 227.5Q1154 227.5 1154 232.5L1154 360" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-S3-PR" d="M984 256.5L1129 256.5Q1134 256.5 1134 261.5L1134 360" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-S4-PR" d="M984 285.5L1109 285.5Q1114 285.5 1114 290.5L1114 360" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-G4-PR" d="M1630 729.5L1651 729.5Q1657 729.5 1657 723.5L1657 381Q1657 375 1651 375L1288 375" fill="none" stroke="#4A4843" stroke-opacity="0.8" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-loop)"/>
+  <path id="edge-PR-S5" d="M1086 364.5L1070 364.5Q1066 364.5 1066 360.5L1066 318.5Q1066 314.5 1062 314.5L984 314.5" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-PR-S6" d="M1086 368.5L1058 368.5Q1054 368.5 1054 364.5L1054 347.5Q1054 343.5 1050 343.5L984 343.5" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-PR-S7" d="M1086 372.5L984 372.5" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-PR-S8" d="M1086 378L1022 378Q1018 378 1018 382L1018 397.5Q1018 401.5 1014 401.5L984 401.5" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-PR-S9" d="M1086 382.5L1034 382.5Q1030 382.5 1030 386.5L1030 426.5Q1030 430.5 1026 430.5L984 430.5" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-PR-S10" d="M1086 387L1046 387Q1042 387 1042 391L1042 455.5Q1042 459.5 1038 459.5L984 459.5" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-PR-S11" d="M1086 391.5L1058 391.5Q1054 391.5 1054 395.5L1054 484.5Q1054 488.5 1050 488.5L984 488.5" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-PR-S12" d="M1086 396L1070 396Q1066 396 1066 400L1066 513.5Q1066 517.5 1062 517.5L984 517.5" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-PR-P1" d="M1179 400L1179 578Q1179 584 1173 584L330 584Q324 584 324 590L324 646.5Q324 652.5 318 652.5L298 652.5" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-PR-G5" d="M1288 385L1640 385Q1646 385 1646 391L1646 752.5Q1646 758.5 1640 758.5L1630 758.5" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path id="edge-IN-OV" d="M382 522L210 522" fill="none" stroke="#191918" stroke-opacity="0.96" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-strong)"/>
+  <path id="edge-AU-G1" d="M1266 662.5L1288 662.5Q1292 662.5 1292 658.5L1292 644Q1292 640 1296 640L1344 640" fill="none" stroke="#4A4843" stroke-opacity="0.8" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-loop)"/>
+  <path id="edge-AU-G2" d="M1266 669L1344 669" fill="none" stroke="#4A4843" stroke-opacity="0.8" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-loop)"/>
+  <path id="edge-AU-G3" d="M1266 676.5L1312 676.5Q1316 676.5 1316 680.5L1316 694Q1316 698 1320 698L1344 698" fill="none" stroke="#4A4843" stroke-opacity="0.8" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-loop)"/>
+  <path id="edge-AU-G4" d="M1266 683L1300 683Q1304 683 1304 687L1304 723Q1304 727 1308 727L1344 727" fill="none" stroke="#4A4843" stroke-opacity="0.8" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-loop)"/>
+  <path id="edge-AU-G5" d="M1266 689.5L1288 689.5Q1292 689.5 1292 693.5L1292 752Q1292 756 1296 756L1344 756" fill="none" stroke="#4A4843" stroke-opacity="0.8" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-loop)"/>
+  <path id="edge-P2-LP" d="M298 685.5L346 685.5Q350 685.5 350 689.5L350 727.5Q350 731.5 354 731.5L382 731.5" fill="none" stroke="#4A4843" stroke-opacity="0.8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-loop)"/>
+  <path id="edge-P3-LP" d="M298 714.5L336 714.5Q340 714.5 340 718.5L340 732.5Q340 736.5 344 736.5L382 736.5" fill="none" stroke="#4A4843" stroke-opacity="0.8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-loop)"/>
+  <path id="edge-P4-LP" d="M298 743.5L323 743.5Q324 743.5 324 742.5L324 742.5Q324 741.5 325 741.5L382 741.5" fill="none" stroke="#4A4843" stroke-opacity="0.8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-loop)"/>
+  <path id="edge-P5-LP" d="M298 772.5L330 772.5Q334 772.5 334 768.5L334 750.5Q334 746.5 338 746.5L382 746.5" fill="none" stroke="#4A4843" stroke-opacity="0.8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-loop)"/>
+  <path id="edge-P6-LP" d="M298 801.5L340 801.5Q344 801.5 344 797.5L344 755.5Q344 751.5 348 751.5L382 751.5" fill="none" stroke="#4A4843" stroke-opacity="0.8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-loop)"/>
+  <path id="edge-P7-LP" d="M298 830.5L350 830.5Q354 830.5 354 826.5L354 760.5Q354 756.5 358 756.5L382 756.5" fill="none" stroke="#4A4843" stroke-opacity="0.8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-loop)"/>
+  <path id="edge-LP-G4" d="M568 732.5L1344 732.5" fill="none" stroke="#4A4843" stroke-opacity="0.8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-loop)"/>
+  <path id="edge-LP-G5" d="M568 738.5L878 738.5Q884 738.5 884 744.5L884 755.5Q884 761.5 890 761.5L1344 761.5" fill="none" stroke="#4A4843" stroke-opacity="0.8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-loop)"/>
+  <path id="edge-LP-G6" d="M568 744.5L844 744.5Q850 744.5 850 750.5L850 784.5Q850 790.5 856 790.5L1344 790.5" fill="none" stroke="#4A4843" stroke-opacity="0.8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-loop)"/>
+  <path id="edge-LP-G7" d="M568 750.5L810 750.5Q816 750.5 816 756.5L816 813.5Q816 819.5 822 819.5L1344 819.5" fill="none" stroke="#4A4843" stroke-opacity="0.8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-loop)"/>
+  <path id="edge-LP-G8" d="M568 756.5L776 756.5Q782 756.5 782 762.5L782 842.5Q782 848.5 788 848.5L1344 848.5" fill="none" stroke="#4A4843" stroke-opacity="0.8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-loop)"/>
+  <path id="edge-LP-S7" d="M450 724L450 631Q450 626 455 626L621 626Q626 626 626 621L626 381Q626 376 631 376L662 376" fill="none" stroke="#4A4843" stroke-opacity="0.8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-loop)"/>
+  <path id="edge-LP-S8" d="M466 724L466 640Q466 635 471 635L630 635Q635 635 635 630L635 410Q635 405 640 405L662 405" fill="none" stroke="#4A4843" stroke-opacity="0.8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-loop)"/>
+  <path id="edge-LP-S9" d="M482 724L482 649Q482 644 487 644L639 644Q644 644 644 639L644 439Q644 434 649 434L662 434" fill="none" stroke="#4A4843" stroke-opacity="0.8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-loop)"/>
+  <path d="M298 661.5L345 661.5Q350 661.5 350 656.5L350 571Q350 566 355 566L470 566Q475 566 475 561L475 542" fill="none" stroke="#FBFBF9" stroke-width="5.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="edge-P1-IN" d="M298 661.5L345 661.5Q350 661.5 350 656.5L350 571Q350 566 355 566L470 566Q475 566 475 561L475 542" fill="none" stroke="#191918" stroke-opacity="0.96" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-strong)"/>
+  <path d="M568 511L590 511Q594 511 594 507L594 373Q594 369 598 369L662 369" fill="none" stroke="#FBFBF9" stroke-width="5.25" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="edge-IN-S7" d="M568 511L590 511Q594 511 594 507L594 373Q594 369 598 369L662 369" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path d="M568 519L600 519Q604 519 604 515L604 402Q604 398 608 398L662 398" fill="none" stroke="#FBFBF9" stroke-width="5.25" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="edge-IN-S8" d="M568 519L600 519Q604 519 604 515L604 402Q604 398 608 398L662 398" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <path d="M568 527L610 527Q614 527 614 523L614 431Q614 427 618 427L662 427" fill="none" stroke="#FBFBF9" stroke-width="5.25" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="edge-IN-S9" d="M568 527L610 527Q614 527 614 523L614 431Q614 427 618 427L662 427" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-main)"/>
+  <g id="group-I" transform="translate(254 22)">
+    <rect x="0" y="0" width="288" height="75" rx="4" fill="#FFFFFF" stroke="#2C2B28" stroke-width="1.25"/>
+    <path d="M1.25 4Q1.25 1.25 4 1.25H284Q286.75 1.25 286.75 4V38H1.25Z" fill="#F2F1EC"/>
+    <line x1="0" y1="38" x2="288" y2="38" stroke="#2C2B28" stroke-width="1"/>
+    <g transform="translate(13 12)" fill="none" stroke="#37352F" stroke-width="1.35" stroke-linecap="round"><ellipse cx="6.5" cy="2.6" rx="5.5" ry="2.1"/><path d="M1 2.6v7.8c0 1.15 2.46 2.1 5.5 2.1s5.5-.95 5.5-2.1V2.6"/><path d="M1 6.5c0 1.15 2.46 2.1 5.5 2.1s5.5-.95 5.5-2.1"/></g>
+    <text x="34" y="24" font-size="13.5" font-weight="650" letter-spacing="-0.15" fill="#191918">incomplete-write-record.db</text>
     <g id="node-I1">
-      <circle cx="21" cy="60.4" r="3.1" fill="#FF9500" fill-opacity="0.82"/>
-      <text x="32" y="64.8" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">incomplete_write_records</text>
+      <rect x="13" y="51.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="57.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">incomplete_write_records</text>
     </g>
   </g>
   <g id="group-Q" transform="translate(1344 22)">
-    <rect x="0" y="0" width="286" height="115" rx="18" fill="#f5f6fa" stroke="#eaedf5" stroke-width="1"/>
-    <g transform="translate(16 14)" fill="none" stroke="#5C6BFA" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="0.5" y="1" width="14" height="11.5" rx="2.8"/><path d="M0.5 7.8h3.8l1.4 2.1h3.6l1.4-2.1h3.8"/></g>
-    <text x="38" y="25.5" font-size="15" font-weight="700" letter-spacing="-0.25" fill="#000000">runtime-ops</text>
-    <rect x="16" y="36.5" width="254" height="4.5" rx="2.25" fill="url(#grad-indigo)"/>
+    <rect x="0" y="0" width="286" height="104" rx="4" fill="#FFFFFF" stroke="#2C2B28" stroke-width="1.25" stroke-dasharray="5 3"/>
+    <path d="M1.25 4Q1.25 1.25 4 1.25H282Q284.75 1.25 284.75 4V38H1.25Z" fill="#F2F1EC"/>
+    <line x1="0" y1="38" x2="286" y2="38" stroke="#2C2B28" stroke-width="1"/>
+    <g transform="translate(13 12.5)" fill="none" stroke="#37352F" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><rect x="0.5" y="1" width="13" height="10.5" rx="1.5"/><path d="M0.5 7.2h3.5l1.3 1.9h3.4l1.3-1.9h3.5"/></g>
+    <text x="34" y="24" font-size="13.5" font-weight="650" letter-spacing="-0.15" fill="#191918">runtime-ops</text>
     <g id="node-Q1">
-      <circle cx="21" cy="60.4" r="3.1" fill="#5C6BFA" fill-opacity="0.82"/>
-      <text x="32" y="64.8" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">inbox</text>
+      <rect x="13" y="51.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="57.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">inbox</text>
     </g>
-    <line x1="16" y1="74.5" x2="270" y2="74.5" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="67" x2="286" y2="67" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-Q2">
-      <circle cx="21" cy="89.9" r="3.1" fill="#5C6BFA" fill-opacity="0.82"/>
-      <text x="32" y="94.3" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">processing</text>
+      <rect x="13" y="80.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="86.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">processing</text>
     </g>
-    <path id="edge-Q1-Q2" d="M84 60.75h52q8 0 8 8v13.5q0 8-8 8h-20" fill="none" stroke="#5C6BFA" stroke-opacity="0.82" stroke-width="1.75" stroke-linecap="round" marker-end="url(#arr-indigo)"/>
+    <path id="edge-Q1-Q2" d="M84 52.5h52q4 0 4 4v21q0 4-4 4h-20" fill="none" stroke="#2E2D2A" stroke-opacity="0.88" stroke-width="1.25" stroke-linecap="round" marker-end="url(#arr-main)"/>
   </g>
   <g id="group-R" transform="translate(24 146)">
-    <rect x="0" y="0" width="274" height="321.5" rx="18" fill="#f5f6fa" stroke="#eaedf5" stroke-width="1"/>
-    <g transform="translate(16 13.5)" fill="none" stroke="#2B7DF9" stroke-width="1.7" stroke-linecap="round"><ellipse cx="7" cy="2.8" rx="6" ry="2.3"/><path d="M1 2.8v8.4c0 1.28 2.68 2.3 6 2.3s6-1.02 6-2.3V2.8"/><path d="M1 7c0 1.28 2.68 2.3 6 2.3s6-1.02 6-2.3"/></g>
-    <text x="38" y="25.5" font-size="15" font-weight="700" letter-spacing="-0.25" fill="#000000">runtime.db</text>
-    <rect x="16" y="36.5" width="242" height="4.5" rx="2.25" fill="url(#grad-azure)"/>
+    <rect x="0" y="0" width="274" height="307" rx="4" fill="#FFFFFF" stroke="#2C2B28" stroke-width="1.25"/>
+    <path d="M1.25 4Q1.25 1.25 4 1.25H270Q272.75 1.25 272.75 4V38H1.25Z" fill="#F2F1EC"/>
+    <line x1="0" y1="38" x2="274" y2="38" stroke="#2C2B28" stroke-width="1"/>
+    <g transform="translate(13 12)" fill="none" stroke="#37352F" stroke-width="1.35" stroke-linecap="round"><ellipse cx="6.5" cy="2.6" rx="5.5" ry="2.1"/><path d="M1 2.6v7.8c0 1.15 2.46 2.1 5.5 2.1s5.5-.95 5.5-2.1V2.6"/><path d="M1 6.5c0 1.15 2.46 2.1 5.5 2.1s5.5-.95 5.5-2.1"/></g>
+    <text x="34" y="24" font-size="13.5" font-weight="650" letter-spacing="-0.15" fill="#191918">runtime.db</text>
     <g id="node-R1">
-      <circle cx="21" cy="60.4" r="3.1" fill="#2B7DF9" fill-opacity="0.82"/>
-      <text x="32" y="64.8" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">sessions</text>
+      <rect x="13" y="51.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="57.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">sessions</text>
     </g>
-    <line x1="16" y1="74.5" x2="258" y2="74.5" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="67" x2="274" y2="67" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-R2">
-      <circle cx="21" cy="89.9" r="3.1" fill="#2B7DF9" fill-opacity="0.82"/>
-      <text x="32" y="94.3" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">messages</text>
+      <rect x="13" y="80.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="86.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">messages</text>
     </g>
-    <line x1="16" y1="104" x2="258" y2="104" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="96" x2="274" y2="96" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-R3">
-      <circle cx="21" cy="119.4" r="3.1" fill="#2B7DF9" fill-opacity="0.82"/>
-      <text x="32" y="123.8" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">runtime_turns</text>
+      <rect x="13" y="109.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="115.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">runtime_turns</text>
     </g>
-    <line x1="16" y1="133.5" x2="258" y2="133.5" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="125" x2="274" y2="125" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-R4">
-      <circle cx="21" cy="148.9" r="3.1" fill="#2B7DF9" fill-opacity="0.82"/>
-      <text x="32" y="153.3" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">runtime_turn_events</text>
+      <rect x="13" y="138.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="144.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">runtime_turn_events</text>
     </g>
-    <line x1="16" y1="163" x2="258" y2="163" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="154" x2="274" y2="154" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-R5">
-      <circle cx="21" cy="178.4" r="3.1" fill="#2B7DF9" fill-opacity="0.82"/>
-      <text x="32" y="182.8" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">session_reviews</text>
+      <rect x="13" y="167.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="173.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">session_reviews</text>
     </g>
-    <line x1="16" y1="192.5" x2="258" y2="192.5" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="183" x2="274" y2="183" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-R6">
-      <circle cx="21" cy="207.9" r="3.1" fill="#2B7DF9" fill-opacity="0.82"/>
-      <text x="32" y="212.3" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">runtime_turn_reviews</text>
+      <rect x="13" y="196.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="202.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">runtime_turn_reviews</text>
     </g>
-    <line x1="16" y1="222" x2="258" y2="222" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="212" x2="274" y2="212" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-R7">
-      <circle cx="21" cy="237.4" r="3.1" fill="#2B7DF9" fill-opacity="0.82"/>
-      <text x="32" y="241.8" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">write_record_runs</text>
+      <rect x="13" y="225.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="231.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">write_record_runs</text>
     </g>
-    <line x1="16" y1="251.5" x2="258" y2="251.5" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="241" x2="274" y2="241" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-R8">
-      <circle cx="21" cy="266.9" r="3.1" fill="#2B7DF9" fill-opacity="0.82"/>
-      <text x="32" y="271.3" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">sync_objects</text>
+      <rect x="13" y="254.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="260.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">sync_objects</text>
     </g>
-    <line x1="16" y1="281" x2="258" y2="281" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="270" x2="274" y2="270" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-R9">
-      <circle cx="21" cy="296.4" r="3.1" fill="#2B7DF9" fill-opacity="0.82"/>
-      <text x="32" y="300.8" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">messages_fts*</text>
+      <rect x="13" y="283.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="289.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">messages_fts*</text>
     </g>
   </g>
   <g id="group-S" transform="translate(662 146)">
-    <rect x="0" y="0" width="324" height="410" rx="18" fill="#f5f6fa" stroke="#eaedf5" stroke-width="1"/>
-    <g transform="translate(16 13.5)" fill="none" stroke="#1DC46F" stroke-width="1.7" stroke-linecap="round"><ellipse cx="7" cy="2.8" rx="6" ry="2.3"/><path d="M1 2.8v8.4c0 1.28 2.68 2.3 6 2.3s6-1.02 6-2.3V2.8"/><path d="M1 7c0 1.28 2.68 2.3 6 2.3s6-1.02 6-2.3"/></g>
-    <text x="38" y="25.5" font-size="15" font-weight="700" letter-spacing="-0.25" fill="#000000">semantic.db</text>
-    <rect x="16" y="36.5" width="292" height="4.5" rx="2.25" fill="url(#grad-emerald)"/>
+    <rect x="0" y="0" width="322" height="394" rx="4" fill="#FFFFFF" stroke="#2C2B28" stroke-width="1.25"/>
+    <path d="M1.25 4Q1.25 1.25 4 1.25H318Q320.75 1.25 320.75 4V38H1.25Z" fill="#F2F1EC"/>
+    <line x1="0" y1="38" x2="322" y2="38" stroke="#2C2B28" stroke-width="1"/>
+    <g transform="translate(13 12)" fill="none" stroke="#37352F" stroke-width="1.35" stroke-linecap="round"><ellipse cx="6.5" cy="2.6" rx="5.5" ry="2.1"/><path d="M1 2.6v7.8c0 1.15 2.46 2.1 5.5 2.1s5.5-.95 5.5-2.1V2.6"/><path d="M1 6.5c0 1.15 2.46 2.1 5.5 2.1s5.5-.95 5.5-2.1"/></g>
+    <text x="34" y="24" font-size="13.5" font-weight="650" letter-spacing="-0.15" fill="#191918">semantic.db</text>
     <g id="node-S1">
-      <circle cx="21" cy="60.4" r="3.1" fill="#1DC46F" fill-opacity="0.82"/>
-      <text x="32" y="64.8" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">review_jobs</text>
+      <rect x="13" y="51.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="57.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">review_jobs</text>
     </g>
-    <line x1="16" y1="74.5" x2="308" y2="74.5" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="67" x2="322" y2="67" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-S2">
-      <circle cx="21" cy="89.9" r="3.1" fill="#1DC46F" fill-opacity="0.82"/>
-      <text x="32" y="94.3" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">memory_candidates</text>
+      <rect x="13" y="80.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="86.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">memory_candidates</text>
     </g>
-    <line x1="16" y1="104" x2="308" y2="104" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="96" x2="322" y2="96" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-S3">
-      <circle cx="21" cy="119.4" r="3.1" fill="#1DC46F" fill-opacity="0.82"/>
-      <text x="32" y="123.8" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">skill_candidates</text>
+      <rect x="13" y="109.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="115.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">skill_candidates</text>
     </g>
-    <line x1="16" y1="133.5" x2="308" y2="133.5" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="125" x2="322" y2="125" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-S4">
-      <circle cx="21" cy="148.9" r="3.1" fill="#1DC46F" fill-opacity="0.82"/>
-      <text x="32" y="153.3" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">knowledge_candidates</text>
+      <rect x="13" y="138.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="144.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">knowledge_candidates</text>
     </g>
-    <line x1="16" y1="163" x2="308" y2="163" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="154" x2="322" y2="154" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-S5">
-      <circle cx="21" cy="178.4" r="3.1" fill="#1DC46F" fill-opacity="0.82"/>
-      <text x="32" y="182.8" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">promotion_log</text>
+      <rect x="13" y="167.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="173.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">promotion_log</text>
     </g>
-    <line x1="16" y1="192.5" x2="308" y2="192.5" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="183" x2="322" y2="183" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-S6">
-      <circle cx="21" cy="207.9" r="3.1" fill="#1DC46F" fill-opacity="0.82"/>
-      <text x="32" y="212.3" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">promotion_first_round_results</text>
+      <rect x="13" y="196.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="202.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">promotion_first_round_results</text>
     </g>
-    <line x1="16" y1="222" x2="308" y2="222" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="212" x2="322" y2="212" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-S7">
-      <circle cx="21" cy="237.4" r="3.1" fill="#1DC46F" fill-opacity="0.82"/>
-      <text x="32" y="241.8" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">memory_items</text>
+      <rect x="13" y="225.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="231.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">memory_items</text>
     </g>
-    <line x1="16" y1="251.5" x2="308" y2="251.5" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="241" x2="322" y2="241" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-S8">
-      <circle cx="21" cy="266.9" r="3.1" fill="#1DC46F" fill-opacity="0.82"/>
-      <text x="32" y="271.3" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">skill_items</text>
+      <rect x="13" y="254.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="260.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">skill_items</text>
     </g>
-    <line x1="16" y1="281" x2="308" y2="281" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="270" x2="322" y2="270" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-S9">
-      <circle cx="21" cy="296.4" r="3.1" fill="#1DC46F" fill-opacity="0.82"/>
-      <text x="32" y="300.8" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">knowledge_items</text>
+      <rect x="13" y="283.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="289.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">knowledge_items</text>
     </g>
-    <line x1="16" y1="310.5" x2="308" y2="310.5" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="299" x2="322" y2="299" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-S10">
-      <circle cx="21" cy="325.9" r="3.1" fill="#1DC46F" fill-opacity="0.82"/>
-      <text x="32" y="330.3" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">canonical_*</text>
+      <rect x="13" y="312.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="318.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">canonical_*</text>
     </g>
-    <line x1="16" y1="340" x2="308" y2="340" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="328" x2="322" y2="328" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-S11">
-      <circle cx="21" cy="355.4" r="3.1" fill="#1DC46F" fill-opacity="0.82"/>
-      <text x="32" y="359.8" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">skill_bindings</text>
+      <rect x="13" y="341.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="347.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">skill_bindings</text>
     </g>
-    <line x1="16" y1="369.5" x2="308" y2="369.5" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="357" x2="322" y2="357" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-S12">
-      <circle cx="21" cy="384.9" r="3.1" fill="#1DC46F" fill-opacity="0.82"/>
-      <text x="32" y="389.3" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">*_revisions</text>
+      <rect x="13" y="370.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="376.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">*_revisions</text>
     </g>
   </g>
   <g id="group-P" transform="translate(24 604)">
-    <rect x="0" y="0" width="274" height="262.5" rx="18" fill="#f5f6fa" stroke="#eaedf5" stroke-width="1"/>
-    <g transform="translate(16 13.5)" fill="none" stroke="#FF577D" stroke-width="1.7" stroke-linecap="round"><ellipse cx="7" cy="2.8" rx="6" ry="2.3"/><path d="M1 2.8v8.4c0 1.28 2.68 2.3 6 2.3s6-1.02 6-2.3V2.8"/><path d="M1 7c0 1.28 2.68 2.3 6 2.3s6-1.02 6-2.3"/></g>
-    <text x="38" y="25.5" font-size="15" font-weight="700" letter-spacing="-0.25" fill="#000000">projection_eval.db</text>
-    <rect x="16" y="36.5" width="242" height="4.5" rx="2.25" fill="url(#grad-rose)"/>
+    <rect x="0" y="0" width="274" height="249" rx="4" fill="#FFFFFF" stroke="#2C2B28" stroke-width="1.25"/>
+    <path d="M1.25 4Q1.25 1.25 4 1.25H270Q272.75 1.25 272.75 4V38H1.25Z" fill="#F2F1EC"/>
+    <line x1="0" y1="38" x2="274" y2="38" stroke="#2C2B28" stroke-width="1"/>
+    <g transform="translate(13 12)" fill="none" stroke="#37352F" stroke-width="1.35" stroke-linecap="round"><ellipse cx="6.5" cy="2.6" rx="5.5" ry="2.1"/><path d="M1 2.6v7.8c0 1.15 2.46 2.1 5.5 2.1s5.5-.95 5.5-2.1V2.6"/><path d="M1 6.5c0 1.15 2.46 2.1 5.5 2.1s5.5-.95 5.5-2.1"/></g>
+    <text x="34" y="24" font-size="13.5" font-weight="650" letter-spacing="-0.15" fill="#191918">projection_eval.db</text>
     <g id="node-P1">
-      <circle cx="21" cy="60.4" r="3.1" fill="#FF577D" fill-opacity="0.82"/>
-      <text x="32" y="64.8" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">projection_events</text>
+      <rect x="13" y="51.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="57.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">projection_events</text>
     </g>
-    <line x1="16" y1="74.5" x2="258" y2="74.5" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="67" x2="274" y2="67" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-P2">
-      <circle cx="21" cy="89.9" r="3.1" fill="#FF577D" fill-opacity="0.82"/>
-      <text x="32" y="94.3" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">recall_events</text>
+      <rect x="13" y="80.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="86.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">recall_events</text>
     </g>
-    <line x1="16" y1="104" x2="258" y2="104" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="96" x2="274" y2="96" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-P3">
-      <circle cx="21" cy="119.4" r="3.1" fill="#FF577D" fill-opacity="0.82"/>
-      <text x="32" y="123.8" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">recall_*_items</text>
+      <rect x="13" y="109.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="115.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">recall_*_items</text>
     </g>
-    <line x1="16" y1="133.5" x2="258" y2="133.5" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="125" x2="274" y2="125" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-P4">
-      <circle cx="21" cy="148.9" r="3.1" fill="#FF577D" fill-opacity="0.82"/>
-      <text x="32" y="153.3" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">selection_events</text>
+      <rect x="13" y="138.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="144.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">selection_events</text>
     </g>
-    <line x1="16" y1="163" x2="258" y2="163" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="154" x2="274" y2="154" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-P5">
-      <circle cx="21" cy="178.4" r="3.1" fill="#FF577D" fill-opacity="0.82"/>
-      <text x="32" y="182.8" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">selection_*_items</text>
+      <rect x="13" y="167.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="173.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">selection_*_items</text>
     </g>
-    <line x1="16" y1="192.5" x2="258" y2="192.5" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="183" x2="274" y2="183" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-P6">
-      <circle cx="21" cy="207.9" r="3.1" fill="#FF577D" fill-opacity="0.82"/>
-      <text x="32" y="212.3" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">answer_eval_events</text>
+      <rect x="13" y="196.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="202.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">answer_eval_events</text>
     </g>
-    <line x1="16" y1="222" x2="258" y2="222" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="212" x2="274" y2="212" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-P7">
-      <circle cx="21" cy="237.4" r="3.1" fill="#FF577D" fill-opacity="0.82"/>
-      <text x="32" y="241.8" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">*_usage_events</text>
+      <rect x="13" y="225.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="231.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">*_usage_events</text>
     </g>
   </g>
   <g id="group-G" transform="translate(1344 590)">
-    <rect x="0" y="0" width="286" height="292" rx="18" fill="#f5f6fa" stroke="#eaedf5" stroke-width="1"/>
-    <g transform="translate(16 13.5)" fill="none" stroke="#A855F7" stroke-width="1.7" stroke-linecap="round"><ellipse cx="7" cy="2.8" rx="6" ry="2.3"/><path d="M1 2.8v8.4c0 1.28 2.68 2.3 6 2.3s6-1.02 6-2.3V2.8"/><path d="M1 7c0 1.28 2.68 2.3 6 2.3s6-1.02 6-2.3"/></g>
-    <text x="38" y="25.5" font-size="15" font-weight="700" letter-spacing="-0.25" fill="#000000">governance.db</text>
-    <rect x="16" y="36.5" width="254" height="4.5" rx="2.25" fill="url(#grad-orchid)"/>
+    <rect x="0" y="0" width="286" height="278" rx="4" fill="#FFFFFF" stroke="#2C2B28" stroke-width="1.25"/>
+    <path d="M1.25 4Q1.25 1.25 4 1.25H282Q284.75 1.25 284.75 4V38H1.25Z" fill="#F2F1EC"/>
+    <line x1="0" y1="38" x2="286" y2="38" stroke="#2C2B28" stroke-width="1"/>
+    <g transform="translate(13 12)" fill="none" stroke="#37352F" stroke-width="1.35" stroke-linecap="round"><ellipse cx="6.5" cy="2.6" rx="5.5" ry="2.1"/><path d="M1 2.6v7.8c0 1.15 2.46 2.1 5.5 2.1s5.5-.95 5.5-2.1V2.6"/><path d="M1 6.5c0 1.15 2.46 2.1 5.5 2.1s5.5-.95 5.5-2.1"/></g>
+    <text x="34" y="24" font-size="13.5" font-weight="650" letter-spacing="-0.15" fill="#191918">governance.db</text>
     <g id="node-G1">
-      <circle cx="21" cy="60.4" r="3.1" fill="#A855F7" fill-opacity="0.82"/>
-      <text x="32" y="64.8" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">audit_jobs</text>
+      <rect x="13" y="51.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="57.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">audit_jobs</text>
     </g>
-    <line x1="16" y1="74.5" x2="270" y2="74.5" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="67" x2="286" y2="67" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-G2">
-      <circle cx="21" cy="89.9" r="3.1" fill="#A855F7" fill-opacity="0.82"/>
-      <text x="32" y="94.3" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">audit_findings</text>
+      <rect x="13" y="80.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="86.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">audit_findings</text>
     </g>
-    <line x1="16" y1="104" x2="270" y2="104" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="96" x2="286" y2="96" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-G3">
-      <circle cx="21" cy="119.4" r="3.1" fill="#A855F7" fill-opacity="0.82"/>
-      <text x="32" y="123.8" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">audit_actions</text>
+      <rect x="13" y="109.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="115.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">audit_actions</text>
     </g>
-    <line x1="16" y1="133.5" x2="270" y2="133.5" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="125" x2="286" y2="125" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-G4">
-      <circle cx="21" cy="148.9" r="3.1" fill="#A855F7" fill-opacity="0.82"/>
-      <text x="32" y="153.3" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">redecision_jobs</text>
+      <rect x="13" y="138.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="144.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">redecision_jobs</text>
     </g>
-    <line x1="16" y1="163" x2="270" y2="163" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="154" x2="286" y2="154" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-G5">
-      <circle cx="21" cy="178.4" r="3.1" fill="#A855F7" fill-opacity="0.82"/>
-      <text x="32" y="182.8" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">worker_runs</text>
+      <rect x="13" y="167.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="173.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">worker_runs</text>
     </g>
-    <line x1="16" y1="192.5" x2="270" y2="192.5" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="183" x2="286" y2="183" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-G6">
-      <circle cx="21" cy="207.9" r="3.1" fill="#A855F7" fill-opacity="0.82"/>
-      <text x="32" y="212.3" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">report_*</text>
+      <rect x="13" y="196.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="202.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">report_*</text>
     </g>
-    <line x1="16" y1="222" x2="270" y2="222" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="212" x2="286" y2="212" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-G7">
-      <circle cx="21" cy="237.4" r="3.1" fill="#A855F7" fill-opacity="0.82"/>
-      <text x="32" y="241.8" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">*_rollups</text>
+      <rect x="13" y="225.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="231.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">*_rollups</text>
     </g>
-    <line x1="16" y1="251.5" x2="270" y2="251.5" stroke="#e6e9f2" stroke-width="0.75"/>
+    <line x1="0" y1="241" x2="286" y2="241" stroke="#E6E5DF" stroke-width="0.75"/>
     <g id="node-G8">
-      <circle cx="21" cy="266.9" r="3.1" fill="#A855F7" fill-opacity="0.82"/>
-      <text x="32" y="271.3" font-size="13" font-weight="500" letter-spacing="-0.15" fill="#1c1c1e">*_falsification_events</text>
+      <rect x="13" y="254.5" width="3.5" height="3.5" fill="#9E9C94"/>
+      <text x="25" y="260.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="-0.1" fill="#2D2C29">*_falsification_events</text>
     </g>
   </g>
-  <g id="node-MCP" transform="translate(24 44)">
-    <rect width="176" height="44" rx="22" fill="#FFF4E4" stroke="#FFD396" stroke-width="1.25"/>
-    <circle cx="22" cy="22" r="13" fill="url(#grad-amber)"/>
-    <g transform="translate(22 22)"><path d="M0-5.8L1.5-1.5L5.8 0L1.5 1.5L0 5.8L-1.5 1.5L-5.8 0L-1.5-1.5Z" fill="#fff"/></g>
-    <text x="106" y="27.2" text-anchor="middle" font-size="14.5" font-weight="650" letter-spacing="-0.2" fill="#0a0a0d">memory-mcp</text>
+  <circle cx="542" cy="74.5" r="2.2" fill="#FFFFFF" stroke="#191918" stroke-width="1.2"/>
+  <circle cx="1344" cy="68.5" r="2.2" fill="#FFFFFF" stroke="#2E2D2A" stroke-width="1.2"/>
+  <circle cx="298" cy="198.5" r="2.2" fill="#FFFFFF" stroke="#2E2D2A" stroke-width="1.2"/>
+  <circle cx="298" cy="227.5" r="2.2" fill="#FFFFFF" stroke="#2E2D2A" stroke-width="1.2"/>
+  <circle cx="298" cy="256.5" r="2.2" fill="#FFFFFF" stroke="#2E2D2A" stroke-width="1.2"/>
+  <circle cx="298" cy="285.5" r="2.2" fill="#FFFFFF" stroke="#2E2D2A" stroke-width="1.2"/>
+  <circle cx="298" cy="314.5" r="2.2" fill="#FFFFFF" stroke="#2E2D2A" stroke-width="1.2"/>
+  <circle cx="298" cy="343.5" r="2.2" fill="#FFFFFF" stroke="#2E2D2A" stroke-width="1.2"/>
+  <circle cx="984" cy="227.5" r="2.2" fill="#FFFFFF" stroke="#2E2D2A" stroke-width="1.2"/>
+  <circle cx="984" cy="256.5" r="2.2" fill="#FFFFFF" stroke="#2E2D2A" stroke-width="1.2"/>
+  <circle cx="984" cy="285.5" r="2.2" fill="#FFFFFF" stroke="#2E2D2A" stroke-width="1.2"/>
+  <circle cx="1630" cy="729.5" r="2.2" fill="#FFFFFF" stroke="#4A4843" stroke-width="1.2"/>
+  <circle cx="298" cy="661.5" r="2.2" fill="#FFFFFF" stroke="#191918" stroke-width="1.2"/>
+  <circle cx="298" cy="685.5" r="2.2" fill="#FFFFFF" stroke="#4A4843" stroke-width="1.2"/>
+  <circle cx="298" cy="714.5" r="2.2" fill="#FFFFFF" stroke="#4A4843" stroke-width="1.2"/>
+  <circle cx="298" cy="743.5" r="2.2" fill="#FFFFFF" stroke="#4A4843" stroke-width="1.2"/>
+  <circle cx="298" cy="772.5" r="2.2" fill="#FFFFFF" stroke="#4A4843" stroke-width="1.2"/>
+  <circle cx="298" cy="801.5" r="2.2" fill="#FFFFFF" stroke="#4A4843" stroke-width="1.2"/>
+  <circle cx="298" cy="830.5" r="2.2" fill="#FFFFFF" stroke="#4A4843" stroke-width="1.2"/>
+  <g id="node-MCP" transform="translate(24 42)">
+    <rect width="176" height="40" rx="4" fill="#191918" stroke="#191918" stroke-width="1.25"/>
+    <text x="88" y="24.8" text-anchor="middle" font-size="13.5" font-weight="600" letter-spacing="0.05" fill="#FFFFFF">memory-mcp</text>
   </g>
-  <g id="node-CL" transform="translate(604 44)">
-    <rect width="204" height="44" rx="22" fill="#FFF4E4" stroke="#FFD396" stroke-width="1.25"/>
-    <circle cx="22" cy="22" r="13" fill="url(#grad-amber)"/>
-    <g transform="translate(22 22)"><g fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M0-5L5.5-2L0 1L-5.5-2Z"/><path d="M-5.5 1.5L0 4.5L5.5 1.5"/></g></g>
-    <text x="120" y="27.2" text-anchor="middle" font-size="14.5" font-weight="650" letter-spacing="-0.2" fill="#0a0a0d">completion layer</text>
+  <g id="node-CL" transform="translate(604 42)">
+    <rect width="204" height="40" rx="4" fill="#191918" stroke="#191918" stroke-width="1.25"/>
+    <text x="102" y="24.8" text-anchor="middle" font-size="13.5" font-weight="600" letter-spacing="0.05" fill="#FFFFFF">completion layer</text>
   </g>
-  <g id="node-W" transform="translate(874 44)">
-    <rect width="186" height="44" rx="22" fill="#FFF4E4" stroke="#FFD396" stroke-width="1.25"/>
-    <circle cx="22" cy="22" r="13" fill="url(#grad-amber)"/>
-    <g transform="translate(22 22)"><path d="M1-6L-4.2 0.8H0L-1 6L4.2-0.8H0Z" fill="#fff"/></g>
-    <text x="111" y="27.2" text-anchor="middle" font-size="14.5" font-weight="650" letter-spacing="-0.2" fill="#0a0a0d">write-worker</text>
+  <g id="node-W" transform="translate(874 42)">
+    <rect width="186" height="40" rx="4" fill="#191918" stroke="#191918" stroke-width="1.25"/>
+    <text x="93" y="24.8" text-anchor="middle" font-size="13.5" font-weight="600" letter-spacing="0.05" fill="#FFFFFF">write-worker</text>
   </g>
-  <g id="node-RV" transform="translate(378 244)">
-    <rect width="194" height="44" rx="22" fill="#EAF4FF" stroke="#B5D8FF" stroke-width="1.25"/>
-    <circle cx="22" cy="22" r="13" fill="url(#grad-azure)"/>
-    <g transform="translate(22 22)"><g fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round"><circle cx="0" cy="0" r="2.2"/><path d="M-5.5 0C-3.8-3.2 3.8-3.2 5.5 0C3.8 3.2-3.8 3.2-5.5 0Z"/></g></g>
-    <text x="115" y="27.2" text-anchor="middle" font-size="14.5" font-weight="650" letter-spacing="-0.2" fill="#0a0a0d">review-worker</text>
+  <g id="node-RV" transform="translate(382 248)">
+    <rect width="186" height="40" rx="4" fill="#191918" stroke="#191918" stroke-width="1.25"/>
+    <text x="93" y="24.8" text-anchor="middle" font-size="13.5" font-weight="600" letter-spacing="0.05" fill="#FFFFFF">review-worker</text>
   </g>
-  <g id="node-IN" transform="translate(378 500)">
-    <rect width="194" height="44" rx="22" fill="#FFECF1" stroke="#FFBACB" stroke-width="1.25"/>
-    <circle cx="22" cy="22" r="13" fill="url(#grad-rose)"/>
-    <g transform="translate(22 22)"><g fill="none" stroke="#fff" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M-4.5-2.5H4.5"/><path d="M-4.5 1H4.5"/><path d="M-2 4.5H2"/></g></g>
-    <text x="115" y="27.2" text-anchor="middle" font-size="14.5" font-weight="650" letter-spacing="-0.2" fill="#0a0a0d">ingest-worker</text>
+  <g id="node-IN" transform="translate(382 502)">
+    <rect width="186" height="40" rx="4" fill="#191918" stroke="#191918" stroke-width="1.25"/>
+    <text x="93" y="24.8" text-anchor="middle" font-size="13.5" font-weight="600" letter-spacing="0.05" fill="#FFFFFF">ingest-worker</text>
   </g>
-  <g id="node-OV" transform="translate(24 500)">
-    <rect width="186" height="44" rx="22" fill="#ffffff" stroke="#FF577D" stroke-width="1.75"/>
-    <circle cx="22" cy="22" r="13" fill="url(#grad-rose)"/>
-    <g transform="translate(22 22)"><g fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"><polygon points="0,-5.5 5.2,-1.5 3.2,4.8 -3.2,4.8 -5.2,-1.5"/><circle cx="0" cy="0.2" r="1.3" fill="#fff" stroke="none"/></g></g>
-    <text x="111" y="27.2" text-anchor="middle" font-size="14.5" font-weight="650" letter-spacing="-0.2" fill="#0a0a0d">vector server</text>
+  <g id="node-OV" transform="translate(24 502)">
+    <rect width="186" height="40" rx="4" fill="#FFFFFF" stroke="#191918" stroke-width="1.5"/>
+    <rect x="3.5" y="3.5" width="179" height="33" rx="2" fill="none" stroke="#191918" stroke-width="0.75" stroke-opacity="0.55"/>
+    <text x="93" y="24.8" text-anchor="middle" font-size="13.5" font-weight="650" letter-spacing="-0.1" fill="#191918">vector server</text>
   </g>
-  <g id="node-PR" transform="translate(1082 360)">
-    <rect width="210" height="44" rx="22" fill="#E7FAF0" stroke="#A7E8C5" stroke-width="1.25"/>
-    <circle cx="22" cy="22" r="13" fill="url(#grad-emerald)"/>
-    <g transform="translate(22 22)"><g fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M0 5V-4.5"/><path d="M-4-0.8L0-5L4-0.8"/></g></g>
-    <text x="123" y="27.2" text-anchor="middle" font-size="14.5" font-weight="650" letter-spacing="-0.2" fill="#0a0a0d">promotion-worker</text>
+  <g id="node-PR" transform="translate(1086 360)">
+    <rect width="202" height="40" rx="4" fill="#191918" stroke="#191918" stroke-width="1.25"/>
+    <text x="101" y="24.8" text-anchor="middle" font-size="13.5" font-weight="600" letter-spacing="0.05" fill="#FFFFFF">promotion-worker</text>
   </g>
-  <g id="node-AU" transform="translate(1072 658)">
-    <rect width="194" height="44" rx="22" fill="#F5ECFF" stroke="#DABDFD" stroke-width="1.25"/>
-    <circle cx="22" cy="22" r="13" fill="url(#grad-orchid)"/>
-    <g transform="translate(22 22)"><path d="M0-5.4L4.8-3.4V0.2C4.8 3.2 2.7 5.2 0 6C-2.7 5.2-4.8 3.2-4.8 0.2V-3.4Z" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></g>
-    <text x="115" y="27.2" text-anchor="middle" font-size="14.5" font-weight="650" letter-spacing="-0.2" fill="#0a0a0d">audit-worker</text>
+  <g id="node-AU" transform="translate(1080 656)">
+    <rect width="186" height="40" rx="4" fill="#191918" stroke="#191918" stroke-width="1.25"/>
+    <text x="93" y="24.8" text-anchor="middle" font-size="13.5" font-weight="600" letter-spacing="0.05" fill="#FFFFFF">audit-worker</text>
   </g>
-  <g id="node-LP" transform="translate(378 724)">
-    <rect width="194" height="44" rx="22" fill="#F5ECFF" stroke="#DABDFD" stroke-width="1.25"/>
-    <circle cx="22" cy="22" r="13" fill="url(#grad-orchid)"/>
-    <g transform="translate(22 22)"><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.2-1.5A4.6 4.6 0 1 0 4.2 1.8"/><path d="M2.2-1.8H4.8V-4.4"/></g></g>
-    <text x="115" y="27.2" text-anchor="middle" font-size="14.5" font-weight="650" letter-spacing="-0.2" fill="#0a0a0d">loop-worker</text>
+  <g id="node-LP" transform="translate(382 724)">
+    <rect width="186" height="40" rx="4" fill="#191918" stroke="#191918" stroke-width="1.25"/>
+    <text x="93" y="24.8" text-anchor="middle" font-size="13.5" font-weight="600" letter-spacing="0.05" fill="#FFFFFF">loop-worker</text>
   </g>
 </svg>
