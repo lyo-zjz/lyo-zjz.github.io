@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.4.1
+Document version: 3.5.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -62,7 +62,9 @@ release digests in Git:
 
 
 Cartofolio’s
-1080p rendition is captured directly from the live Shanghai showcase at 1920×1080.
+1080p rendition is rendered from full-screen macOS Safari captures of the live Shanghai
+Hotels and Dining views (`3420×2148` / `3420×2150` top-aligned `16:9` crop scaled to
+`1920×1080`) with a seamless 8.4-second 30 fps progressive cross-dissolve loop.
 Roven’s 18.0-second looping 16:9 showcase (`/project-homepage/project-roven.mp4` with
 poster `/project-homepage/project-roven.webp`) renders a pure, label-free light vector
 world map (Carto Positron No-Labels via MapLibre GL) contrasting smooth sine 3D dashed
@@ -502,13 +504,14 @@ the full-bleed `.project-preview-link` and top-right concentric glass redirect b
 navigate to `/projects/logos/` without intercepting Lenis wheel or touch scrolling.
 On `/projects/` and `/projects/cartofolio/` (in `.detail-demo-frame`), the **Cartofolio**
 preview plays a pre-recorded, zero-latency seamless looping 16:9 video
-(720p and 1080p renditions, 30fps + `faststart`,
-paired with `/project-homepage/project-cartofolio.webp` poster) rendered from the live
-`1710×962` desktop Cartofolio Chinois showcase (`--dir-width: 30%`, unified right-panel
-Liquid Glass across every surface) **only after** all AMap vector road tiles, Shanghai street
-labels, Hotels & Dining map pins, and list/room thumbnails have fully loaded, cycling smoothly
-between **Hotels** and **Dining** with a simultaneous progressive fade ("渐进隐去") cross-dissolve
-and lazy-loading cleanly on viewport approach via `media-loader.mjs` (honoring `prefers-reduced-motion`).
+(720p, 1080p H.264, and 1080p AV1 renditions, 8.4 s at 30 fps + `faststart`,
+paired with `/project-homepage/project-cartofolio.webp` poster) composed from full-screen
+macOS Safari captures of the live Cartofolio Chinois Shanghai showcase (top-aligned `16:9`
+crop scaled to `1920×1080`, unified right-panel Liquid Glass across every surface) with all
+AMap vector road tiles, Shanghai street labels, Hotels & Dining map pins, and list/room
+thumbnails loaded, cycling smoothly between **Hotels** and **Dining** with a simultaneous
+progressive fade ("渐进隐去") cross-dissolve and lazy-loading cleanly on viewport approach
+via `media-loader.mjs` (honoring `prefers-reduced-motion`).
 In `src/handler.mjs`, `frame-src 'self' https://vuelibre.com` covers the homepage, `/projects/`,
 and all `/projects/{slug}/` detail pages. When `embed=showcase` is active on
 `/logos/`, hide `#demoGlassBar`, skip search-bar lens initialization, scale layout
