@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.7.0
+Document version: 3.7.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -26,8 +26,10 @@ desktop Shanghai atlas showcase `/project-homepage/project-cartofolio.mp4` with
 poster `/project-homepage/project-cartofolio.webp`) render from one shared helper
 across the homepage `#projects` section, the `/projects/` directory, and each
 project's `/projects/{slug}/` detail page so demos stay synchronized
-everywhere. iOS OTA and Nodus use the original 1920×1080 compositions with Apple’s photographic
-iPhone 18 Pro Max Silver bezel (1470×3000, 1320×2868 screen aperture).
+everywhere. iOS OTA, Nodus, Viarc, and SwiftUI iOS use the 1920×1080 compositions with Apple’s photographic
+iPhone 18 Pro Max Silver bezel (1470×3000, 1320×2868 screen aperture) with the Dynamic Island
+removed (and any baked recording/status-bar pill cleanly cleared) for an unobstructed full-bleed
+screen presentation matching Auvren.
 The four Nodus phones show, from left to right, the project sidebar, the
 original live event stream, device telemetry, and the agent conversation
 with model and reasoning controls. Only the fourth phone plays the November 25
