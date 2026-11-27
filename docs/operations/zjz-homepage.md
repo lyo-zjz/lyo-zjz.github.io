@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 2.9.0
+Document version: 2.9.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -63,7 +63,10 @@ release digests in Git:
 
 Cartofolio’s
 1080p rendition is captured directly from the live Shanghai showcase at 1920×1080.
-The five project demos ship as silent, faststart 30 fps MP4s. The compact version
+The five project demos ship as silent, faststart 30 fps MP4s encoded without
+VBV maxrate caps (pure unconstrained CRF `libx264` for 720p compact and 1080p
+H.264 fallback; high-efficiency 1080p AV1 via `libsvtav1` or 2-pass
+`libaom-av1` at `-cpu-used 4` for Student Archives). The compact version
 is the existing 720p H.264 encode. Large players choose one 1080p encode, using
 AV1 where the browser reports smooth decoding and H.264 elsewhere. Small previews
 and connections reporting reduced data usage or 3G or slower use the compact
