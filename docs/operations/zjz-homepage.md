@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.2.1
+Document version: 3.3.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -479,7 +479,10 @@ Adaptive Decay / Redecision Governance) as the full-bleed 16:9 artwork
 `src/public/project-homepage/project-rag.svg` in pure Notion monochrome styling: crisp `#FFFFFF`
 canvas, warm-paper `#F7F6F3` Notion callout zones, white `#FFFFFF` architectural cards with subtle
 `#ECEAE4` offset paper edges, bespoke 1.4 px monochrome Notion line icons, inline `#F1F1EF` mono
-code chips, and smooth rounded monochrome routing with zero heavy dark bricks or table-wiring clutter.
+code chips, smooth rounded monochrome routing with zero heavy dark bricks or table-wiring clutter,
+and a CSP-safe pure SVG SMIL 9.6-second closed-loop electrical current animation tracing the full
+lifecycle sequentially from online L0→L1→L2 retrieval and hydration through non-blocking capture,
+the six-worker pipeline, vector projection, audit/telemetry, and decay/redecision feedback.
 The SVG uses the Mermaid node and group IDs and an `edge-SOURCE-TARGET` ID for each connection.
 Keep the editable source and the artwork in sync. Preserve every node, storage group,
 and directed relationship. Fit the full diagram within
