@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 2.9.2
+Document version: 2.9.3
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -460,16 +460,16 @@ top bar. Every directory row stays fully expanded in normal flow with its 61.8vw
 preview anchored on the right on desktop.
 On narrow screens, show the title, full-width preview, subtitle and detail in that order.
 
-The Agentic Memory System (`slug: "rag"`) directory preview and project detail show the supplied agent-memory
-Mermaid flowchart from `docs/operations/rag-memory.mmd` as the full-bleed landscape
-artwork `src/public/project-homepage/project-rag.svg` (no top title banner or legend,
-filling the 16:9 canvas edge-to-edge in a strict monochrome Notion / academic systems-paper
-schematic style: warm archival paper ground `#FBFBF9` with subtle 24 px dot matrix,
-sharp `rx="4"` white SQLite schema tables with `#F2F1EC` header bands and monospace row
-identifiers, a dashed-frame `runtime-ops` queue, solid ink `#191918` compute workers, a
-double-framed external `vector server` block, hollow source-port markers, and zero-crossing
-orthogonal schematic routing in a neutral graphite hierarchy). The SVG uses the Mermaid
-node and group IDs and an `edge-SOURCE-TARGET` ID for each connection.
+The Agentic Memory System (`slug: "rag"`) directory preview and project detail show the comprehensive
+slightly-simplified `z-memory` architecture from `docs/operations/rag-memory.mmd` (covering the MCP
+multi-tenant gateway, OpenViking three-tier `L0 → L1 → L2` vector retrieval, non-blocking async
+capture and multi-device backfill, all four core SQLite stores, the six-worker semantic/governance
+pipeline, `codex skill mirror`, and the closed-loop decay/redecision feedback path) as the full-bleed
+16:9 artwork `src/public/project-homepage/project-rag.svg` in pure Notion monochrome styling: crisp
+`#FFFFFF` canvas, warm-stone `#F7F6F3` Notion callout/zone frames with `#EFECE6` SQLite table headers,
+monospace table cards, `#2F2E2B` solid-ink workers, orthogonal solid/dashed routing with subtle pill
+annotations, and zero chromatic noise. The SVG uses the Mermaid node and group IDs and an
+`edge-SOURCE-TARGET` ID for each connection.
 Keep the editable source and the artwork in sync. Preserve every node, storage group,
 and directed relationship. Fit the full diagram within
 the frame at every viewport width. On the detail page, the diagram links to its
