@@ -1,148 +1,84 @@
 flowchart TD
-    subgraph GW["MCP Gateway / Multi-Tenant Routing"]
-        AG["Agent / Subagent"]
-        CI["context_index"]
-        WR["write_record"]
-        RT["auth + git / workspace route"]
-        PK["visibility filter + context pack v3"]
+    subgraph GW["01 / Agent + Multi-Tenant Gateway"]
+        AG["Agent Runtime"]
+        MCP["MCP Gateway"]
+        PACK["Context Pack v3"]
     end
 
-    subgraph OV["OpenViking Vector Server"]
-        L0["L0 abstract"]
-        L1["L1 overview"]
-        L2["L2 detail / vector index"]
-        URI["viking:// uri + hydrate"]
+    subgraph RET["02 / OpenViking Three-Tier Retrieval + Tri-Domain Store"]
+        L0["L0 Abstract"]
+        L1["L1 Overview"]
+        L2["L2 Vector Index"]
+        MEM["Memory Plane"]
+        KNW["Knowledge Plane"]
+        SKL["Skill Plane"]
     end
 
-    subgraph CAP["Async Capture + Multi-Device Backfill"]
-        RAW["session / proxy raw logs"]
-        EN["enrichment + required-fields gate"]
-        I1["incomplete-write-record.db"]
-        BF["multi-device backfill rebuild"]
-        Q["runtime-ops (inbox → processing)"]
+    subgraph CAP["03 / Non-Blocking Capture + Archive"]
+        BUF["Async Write Buffer"]
+        BFL["Log Enrichment + Backfill"]
+        ARC["Runtime Archive"]
     end
 
-    W["write-worker"]
-    RV["review-worker"]
-    PR["promotion-worker"]
-    IN["ingest-worker"]
-    AU["audit-worker"]
-    LP["loop-worker"]
-    CM["codex skill mirror"]
-
-    subgraph R["runtime.db"]
-        R1["sessions / messages"]
-        R2["messages_fts*"]
-        R3["runtime_turns / events"]
-        R4["session / turn reviews"]
-        R5["write_record_runs"]
-        R6["sync_objects"]
+    subgraph PIPE["04 / Autonomous Six-Worker Pipeline"]
+        W["write-worker"]
+        RV["review-worker"]
+        PR["promotion-worker"]
+        IN["ingest-worker"]
+        AU["audit-worker"]
+        LP["loop-worker"]
+        OPS["runtime-ops queue"]
     end
 
-    subgraph S["semantic.db"]
-        S1["review_jobs"]
-        S2["memory / knowledge / skill candidates"]
-        S3["promotion_log / first_round"]
-        S4["memory_items"]
-        S5["knowledge_items"]
-        S6["skill_items"]
-        S7["canonical_* / skill_bindings"]
-        S8["*_revisions"]
+    subgraph GOV["05 / Telemetry + Closed-Loop Governance"]
+        TEL["Recall + Selection Telemetry"]
+        FALS["Audit + Falsification Rollups"]
+        RED["Adaptive Decay + Redecision"]
     end
 
-    subgraph G["governance.db"]
-        G1["audit_jobs / findings"]
-        G2["audit_actions"]
-        G3["redecision_jobs"]
-        G4["worker_runs"]
-        G5["report_* / *_rollups"]
-        G6["*_falsification_events"]
-    end
-
-    subgraph P["projection_eval.db"]
-        P1["projection_events"]
-        P2["recall_events / recall_*_items"]
-        P3["selection_events / selection_*_items"]
-        P4["answer_eval_events"]
-        P5["*_usage_events"]
-    end
-
-    AG --> CI
-    CI --> RT
-    RT --> L0
+    AG --> MCP
+    MCP --> L0
     L0 --> L1
     L1 --> L2
-    L2 --> URI
-    URI -.-> S4
-    URI -.-> S5
-    URI -.-> S6
-    URI --> PK
-    PK --> AG
-    PK -.-> P2
-    PK -.-> P3
+    L2 -.-> MEM
+    L2 -.-> KNW
+    L2 -.-> SKL
+    MEM --> PACK
+    KNW --> PACK
+    SKL --> PACK
+    PACK --> AG
+    PACK -.-> TEL
 
-    AG --> WR
-    WR --> EN
-    RAW -.-> EN
-    EN --> I1
-    RAW --> BF
-    BF -.-> I1
-    I1 --> W
-    Q -.-> W
-    W --> R1
-    W --> R3
-    W --> R4
-    W --> R5
-    BF --> R3
-    R1 -.-> R2
-    R3 -.-> R6
+    MCP --> BUF
+    BFL -.-> BUF
+    BUF --> W
+    BFL --> ARC
+    W --> ARC
+    OPS -.-> W
 
-    R1 --> RV
-    R3 --> RV
-    R4 --> RV
-    RV --> S1
-    RV --> S2
-
-    S2 --> PR
-    G3 --> PR
-    PR --> S3
-    PR --> S4
-    PR --> S5
-    PR --> S6
-    PR --> S7
-    PR --> S8
-    PR --> CM
-    PR --> P1
-    PR -.-> G4
-
-    P1 --> IN
-    S4 -.-> IN
-    S5 -.-> IN
-    S6 -.-> IN
+    ARC --> RV
+    RV --> PR
+    PR --> MEM
+    PR --> KNW
+    PR --> SKL
+    PR --> IN
     IN --> L2
 
-    S4 -.-> AU
-    S5 -.-> AU
-    S6 -.-> AU
-    AU --> G1
-    AU --> G2
-    AU --> G3
-    AU -.-> G4
+    MEM -.-> AU
+    KNW -.-> AU
+    SKL -.-> AU
+    AU --> FALS
 
-    P2 --> LP
-    P3 --> LP
-    P4 --> LP
-    P5 --> LP
-    LP --> G3
-    LP -.-> G4
-    LP --> G5
-    LP --> G6
-    LP -.-> S4
-    LP -.-> S5
-    LP -.-> S6
+    TEL --> LP
+    FALS --> LP
+    LP --> RED
+    RED -.-> PR
+    RED -.-> MEM
+    RED -.-> KNW
+    RED -.-> SKL
 
-    RV -.-> Q
-    PR -.-> Q
-    IN -.-> Q
-    AU -.-> Q
-    LP -.-> Q
+    RV -.-> OPS
+    PR -.-> OPS
+    IN -.-> OPS
+    AU -.-> OPS
+    LP -.-> OPS

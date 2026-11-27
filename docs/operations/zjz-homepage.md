@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 2.9.3
+Document version: 3.0.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -460,16 +460,17 @@ top bar. Every directory row stays fully expanded in normal flow with its 61.8vw
 preview anchored on the right on desktop.
 On narrow screens, show the title, full-width preview, subtitle and detail in that order.
 
-The Agentic Memory System (`slug: "rag"`) directory preview and project detail show the comprehensive
-slightly-simplified `z-memory` architecture from `docs/operations/rag-memory.mmd` (covering the MCP
-multi-tenant gateway, OpenViking three-tier `L0 → L1 → L2` vector retrieval, non-blocking async
-capture and multi-device backfill, all four core SQLite stores, the six-worker semantic/governance
-pipeline, `codex skill mirror`, and the closed-loop decay/redecision feedback path) as the full-bleed
-16:9 artwork `src/public/project-homepage/project-rag.svg` in pure Notion monochrome styling: crisp
-`#FFFFFF` canvas, warm-stone `#F7F6F3` Notion callout/zone frames with `#EFECE6` SQLite table headers,
-monospace table cards, `#2F2E2B` solid-ink workers, orthogonal solid/dashed routing with subtle pill
-annotations, and zero chromatic noise. The SVG uses the Mermaid node and group IDs and an
-`edge-SOURCE-TARGET` ID for each connection.
+The Agentic Memory System (`slug: "rag"`) directory preview and project detail show the fresh
+five-layer systems architecture of `z-memory` from `docs/operations/rag-memory.mmd` (01 Agent &
+Multi-Tenant MCP Gateway, 02 OpenViking Three-Tier `L0 → L1 → L2` Retrieval & Tri-Domain
+`Memory / Knowledge / Skill` Separation, 03 Non-Blocking Capture & Multi-Device Archive,
+04 Autonomous Six-Worker Pipeline & `runtime-ops` Rail, and 05 Telemetry & Closed-Loop
+Adaptive Decay / Redecision Governance) as the full-bleed 16:9 artwork
+`src/public/project-homepage/project-rag.svg` in pure Notion monochrome styling: crisp `#FFFFFF`
+canvas, warm-paper `#F7F6F3` Notion callout zones, white `#FFFFFF` architectural cards with subtle
+`#ECEAE4` offset paper edges, bespoke 1.4 px monochrome Notion line icons, inline `#F1F1EF` mono
+code chips, and smooth rounded monochrome routing with zero heavy dark bricks or table-wiring clutter.
+The SVG uses the Mermaid node and group IDs and an `edge-SOURCE-TARGET` ID for each connection.
 Keep the editable source and the artwork in sync. Preserve every node, storage group,
 and directed relationship. Fit the full diagram within
 the frame at every viewport width. On the detail page, the diagram links to its

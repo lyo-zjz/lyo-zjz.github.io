@@ -1,362 +1,378 @@
-<!-- Full-bleed pure Notion monochrome architecture diagram of docs/operations/rag-memory.mmd. -->
+<!-- Full-bleed pure Notion monochrome systems architecture diagram of docs/operations/rag-memory.mmd. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1680" height="945" viewBox="0 0 1680 945" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', 'SF Pro Text', sans-serif" fill="#37352F">
   <title id="title">Agentic Memory System</title>
-  <desc id="desc">Comprehensive Agentic Memory System architecture: MCP multi-tenant gateway, OpenViking three-tier retrieval, non-blocking async capture and backfill, six-worker semantic pipeline, and closed-loop governance.</desc>
+  <desc id="desc">Systems architecture of the Agentic Memory System: multi-tenant MCP gateway, OpenViking three-tier retrieval, memory/knowledge/skill separation, non-blocking async capture, six-worker pipeline, and closed-loop decay and governance.</desc>
   <defs>
-    <marker id="arr-solid" viewBox="0 0 8 8" refX="7" refY="4" markerUnits="userSpaceOnUse" markerWidth="7" markerHeight="7" orient="auto"><path d="M0.8 1.2L7.2 4L0.8 6.8L2.2 4Z" fill="#37352F"/></marker>
-    <marker id="arr-dash" viewBox="0 0 8 8" refX="7" refY="4" markerUnits="userSpaceOnUse" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0.8 1.2L7.2 4L0.8 6.8L2.2 4Z" fill="#787774"/></marker>
-    <marker id="arr-ops" viewBox="0 0 8 8" refX="7" refY="4" markerUnits="userSpaceOnUse" markerWidth="6" markerHeight="6" orient="auto"><path d="M0.8 1.2L7.2 4L0.8 6.8L2.2 4Z" fill="#A8A69E"/></marker>
+    <marker id="arr-solid" viewBox="0 0 8 8" refX="7" refY="4" markerUnits="userSpaceOnUse" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0.8 1.2L7.2 4L0.8 6.8L2.2 4Z" fill="#37352F"/></marker>
+    <marker id="arr-dash" viewBox="0 0 8 8" refX="7" refY="4" markerUnits="userSpaceOnUse" markerWidth="7" markerHeight="7" orient="auto"><path d="M0.8 1.2L7.2 4L0.8 6.8L2.2 4Z" fill="#787774"/></marker>
+    <marker id="arr-ops" viewBox="0 0 8 8" refX="7" refY="4" markerUnits="userSpaceOnUse" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0.8 1.2L7.2 4L0.8 6.8L2.2 4Z" fill="#A8A69E"/></marker>
   </defs>
   <rect width="1680" height="945" fill="#FFFFFF"/>
   <g id="group-GW">
-    <rect x="20" y="18" width="440" height="206" rx="8" fill="#F7F6F3" stroke="#DFDDD7" stroke-width="1"/>
-    <text x="34" y="40" font-size="11.5" font-weight="600" letter-spacing="0.2" fill="#787774">MCP Gateway / Multi-Tenant Routing</text>
+    <rect x="28" y="24" width="336" height="324" rx="12" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="1"/>
+    <text x="44" y="50" font-size="11.5" font-weight="650" letter-spacing="0" fill="#787774">01 / Agent + Multi-Tenant Gateway</text>
     <g id="node-AG">
-      <rect x="36" y="54" width="158" height="36" rx="5" fill="#EFECE6" stroke="#37352F" stroke-width="1.25"/>
-      <text x="115" y="76.4" text-anchor="middle" font-size="12.5" font-weight="650" fill="#191918">Agent / Subagent</text>
+      <rect x="50" y="68.5" width="296" height="72" rx="8" fill="#ECEAE4"/>
+      <rect x="48" y="66" width="296" height="72" rx="8" fill="#FFFFFF" stroke="#191918" stroke-width="1.5"/>
+      <rect x="62" y="77" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
+      <g transform="translate(75 90)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><rect x="-7" y="-5.5" width="14" height="11" rx="2"/><path d="M-3.5-1.5L-1 0.5L-3.5 2.5"/><path d="M1 2.5H4"/></g></g>
+      <text x="97" y="94.5" font-size="13.5" font-weight="650" letter-spacing="-0.2" fill="#191918">Agent Runtime</text>
+      <text x="97" y="111" font-size="11" font-weight="450" fill="#787774">Codex · Claude · Multi-Agent Clients</text>
+      <rect x="248" y="80" width="86" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="291" y="92.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">multi-tenant</text>
     </g>
-    <g id="node-CI">
-      <rect x="244" y="54" width="198" height="34" rx="5" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="1"/>
-      <text x="343" y="75.1" text-anchor="middle" font-size="11.5" font-weight="550" fill="#37352F">context_index</text>
+    <g id="node-MCP">
+      <rect x="50" y="166.5" width="296" height="74" rx="8" fill="#ECEAE4"/>
+      <rect x="48" y="164" width="296" height="74" rx="8" fill="#FFFFFF" stroke="#191918" stroke-width="1.5"/>
+      <rect x="62" y="175" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
+      <g transform="translate(75 188)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><circle cx="-4.5" cy="0" r="2"/><circle cx="4.5" cy="-3.5" r="2"/><circle cx="4.5" cy="3.5" r="2"/><path d="M-2.5 0H1L2.6-2.4M1 0L2.6 2.4"/></g></g>
+      <text x="97" y="192.5" font-size="13.5" font-weight="650" letter-spacing="-0.2" fill="#191918">MCP Gateway</text>
+      <text x="97" y="209" font-size="11" font-weight="450" fill="#787774">Auth · Git &amp; Workspace Isolation</text>
+      <rect x="242" y="178" width="92" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="288" y="190.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">context_index</text>
     </g>
-    <g id="node-WR">
-      <rect x="292" y="170" width="150" height="34" rx="5" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="1"/>
-      <text x="367" y="191.1" text-anchor="middle" font-size="11.5" font-weight="550" fill="#37352F">write_record</text>
-    </g>
-    <g id="node-RT">
-      <rect x="244" y="108" width="198" height="34" rx="5" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="1"/>
-      <text x="343" y="129.1" text-anchor="middle" font-size="11.5" font-weight="550" fill="#37352F">auth + git / workspace route</text>
-    </g>
-    <g id="node-PK">
-      <rect x="36" y="170" width="224" height="34" rx="5" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="1"/>
-      <text x="148" y="191.1" text-anchor="middle" font-size="11.5" font-weight="550" fill="#37352F">visibility filter + context pack v3</text>
+    <g id="node-PACK">
+      <rect x="50" y="266.5" width="296" height="68" rx="8" fill="#ECEAE4"/>
+      <rect x="48" y="264" width="296" height="68" rx="8" fill="#FFFFFF" stroke="#37352F" stroke-width="1.2"/>
+      <rect x="62" y="275" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
+      <g transform="translate(75 288)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M-6.5-2.5L0-6L6.5-2.5L0 1Z"/><path d="M-6.5 1.2L0 4.7L6.5 1.2"/><path d="M-6.5 4.2L0 7.2L6.5 4.2" stroke-opacity="0.55"/></g></g>
+      <text x="97" y="292.5" font-size="13.5" font-weight="650" letter-spacing="-0.2" fill="#191918">Context Pack v3</text>
+      <text x="97" y="309" font-size="11" font-weight="450" fill="#787774">Visibility Filter · Top-3 Recall &gt; 90%</text>
+      <rect x="254" y="278" width="80" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="294" y="290.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">contract v3</text>
     </g>
   </g>
-  <g id="group-OV">
-    <rect x="484" y="18" width="472" height="206" rx="8" fill="#F7F6F3" stroke="#DFDDD7" stroke-width="1"/>
-    <text x="498" y="40" font-size="11.5" font-weight="600" letter-spacing="0.2" fill="#787774">OpenViking Vector Server</text>
+  <g id="group-RET">
+    <rect x="404" y="24" width="752" height="324" rx="12" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="1"/>
+    <text x="420" y="50" font-size="11.5" font-weight="650" letter-spacing="0" fill="#787774">02 / OpenViking Three-Tier Retrieval + Tri-Domain Store</text>
     <g id="node-L0">
-      <rect x="498" y="60" width="106" height="36" rx="5" fill="#FFFFFF" stroke="#37352F" stroke-width="1.2"/>
-      <text x="551" y="82.2" text-anchor="middle" font-size="11.8" font-weight="600" fill="#191918">L0 abstract</text>
+      <rect x="426" y="72.5" width="214" height="92" rx="8" fill="#ECEAE4"/>
+      <rect x="424" y="70" width="214" height="92" rx="8" fill="#FFFFFF" stroke="#191918" stroke-width="1.5"/>
+      <rect x="438" y="84" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
+      <g transform="translate(451 97)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="5.5"/><circle cx="0" cy="0" r="1.5" fill="#37352F"/></g></g>
+      <text x="473" y="101.5" font-size="13.5" font-weight="650" letter-spacing="-0.2" fill="#191918">L0 Abstract</text>
+      <text x="438" y="130" font-size="11.2" font-weight="450" fill="#787774">Coarse intent &amp; scope match</text>
+      <rect x="438" y="142" width="50" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="463" y="154.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">tier 0</text>
     </g>
     <g id="node-L1">
-      <rect x="626" y="60" width="112" height="36" rx="5" fill="#FFFFFF" stroke="#37352F" stroke-width="1.2"/>
-      <text x="682" y="82.2" text-anchor="middle" font-size="11.8" font-weight="600" fill="#191918">L1 overview</text>
+      <rect x="674" y="72.5" width="214" height="92" rx="8" fill="#ECEAE4"/>
+      <rect x="672" y="70" width="214" height="92" rx="8" fill="#FFFFFF" stroke="#191918" stroke-width="1.5"/>
+      <rect x="686" y="84" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
+      <g transform="translate(699 97)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><rect x="-6" y="-5" width="12" height="10" rx="1.8"/><path d="M-3-1.5H3M-3 1.8H1.5"/></g></g>
+      <text x="721" y="101.5" font-size="13.5" font-weight="650" letter-spacing="-0.2" fill="#191918">L1 Overview</text>
+      <text x="686" y="130" font-size="11.2" font-weight="450" fill="#787774">Structured summary expansion</text>
+      <rect x="686" y="142" width="50" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="711" y="154.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">tier 1</text>
     </g>
     <g id="node-L2">
-      <rect x="760" y="60" width="180" height="36" rx="5" fill="#FFFFFF" stroke="#37352F" stroke-width="1.2"/>
-      <text x="850" y="82.2" text-anchor="middle" font-size="11.8" font-weight="600" fill="#191918">L2 detail / vector index</text>
+      <rect x="922" y="72.5" width="216" height="92" rx="8" fill="#ECEAE4"/>
+      <rect x="920" y="70" width="216" height="92" rx="8" fill="#FFFFFF" stroke="#191918" stroke-width="1.5"/>
+      <rect x="934" y="84" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
+      <g transform="translate(947 97)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><polygon points="0,-6.2 5.8,-2 3.6,5.2 -3.6,5.2 -5.8,-2"/><circle cx="0" cy="0.2" r="1.3" fill="#37352F"/></g></g>
+      <text x="969" y="101.5" font-size="13.5" font-weight="650" letter-spacing="-0.2" fill="#191918">L2 Vector Index</text>
+      <text x="934" y="130" font-size="11.2" font-weight="450" fill="#787774">Full content &amp; vector index</text>
+      <rect x="934" y="142" width="92" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="980" y="154.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">viking:// uri</text>
     </g>
-    <g id="node-URI">
-      <rect x="608" y="158" width="214" height="36" rx="5" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="1"/>
-      <text x="715" y="180.1" text-anchor="middle" font-size="11.5" font-weight="550" fill="#37352F">viking:// uri + hydrate</text>
+    <g id="node-MEM">
+      <rect x="426" y="232.5" width="214" height="98" rx="8" fill="#ECEAE4"/>
+      <rect x="424" y="230" width="214" height="98" rx="8" fill="#FFFFFF" stroke="#37352F" stroke-width="1.2"/>
+      <rect x="438" y="244" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
+      <g transform="translate(451 257)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><circle cx="-2.5" cy="-1.5" r="3.5"/><circle cx="2.5" cy="1.5" r="3.5"/></g></g>
+      <text x="473" y="261.5" font-size="13.5" font-weight="650" letter-spacing="-0.2" fill="#191918">Memory Plane</text>
+      <text x="438" y="290" font-size="11.2" font-weight="450" fill="#787774">Episodic facts &amp; preferences</text>
+      <rect x="438" y="302" width="86" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="481" y="314.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">memory_items</text>
+      <rect x="530" y="302" width="68" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="564" y="314.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">canonical</text>
+    </g>
+    <g id="node-KNW">
+      <rect x="674" y="232.5" width="214" height="98" rx="8" fill="#ECEAE4"/>
+      <rect x="672" y="230" width="214" height="98" rx="8" fill="#FFFFFF" stroke="#37352F" stroke-width="1.2"/>
+      <rect x="686" y="244" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
+      <g transform="translate(699 257)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M0-4.5C-2-5.8-4.5-5.8-6.5-4.5V4.5C-4.5 3.4-2 3.4 0 4.7C2 3.4 4.5 3.4 6.5 4.5V-4.5C4.5-5.8 2-5.8 0-4.5Z"/><path d="M0-4.5V4.7"/></g></g>
+      <text x="721" y="261.5" font-size="13.5" font-weight="650" letter-spacing="-0.2" fill="#191918">Knowledge Plane</text>
+      <text x="686" y="290" font-size="11.2" font-weight="450" fill="#787774">Verified specs &amp; domain notes</text>
+      <rect x="686" y="302" width="104" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="738" y="314.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">knowledge_items</text>
+      <rect x="796" y="302" width="68" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="830" y="314.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">revisions</text>
+    </g>
+    <g id="node-SKL">
+      <rect x="922" y="232.5" width="216" height="98" rx="8" fill="#ECEAE4"/>
+      <rect x="920" y="230" width="216" height="98" rx="8" fill="#FFFFFF" stroke="#37352F" stroke-width="1.2"/>
+      <rect x="934" y="244" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
+      <g transform="translate(947 257)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M-4.5 4.5L1.2-1.2"/><circle cx="3" cy="-3" r="3"/></g></g>
+      <text x="969" y="261.5" font-size="13.5" font-weight="650" letter-spacing="-0.2" fill="#191918">Skill Plane</text>
+      <text x="934" y="290" font-size="11.2" font-weight="450" fill="#787774">Reusable procedures &amp; mirror</text>
+      <rect x="934" y="302" width="80" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="974" y="314.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">skill_items</text>
+      <rect x="1020" y="302" width="86" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="1063" y="314.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">codex mirror</text>
     </g>
   </g>
   <g id="group-CAP">
-    <rect x="980" y="18" width="680" height="206" rx="8" fill="#F7F6F3" stroke="#DFDDD7" stroke-width="1"/>
-    <text x="994" y="40" font-size="11.5" font-weight="600" letter-spacing="0.2" fill="#787774">Async Capture + Multi-Device Backfill</text>
-    <g id="node-RAW">
-      <rect x="996" y="114" width="196" height="34" rx="5" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="1"/>
-      <text x="1094" y="135.1" text-anchor="middle" font-size="11.5" font-weight="550" fill="#37352F">session / proxy raw logs</text>
+    <rect x="1196" y="24" width="456" height="324" rx="12" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="1"/>
+    <text x="1212" y="50" font-size="11.5" font-weight="650" letter-spacing="0" fill="#787774">03 / Non-Blocking Capture + Archive</text>
+    <g id="node-BUF">
+      <rect x="1218" y="68.5" width="416" height="72" rx="8" fill="#ECEAE4"/>
+      <rect x="1216" y="66" width="416" height="72" rx="8" fill="#FFFFFF" stroke="#191918" stroke-width="1.5"/>
+      <rect x="1230" y="77" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
+      <g transform="translate(1243 90)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><rect x="-6.5" y="-5" width="13" height="10" rx="2"/><path d="M-6.5 1H-2.5L-1.2 3H1.2L2.5 1H6.5"/></g></g>
+      <text x="1265" y="94.5" font-size="13.5" font-weight="650" letter-spacing="-0.2" fill="#191918">Async Write Buffer</text>
+      <text x="1265" y="111" font-size="11" font-weight="450" fill="#787774">Staged / pending gate · instant MCP ACK</text>
+      <rect x="1510" y="80" width="110" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="1565" y="92.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">zero write-block</text>
     </g>
-    <g id="node-EN">
-      <rect x="996" y="54" width="214" height="34" rx="5" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="1"/>
-      <text x="1103" y="75.1" text-anchor="middle" font-size="11.5" font-weight="550" fill="#37352F">enrichment + required-fields gate</text>
+    <g id="node-BFL">
+      <rect x="1218" y="166.5" width="416" height="72" rx="8" fill="#ECEAE4"/>
+      <rect x="1216" y="164" width="416" height="72" rx="8" fill="#FFFFFF" stroke="#37352F" stroke-width="1.2"/>
+      <rect x="1230" y="175" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
+      <g transform="translate(1243 188)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8-2.2A5.2 5.2 0 0 0-4.5-1.5"/><path d="M-4.8 2.2A5.2 5.2 0 0 0 4.5 1.5"/><path d="M2.6-2.2H5.2V-4.8"/><path d="M-2.6 2.2H-5.2V4.8"/></g></g>
+      <text x="1265" y="192.5" font-size="13.5" font-weight="650" letter-spacing="-0.2" fill="#191918">Log Enrichment + Backfill</text>
+      <text x="1265" y="209" font-size="11" font-weight="450" fill="#787774">Multi-device session &amp; proxy log turn rebuild</text>
+      <rect x="1478" y="178" width="74" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="1515" y="190.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">enrichment</text>
+      <rect x="1558" y="178" width="62" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="1589" y="190.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">backfill</text>
     </g>
-    <g id="node-I1">
-      <rect x="1234" y="54" width="192" height="34" rx="5" fill="#FFFFFF" stroke="#37352F" stroke-width="1.15"/>
-      <text x="1330" y="75" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="11" font-weight="550" fill="#191918">incomplete-write-record.db</text>
-    </g>
-    <g id="node-BF">
-      <rect x="1234" y="114" width="192" height="34" rx="5" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="1"/>
-      <text x="1330" y="135.1" text-anchor="middle" font-size="11.5" font-weight="550" fill="#37352F">multi-device backfill rebuild</text>
-    </g>
-    <g id="node-Q">
-      <rect x="1450" y="54" width="196" height="34" rx="5" fill="#FFFFFF" stroke="#37352F" stroke-width="1.1" stroke-dasharray="4 3"/>
-      <text x="1548" y="74.8" text-anchor="middle" font-size="10.8" font-weight="600" fill="#37352F">runtime-ops (inbox → processing)</text>
-    </g>
-  </g>
-  <g id="group-R">
-    <rect x="20" y="268" width="236" height="356" rx="7" fill="#F7F6F3" stroke="#CFCBC2" stroke-width="1.15"/>
-    <path d="M21 275Q21 269 27 269H249Q255 269 255 275V306H21Z" fill="#EFECE6"/>
-    <line x1="20" y1="306" x2="256" y2="306" stroke="#CFCBC2" stroke-width="1"/>
-    <g transform="translate(33 281)" fill="none" stroke="#37352F" stroke-width="1.25" stroke-linecap="round"><ellipse cx="6" cy="2.4" rx="5" ry="1.9"/><path d="M1 2.4v7.2c0 1.05 2.24 1.9 5 1.9s5-.85 5-1.9V2.4"/><path d="M1 6c0 1.05 2.24 1.9 5 1.9s5-.85 5-1.9"/></g>
-    <text x="51" y="291.5" font-size="13" font-weight="650" letter-spacing="-0.15" fill="#191918">runtime.db</text>
-    <g id="node-R1">
-      <rect x="32" y="320" width="212" height="40" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="43" y="344.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">sessions / messages</text>
-    </g>
-    <g id="node-R2">
-      <rect x="32" y="368" width="212" height="40" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="43" y="392.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">messages_fts*</text>
-    </g>
-    <g id="node-R3">
-      <rect x="32" y="416" width="212" height="40" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="43" y="440.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">runtime_turns / events</text>
-    </g>
-    <g id="node-R4">
-      <rect x="32" y="464" width="212" height="40" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="43" y="488.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">session / turn reviews</text>
-    </g>
-    <g id="node-R5">
-      <rect x="32" y="512" width="212" height="40" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="43" y="536.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">write_record_runs</text>
-    </g>
-    <g id="node-R6">
-      <rect x="32" y="560" width="212" height="40" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="43" y="584.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">sync_objects</text>
-    </g>
-    <path id="edge-R1-R2" d="M138 360L138 368" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-    <path id="edge-R3-R6" d="M236 436L245 436Q249 436 249 440L249 577.5Q249 580 246.5 580L244 580" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-  </g>
-  <g id="group-S">
-    <rect x="540" y="268" width="326" height="356" rx="7" fill="#F7F6F3" stroke="#CFCBC2" stroke-width="1.15"/>
-    <path d="M541 275Q541 269 547 269H859Q865 269 865 275V306H541Z" fill="#EFECE6"/>
-    <line x1="540" y1="306" x2="866" y2="306" stroke="#CFCBC2" stroke-width="1"/>
-    <g transform="translate(553 281)" fill="none" stroke="#37352F" stroke-width="1.25" stroke-linecap="round"><ellipse cx="6" cy="2.4" rx="5" ry="1.9"/><path d="M1 2.4v7.2c0 1.05 2.24 1.9 5 1.9s5-.85 5-1.9V2.4"/><path d="M1 6c0 1.05 2.24 1.9 5 1.9s5-.85 5-1.9"/></g>
-    <text x="571" y="291.5" font-size="13" font-weight="650" letter-spacing="-0.15" fill="#191918">semantic.db</text>
-    <g id="node-S1">
-      <rect x="552" y="316" width="302" height="29" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="563" y="334.7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">review_jobs</text>
-    </g>
-    <g id="node-S2">
-      <rect x="552" y="353" width="302" height="29" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="563" y="371.7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">memory / knowledge / skill candidates</text>
-    </g>
-    <g id="node-S3">
-      <rect x="552" y="390" width="302" height="29" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="563" y="408.7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">promotion_log / first_round</text>
-    </g>
-    <g id="node-S4">
-      <rect x="552" y="427" width="302" height="29" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="563" y="445.7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">memory_items</text>
-    </g>
-    <g id="node-S5">
-      <rect x="552" y="464" width="302" height="29" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="563" y="482.7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">knowledge_items</text>
-    </g>
-    <g id="node-S6">
-      <rect x="552" y="501" width="302" height="29" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="563" y="519.7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">skill_items</text>
-    </g>
-    <g id="node-S7">
-      <rect x="552" y="538" width="302" height="29" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="563" y="556.7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">canonical_* / skill_bindings</text>
-    </g>
-    <g id="node-S8">
-      <rect x="552" y="575" width="302" height="29" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="563" y="593.7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">*_revisions</text>
+    <g id="node-ARC">
+      <rect x="1218" y="264.5" width="416" height="70" rx="8" fill="#ECEAE4"/>
+      <rect x="1216" y="262" width="416" height="70" rx="8" fill="#FFFFFF" stroke="#37352F" stroke-width="1.2"/>
+      <rect x="1230" y="273" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
+      <g transform="translate(1243 286)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="0" cy="-4" rx="5.5" ry="2"/><path d="M-5.5-4V4C-5.5 5.1-3 6 0 6C3 6 5.5 5.1 5.5 4V-4"/><path d="M-5.5 0C-5.5 1.1-3 2 0 2C3 2 5.5 1.1 5.5 0"/></g></g>
+      <text x="1265" y="290.5" font-size="13.5" font-weight="650" letter-spacing="-0.2" fill="#191918">Runtime Archive</text>
+      <text x="1265" y="307" font-size="11" font-weight="450" fill="#787774">Immutable sessions, turns &amp; full-text index</text>
+      <rect x="1500" y="276" width="74" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="1537" y="288.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">runtime.db</text>
+      <rect x="1580" y="276" width="40" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="1600" y="288.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">fts</text>
     </g>
   </g>
-  <g id="group-G">
-    <rect x="1326" y="268" width="300" height="356" rx="7" fill="#F7F6F3" stroke="#CFCBC2" stroke-width="1.15"/>
-    <path d="M1327 275Q1327 269 1333 269H1619Q1625 269 1625 275V306H1327Z" fill="#EFECE6"/>
-    <line x1="1326" y1="306" x2="1626" y2="306" stroke="#CFCBC2" stroke-width="1"/>
-    <g transform="translate(1339 281)" fill="none" stroke="#37352F" stroke-width="1.25" stroke-linecap="round"><ellipse cx="6" cy="2.4" rx="5" ry="1.9"/><path d="M1 2.4v7.2c0 1.05 2.24 1.9 5 1.9s5-.85 5-1.9V2.4"/><path d="M1 6c0 1.05 2.24 1.9 5 1.9s5-.85 5-1.9"/></g>
-    <text x="1357" y="291.5" font-size="13" font-weight="650" letter-spacing="-0.15" fill="#191918">governance.db</text>
-    <g id="node-G1">
-      <rect x="1338" y="320" width="276" height="40" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="1349" y="344.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">audit_jobs / findings</text>
+  <g id="group-PIPE">
+    <rect x="28" y="410" width="1624" height="236" rx="12" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="1"/>
+    <text x="44" y="436" font-size="11.5" font-weight="650" letter-spacing="0" fill="#787774">04 / Autonomous Six-Worker Pipeline</text>
+    <g id="node-W">
+      <rect x="54" y="460.5" width="242" height="106" rx="8" fill="#ECEAE4"/>
+      <rect x="52" y="458" width="242" height="106" rx="8" fill="#FFFFFF" stroke="#37352F" stroke-width="1.2"/>
+      <rect x="66" y="472" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
+      <g transform="translate(79 485)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M1-6L-4.5 0.5H0L-1 6L4.5-0.5H0Z"/></g></g>
+      <text x="101" y="489.5" font-size="13.5" font-weight="650" letter-spacing="-0.2" fill="#191918">write-worker</text>
+      <rect x="258" y="475" width="24" height="19" rx="4" fill="#F1F1EF"/>
+      <text x="270" y="488" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="600" fill="#787774">01</text>
+      <text x="66" y="518" font-size="11.2" font-weight="450" fill="#787774">Polls write buffer &amp; commits turns</text>
+      <rect x="66" y="530" width="86" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="109" y="542.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">async writer</text>
     </g>
-    <g id="node-G2">
-      <rect x="1338" y="368" width="276" height="40" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="1349" y="392.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">audit_actions</text>
+    <g id="node-RV">
+      <rect x="320" y="460.5" width="242" height="106" rx="8" fill="#ECEAE4"/>
+      <rect x="318" y="458" width="242" height="106" rx="8" fill="#FFFFFF" stroke="#37352F" stroke-width="1.2"/>
+      <rect x="332" y="472" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
+      <g transform="translate(345 485)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M-6.5 0C-4.5-4 4.5-4 6.5 0C4.5 4-4.5 4-6.5 0Z"/><circle cx="0" cy="0" r="2"/></g></g>
+      <text x="367" y="489.5" font-size="13.5" font-weight="650" letter-spacing="-0.2" fill="#191918">review-worker</text>
+      <rect x="524" y="475" width="24" height="19" rx="4" fill="#F1F1EF"/>
+      <text x="536" y="488" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="600" fill="#787774">02</text>
+      <text x="332" y="518" font-size="11.2" font-weight="450" fill="#787774">Curates sessions &amp; extracts candidates</text>
+      <rect x="332" y="530" width="80" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="372" y="542.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">vlm curator</text>
     </g>
-    <g id="node-G3">
-      <rect x="1338" y="416" width="276" height="40" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="1349" y="440.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">redecision_jobs</text>
+    <g id="node-PR">
+      <rect x="586" y="460.5" width="242" height="106" rx="8" fill="#ECEAE4"/>
+      <rect x="584" y="458" width="242" height="106" rx="8" fill="#FFFFFF" stroke="#37352F" stroke-width="1.2"/>
+      <rect x="598" y="472" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
+      <g transform="translate(611 485)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M0 5.5V-5"/><path d="M-4-1.2L0-5.2L4-1.2"/><path d="M-4.5 5.5H4.5"/></g></g>
+      <text x="633" y="489.5" font-size="13.5" font-weight="650" letter-spacing="-0.2" fill="#191918">promotion-worker</text>
+      <rect x="790" y="475" width="24" height="19" rx="4" fill="#F1F1EF"/>
+      <text x="802" y="488" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="600" fill="#787774">03</text>
+      <text x="598" y="518" font-size="11.2" font-weight="450" fill="#787774">Deduplicates &amp; promotes formal items</text>
+      <rect x="598" y="530" width="98" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="647" y="542.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">canonical sync</text>
     </g>
-    <g id="node-G4">
-      <rect x="1338" y="464" width="276" height="40" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="1349" y="488.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">worker_runs</text>
+    <g id="node-IN">
+      <rect x="852" y="460.5" width="242" height="106" rx="8" fill="#ECEAE4"/>
+      <rect x="850" y="458" width="242" height="106" rx="8" fill="#FFFFFF" stroke="#37352F" stroke-width="1.2"/>
+      <rect x="864" y="472" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
+      <g transform="translate(877 485)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M0 3V-5"/><path d="M-3.5-1.8L0-5.2L3.5-1.8"/><path d="M-5.5 2V5H5.5V2"/></g></g>
+      <text x="899" y="489.5" font-size="13.5" font-weight="650" letter-spacing="-0.2" fill="#191918">ingest-worker</text>
+      <rect x="1056" y="475" width="24" height="19" rx="4" fill="#F1F1EF"/>
+      <text x="1068" y="488" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="600" fill="#787774">04</text>
+      <text x="864" y="518" font-size="11.2" font-weight="450" fill="#787774">Projects items to L0/L1/L2 vectors</text>
+      <rect x="864" y="530" width="116" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="922" y="542.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">vector projection</text>
     </g>
-    <g id="node-G5">
-      <rect x="1338" y="512" width="276" height="40" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="1349" y="536.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">report_* / *_rollups</text>
+    <g id="node-AU">
+      <rect x="1118" y="460.5" width="242" height="106" rx="8" fill="#ECEAE4"/>
+      <rect x="1116" y="458" width="242" height="106" rx="8" fill="#FFFFFF" stroke="#37352F" stroke-width="1.2"/>
+      <rect x="1130" y="472" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
+      <g transform="translate(1143 485)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M0-5.8L5.2-3.6V0.4C5.2 3.4 2.8 5.4 0 6.2C-2.8 5.4-5.2 3.4-5.2 0.4V-3.6Z"/><path d="M-2 0.2L-0.5 1.8L2.5-1.4"/></g></g>
+      <text x="1165" y="489.5" font-size="13.5" font-weight="650" letter-spacing="-0.2" fill="#191918">audit-worker</text>
+      <rect x="1322" y="475" width="24" height="19" rx="4" fill="#F1F1EF"/>
+      <text x="1334" y="488" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="600" fill="#787774">05</text>
+      <text x="1130" y="518" font-size="11.2" font-weight="450" fill="#787774">Audits invocations &amp; semantic integrity</text>
+      <rect x="1130" y="530" width="92" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="1176" y="542.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">policy checks</text>
     </g>
-    <g id="node-G6">
-      <rect x="1338" y="560" width="276" height="40" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="1349" y="584.2" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">*_falsification_events</text>
+    <g id="node-LP">
+      <rect x="1384" y="460.5" width="242" height="106" rx="8" fill="#ECEAE4"/>
+      <rect x="1382" y="458" width="242" height="106" rx="8" fill="#FFFFFF" stroke="#37352F" stroke-width="1.2"/>
+      <rect x="1396" y="472" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
+      <g transform="translate(1409 485)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M4.6-1.8A5 5 0 1 0 4.6 2"/><path d="M2.4-2H5.2V-4.8"/></g></g>
+      <text x="1431" y="489.5" font-size="13.5" font-weight="650" letter-spacing="-0.2" fill="#191918">loop-worker</text>
+      <rect x="1588" y="475" width="24" height="19" rx="4" fill="#F1F1EF"/>
+      <text x="1600" y="488" text-anchor="middle" font-family="'SF Mono', ui-monospace, monospace" font-size="10" font-weight="600" fill="#787774">06</text>
+      <text x="1396" y="518" font-size="11.2" font-weight="450" fill="#787774">Computes decay &amp; adaptive down-rank</text>
+      <rect x="1396" y="530" width="80" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="1436" y="542.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">closed loop</text>
     </g>
-  </g>
-  <g id="group-P">
-    <rect x="20" y="668" width="468" height="256" rx="7" fill="#F7F6F3" stroke="#CFCBC2" stroke-width="1.15"/>
-    <path d="M21 675Q21 669 27 669H481Q487 669 487 675V706H21Z" fill="#EFECE6"/>
-    <line x1="20" y1="706" x2="488" y2="706" stroke="#CFCBC2" stroke-width="1"/>
-    <g transform="translate(33 681)" fill="none" stroke="#37352F" stroke-width="1.25" stroke-linecap="round"><ellipse cx="6" cy="2.4" rx="5" ry="1.9"/><path d="M1 2.4v7.2c0 1.05 2.24 1.9 5 1.9s5-.85 5-1.9V2.4"/><path d="M1 6c0 1.05 2.24 1.9 5 1.9s5-.85 5-1.9"/></g>
-    <text x="51" y="691.5" font-size="13" font-weight="650" letter-spacing="-0.15" fill="#191918">projection_eval.db</text>
-    <g id="node-P1">
-      <rect x="32" y="716" width="444" height="31" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="43" y="735.7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">projection_events</text>
-    </g>
-    <g id="node-P2">
-      <rect x="32" y="755" width="444" height="31" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="43" y="774.7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">recall_events / recall_*_items</text>
-    </g>
-    <g id="node-P3">
-      <rect x="32" y="794" width="444" height="31" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="43" y="813.7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">selection_events / selection_*_items</text>
-    </g>
-    <g id="node-P4">
-      <rect x="32" y="833" width="444" height="31" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="43" y="852.7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">answer_eval_events</text>
-    </g>
-    <g id="node-P5">
-      <rect x="32" y="872" width="444" height="31" rx="4" fill="#FFFFFF" stroke="#D3D1CB" stroke-width="0.9"/>
-      <text x="43" y="891.7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="-0.15" fill="#37352F">*_usage_events</text>
+    <g id="node-OPS">
+      <rect x="716" y="594" width="492" height="38" rx="8" fill="#FFFFFF" stroke="#37352F" stroke-width="1.15" stroke-dasharray="5 3.5"/>
+      <g transform="translate(738 613)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M-6-3H6M-6 0H6M-6 3H2"/></g></g>
+      <text x="756" y="617.2" font-size="12.5" font-weight="650" fill="#191918">runtime-ops queue</text>
+      <text x="894" y="617" font-size="11.5" font-weight="450" fill="#787774">inbox → processing · async handoff</text>
     </g>
   </g>
-  <path id="edge-RV-Q" d="M395 344L395 243Q395 238 400 238L1559 238Q1564 238 1564 233L1564 88" fill="none" stroke="#A8A69E" stroke-opacity="0.68" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-ops)" stroke-dasharray="4 3.5"/>
-  <path id="edge-PR-Q" d="M1114 374L1114 247Q1114 242 1119 242L1569 242Q1574 242 1574 237L1574 88" fill="none" stroke="#A8A69E" stroke-opacity="0.68" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-ops)" stroke-dasharray="4 3.5"/>
-  <path id="edge-IN-Q" d="M476 535L486 535Q492 535 492 541L492 616Q492 622 498 622L1636 622Q1642 622 1642 616L1642 81Q1642 79 1644 79L1646 79" fill="none" stroke="#A8A69E" stroke-opacity="0.68" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-ops)" stroke-dasharray="4 3.5"/>
-  <path id="edge-AU-Q" d="M1157 754L1157 896Q1157 902 1163 902L1646 902Q1652 902 1652 896L1652 74Q1652 71 1649 71L1646 71" fill="none" stroke="#A8A69E" stroke-opacity="0.68" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-ops)" stroke-dasharray="4 3.5"/>
-  <path id="edge-LP-Q" d="M711 816L711 910Q711 916 717 916L1656 916Q1662 916 1662 910L1662 69Q1662 63 1656 63L1646 63" fill="none" stroke="#A8A69E" stroke-opacity="0.68" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-ops)" stroke-dasharray="4 3.5"/>
-  <path id="edge-AG-CI" d="M194 71L244 71" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-CI-RT" d="M343 88L343 108" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-RT-L0" d="M442 125L467 125Q472 125 472 120L472 83Q472 78 477 78L498 78" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-L0-L1" d="M604 78L626 78" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-L1-L2" d="M738 78L760 78" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-L2-URI" d="M832 96L832 121Q832 126 827 126L720 126Q715 126 715 131L715 158" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-URI-S4" d="M739 194L739 235Q739 240 744 240L873 240Q878 240 878 245L878 430.5Q878 435.5 873 435.5L866 435.5" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-  <path id="edge-URI-S5" d="M755 194L755 230Q755 235 760 235L881 235Q886 235 886 240L886 467.5Q886 472.5 881 472.5L866 472.5" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-  <path id="edge-URI-S6" d="M771 194L771 225Q771 230 776 230L889 230Q894 230 894 235L894 504.5Q894 509.5 889 509.5L866 509.5" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-  <path id="edge-PK-AG" d="M115 170L115 90" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-PK-P2" d="M36 184L12 184Q8 184 8 188L8 766.5Q8 770.5 12 770.5L20 770.5" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-  <path id="edge-PK-P3" d="M36 190L17 190Q13 190 13 194L13 806Q13 809.5 16.5 809.5L20 809.5" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-  <path id="edge-AG-WR" d="M165 90L165 150Q165 155 170 155L362 155Q367 155 367 160L367 170" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-RAW-EN" d="M1094 114L1094 88" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-  <path id="edge-EN-I1" d="M1210 71L1234 71" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-RAW-BF" d="M1192 131L1234 131" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-BF-I1" d="M1298 114L1298 88" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-  <path id="edge-I1-W" d="M1426 76L1433 76Q1438 76 1438 81L1438 181Q1438 186 1433 186L1426 186" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-Q-W" d="M1524 88L1524 193Q1524 198 1519 198L1426 198" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-  <path id="edge-W-R1" d="M1234 186L1219 186Q1214 186 1214 191L1214 243Q1214 248 1209 248L291 248Q286 248 286 253L286 329Q286 334 281 334L256 334" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-W-R3" d="M1234 190L1219 190Q1214 190 1214 195L1214 243Q1214 248 1209 248L284 248Q279 248 279 253L279 425Q279 430 274 430L256 430" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-W-R4" d="M1234 194L1219 194Q1214 194 1214 199L1214 243Q1214 248 1209 248L277 248Q272 248 272 253L272 473Q272 478 267 478L256 478" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-W-R5" d="M1234 198L1219 198Q1214 198 1214 203L1214 243Q1214 248 1209 248L270 248Q265 248 265 253L265 521.5Q265 526 260.5 526L256 526" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-BF-R3" d="M1234 137L1207 137Q1202 137 1202 142L1202 251Q1202 256 1197 256L299 256Q294 256 294 261L294 439Q294 444 289 444L256 444" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-R1-RV" d="M256 342L299 342Q303 342 303 346L303 349Q303 353 307 353L314 353" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-R3-RV" d="M256 438L294 438Q298 438 298 434L298 367Q298 363 302 363L314 363" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-R4-RV" d="M256 486L299 486Q303 486 303 482L303 377Q303 373 307 373L314 373" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-RV-S1" d="M476 356L492 356Q496 356 496 352L496 334.5Q496 330.5 500 330.5L540 330.5" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-RV-S2" d="M476 368L507.75 368Q508 368 508 367.75L508 367.75Q508 367.5 508.25 367.5L540 367.5" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-S2-PR" d="M866 367.5L1026.75 367.5Q1030 367.5 1030 370.75L1030 374" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-PR-S3" d="M974 379L964 379Q960 379 960 383L960 404.5Q960 408.5 956 408.5L866 408.5" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-PR-S4" d="M974 384.6L956 384.6Q952 384.6 952 388.6L952 441.5Q952 445.5 948 445.5L866 445.5" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-PR-S5" d="M974 390.2L936 390.2Q932 390.2 932 394.2L932 478.5Q932 482.5 928 482.5L866 482.5" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-PR-S6" d="M974 395.8L944 395.8Q940 395.8 940 399.8L940 515.5Q940 519.5 936 519.5L866 519.5" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-PR-S7" d="M974 401.4L952 401.4Q948 401.4 948 405.4L948 552.5Q948 556.5 944 556.5L866 556.5" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-PR-S8" d="M974 407L960 407Q956 407 956 411L956 589.5Q956 593.5 952 593.5L866 593.5" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-PR-CM" d="M1091 412L1091 526" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-PR-P1" d="M986 412L986 636Q986 642 980 642L518 642Q512 642 512 648L512 720.5Q512 726.5 506 726.5L488 726.5" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-PR-G4" d="M1156 401L1249 401Q1254 401 1254 406L1254 473Q1254 478 1259 478L1326 478" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-  <path id="edge-S4-IN" d="M540 437.5L520 437.5Q516 437.5 516 441.5L516 509Q516 513 512 513L476 513" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-  <path id="edge-S5-IN" d="M540 474.5L510 474.5Q506 474.5 506 478.5L506 519Q506 523 502 523L476 523" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-  <path id="edge-S6-IN" d="M540 511.5L500 511.5Q496 511.5 496 515.5L496 529Q496 533 492 533L476 533" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-  <path id="edge-S4-AU" d="M866 451.5L897 451.5Q902 451.5 902 456.5L902 649Q902 654 907 654L1057 654Q1062 654 1062 659L1062 716" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-  <path id="edge-S5-AU" d="M866 488.5L906 488.5Q911 488.5 911 493.5L911 655Q911 660 916 660L1077 660Q1082 660 1082 665L1082 716" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-  <path id="edge-S6-AU" d="M866 525.5L915 525.5Q920 525.5 920 530.5L920 661Q920 666 925 666L1097 666Q1102 666 1102 671L1102 716" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-  <path id="edge-AU-G1" d="M1206 723L1261 723Q1266 723 1266 718L1266 349Q1266 344 1271 344L1326 344" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-AU-G2" d="M1206 731L1272 731Q1277 731 1277 726L1277 397Q1277 392 1282 392L1326 392" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-AU-G3" d="M1206 739L1283 739Q1288 739 1288 734L1288 445Q1288 440 1293 440L1326 440" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-AU-G4" d="M1206 747L1294 747Q1299 747 1299 742L1299 493Q1299 488 1304 488L1326 488" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-  <path id="edge-P2-LP" d="M488 770.5L572 770.5Q576 770.5 576 774.5L576 781Q576 785 580 785L626 785" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-P3-LP" d="M488 809.5L560 809.5Q564 809.5 564 805.5L564 797Q564 793 568 793L626 793" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-P4-LP" d="M488 848.5L560 848.5Q564 848.5 564 844.5L564 805Q564 801 568 801L626 801" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-P5-LP" d="M488 887.5L572 887.5Q576 887.5 576 883.5L576 813Q576 809 580 809L626 809" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-LP-G3" d="M796 785L843 785Q848 785 848 790L848 807Q848 812 853 812L1291 812Q1296 812 1296 807L1296 451Q1296 446 1301 446L1326 446" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-LP-G4" d="M796 793L833 793Q838 793 838 798L838 823Q838 828 843 828L1299 828Q1304 828 1304 823L1304 499Q1304 494 1309 494L1326 494" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-  <path id="edge-LP-G5" d="M796 801L823 801Q828 801 828 806L828 839Q828 844 833 844L1307 844Q1312 844 1312 839L1312 547Q1312 542 1317 542L1326 542" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-LP-G6" d="M796 809L813 809Q818 809 818 814L818 855Q818 860 823 860L1315 860Q1320 860 1320 855L1320 593Q1320 590 1323 590L1326 590" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path id="edge-LP-S4" d="M654 778L654 683Q654 678 649 678L513 678Q508 678 508 673L508 451.5Q508 446.5 513 446.5L540 446.5" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-  <path id="edge-LP-S5" d="M674 778L674 691Q674 686 669 686L521 686Q516 686 516 681L516 488.5Q516 483.5 521 483.5L540 483.5" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-  <path id="edge-LP-S6" d="M694 778L694 699Q694 694 689 694L529 694Q524 694 524 689L524 525.5Q524 520.5 529 520.5L540 520.5" fill="none" stroke="#787774" stroke-opacity="0.82" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="4 3.5"/>
-  <path d="M608 176L477 176Q472 176 472 181L472 207Q472 212 467 212L152 212Q148 212 148 208L148 204" fill="none" stroke="#FFFFFF" stroke-width="5.45" stroke-linecap="round" stroke-linejoin="round"/>
-  <path id="edge-URI-PK" d="M608 176L477 176Q472 176 472 181L472 207Q472 212 467 212L152 212Q148 212 148 208L148 204" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path d="M442 187L458 187Q464 187 464 193L464 226Q464 232 470 232L962 232Q968 232 968 226L968 77Q968 71 974 71L996 71" fill="none" stroke="#FFFFFF" stroke-width="5.45" stroke-linecap="round" stroke-linejoin="round"/>
-  <path id="edge-WR-EN" d="M442 187L458 187Q464 187 464 193L464 226Q464 232 470 232L962 232Q968 232 968 226L968 77Q968 71 974 71L996 71" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path d="M1326 430L1239 430Q1234 430 1234 425L1234 392Q1234 387 1229 387L1156 387" fill="none" stroke="#FFFFFF" stroke-width="5.35" stroke-linecap="round" stroke-linejoin="round"/>
-  <path id="edge-G3-PR" d="M1326 430L1239 430Q1234 430 1234 425L1234 392Q1234 387 1229 387L1156 387" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path d="M488 736.5L521 736.5Q526 736.5 526 731.5L526 637Q526 632 521 632L400 632Q395 632 395 627L395 542" fill="none" stroke="#FFFFFF" stroke-width="5.35" stroke-linecap="round" stroke-linejoin="round"/>
-  <path id="edge-P1-IN" d="M488 736.5L521 736.5Q526 736.5 526 731.5L526 637Q526 632 521 632L400 632Q395 632 395 627L395 542" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <path d="M395 504L395 450Q395 444 401 444L490 444Q496 444 496 438L496 230Q496 224 502 224L918 224Q924 224 924 218L924 96" fill="none" stroke="#FFFFFF" stroke-width="5.35" stroke-linecap="round" stroke-linejoin="round"/>
-  <path id="edge-IN-L2" d="M395 504L395 450Q395 444 401 444L490 444Q496 444 496 438L496 230Q496 224 502 224L918 224Q924 224 924 218L924 96" fill="none" stroke="#37352F" stroke-opacity="0.92" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
-  <circle cx="256" cy="342" r="2.2" fill="#FFFFFF" stroke="#37352F" stroke-width="1.15"/>
-  <circle cx="256" cy="438" r="2.2" fill="#FFFFFF" stroke="#37352F" stroke-width="1.15"/>
-  <circle cx="256" cy="486" r="2.2" fill="#FFFFFF" stroke="#37352F" stroke-width="1.15"/>
-  <circle cx="866" cy="367.5" r="2.2" fill="#FFFFFF" stroke="#37352F" stroke-width="1.15"/>
-  <circle cx="1326" cy="430" r="2.2" fill="#FFFFFF" stroke="#37352F" stroke-width="1.15"/>
-  <circle cx="488" cy="736.5" r="2.2" fill="#FFFFFF" stroke="#37352F" stroke-width="1.15"/>
-  <circle cx="540" cy="437.5" r="2.2" fill="#FFFFFF" stroke="#787774" stroke-width="1.15"/>
-  <circle cx="540" cy="474.5" r="2.2" fill="#FFFFFF" stroke="#787774" stroke-width="1.15"/>
-  <circle cx="540" cy="511.5" r="2.2" fill="#FFFFFF" stroke="#787774" stroke-width="1.15"/>
-  <circle cx="488" cy="770.5" r="2.2" fill="#FFFFFF" stroke="#37352F" stroke-width="1.15"/>
-  <circle cx="488" cy="809.5" r="2.2" fill="#FFFFFF" stroke="#37352F" stroke-width="1.15"/>
-  <circle cx="488" cy="848.5" r="2.2" fill="#FFFFFF" stroke="#37352F" stroke-width="1.15"/>
-  <circle cx="488" cy="887.5" r="2.2" fill="#FFFFFF" stroke="#37352F" stroke-width="1.15"/>
-  <g id="node-W">
-    <rect x="1234" y="174" width="192" height="36" rx="6" fill="#2F2E2B" stroke="#191918" stroke-width="1.15"/>
-    <text x="1330" y="196.6" text-anchor="middle" font-size="13" font-weight="600" letter-spacing="0.05" fill="#FFFFFF">write-worker</text>
+  <g id="group-GOV">
+    <rect x="28" y="706" width="1624" height="210" rx="12" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="1"/>
+    <text x="44" y="732" font-size="11.5" font-weight="650" letter-spacing="0" fill="#787774">05 / Telemetry + Closed-Loop Governance</text>
+    <g id="node-TEL">
+      <rect x="54" y="758.5" width="484" height="134" rx="8" fill="#ECEAE4"/>
+      <rect x="52" y="756" width="484" height="134" rx="8" fill="#FFFFFF" stroke="#37352F" stroke-width="1.2"/>
+      <rect x="66" y="770" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
+      <g transform="translate(79 783)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M-6 5V-5M-6 5H6"/><path d="M-3.5 2.5L-1-1L1.5 1L4.8-3.5"/></g></g>
+      <text x="101" y="787.5" font-size="13.5" font-weight="650" letter-spacing="-0.2" fill="#191918">Recall + Selection Telemetry</text>
+      <text x="66" y="818" font-size="11.8" font-weight="450" fill="#787774">Captures every retrieval, context selection, answer eval &amp; usage signal</text>
+      <rect x="66" y="836" width="92" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="112" y="848.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">recall_events</text>
+      <rect x="164" y="836" width="110" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="219" y="848.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">selection_events</text>
+      <rect x="280" y="836" width="80" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="320" y="848.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">answer_eval</text>
+      <rect x="366" y="836" width="44" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="388" y="848.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">usage</text>
+    </g>
+    <g id="node-FALS">
+      <rect x="598" y="758.5" width="484" height="134" rx="8" fill="#ECEAE4"/>
+      <rect x="596" y="756" width="484" height="134" rx="8" fill="#FFFFFF" stroke="#37352F" stroke-width="1.2"/>
+      <rect x="610" y="770" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
+      <g transform="translate(623 783)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><rect x="-5.8" y="-5.8" width="11.6" height="11.6" rx="2.5"/><path d="M-2.6 0.2L-0.6 2.2L3-1.8"/></g></g>
+      <text x="645" y="787.5" font-size="13.5" font-weight="650" letter-spacing="-0.2" fill="#191918">Audit + Falsification Rollups</text>
+      <text x="610" y="818" font-size="11.8" font-weight="450" fill="#787774">Tracks audit findings, corrective actions, quality rollups &amp; falsifications</text>
+      <rect x="610" y="836" width="98" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="659" y="848.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">audit_findings</text>
+      <rect x="714" y="836" width="56" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="742" y="848.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">rollups</text>
+      <rect x="776" y="836" width="134" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="843" y="848.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">falsification_events</text>
+    </g>
+    <g id="node-RED">
+      <rect x="1142" y="758.5" width="484" height="134" rx="8" fill="#ECEAE4"/>
+      <rect x="1140" y="756" width="484" height="134" rx="8" fill="#FFFFFF" stroke="#191918" stroke-width="1.5"/>
+      <rect x="1154" y="770" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
+      <g transform="translate(1167 783)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M-6-3H6M-6 0H6M-6 3H6"/><circle cx="-2" cy="-3" r="1.4" fill="#FFFFFF"/><circle cx="2.5" cy="0" r="1.4" fill="#FFFFFF"/><circle cx="-1" cy="3" r="1.4" fill="#FFFFFF"/></g></g>
+      <text x="1189" y="787.5" font-size="13.5" font-weight="650" letter-spacing="-0.2" fill="#191918">Adaptive Decay + Redecision</text>
+      <text x="1154" y="818" font-size="11.8" font-weight="450" fill="#787774">Triggers redecision jobs and applies decay / down-ranking to stale items</text>
+      <rect x="1154" y="836" width="104" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="1206" y="848.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">redecision_jobs</text>
+      <rect x="1264" y="836" width="44" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="1286" y="848.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">decay</text>
+      <rect x="1314" y="836" width="68" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="1348" y="848.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.8" font-weight="500" fill="#37352F">down-rank</text>
+    </g>
   </g>
-  <g id="node-RV">
-    <rect x="314" y="344" width="162" height="38" rx="6" fill="#2F2E2B" stroke="#191918" stroke-width="1.15"/>
-    <text x="395" y="367.6" text-anchor="middle" font-size="13" font-weight="600" letter-spacing="0.05" fill="#FFFFFF">review-worker</text>
+  <path id="edge-OPS-W" d="M716 613L181 613Q173 613 173 605L173 564" fill="none" stroke="#A8A69E" stroke-opacity="0.78" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-ops)" stroke-dasharray="5 4"/>
+  <path id="edge-RV-OPS" d="M439 564L439 573Q439 579 445 579L738 579Q744 579 744 585L744 594" fill="none" stroke="#A8A69E" stroke-opacity="0.78" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-ops)" stroke-dasharray="5 4"/>
+  <path id="edge-PR-OPS" d="M705 564L705 573Q705 579 711 579L796 579Q802 579 802 585L802 594" fill="none" stroke="#A8A69E" stroke-opacity="0.78" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-ops)" stroke-dasharray="5 4"/>
+  <path id="edge-IN-OPS" d="M971 564L971 574.5Q971 579 966.5 579L966.5 579Q962 579 962 583.5L962 594" fill="none" stroke="#A8A69E" stroke-opacity="0.78" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-ops)" stroke-dasharray="5 4"/>
+  <path id="edge-AU-OPS" d="M1237 564L1237 573Q1237 579 1231 579L1128 579Q1122 579 1122 585L1122 594" fill="none" stroke="#A8A69E" stroke-opacity="0.78" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-ops)" stroke-dasharray="5 4"/>
+  <path id="edge-LP-OPS" d="M1503 564L1503 573Q1503 579 1497 579L1186 579Q1180 579 1180 585L1180 594" fill="none" stroke="#A8A69E" stroke-opacity="0.78" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-ops)" stroke-dasharray="5 4"/>
+  <path id="edge-AG-MCP" d="M196 138L196 164" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path id="edge-MCP-L0" d="M344 191L374 191Q384 191 384 181L384 126Q384 116 394 116L424 116" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path id="edge-L0-L1" d="M638 116L672 116" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path id="edge-L1-L2" d="M886 116L920 116" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path id="edge-L2-MEM" d="M1028 162L1028 185Q1028 194 1019 194L540 194Q531 194 531 203L531 230" fill="none" stroke="#787774" stroke-opacity="0.88" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="5 4"/>
+  <path id="edge-L2-KNW" d="M1028 162L1028 185Q1028 194 1019 194L788 194Q779 194 779 203L779 230" fill="none" stroke="#787774" stroke-opacity="0.88" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="5 4"/>
+  <path id="edge-L2-SKL" d="M1028 162L1028 230" fill="none" stroke="#787774" stroke-opacity="0.88" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="5 4"/>
+  <path id="edge-MEM-PACK" d="M507 328L507 356Q507 366 497 366L394 366Q384 366 384 356L384 308Q384 298 374 298L344 298" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path id="edge-KNW-PACK" d="M755 328L755 356Q755 366 745 366L394 366Q384 366 384 356L384 308Q384 298 374 298L344 298" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path id="edge-SKL-PACK" d="M1004 328L1004 356Q1004 366 994 366L394 366Q384 366 384 356L384 308Q384 298 374 298L344 298" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path id="edge-PACK-AG" d="M48 298L42.5 298Q37 298 37 292.5L37 107.5Q37 102 42.5 102L48 102" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path id="edge-PACK-TEL" d="M196 332L196 368Q196 378 186 378L24 378Q14 378 14 388L14 666Q14 676 24 676L184 676Q194 676 194 686L194 756" fill="none" stroke="#787774" stroke-opacity="0.88" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="5 4"/>
+  <path id="edge-BFL-BUF" d="M1364 164L1364 138" fill="none" stroke="#787774" stroke-opacity="0.88" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="5 4"/>
+  <path id="edge-BUF-W" d="M1632 102L1654 102Q1664 102 1664 112L1664 368Q1664 378 1654 378L292 378Q282 378 282 388L282 458" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path id="edge-BFL-ARC" d="M1484 236L1484 262" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path id="edge-ARC-RV" d="M1504 332L1504 378Q1504 388 1494 388L449 388Q439 388 439 398L439 458" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path id="edge-RV-PR" d="M560 511L584 511" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path id="edge-PR-MEM" d="M705 458L705 363Q705 354 696 354L558 354Q549 354 549 345L549 328" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path id="edge-PR-SKL" d="M705 458L705 363Q705 354 714 354L1037 354Q1046 354 1046 345L1046 328" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path id="edge-PR-IN" d="M826 511L850 511" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path id="edge-MEM-AU" d="M581 328L581 423Q581 432 590 432L1228 432Q1237 432 1237 441L1237 458" fill="none" stroke="#787774" stroke-opacity="0.88" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="5 4"/>
+  <path id="edge-KNW-AU" d="M829 328L829 423Q829 432 838 432L1228 432Q1237 432 1237 441L1237 458" fill="none" stroke="#787774" stroke-opacity="0.88" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="5 4"/>
+  <path id="edge-SKL-AU" d="M1078 328L1078 423Q1078 432 1087 432L1228 432Q1237 432 1237 441L1237 458" fill="none" stroke="#787774" stroke-opacity="0.88" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="5 4"/>
+  <path id="edge-AU-FALS" d="M1237 564L1237 654Q1237 664 1227 664L968 664Q958 664 958 674L958 756" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path id="edge-TEL-LP" d="M374 756L374 702Q374 692 384 692L1459 692Q1469 692 1469 682L1469 564" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path id="edge-FALS-LP" d="M798 756L798 692Q798 682 808 682L1493 682Q1503 682 1503 672L1503 564" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path id="edge-RED-MEM" d="M1422 890L1422 922Q1422 932 1432 932L1658 932Q1668 932 1668 922L1668 451Q1668 441 1658 441L617 441Q607 441 607 431L607 328" fill="none" stroke="#787774" stroke-opacity="0.88" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="5 4"/>
+  <path id="edge-RED-KNW" d="M1422 890L1422 922Q1422 932 1432 932L1658 932Q1668 932 1668 922L1668 451Q1668 441 1658 441L865 441Q855 441 855 431L855 328" fill="none" stroke="#787774" stroke-opacity="0.88" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="5 4"/>
+  <path id="edge-RED-SKL" d="M1422 890L1422 922Q1422 932 1432 932L1658 932Q1668 932 1668 922L1668 451Q1668 441 1658 441L1114 441Q1104 441 1104 431L1104 328" fill="none" stroke="#787774" stroke-opacity="0.88" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="5 4"/>
+  <path d="M344 215L378 215Q388 215 388 205L388 22Q388 12 398 12L1166 12Q1176 12 1176 22L1176 92Q1176 102 1186 102L1216 102" fill="none" stroke="#FFFFFF" stroke-width="5.95" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="edge-MCP-BUF" d="M344 215L378 215Q388 215 388 205L388 22Q388 12 398 12L1166 12Q1176 12 1176 22L1176 92Q1176 102 1186 102L1216 102" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path d="M266 458L266 376Q266 366 276 366L1334 366Q1344 366 1344 356L1344 332" fill="none" stroke="#FFFFFF" stroke-width="5.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="edge-W-ARC" d="M266 458L266 376Q266 366 276 366L1334 366Q1344 366 1344 356L1344 332" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path d="M705 458L705 363Q705 354 714 354L788 354Q797 354 797 345L797 328" fill="none" stroke="#FFFFFF" stroke-width="5.85" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="edge-PR-KNW" d="M705 458L705 363Q705 354 714 354L788 354Q797 354 797 345L797 328" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path d="M971 458L971 409Q971 399 981 399L1158 399Q1168 399 1168 389L1168 126Q1168 116 1158 116L1136 116" fill="none" stroke="#FFFFFF" stroke-width="5.95" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="edge-IN-L2" d="M971 458L971 409Q971 399 981 399L1158 399Q1168 399 1168 389L1168 126Q1168 116 1158 116L1136 116" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path d="M1539 564L1539 662Q1539 672 1529 672L1472 672Q1462 672 1462 682L1462 756" fill="none" stroke="#FFFFFF" stroke-width="5.95" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="edge-LP-RED" d="M1539 564L1539 662Q1539 672 1529 672L1472 672Q1462 672 1462 682L1462 756" fill="none" stroke="#37352F" stroke-opacity="0.95" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-solid)"/>
+  <path d="M1282 756L1282 683Q1282 673 1272 673L685 673Q675 673 675 663L675 564" fill="none" stroke="#FFFFFF" stroke-width="5.75" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="edge-RED-PR" d="M1282 756L1282 683Q1282 673 1272 673L685 673Q675 673 675 663L675 564" fill="none" stroke="#787774" stroke-opacity="0.88" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-dash)" stroke-dasharray="5 4"/>
+  <g transform="translate(384 114)">
+    <rect x="-27" y="-10" width="54" height="20" rx="10" fill="#FFFFFF" stroke="#DFDDD7" stroke-width="1"/>
+    <text x="0" y="3.5" text-anchor="middle" font-size="10.5" font-weight="550" fill="#37352F">query</text>
   </g>
-  <g id="node-PR">
-    <rect x="974" y="374" width="182" height="38" rx="6" fill="#2F2E2B" stroke="#191918" stroke-width="1.15"/>
-    <text x="1065" y="397.6" text-anchor="middle" font-size="13" font-weight="600" letter-spacing="0.05" fill="#FFFFFF">promotion-worker</text>
+  <g transform="translate(779 194)">
+    <rect x="-86.5" y="-10" width="173" height="20" rx="10" fill="#FFFFFF" stroke="#DFDDD7" stroke-width="1"/>
+    <text x="0" y="3.5" text-anchor="middle" font-size="10.5" font-weight="550" fill="#37352F">hydrate via viking:// uri</text>
   </g>
-  <g id="node-IN">
-    <rect x="314" y="504" width="162" height="38" rx="6" fill="#2F2E2B" stroke="#191918" stroke-width="1.15"/>
-    <text x="395" y="527.6" text-anchor="middle" font-size="13" font-weight="600" letter-spacing="0.05" fill="#FFFFFF">ingest-worker</text>
+  <g transform="translate(460 366)">
+    <rect x="-52.4" y="-10" width="104.8" height="20" rx="10" fill="#FFFFFF" stroke="#DFDDD7" stroke-width="1"/>
+    <text x="0" y="3.5" text-anchor="middle" font-size="10.5" font-weight="550" fill="#37352F">hydrated items</text>
   </g>
-  <g id="node-AU">
-    <rect x="1036" y="716" width="170" height="38" rx="6" fill="#2F2E2B" stroke="#191918" stroke-width="1.15"/>
-    <text x="1121" y="739.6" text-anchor="middle" font-size="13" font-weight="600" letter-spacing="0.05" fill="#FFFFFF">audit-worker</text>
+  <g transform="translate(196 676)">
+    <rect x="-95.8" y="-10" width="191.6" height="20" rx="10" fill="#FFFFFF" stroke="#DFDDD7" stroke-width="1"/>
+    <text x="0" y="3.5" text-anchor="middle" font-size="10.5" font-weight="550" fill="#37352F">recall &amp; selection telemetry</text>
   </g>
-  <g id="node-LP">
-    <rect x="626" y="778" width="170" height="38" rx="6" fill="#2F2E2B" stroke="#191918" stroke-width="1.15"/>
-    <text x="711" y="801.6" text-anchor="middle" font-size="13" font-weight="600" letter-spacing="0.05" fill="#FFFFFF">loop-worker</text>
+  <g transform="translate(780 12)">
+    <rect x="-86.5" y="-10" width="173" height="20" rx="10" fill="#FFFFFF" stroke="#DFDDD7" stroke-width="1"/>
+    <text x="0" y="3.5" text-anchor="middle" font-size="10.5" font-weight="550" fill="#37352F">non-blocking write_record</text>
   </g>
-  <g id="node-CM">
-    <rect x="1004" y="526" width="174" height="36" rx="6" fill="#FFFFFF" stroke="#191918" stroke-width="1.35"/>
-    <rect x="1007" y="529" width="168" height="30" rx="3.5" fill="none" stroke="#191918" stroke-width="0.7" stroke-opacity="0.45"/>
-    <text x="1091" y="548.3" text-anchor="middle" font-size="12.5" font-weight="600" fill="#191918">codex skill mirror</text>
+  <g transform="translate(1458 378)">
+    <rect x="-67.9" y="-10" width="135.8" height="20" rx="10" fill="#FFFFFF" stroke="#DFDDD7" stroke-width="1"/>
+    <text x="0" y="3.5" text-anchor="middle" font-size="10.5" font-weight="550" fill="#37352F">staged payload poll</text>
   </g>
-  <g transform="translate(888 286)">
-    <rect x="-29.7" y="-9" width="59.4" height="18" rx="9" fill="#FFFFFF" stroke="#DFDDD7" stroke-width="0.9"/>
-    <text x="0" y="3.2" text-anchor="middle" font-size="10" font-weight="550" fill="#6E6C66">hydrate</text>
+  <g transform="translate(1262 366)">
+    <rect x="-46.2" y="-10" width="92.4" height="20" rx="10" fill="#FFFFFF" stroke="#DFDDD7" stroke-width="1"/>
+    <text x="0" y="3.5" text-anchor="middle" font-size="10.5" font-weight="550" fill="#37352F">async commit</text>
   </g>
-  <g transform="translate(544 176)">
-    <rect x="-45.2" y="-9" width="90.4" height="18" rx="9" fill="#FFFFFF" stroke="#DFDDD7" stroke-width="0.9"/>
-    <text x="0" y="3.2" text-anchor="middle" font-size="10" font-weight="550" fill="#6E6C66">context pack</text>
+  <g transform="translate(705 354)">
+    <rect x="-58.6" y="-10" width="117.2" height="20" rx="10" fill="#FFFFFF" stroke="#DFDDD7" stroke-width="1"/>
+    <text x="0" y="3.5" text-anchor="middle" font-size="10.5" font-weight="550" fill="#37352F">formal promotion</text>
   </g>
-  <g transform="translate(706 232)">
-    <rect x="-63.8" y="-9" width="127.6" height="18" rx="9" fill="#FFFFFF" stroke="#DFDDD7" stroke-width="0.9"/>
-    <text x="0" y="3.2" text-anchor="middle" font-size="10" font-weight="550" fill="#6E6C66">non-blocking write</text>
+  <g transform="translate(1168 210)">
+    <rect x="-46.2" y="-10" width="92.4" height="20" rx="10" fill="#FFFFFF" stroke="#DFDDD7" stroke-width="1"/>
+    <text x="0" y="3.5" text-anchor="middle" font-size="10.5" font-weight="550" fill="#37352F">vector index</text>
   </g>
-  <g transform="translate(1118 248)">
-    <rect x="-45.2" y="-9" width="90.4" height="18" rx="9" fill="#FFFFFF" stroke="#DFDDD7" stroke-width="0.9"/>
-    <text x="0" y="3.2" text-anchor="middle" font-size="10" font-weight="550" fill="#6E6C66">async commit</text>
+  <g transform="translate(1148 432)">
+    <rect x="-40" y="-10" width="80" height="20" rx="10" fill="#FFFFFF" stroke="#DFDDD7" stroke-width="1"/>
+    <text x="0" y="3.5" text-anchor="middle" font-size="10.5" font-weight="550" fill="#37352F">audit scan</text>
   </g>
-  <g transform="translate(1234 412)">
-    <rect x="-39" y="-9" width="78" height="18" rx="9" fill="#FFFFFF" stroke="#DFDDD7" stroke-width="0.9"/>
-    <text x="0" y="3.2" text-anchor="middle" font-size="10" font-weight="550" fill="#6E6C66">redecision</text>
+  <g transform="translate(1160 673)">
+    <rect x="-55.5" y="-10" width="111" height="20" rx="10" fill="#FFFFFF" stroke="#DFDDD7" stroke-width="1"/>
+    <text x="0" y="3.5" text-anchor="middle" font-size="10.5" font-weight="550" fill="#37352F">redecision loop</text>
   </g>
-  <g transform="translate(496 424)">
-    <rect x="-32.8" y="-9" width="65.6" height="18" rx="9" fill="#FFFFFF" stroke="#DFDDD7" stroke-width="0.9"/>
-    <text x="0" y="3.2" text-anchor="middle" font-size="10" font-weight="550" fill="#6E6C66">index L2</text>
-  </g>
-  <g transform="translate(940 812)">
-    <rect x="-70" y="-9" width="140" height="18" rx="9" fill="#FFFFFF" stroke="#DFDDD7" stroke-width="0.9"/>
-    <text x="0" y="3.2" text-anchor="middle" font-size="10" font-weight="550" fill="#6E6C66">rollups &amp; redecision</text>
-  </g>
-  <g transform="translate(610 680)">
-    <rect x="-60.7" y="-9" width="121.4" height="18" rx="9" fill="#FFFFFF" stroke="#DFDDD7" stroke-width="0.9"/>
-    <text x="0" y="3.2" text-anchor="middle" font-size="10" font-weight="550" fill="#6E6C66">decay &amp; down-rank</text>
-  </g>
-  <g transform="translate(1476 916)">
-    <rect x="-73.1" y="-9" width="146.2" height="18" rx="9" fill="#FFFFFF" stroke="#DFDDD7" stroke-width="0.9"/>
-    <text x="0" y="3.2" text-anchor="middle" font-size="10" font-weight="550" fill="#6E6C66">async runtime-ops bus</text>
+  <g transform="translate(1490 932)">
+    <rect x="-98.9" y="-10" width="197.8" height="20" rx="10" fill="#FFFFFF" stroke="#DFDDD7" stroke-width="1"/>
+    <text x="0" y="3.5" text-anchor="middle" font-size="10.5" font-weight="550" fill="#37352F">decay &amp; adaptive down-ranking</text>
   </g>
 </svg>
