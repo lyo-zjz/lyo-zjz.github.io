@@ -6,7 +6,7 @@ import { prepareUIAssets } from '../src/ui-assets.mjs';
 import { staticAssetResponse } from '../src/static-asset.mjs';
 
 const uiFiles = [
-  'index.html', 'projects.html', 'directory.mjs', 'media-loader.mjs', 'signature-font.css', 'style.css',
+  'index.html', 'projects.html', 'directory.mjs', 'media-loader.mjs', 'project-viewer.mjs', 'signature-font.css', 'style.css',
   'detail.css', 'app.mjs', 'lenis.mjs', 'top-bar.mjs', 'bar-backdrop.mjs',
   'glasswork/material.css', 'glasswork/lens.mjs', 'glasswork/refract.mjs',
 ];
@@ -136,6 +136,25 @@ test('Projects aliases deliver the full directory directly with synced demos', a
   assert.ok(canonical.includes('/project-homepage/project-ios-ota.mp4'));
   assert.ok(canonical.includes('/project-homepage/project-ios-ota.webp'));
   for (const [slug] of details) assert.ok(canonical.includes(`href="/projects/${slug}/"`), slug);
+});
+
+test('project names are plain text and each demo has separate zoom and page controls', async () => {
+  for (const [path, count] of [['/', 6], ['/projects/', details.length]]) {
+    const html = await (await fetchPage(path)).text();
+    const previews = [...html.matchAll(/<div class="project-player">([\s\S]*?)<\/div>/g)];
+    assert.equal(previews.length, count);
+    assert.doesNotMatch(html, /<h[23][^>]*>\s*<a href="\/projects\/[^"]+\/"/);
+    for (const [, preview] of previews) {
+      assert.match(preview, /<button type="button" class="project-expand"[^>]*aria-haspopup="dialog"/);
+      assert.match(preview, /<a class="project-redirect" href="\/projects\/[a-z0-9-]+\/"/);
+      assert.equal([...preview.matchAll(/<a /g)].length, 1);
+    }
+  }
+  for (const entry of ['app.mjs', 'directory.mjs']) {
+    assert.ok((await (await fetchPage('/project-homepage/' + entry)).text())
+      .includes('/project-homepage/project-viewer.mjs?ui=' + revision));
+  }
+  assert.equal((await fetchPage('/project-homepage/project-viewer.mjs')).status, 200);
 });
 
 test('RAG serves the full 16:9 diagram with the supplied Mermaid topology', async () => {

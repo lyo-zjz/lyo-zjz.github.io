@@ -162,19 +162,26 @@ function previewMedia(project, interactive = false) {
   return '';
 }
 
+function projectPreview(project, thumbnail = false) {
+  const name = text(project.name);
+  return `<div class="${thumbnail ? 'project-thumbnail' : 'project-preview'}"><div class="project-player">
+    ${previewMedia(project)}
+    <button type="button" class="project-expand" aria-label="Enlarge ${name} demo" aria-haspopup="dialog"></button>
+    <a class="project-redirect" href="/projects/${project.slug}/" aria-label="Open ${name} project page">${REDIRECT_SYMBOL}</a>
+  </div></div>`;
+}
+
 function projectRow(project, heading) {
   const label = text(project.name).replace('Student Archives', '<span>Student Archives</span>');
-  const href = `/projects/${project.slug}/`;
-  const media = previewMedia(project, false);
   return `<li class="project-item">
     <div class="project-copy">
       <div class="project-caption">
-        <${heading} class="project-name"><a href="${href}">${label}</a></${heading}>
+        <${heading} class="project-name">${label}</${heading}>
         ${project.subtitle ? `<p class="project-subtitle">${text(project.subtitle)}</p>` : ''}
       </div>
       ${project.detail ? `<p class="project-detail">${text(project.detail)}</p>` : ''}
     </div>
-    <div class="project-preview">${media}<a class="project-preview-link" href="${href}" aria-label="Open ${text(project.name)}"><span class="project-redirect" aria-hidden="true">${REDIRECT_SYMBOL}</span></a></div>
+    ${projectPreview(project)}
   </li>`;
 }
 
@@ -213,5 +220,5 @@ export function renderProjectPage(html, directory) {
   return html.replace('<!-- site-navigation -->', navigation())
     .replace('<!-- featured-projects -->', projects.filter(p => p.homepage === 'featured').map(p => projectRow(p, 'h3')).join('\n'))
     .replace('<!-- additional-projects -->', projects.filter(p => p.homepage === 'additional').map(p =>
-      `<li><div class="project-thumbnail">${previewMedia(p, false)}<a class="project-preview-link" href="/projects/${p.slug}/" aria-label="Open ${text(p.name)}"></a></div><h3><a href="/projects/${p.slug}/">${text(p.name)}</a></h3></li>`).join('\n'));
+      `<li>${projectPreview(p, true)}<h3>${text(p.name)}</h3></li>`).join('\n'));
 }

@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.8.2
+Document version: 3.8.3
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -402,8 +402,7 @@ The four titles collect in one column below the bar and release with the list.
 Use native touch scrolling and reverse the fold on upward scroll. Exceptionally
 short desktop windows, reduced-motion and no-script layouts use natural flow.
 Below the four featured entries, place iOS OTA first and Logos second,
-each with one 16:9 thumbnail and heading linked to `/projects/ios-ota/` and
-`/projects/logos/`. In the paired layout, read across the footer
+each with one 16:9 thumbnail, a plain-text heading and a corner link to its detail page. In the paired layout, read across the footer
 as iOS OTA, its image, Logos, its image, then “See more” at the far right.
 In the single-column and static layouts, each thumbnail occupies one third of
 the content width between the Projects gutters, with its name underneath.
@@ -420,8 +419,14 @@ from 1024 px up — `24 px` at 1440 px — with `corner-shape: squircle`). Give
 homepage footer `.project-thumbnail` tiles proportionally scaled Apple corners
 (`--work-thumb-radius`: `12 px` below 1024 px, `clamp(10 px, 0.972222vw, 18 px)`
 from 1024 px up, `corner-shape: squircle`).
-Every `.project-preview` wraps an interactive link to `/projects/{slug}/` and
-presents a top-right frosted/liquid-glass rounded-square redirect badge
+On the homepage and in the Projects directory, project names are plain headings.
+Clicking or tapping the preview surface, including its empty space, opens the
+same demo in a native modal on the current page. The original player returns to
+its tile on close. Escape, the close button and tapping the surrounding
+backdrop dismiss the modal and return keyboard focus to the preview.
+Only the top-right arrow links to `/projects/{slug}/`. Featured rows, footer
+thumbnails and directory rows use the same controls. Each arrow is a
+top-right frosted/liquid-glass rounded-square redirect badge
 (`.project-redirect`) containing the Apple SF Symbol `arrow.up.right` (Semibold)
 vector glyph. Both the badge inset and corner radius obey Apple’s concentric
 geometry (`--work-redirect-radius: calc(var(--work-media-radius) - var(--work-redirect-inset))`:
@@ -493,7 +498,7 @@ page directly, with and without the trailing slash, supporting GET, HEAD and que
 strings. Legacy `/project/school-records` and `/projects/school-records` (with or
 without trailing slash) permanently redirect (`308`) to
 `https://zjz.one/projects/manitoba-student-archives/`. Homepage and directory
-project titles and previews link to these canonical detail URLs. Unknown slugs
+preview arrows link to these canonical detail URLs. Unknown slugs
 and additional path components return 404. Admit all eleven route spellings and
 the legacy redirect spelling in the existing tunnel, cache and no-RUM rules.
 
@@ -536,8 +541,8 @@ visit requires no diagramming library.
 On `/projects/` and `/projects/logos/`, the **Logos** preview embeds the live VueLibre Logos showcase
 (`https://vuelibre.com/logos/?embed=showcase`) inside a lazy-loaded, non-interactive
 `<iframe>` (`pointer-events: none`, `tabindex="-1"`, `aria-hidden="true"` on directory rows), while
-the full-bleed `.project-preview-link` and top-right concentric glass redirect badge
-navigate to `/projects/logos/` without intercepting Lenis wheel or touch scrolling.
+the preview surface enlarges the live demo and its top-right arrow navigates to
+`/projects/logos/`. Normal wheel and touch scrolling remains available in the list.
 On `/projects/` and `/projects/cartofolio/` (in `.detail-demo-frame`), the **Cartofolio**
 preview plays a pre-recorded, zero-latency seamless looping 16:9 video
 (720p, 1080p H.264, and 1080p AV1 renditions, 8.4 s at 30 fps + `faststart`,

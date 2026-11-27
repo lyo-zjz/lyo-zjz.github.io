@@ -1,5 +1,6 @@
 import Lenis from './lenis.mjs';
 import './media-loader.mjs';
+import './project-viewer.mjs';
 
 const rows = [...document.querySelectorAll('.project-directory .project-item')];
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');

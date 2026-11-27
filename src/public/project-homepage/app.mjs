@@ -2,6 +2,7 @@ import Lenis from './lenis.mjs';
 import { nativeRim } from '/project-homepage/glasswork/refract.mjs';
 import { mountTopBar } from './top-bar.mjs';
 import './media-loader.mjs';
+import './project-viewer.mjs';
 
 const opening = document.querySelector('.opening');
 const aboutLetters = document.querySelector('#about-letters');

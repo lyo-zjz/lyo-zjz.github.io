@@ -567,7 +567,6 @@ main { isolation: isolate; }
   line-height: 1.25;
   letter-spacing: -.01em;
 }
-.project-name a, .project-additional h3 a { color: inherit; text-decoration: none; }
 .project-preview {
   position: relative;
   grid-row: 1;
@@ -608,24 +607,28 @@ main { isolation: isolate; }
   object-fit: cover;
   background: #eceef2;
 }
-.project-preview-link {
+.project-player, .project-expand {
   position: absolute;
   inset: 0;
-  z-index: 2;
-  display: block;
-  border-radius: inherit;
-  corner-shape: inherit;
-  color: inherit;
-  text-decoration: none;
-  cursor: pointer;
 }
-.project-preview-link:focus-visible,
-.project-thumbnail:focus-visible {
-  outline: 2px solid var(--work-ink);
+.project-expand {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  cursor: zoom-in;
+}
+.project-player { border-radius: inherit; }
+.project-expand:focus-visible, .project-redirect:focus-visible, .project-demo-close:focus-visible {
+  outline: 2px solid currentColor;
   outline-offset: -3px;
 }
 .project-redirect {
   --redirect-opacity: .84;
+  text-decoration: none;
+  z-index: 1;
   position: absolute;
   top: var(--work-redirect-inset);
   right: var(--work-redirect-inset);
@@ -664,14 +667,14 @@ main { isolation: isolate; }
     --redirect-opacity: 0;
     transform: scale(.92);
   }
-  .project-preview:is(:hover, :focus-within) .project-redirect {
+  .project-player:is(:hover, :focus-within) .project-redirect {
     --redirect-opacity: 1;
     transform: scale(1);
   }
-  .project-preview-link:is(:hover, :focus-visible) .project-redirect {
+  .project-redirect:is(:hover, :focus-visible) {
     background: rgb(255 255 255 / 72%);
   }
-  .project-preview-link:is(:hover, :focus-visible) .project-redirect-icon {
+  .project-redirect:is(:hover, :focus-visible) .project-redirect-icon {
     transform: translate(1.25px, -1.25px);
   }
 }
@@ -695,6 +698,49 @@ main { isolation: isolate; }
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
   }
+}
+html:has(.project-demo-dialog[open]) { overflow: hidden; }
+.project-demo-dialog {
+  position: fixed;
+  inset: 0;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: white;
+  overscroll-behavior: contain;
+}
+.project-demo-dialog[open] { display: grid; place-items: center; }
+.project-demo-dialog::backdrop { background: rgb(10 12 15 / 88%); }
+.project-demo-dialog .project-player {
+  position: relative;
+  inset: auto;
+  width: min(96vw, 165dvh);
+  aspect-ratio: 16 / 9;
+  border-radius: var(--work-media-radius);
+  overflow: hidden;
+  background: #eceef2;
+}
+.project-demo-dialog .project-expand { display: none; }
+.project-demo-dialog .project-redirect { --redirect-opacity: 1; transform: none; }
+.project-demo-close {
+  position: absolute;
+  top: max(10px, env(safe-area-inset-top));
+  left: max(10px, env(safe-area-inset-left));
+  z-index: 2;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(35 36 38 / 82%);
+  color: white;
+  font: 28px/1 sans-serif;
+  cursor: pointer;
 }
 .project-footer {
   display: grid;

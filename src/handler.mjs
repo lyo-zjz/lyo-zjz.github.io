@@ -7,6 +7,7 @@ const files = new Set([
   '/project-homepage/projects.html',
   '/project-homepage/directory.mjs',
   '/project-homepage/media-loader.mjs',
+  '/project-homepage/project-viewer.mjs',
   '/project-homepage/detail.css',
   ...detailSlugs.map((slug) => `/project-homepage/detail-${slug}.html`),
   '/project-homepage/index.html',
