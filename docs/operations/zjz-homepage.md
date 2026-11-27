@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.8.1
+Document version: 3.8.2
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -86,8 +86,9 @@ world map (Carto Positron No-Labels via MapLibre GL) contrasting smooth sine 3D 
 flight arcs calibrated to the OpenFlights global commercial route distance distribution
 (`Roven/src/data/global-flight-route-stats.json`, scaling peak height smoothly across the
 golden-ratio band `[0.618, 1.0]` of the `560 km` long-haul ceiling — `556.6 km` for
-Vancouver → Shanghai at `p98.4` and `486.3 km` for Shanghai → Chengdu at `p65.6`, cleanly
-fading out during street-level city zooms and clipping behind-camera vertices) against
+Vancouver → Shanghai at `p98.4` and `486.3 km` for Shanghai → Chengdu at `p65.6`, remaining
+continuously visible at zoomed-in city/street scale via adaptive endpoint refinement, 4D
+near-plane clipping, and 2D viewport clipping with endpoint-anchored dashes) against
 4×–8× accelerated, street-level winding GPS trajectories across Shanghai and Chengdu.
 SwiftUI iOS plays a 14.5-second single-device iPhone 18 Pro Max Silver studio
 demo (`/project-homepage/project-swiftui-ios.mp4`, `-1080p.mp4`,
