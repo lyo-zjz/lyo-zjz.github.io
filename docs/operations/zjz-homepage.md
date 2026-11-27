@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.6.1
+Document version: 3.7.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -87,7 +87,16 @@ golden-ratio band `[0.618, 1.0]` of the `560 km` long-haul ceiling — `556.6 km
 Vancouver → Shanghai at `p98.4` and `486.3 km` for Shanghai → Chengdu at `p65.6`, cleanly
 fading out during street-level city zooms and clipping behind-camera vertices) against
 4×–8× accelerated, street-level winding GPS trajectories across Shanghai and Chengdu.
-The seven project demos ship as silent, faststart 30 fps MP4s encoded without
+SwiftUI iOS plays a 14.5-second single-device iPhone 18 Pro Max Silver studio
+demo (`/project-homepage/project-swiftui-ios.mp4`, `-1080p.mp4`,
+`-1080p-av1.mp4`, and poster `/project-homepage/project-swiftui-ios.webp`) on
+`/projects/` and `/projects/swiftui-ios/`. The camera opens in an upper-left
+macro close-up tracking the three-level Liquid Glass SDK catalog menus
+(`Tabs and Bars` → `Tabs` → `Containers / Content / Roles / Styles`), then
+pulls back smoothly to the full floating iPhone to showcase live dual-column
+SwiftUI component browsing and full-screen interactive component playback.
+
+The eight project demos ship as silent, faststart 30 fps MP4s encoded without
 VBV maxrate caps (pure unconstrained CRF `libx264` for 720p compact and 1080p
 H.264 fallback; high-efficiency 1080p AV1 via `libsvtav1` or 2-pass
 `libaom-av1` at `-cpu-used 4` for Student Archives and Roven). The compact version

@@ -79,6 +79,13 @@ const projects = [
   },
   {
     name: "SwiftUI iOS", slug: "swiftui-ios",
+    previewVideo: {
+      src: "/project-homepage/project-swiftui-ios.mp4",
+      poster: "/project-homepage/project-swiftui-ios.webp",
+      width: 1280,
+      height: 720,
+      label: "iPhone 18 Pro Max showcase of SwiftUI iOS opening on the upper-left hierarchical SDK catalog menus before pulling back to browse live SwiftUI components and full-screen interactive previews"
+    },
     subtitle: "Native iOS SDK Encyclopedia for Humans & Agents",
     detail: "Most coding agents still struggle to produce truly native iOS interfaces. SwiftUI iOS catalogs the full Xcode 27 and iOS 27 UI surface\u00A0– spanning SwiftUI, UIKit, MapKit, Swift Charts, and peer native frameworks\u00A0– as compiled, inspectable building blocks backed by actual SDK declarations. Acting as a living encyclopedia for both humans and agents, it lifts baseline app completion toward 80% while accelerating migration from legacy interfaces to modern native design."
   },

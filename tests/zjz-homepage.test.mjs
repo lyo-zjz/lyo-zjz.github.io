@@ -29,7 +29,7 @@ function demoMedia(slug) {
 }
 const homepageDemoMedia = ['student-archives', 'nodus', 'auvren', 'viarc', 'ios-ota'].flatMap(demoMedia);
 const ragDiagram = '/project-homepage/project-rag.svg';
-const directoryOnlyDemoMedia = [...demoMedia('cartofolio'), ...demoMedia('roven'), [ragDiagram, 'image/svg+xml']];
+const directoryOnlyDemoMedia = [...demoMedia('cartofolio'), ...demoMedia('swiftui-ios'), ...demoMedia('roven'), [ragDiagram, 'image/svg+xml']];
 const projectDemoMedia = [...homepageDemoMedia, ...directoryOnlyDemoMedia];
 const mediaBytes = new Map(await Promise.all([...visionMedia, ...projectDemoMedia].map(async ([path, type]) => [
   path, { body: await readFile(new URL(`../src/public${path}`, import.meta.url)), type },
@@ -123,7 +123,7 @@ test('Projects aliases deliver the full directory directly with synced demos', a
   assert.match(canonical, /<link rel="canonical" href="https:\/\/zjz\.one\/projects\/">/);
   assert.match(canonical, /<title>ZJZ - Projects<\/title>/);
   assert.equal([...canonical.matchAll(/class="project-preview-embed"/g)].length, 1);
-  assert.equal([...canonical.matchAll(/class="project-preview-video"/g)].length, 7);
+  assert.equal([...canonical.matchAll(/class="project-preview-video"/g)].length, 8);
   for (const [path] of demoMedia('student-archives')) assert.ok(canonical.includes(path + '?v=' + mediaVersions.get(path)));
   for (const [path] of demoMedia('roven')) assert.ok(canonical.includes(path + '?v=' + mediaVersions.get(path)));
   assert.ok(canonical.indexOf('href="/projects/rag/"') < canonical.indexOf('href="/projects/roven/"'), 'Roven sits last');
@@ -168,7 +168,7 @@ test('RAG serves the full 16:9 diagram with the supplied Mermaid topology', asyn
 });
 
 test('the 1080p AV1 project demos fit within each existing 720p transfer budget', () => {
-  for (const slug of ['student-archives', 'nodus', 'auvren', 'viarc', 'ios-ota', 'cartofolio', 'roven']) {
+  for (const slug of ['student-archives', 'nodus', 'auvren', 'viarc', 'ios-ota', 'cartofolio', 'swiftui-ios', 'roven']) {
     const stem = '/project-homepage/project-' + slug;
     assert.ok(mediaBytes.get(stem + '-1080p-av1.mp4').body.length <= mediaBytes.get(stem + '.mp4').body.length, slug);
   }
@@ -188,7 +188,7 @@ test('each project detail has both route prefixes, slash forms, and synced demo'
         assert.ok(expected.includes(path + '?v=' + mediaVersions.get(path)), 'Detail rendition ' + path);
       }
     }
-    if (['nodus', 'auvren', 'viarc', 'ios-ota', 'cartofolio', 'roven'].includes(slug)) {
+    if (['nodus', 'auvren', 'viarc', 'ios-ota', 'cartofolio', 'swiftui-ios', 'roven'].includes(slug)) {
       for (const [path] of demoMedia(slug)) {
         assert.ok(expected.includes(path + '?v=' + mediaVersions.get(path)), 'Detail rendition ' + path);
       }
