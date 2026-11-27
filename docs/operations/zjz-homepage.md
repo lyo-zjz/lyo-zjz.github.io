@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.0.0
+Document version: 3.1.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -63,10 +63,16 @@ release digests in Git:
 
 Cartofolio’s
 1080p rendition is captured directly from the live Shanghai showcase at 1920×1080.
-The five project demos ship as silent, faststart 30 fps MP4s encoded without
+Roven’s 18.0-second looping 16:9 showcase (`/project-homepage/project-roven.mp4` with
+poster `/project-homepage/project-roven.webp`) renders a pure, label-free light vector
+world map (Carto Positron No-Labels via MapLibre GL) contrasting elevated 3D dashed
+flight arcs with ground shadows and a FlightAware-style aircraft (Vancouver → Shanghai
+→ Chengdu) against 4×–8× accelerated, street-level winding GPS trajectories across
+Shanghai and Chengdu.
+The six project demos ship as silent, faststart 30 fps MP4s encoded without
 VBV maxrate caps (pure unconstrained CRF `libx264` for 720p compact and 1080p
 H.264 fallback; high-efficiency 1080p AV1 via `libsvtav1` or 2-pass
-`libaom-av1` at `-cpu-used 4` for Student Archives). The compact version
+`libaom-av1` at `-cpu-used 4` for Student Archives and Roven). The compact version
 is the existing 720p H.264 encode. Large players choose one 1080p encode, using
 AV1 where the browser reports smooth decoding and H.264 elsewhere. Small previews
 and connections reporting reduced data usage or 3G or slower use the compact
@@ -454,7 +460,8 @@ disabled.
 
 Publish the project list as readable HTML. The homepage and directory use the
 same project records. Keep the four featured projects first, followed by iOS OTA,
-Logos, Cartofolio, SwiftUI iOS, Cards, Roven and RAG. Render the supplied text and reserve one 16:9 media
+Logos, Cartofolio, SwiftUI iOS, Cards, Agentic Memory System (subtitle suffixed with
+`· Archived`), and Roven last. Render the supplied text and reserve one 16:9 media
 space per project. Use the homepage Projects colors, type, gutters and dividers without the fixed
 top bar. Every directory row stays fully expanded in normal flow with its 61.8vw 16:9
 preview anchored on the right on desktop.

@@ -81,19 +81,26 @@ const projects = [
     detail: "Apple Wallet set a high bar for digital cards, yet countless products and standout card designs remain unsupported or stuck with low-resolution artwork. Cards addresses this by building a systematic encyclopedia and design reference for bank cards across global issuers. By tokenizing card faces into reusable vector modules and structured assembly layers, it scales effortlessly across variants and feeds crisp, high-definition artwork directly into Auvren."
   },
   {
-    name: "Roven", slug: "roven",
-    subtitle: "Lifelong Global Movement & Milestone Archive",
-    detail: "An application built to record a lifetime of movement across the globe without draining the battery. Carefully tuned background sampling and accuracy filtering capture durable trajectories at minimal energy cost, while external APIs, transport detection, and user input cleanly separate flights, rail journeys, and everyday travel. Multi-layered milestones turn years of raw coordinates into a legible, extensible personal geography."
-  },
-  {
     name: "Agentic Memory System", slug: "rag",
     previewImage: {
       src: "/project-homepage/project-rag.svg",
-      alt: "Agentic Memory System architecture showing memory-mcp, completion layer, six-worker pipeline, SQLite stores, and vector server",
+      alt: "Agentic Memory System architecture showing MCP multi-tenant gateway, OpenViking three-tier retrieval, memory/knowledge/skill separation, six-worker pipeline, and closed-loop governance",
       width: 1680, height: 945,
     },
-    subtitle: "Three-Tier Agent Retrieval Architecture",
+    subtitle: "Three-Tier Agent Retrieval Architecture · Archived",
     detail: "Extending OpenViking’s three-tier retrieval and multi-tenant core, this system separates memory, knowledge, and skill while eliminating write-blocking through an async writer. A six-worker pipeline handles promotion, invocation auditing, decay, and adaptive down-ranking, pushing Top-3 retrieval accuracy past 90%. Yet long-term production use exposed a deeper architectural truth: with Git and a clean modular codebase, modern models already orient themselves effortlessly. Cached engineering fixes quickly turn stale and constrain stronger foundation models, while personal-assistant memory is increasingly solved natively by frontier platforms\u00A0– leading to a deliberate decision to stop building and archive the experiment."
+  },
+  {
+    name: "Roven", slug: "roven",
+    previewVideo: {
+      src: "/project-homepage/project-roven.mp4",
+      poster: "/project-homepage/project-roven.webp",
+      width: 1280,
+      height: 720,
+      label: "Minimalist light world map showing 3D dashed flight arcs from Vancouver to Shanghai and Chengdu paired with accelerated street-level urban GPS trails"
+    },
+    subtitle: "Lifelong Global Movement & Milestone Archive",
+    detail: "An application built to record a lifetime of movement across the globe without draining the battery. Carefully tuned background sampling and accuracy filtering capture durable trajectories at minimal energy cost, while external APIs, transport detection, and user input cleanly separate flights, rail journeys, and everyday travel. Multi-layered milestones turn years of raw coordinates into a legible, extensible personal geography."
   }
 ];
 
