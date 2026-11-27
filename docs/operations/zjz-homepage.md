@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.5.0
+Document version: 3.6.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -43,6 +43,17 @@ returns to the opening frame. The password list and Chexy flank it. The shared
 player loops this silent recording while visible and shows the poster for
 reduced motion. The poster and three MP4 renditions are published together.
 
+Viarc plays a 15.8-second two-device iPhone 18 Pro Max Silver studio demo
+(`/project-homepage/project-viarc.mp4`, `-1080p.mp4`, `-1080p-av1.mp4`, and
+poster `/project-homepage/project-viarc.webp`) on the homepage, Projects
+directory, and `/projects/viarc/` detail page. The left phone presents LyoNet’s
+sovereign Tailscale mesh with all five devices online, while the right hero
+phone demonstrates the Remote device list (all four computers active in black
+ink), zero-latency full-screen remote control of MacBook Air (smoothly pivoting
+into widescreen landscape and disconnecting cleanly), followed by zero-latency
+per-window vertical remote control of Safari and clean exit back to the device
+list, with every connecting/waiting pause excised for seamless playback.
+
 For a fresh checkout, restore the Auvren media before running the site or its
 integration tests. From the repository root, use the published assets and the
 release digests in Git:
@@ -74,7 +85,7 @@ golden-ratio band `[0.618, 1.0]` of the `560 km` long-haul ceiling — `556.6 km
 Vancouver → Shanghai at `p98.4` and `486.3 km` for Shanghai → Chengdu at `p65.6`, cleanly
 fading out during street-level city zooms and clipping behind-camera vertices) against
 4×–8× accelerated, street-level winding GPS trajectories across Shanghai and Chengdu.
-The six project demos ship as silent, faststart 30 fps MP4s encoded without
+The seven project demos ship as silent, faststart 30 fps MP4s encoded without
 VBV maxrate caps (pure unconstrained CRF `libx264` for 720p compact and 1080p
 H.264 fallback; high-efficiency 1080p AV1 via `libsvtav1` or 2-pass
 `libaom-av1` at `-cpu-used 4` for Student Archives and Roven). The compact version

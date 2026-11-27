@@ -37,6 +37,13 @@ const projects = [
   },
   {
     name: "Viarc", slug: "viarc", homepage: "featured",
+    previewVideo: {
+      src: "/project-homepage/project-viarc.mp4",
+      poster: "/project-homepage/project-viarc.webp",
+      width: 1280,
+      height: 720,
+      label: "Two iPhone 18 Pro Max views of Viarc: LyoNet private mesh alongside zero-latency full-screen and per-window remote control of MacBook Air"
+    },
     subtitle: "Sovereign network and remote control",
     detail: "The foundational networking layer beneath the personal AI infrastructure. Built on Tailscale, Viarc establishes a strictly isolated private mesh where only authorized devices and VPS nodes can communicate. Beyond secure transport, it integrates per-window remote control adapted specifically for mobile screens and virtual location via simulated Bluetooth broadcasts\u00A0– completing a self-contained personal infrastructure alongside Nodus and Auvren."
   },
