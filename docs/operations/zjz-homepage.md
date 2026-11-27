@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.1.0
+Document version: 3.1.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -65,10 +65,10 @@ Cartofolio’s
 1080p rendition is captured directly from the live Shanghai showcase at 1920×1080.
 Roven’s 18.0-second looping 16:9 showcase (`/project-homepage/project-roven.mp4` with
 poster `/project-homepage/project-roven.webp`) renders a pure, label-free light vector
-world map (Carto Positron No-Labels via MapLibre GL) contrasting elevated 3D dashed
-flight arcs with ground shadows and a FlightAware-style aircraft (Vancouver → Shanghai
-→ Chengdu) against 4×–8× accelerated, street-level winding GPS trajectories across
-Shanghai and Chengdu.
+world map (Carto Positron No-Labels via MapLibre GL) contrasting stratosphere-capped 3D
+dashed flight arcs (halved peak ceiling with flat cruise profile, ground shadows, and a
+FlightAware-style aircraft from Vancouver → Shanghai → Chengdu) against 4×–8× accelerated,
+street-level winding GPS trajectories across Shanghai and Chengdu.
 The six project demos ship as silent, faststart 30 fps MP4s encoded without
 VBV maxrate caps (pure unconstrained CRF `libx264` for 720p compact and 1080p
 H.264 fallback; high-efficiency 1080p AV1 via `libsvtav1` or 2-pass
