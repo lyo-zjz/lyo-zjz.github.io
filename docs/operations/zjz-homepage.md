@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.4.0
+Document version: 3.4.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -255,9 +255,14 @@ Follow the [Atoll Digital navigation](https://atolldigital.com/) word roll. At
 1024 px and above on hover-capable devices, the outgoing label moves up one
 line and its identical copy enters from below. Reverse on pointer exit. Use
 the same effect for visible keyboard focus. Both directions take 500 ms with
-Atoll’s quartic ease-out. Clip the two copies to one visible line and expose a
-single link name to assistive technology. Both copies use black ink throughout the roll. Keep lettering still on touch devices
-and when reduced motion is requested.
+Atoll’s quartic ease-out. Give `.top-bar-label` a full-glyph `1.3` line height
+with strict `overflow: hidden` and `clip-path: inset(0)` clipping so descenders
+(`j`, `y`) never clip at rest or bleed back into the top edge after rolling out,
+and drive both spans with direct `transform` values (no unregistered custom
+property `calc()` indirection) for reliable WebKit and Chromium transitions.
+Expose a single link name to assistive technology. Both copies use black ink
+throughout the roll. Keep lettering still on touch devices and when reduced
+motion is requested.
 
 Use the available width between the navigation gutters and safe-area insets,
 up to 550.4 px. At 1440 × 900 the capsule is 54 px tall, with 6 px padding,
