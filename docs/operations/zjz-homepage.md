@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.6.0
+Document version: 3.6.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -43,16 +43,18 @@ returns to the opening frame. The password list and Chexy flank it. The shared
 player loops this silent recording while visible and shows the poster for
 reduced motion. The poster and three MP4 renditions are published together.
 
-Viarc plays a 15.8-second two-device iPhone 18 Pro Max Silver studio demo
+Viarc plays an 18.2-second two-device iPhone 18 Pro Max Silver studio demo
 (`/project-homepage/project-viarc.mp4`, `-1080p.mp4`, `-1080p-av1.mp4`, and
 poster `/project-homepage/project-viarc.webp`) on the homepage, Projects
 directory, and `/projects/viarc/` detail page. The left phone presents LyoNet’s
 sovereign Tailscale mesh with all five devices online, while the right hero
 phone demonstrates the Remote device list (all four computers active in black
-ink), zero-latency full-screen remote control of MacBook Air (smoothly pivoting
-into widescreen landscape and disconnecting cleanly), followed by zero-latency
-per-window vertical remote control of Safari and clean exit back to the device
-list, with every connecting/waiting pause excised for seamless playback.
+ink), tapping MacBook Air, full-screen remote control (with a brief ~0.5 s
+connecting transition, smooth studio camera push into an enlarged upright
+widescreen landscape view, and clean disconnect), followed by clearly tapping
+the Safari window card in the Windows grid, a brief ~0.45 s connecting
+transition, and an enlarged close-up of per-window vertical remote control
+before returning smoothly to the opening two-phone frame.
 
 For a fresh checkout, restore the Auvren media before running the site or its
 integration tests. From the repository root, use the published assets and the
