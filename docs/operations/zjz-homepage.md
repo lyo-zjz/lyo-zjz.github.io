@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.8.3
+Document version: 3.8.4
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -398,6 +398,7 @@ expanded row may extend below the viewport. On desktops at least three
 times as wide as tall, share the caption line and limit the gap before the
 paragraph to 6% of viewport height. Below 1024 px, allow the reader to scroll
 each full-width preview and its complete text past a sticky project title.
+Use whitespace alone between each mobile homepage project title and its demo.
 The four titles collect in one column below the bar and release with the list.
 Use native touch scrolling and reverse the fold on upward scroll. Exceptionally
 short desktop windows, reduced-motion and no-script layouts use natural flow.

@@ -1,6 +1,6 @@
 {
   "name": "zjz-homepage",
-  "version": "3.8.3",
+  "version": "3.8.4",
   "private": true,
   "type": "module",
   "description": "ZJZ Homepage — Personal homepage, projects directory, and project detail pages served at zjz.one.",
