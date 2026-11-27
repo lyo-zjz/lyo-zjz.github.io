@@ -91,6 +91,13 @@ const projects = [
   },
   {
     name: "Cards", slug: "cards",
+    previewVideo: {
+      src: "/project-homepage/project-cards.mp4",
+      poster: "/project-homepage/project-cards.webp",
+      width: 1280,
+      height: 720,
+      label: "Photorealistic 3D studio showcase of Cards featuring a rail-free single-row stack of global international and collector bank cards advancing continuously as each foreground card glides aside onto the viewed stack to reveal the next"
+    },
     subtitle: "Tokenized Bank Card Face Encyclopedia",
     detail: "Apple Wallet set a high bar for digital cards, yet countless products and standout card designs remain unsupported or stuck with low-resolution artwork. Cards addresses this by building a systematic encyclopedia and design reference for bank cards across global issuers. By tokenizing card faces into reusable vector modules and structured assembly layers, it scales effortlessly across variants and feeds crisp, high-definition artwork directly into Auvren."
   },

@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.7.1
+Document version: 3.8.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -97,8 +97,19 @@ macro close-up tracking the three-level Liquid Glass SDK catalog menus
 (`Tabs and Bars` → `Tabs` → `Containers / Content / Roles / Styles`), then
 pulls back smoothly to the full floating iPhone to showcase live dual-column
 SwiftUI component browsing and full-screen interactive component playback.
+Cards plays a 12.0-second photorealistic 3D studio path-traced showcase
+(`/project-homepage/project-cards.mp4`, `-1080p.mp4`, `-1080p-av1.mp4`, and
+poster `/project-homepage/project-cards.webp`) on `/projects/` and
+`/projects/cards/`. Rendered via Blender Cycles OptiX over a seamless
+architectural cyclorama sweep with physical ISO/IEC 7810 ID-1 card thickness,
+micro-beveled metallic edges, softbox penumbra shadows, and real inter-card
+global illumination, a single-row rail-free column of 50+ upright bank cards
+(dominated by global international issuers alongside curated ZZZ collector
+editions) advances continuously as each foreground card lifts, glides smoothly
+aside onto the left viewed stack, and reveals the next card in a 24-card
+seamless infinite loop.
 
-The eight project demos ship as silent, faststart 30 fps MP4s encoded without
+The nine project demos ship as silent, faststart 30 fps MP4s encoded without
 VBV maxrate caps (pure unconstrained CRF `libx264` for 720p compact and 1080p
 H.264 fallback; high-efficiency 1080p AV1 via `libsvtav1` or 2-pass
 `libaom-av1` at `-cpu-used 4` for Student Archives and Roven). The compact version
