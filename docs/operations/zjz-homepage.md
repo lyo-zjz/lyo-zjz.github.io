@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.8.4
+Document version: 3.9.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -31,12 +31,18 @@ iPhone 18 Pro Max Silver bezel (1470×3000, 1320×2868 screen aperture) with the
 removed (and any baked recording/status-bar pill cleanly cleared) for an unobstructed full-bleed
 screen presentation matching Auvren.
 The four Nodus phones show, from left to right, the project sidebar, the
-original live event stream, device telemetry, and the agent conversation
-with model and reasoning controls. Only the fourth phone plays the November 25
-recording (`ScreenRecording_11-25-2026 14-34-15_1.mov`) for its full
-11.5 seconds. The first three retain their original sequence and hold their
-closing frame until the loop restarts.
-The poster and all three video versions share the new composition.
+redesigned live Event Hub stream (Liquid Glass `Event | Project` header,
+floating `Device | Hub | Files | Usage` tab bar, real project icons for
+`Auvren`, `Nodus`, and `Viarc`, 100% English three-tier `user` / `agent` /
+`subagent` role hierarchy with model and device footers, live event arrivals,
+and long-press complete-thread focus lifting all three tiers of `Auvren -
+Passkey Vault`), device telemetry, and the agent conversation with model and
+reasoning controls. The fourth phone plays the November 25 recording
+(`ScreenRecording_11-25-2026 14-34-15_1.mov`) for its full 11.5 seconds, while
+the second phone plays the 10.35-second redesigned Event UI recording (with
+Simulator's top Dynamic Island pill erased) and holds its clean settled frame
+until the 11.5-second loop restarts.
+The poster and all three video versions share the updated composition.
 
 Auvren plays the approved 16.53-second Agent Access demo on its detail page,
 the Projects directory, and the homepage. The center phone follows the Google
