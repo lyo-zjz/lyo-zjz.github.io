@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.9.0
+Document version: 3.9.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -34,7 +34,7 @@ The four Nodus phones show, from left to right, the project sidebar, the
 redesigned live Event Hub stream (Liquid Glass `Event | Project` header,
 floating `Device | Hub | Files | Usage` tab bar, real project icons for
 `Auvren`, `Nodus`, and `Viarc`, 100% English three-tier `user` / `agent` /
-`subagent` role hierarchy with model and device footers, live event arrivals,
+`subagent` role hierarchy in Apple system blue/green/orange with model and device footers, live event arrivals,
 and long-press complete-thread focus lifting all three tiers of `Auvren -
 Passkey Vault`), device telemetry, and the agent conversation with model and
 reasoning controls. The fourth phone plays the November 25 recording
