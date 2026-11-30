@@ -28,6 +28,13 @@
       ],
       "lighting" : "combined",
       "name" : "ZJZ",
+      "position" : {
+        "scale" : 1.002674,
+        "translation-in-points" : [
+          0,
+          0
+        ]
+      },
       "refractivity" : {
         "depth" : 0.64,
         "enabled" : true,

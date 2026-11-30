@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.9.3
+Document version: 3.9.4
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -11,8 +11,10 @@ Maintain this site in the standalone `ZJZ Homepage` repository
 Composer project icon pair at `design/zjz-homepage.icon` (Square `iOS`) and
 `design/zjz-homepage-circle.icon` (Circle `watchOS`) authored from the geometric
 white `zjz` monogram on `#000000` with Logos Standard 5.174 `1-3` lettermark
-sizing (`0.7861514`, native `ictool` watchOS matte calibration `scale: 1.066`),
-the vector asset `Assets/zjz.svg`, and the approved Icon Composer materials.
+sizing. Calibrate the monogram's group scale independently on each surface to
+the `0.7861514` foreground target using native Icon Composer mattes. The
+monogram uses `Assets/zjz.svg` and a layer-color shadow at 100% opacity on both
+surfaces.
 The Square uses inside specular lighting with refraction depth 0.64 and
 strength −0.14. Each bundle carries its own saved optical settings. Edit the shared document, styles,
 glasswork optics, fonts, media, and scroll modules in
