@@ -13,9 +13,9 @@ Personal homepage, projects directory, and project detail pages served at zjz.on
 
 Resources are declarations only. Their existing owners provision them explicitly.
 Workspace selection belongs to the execution owner under Workspace Roots.
-The initial catalog has no Gates and no delivery baseline; Task status is planning only.
+The [project structure](docs/project-structure.md) defines Gate and Atom ownership. The bootstrap tasks remain planning inputs.
 
-## Modules and tasks
+## Bootstrap modules and tasks
 
 ### zjz-homepage-web — ZJZ Homepage Web
 
