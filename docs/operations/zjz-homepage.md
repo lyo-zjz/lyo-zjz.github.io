@@ -1,13 +1,20 @@
 # ZJZ Homepage
 
-Document version: 3.9.1
+Document version: 3.9.2
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
 
 Maintain this site in the standalone `ZJZ Homepage` repository
 (`https://github.com/lyo-zjz/ZJZ-Homepage.git`, NAS backup
-`win-desktop-codex:N:/Git/zjz-homepage.git`). Edit the shared document, styles,
+`win-desktop-codex:N:/Git/zjz-homepage.git`). Maintain the canonical Apple Icon
+Composer project icon pair at `design/zjz-homepage.icon` (Square `iOS`) and
+`design/zjz-homepage-circle.icon` (Circle `watchOS`) authored from the geometric
+white `zjz` monogram on `#000000` with Logos Standard 5.174 `1-3` lettermark
+sizing (`0.7861514`, native `ictool` watchOS matte calibration `scale: 1.066`),
+pure vector SVG asset (`Assets/zjz.svg`), and calibrated Liquid Glass refraction
+(`depth: 0.600546875`, `strength: -0.14375`, `translucency: 0.28`, `layer-color`
+glow). Edit the shared document, styles,
 glasswork optics, fonts, media, and scroll modules in
 `src/public/project-homepage/`; admit the homepage, directory, project-detail,
 favicon, and `/project-homepage/` asset routes in `src/handler.mjs` and
