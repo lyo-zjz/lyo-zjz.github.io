@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.15.0
+Document version: 3.15.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -627,10 +627,12 @@ paint a selection frame. Tab focus shows a short, underlined action label.
 
 In the enlarged viewer, leave the artwork clear. A click or tap anywhere
 on the demo or its backdrop closes it. Escape and the accessible Close demo
-action also dismiss it. Return the same player and keyboard focus to the
-original tile. Featured previews, footer thumbnails and directory rows share
-this behavior. The scrollable Nodus and Logos diagrams retain a plain Close
-text action; the RAG diagram links directly to its full-size SVG.
+action also dismiss it. Return the player to the original tile. Restore
+keyboard focus to the opener after keyboard use. Touch follows the browser’s
+native focus behavior so dismissing the preview leaves the artwork clear.
+Featured previews, footer thumbnails and directory rows share this behavior.
+The scrollable Nodus and Logos diagrams retain a plain Close text action.
+The RAG diagram links directly to its full-size SVG.
 
 In each compact half, size the preview from the row’s
 inner height and derive its width at 16:9. Give the caption the remaining

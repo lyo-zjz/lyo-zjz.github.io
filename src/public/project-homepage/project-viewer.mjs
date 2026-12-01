@@ -15,7 +15,7 @@ for (const title of document.querySelectorAll('.project-name, .project-additiona
   }, { passive: false });
 }
 
-let tile, player, opener;
+let tile, player, opener, restoreFocus;
 
 function movePlayer(parent) {
   if (parent.moveBefore) parent.moveBefore(player, null);
@@ -25,6 +25,7 @@ function movePlayer(parent) {
 document.addEventListener('click', event => {
   const button = event.target.closest('.project-expand');
   if (!button || opener) return;
+  restoreFocus = event.detail === 0 || document.activeElement === button;
   opener = button;
   player = button.parentElement;
   tile = player.parentElement;
@@ -36,10 +37,11 @@ document.addEventListener('click', event => {
   movePlayer(dialog);
 });
 
+dialog.addEventListener('keydown', () => { restoreFocus = true; });
 close.addEventListener('click', () => dialog.close());
 dialog.addEventListener('close', () => {
   movePlayer(tile);
   dialog.remove();
-  opener.focus({ preventScroll: true });
+  if (restoreFocus) opener.focus({ preventScroll: true });
   tile = player = opener = null;
 });
