@@ -1,3 +1,5 @@
+import { renderLogosDetail } from './logos-page.mjs';
+
 const projects = [
   {
     name: "Student Archives", slug: "manitoba-student-archives", homepage: "featured",
@@ -138,10 +140,13 @@ function videoSources(video) {
   return { compact: video.src, hd: stem + '-1080p.mp4', av1: stem + '-1080p-av1.mp4' };
 }
 
-export const projectMediaPaths = projects.flatMap(({ previewVideo, previewImage }) => {
-  if (previewVideo) return [previewVideo.poster, ...Object.values(videoSources(previewVideo))];
-  return previewImage ? [previewImage.src] : [];
-});
+export const projectMediaPaths = [
+  ...projects.flatMap(({ previewVideo, previewImage }) => {
+    if (previewVideo) return [previewVideo.poster, ...Object.values(videoSources(previewVideo))];
+    return previewImage ? [previewImage.src] : [];
+  }),
+  '/project-homepage/project-logos-workflow.svg',
+];
 
 function previewMedia(project, interactive = false) {
   if (project.previewEmbed) {
@@ -190,6 +195,7 @@ export const detailSlugs = projects.filter(project => project.slug).map(project 
 export function renderProjectDetail(html, slug) {
   const project = projects.find(item => item.slug === slug);
   if (!project) throw new Error('Unknown project detail: ' + slug);
+  if (slug === 'logos') return renderLogosDetail(project);
   const media = previewMedia(project, true);
   const demo = media ? `<section class="detail-demo" aria-label="${text(project.name)} demo"><div class="detail-demo-frame">${media}</div></section>` : '';
   return html

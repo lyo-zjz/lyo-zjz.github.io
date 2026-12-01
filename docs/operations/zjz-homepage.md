@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.9.4
+Document version: 3.10.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -175,6 +175,60 @@ and `/project/logos/` paths now serve the canonical Logos project detail page
 alongside `/projects/logos/`. Normalize one optional terminal slash before route
 matching; do not admit extra slashes or unknown projects. Tunnel, cache and no-RUM
 rules cover all admitted forms.
+
+### Logos project detail page
+
+The `/projects/logos/` (and `/project/logos/`) detail document renders through
+`src/logos-page.mjs` (called by `src/project-pages.mjs` for `slug === "logos"`)
+with the shared base stylesheet `/project-homepage/detail.css`, dedicated
+`/project-homepage/logos-detail.css`, and client module
+`/project-homepage/logos-detail.mjs`.
+
+- **Chrome & Visual System**: Mount the exact `zjz.one` Liquid Glass floating
+  top bar (`<nav class="top-bar">` powered by `top-bar.mjs`, `bar-backdrop.mjs`,
+  `glasswork/lens.mjs`, `glasswork/refract.mjs`, and `lenis.mjs`) over an
+  OpenAI-inspired light editorial layout (`#ffffff` primary canvas, `#f7f7f5`
+  alternating editorial bands, `OpenAI Sans` typography). Extend
+  `bar-backdrop.mjs` selectors cleanly for `.logos-surface` and editorial text
+  so WebKit samples the light canvas faithfully beneath the floating glass pill.
+  Expose five balanced links in the floating bar (`Overview`, `Taxonomy`,
+  `Engine`, `Workflow`, `Live ↗` to `https://vuelibre.com/logos/`), paired with
+  a minimal `zjz. / Projects / Logos` breadcrumb and primary `Visit
+  vuelibre.com/logos/ ↗` CTA in the Hero.
+- **Synced Showcase & Polished Narrative (`#overview`)**: Preserve the synced
+  live `https://vuelibre.com/logos/?embed=showcase` iframe beneath the Hero,
+  accompanied by concise metrics (`1.3M+` monthly Similarweb domains keyed by
+  immutable `rank_id`, `7,091+` published brands, `5` golden-ratio sizing tiers,
+  and `40`-segment official Apple App Icon squircle) and editorial copy
+  explaining why outdated crowdsourced archives (Fandom/Wikipedia) and
+  fragmented big-tech favicons necessitated an end-to-end agentic brand factory.
+- **Categorized Brand Taxonomy Showcase (`#taxonomy`)**: Present 20 live
+  published VueLibre brands (`https://vuelibre.com/logos/product/products/<sha256>.svg`)
+  filterable across five `Standard 5.174` classes (`Pictorial`, `Lettermark`,
+  `Wordmark`, `Contained`, `Emblem & Lockup`) with a surface mode switcher
+  (`Favicon Pair` displaying Circle + Apple Squircle side-by-side vs. `Brand
+  Lockup` displaying the full-aspect rectangle). Each class documents its
+  starting `φ`-tier (`0.786`, `0.740`, `0.887`, `0.835`) and automatic downshift
+  or field-expansion rule. Scope `img-src 'self' data: https://vuelibre.com` in
+  `src/handler.mjs` exclusively to `/project-homepage/detail-logos.html` so both
+  the Liquid Glass displacement lens and live VueLibre SVGs render under strict CSP.
+- **Deterministic Rendering & Visual-Centre Engine (`#engine`)**: Present four
+  crisp technical diagrams covering the `φ^(1/8)` 5-tier sizing ladder
+  (`0.697`–`0.887`) and occupancy/concentric decision tree, the exact
+  40-cubic-segment Apple App Icon squircle (`110.45 px` diagonal inset) &
+  3-member same-line chord envelope (`±0.002`), exact rational convex-hull
+  solidity (`A/H < 9535/10000`), and structural-consensus visual-centre
+  calibration (`body`, `1/4`-weighted open `accessory`, `<5%` `detail`,
+  three-scale painted contours, fourth-power span weighting, and iterative
+  refits holding chord ratio drift within `0.0015`).
+- **Animated Four-Stage Workflow Diagram (`#workflow`)**: Author
+  `docs/operations/logos-workflow.mmd` and its full-bleed 16:9 Notion-monochrome
+  animated SVG `/project-homepage/project-logos-workflow.svg` (`viewBox="0 0 1680 945"`,
+  `dur="18s"` SMIL flow pulses, exact visual sibling of `project-rag.svg` and
+  topology-verified in `tests/zjz-homepage.test.mjs`). Cover all four stages:
+  `01 / Monthly 1.3M+ Global Catalog`, `02 / Confidence-Ranked Discovery +
+  Cross-Validation`, `03 / Agentic Taxonomy + Deterministic Engine v5.174`, and
+  `04 / Human-in-the-Loop Preview + Markdown Evolution`.
 This presentation has no invented project descriptions.
 Unknown project paths stay 404. Do not change Workspace or VueLibre catalogue data,
 Selection, manufacture, publication, artwork, or running worker state.

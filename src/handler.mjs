@@ -9,6 +9,8 @@ const files = new Set([
   '/project-homepage/media-loader.mjs',
   '/project-homepage/project-viewer.mjs',
   '/project-homepage/detail.css',
+  '/project-homepage/logos-detail.css',
+  '/project-homepage/logos-detail.mjs',
   ...detailSlugs.map((slug) => `/project-homepage/detail-${slug}.html`),
   '/project-homepage/index.html',
   '/project-homepage/style.css',
@@ -66,7 +68,9 @@ export function createHandler() {
       response.headers.set('referrer-policy', 'strict-origin-when-cross-origin');
       const imageSource = ['/project-homepage/index.html', '/project-homepage/projects.html'].includes(url.pathname)
         ? "'self' data:"
-        : "'self'";
+        : url.pathname === '/project-homepage/detail-logos.html'
+          ? "'self' data: https://vuelibre.com"
+          : "'self'";
       const fontSource = url.pathname === '/project-homepage/index.html'
         ? "'self' https://cdn.prod.website-files.com"
         : "'self'";

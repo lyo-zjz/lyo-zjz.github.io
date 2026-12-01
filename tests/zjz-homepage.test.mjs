@@ -7,7 +7,7 @@ import { staticAssetResponse } from '../src/static-asset.mjs';
 
 const uiFiles = [
   'index.html', 'projects.html', 'directory.mjs', 'media-loader.mjs', 'project-viewer.mjs', 'signature-font.css', 'style.css',
-  'detail.css', 'app.mjs', 'lenis.mjs', 'top-bar.mjs', 'bar-backdrop.mjs',
+  'detail.css', 'logos-detail.css', 'logos-detail.mjs', 'app.mjs', 'lenis.mjs', 'top-bar.mjs', 'bar-backdrop.mjs',
   'glasswork/material.css', 'glasswork/lens.mjs', 'glasswork/refract.mjs',
 ];
 const paintingPath = '/project-homepage/soft-horizon.webp';
@@ -29,7 +29,8 @@ function demoMedia(slug) {
 }
 const homepageDemoMedia = ['student-archives', 'nodus', 'auvren', 'viarc', 'ios-ota'].flatMap(demoMedia);
 const ragDiagram = '/project-homepage/project-rag.svg';
-const directoryOnlyDemoMedia = [...demoMedia('cartofolio'), ...demoMedia('swiftui-ios'), ...demoMedia('cards'), ...demoMedia('roven'), [ragDiagram, 'image/svg+xml']];
+const logosWorkflowDiagram = '/project-homepage/project-logos-workflow.svg';
+const directoryOnlyDemoMedia = [...demoMedia('cartofolio'), ...demoMedia('swiftui-ios'), ...demoMedia('cards'), ...demoMedia('roven'), [ragDiagram, 'image/svg+xml'], [logosWorkflowDiagram, 'image/svg+xml']];
 const projectDemoMedia = [...homepageDemoMedia, ...directoryOnlyDemoMedia];
 const mediaBytes = new Map(await Promise.all([...visionMedia, ...projectDemoMedia].map(async ([path, type]) => [
   path, { body: await readFile(new URL(`../src/public${path}`, import.meta.url)), type },
@@ -184,6 +185,49 @@ test('RAG serves the full 16:9 diagram with the supplied Mermaid topology', asyn
   const directory = await (await fetchPage('/projects/')).text();
   assert.ok(detail.includes('class="detail-diagram" href="' + url + '"'));
   assert.ok([directory, detail].every(html => html.includes('class="project-preview-image" src="' + url + '"')));
+});
+
+test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and Mermaid-matched animated workflow', async () => {
+  const mermaid = await readFile(new URL('../docs/operations/logos-workflow.mmd', import.meta.url), 'utf8');
+  const svg = mediaBytes.get(logosWorkflowDiagram).body.toString();
+  assert.match(svg, /viewBox="0 0 1680 945"/);
+  assert.match(svg, /dur="18s"/);
+  for (const [prefix, pattern] of [
+    ['group', /^\s*subgraph (\w+)\["([^"]+)"\]/gm],
+    ['node', /^\s*(\w+)\["([^"]+)"\]/gm],
+  ]) {
+    const definitions = [...mermaid.matchAll(pattern)];
+    const ids = [...svg.matchAll(new RegExp(`id="${prefix}-(\\w+)"`, 'g'))].map(m => m[1]);
+    assert.deepEqual(ids.sort(), definitions.map(m => m[1]).sort());
+    for (const [, , label] of definitions) assert.ok(svg.includes('>' + label + '</text>'), label);
+  }
+  const connections = [...mermaid.matchAll(/^\s*(\w+) (-->|-\.->) (\w+)$/gm)];
+  const paths = [...svg.matchAll(/<path id="edge-(\w+-\w+)"[^>]*>/g)];
+  assert.deepEqual(paths.map(m => m[1]).sort(), connections.map(([, a, , b]) => a + '-' + b).sort());
+  for (const [, a, arrow, b] of connections) {
+    const path = paths.find(m => m[1] === a + '-' + b)[0];
+    assert.ok(path.includes('marker-end'), path);
+    assert.equal(path.includes('stroke-dasharray'), arrow === '-.->', path);
+  }
+
+  const response = await fetchPage('/projects/logos/');
+  assert.equal(response.status, 200);
+  const csp = response.headers.get('content-security-policy');
+  assert.match(csp, /img-src 'self' data: https:\/\/vuelibre\.com;/);
+  assert.match(csp, /frame-src 'self' https:\/\/vuelibre\.com;/);
+  const html = await response.text();
+  assert.match(html, new RegExp(`/project-homepage/logos-detail\\.css\\?ui=${revision}`));
+  assert.match(html, new RegExp(`/project-homepage/logos-detail\\.mjs\\?ui=${revision}`));
+  const workflowUrl = logosWorkflowDiagram + '?v=' + mediaVersions.get(logosWorkflowDiagram);
+  assert.ok(html.includes(workflowUrl), 'Logos page embeds hashed workflow SVG');
+  assert.match(html, /<nav class="top-bar" aria-label="Sections">/);
+  assert.equal([...html.matchAll(/class="logos-specimen"/g)].length, 20);
+  for (const category of ['pictorial', 'lettermark', 'wordmark', 'contained', 'emblem']) {
+    assert.ok(html.includes(`data-category="${category}"`), category);
+  }
+  assert.equal((await fetchPage('/project-homepage/logos-detail.css')).status, 200);
+  assert.equal((await fetchPage('/project-homepage/logos-detail.mjs')).status, 200);
+  assert.equal((await fetchPage(logosWorkflowDiagram)).status, 200);
 });
 
 test('the 1080p AV1 project demos fit within each existing 720p transfer budget', () => {
