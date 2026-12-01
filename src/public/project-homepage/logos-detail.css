@@ -743,17 +743,6 @@ html:has(.logos-page) {
   font-weight: 500;
   color: var(--ink);
 }
-.logos-lightbox-close {
-  appearance: none;
-  border: 1px solid var(--hairline-strong);
-  background: #ffffff;
-  color: var(--ink);
-  border-radius: 999px;
-  padding: 0.35rem 0.85rem;
-  font: 500 0.85rem/1.2 "OpenAI Sans", sans-serif;
-  cursor: pointer;
-}
-.logos-lightbox-close:hover { background: var(--surface-tint); }
 .logos-lightbox-stage {
   padding: 1rem;
   overflow: auto;

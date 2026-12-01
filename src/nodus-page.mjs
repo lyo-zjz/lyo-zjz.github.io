@@ -545,17 +545,11 @@ export function renderNodusDetail(project) {
               <figure class="nodus-arch-layer nodus-arch-macro">
                 <button type="button" class="nodus-diagram-trigger" data-lightbox-src="/project-homepage/project-nodus-arch-macro.svg" data-lightbox-title="Nodus Macro System Architecture" aria-label="Open macro system architecture diagram at full size" aria-haspopup="dialog">
                   <img src="/project-homepage/project-nodus-arch-macro.svg" alt="Nodus macro system architecture showing iPhone iOS 27 control plane, Viarc private Tailscale mesh and mTLS, four personal compute nodes running native Codex, Claude, and Antigravity harnesses, and centralized Shared, Event, Usage, and Orvia services" width="1680" height="945" loading="lazy" decoding="async">
-                  <span class="diagram-expand" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
-                  </span>
                 </button>
               </figure>
               <figure class="nodus-arch-layer nodus-arch-detail">
                 <button type="button" class="nodus-diagram-trigger" data-lightbox-src="/project-homepage/project-nodus-arch-detail.svg" data-lightbox-title="Nodus Detailed Multi-Device Subsystem Architecture" aria-label="Open detailed subsystem architecture diagram at full size" aria-haspopup="dialog">
                   <img src="/project-homepage/project-nodus-arch-detail.svg" alt="Nodus detailed subsystem architecture showing iPhone feature clients, Viarc Fleet v6 mTLS WebSockets, 4 FIFO Core lanes and WriterGate, Codex Gateway, Claude ACP Runtime, Antigravity ACP Server, per-device collectors, and Oracle Chicago PostgreSQL services" width="1680" height="945" loading="lazy" decoding="async">
-                  <span class="diagram-expand" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
-                  </span>
                 </button>
               </figure>
             </div>
@@ -640,9 +634,6 @@ export function renderNodusDetail(project) {
                       </div>
                       <button type="button" class="nodus-diagram-trigger" data-lightbox-src="/project-homepage/project-nodus-thread-sync.svg" data-lightbox-title="Nodus Thread Runtime Sync & Per-Turn Block Caching" aria-label="Open Thread Runtime Sync diagram at full size" aria-haspopup="dialog">
                         <img src="/project-homepage/project-nodus-thread-sync.svg" alt="Per-turn block sync architecture diagram showing Selected Live Lane timeline/v5, Priority Block Scheduler history-cache/v2, Core 4 FIFO lanes and Codex 1-item quantum, and RFC 8785 JCS SHA-256 SQLite v20 stop-and-wait commits" width="1680" height="945" loading="lazy" decoding="async">
-                        <span class="diagram-expand" aria-hidden="true">
-                          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
-                        </span>
                       </button>
                     </div>
                   </div>
@@ -854,7 +845,7 @@ export function renderNodusDetail(project) {
   <dialog class="nodus-lightbox" id="nodus-lightbox" aria-label="Architecture diagram full view">
     <div class="nodus-lightbox-bar">
       <span id="nodus-lightbox-title">Nodus Architecture Diagram</span>
-      <button type="button" class="nodus-lightbox-close" id="nodus-lightbox-close" aria-label="Close diagram">Close ✕</button>
+      <button type="button" class="diagram-close" id="nodus-lightbox-close" aria-label="Close diagram">Close</button>
     </div>
     <div class="nodus-lightbox-stage">
       <img id="nodus-lightbox-img" src="/project-homepage/project-nodus-arch-macro.svg" alt="Nodus architecture diagram full view" width="1680" height="945">

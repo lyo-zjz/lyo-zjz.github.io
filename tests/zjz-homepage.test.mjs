@@ -179,6 +179,19 @@ test('project names are plain text and each demo has separate zoom and page cont
   assert.equal((await fetchPage('/project-homepage/project-viewer.mjs')).status, 200);
 });
 
+test('detail diagrams keep their full-size actions without boxed expand icons or close crosses', async () => {
+  for (const slug of ['nodus', 'logos', 'rag']) {
+    const html = await (await fetchPage('/projects/' + slug + '/')).text();
+    assert.doesNotMatch(html, /class="diagram-expand"/);
+    if (slug === 'rag') {
+      assert.match(html, /<a class="detail-diagram"[^>]*><img[^>]*><\/a>/);
+    } else {
+      assert.match(html, /aria-haspopup="dialog"/);
+      assert.match(html, /<button[^>]*aria-label="Close diagram"[^>]*>Close<\/button>/);
+    }
+  }
+});
+
 test('RAG serves the full 16:9 diagram with the supplied Mermaid topology', async () => {
   const mermaid = await readFile(new URL('../docs/operations/rag-memory.mmd', import.meta.url), 'utf8');
   const svg = mediaBytes.get(ragDiagram).body.toString();

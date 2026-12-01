@@ -165,7 +165,7 @@ function previewMedia(project, interactive = false) {
     const { src, alt, width, height } = project.previewImage;
     const image = `<img class="project-preview-image" src="${text(src)}" alt="${text(alt)}" width="${width}" height="${height}" loading="lazy" decoding="async">`;
     if (!interactive) return image;
-    return `<a class="detail-diagram" href="${text(src)}" aria-label="Open ${text(project.name)} diagram at full size">${image}<span class="diagram-expand" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></span></a>`;
+    return `<a class="detail-diagram" href="${text(src)}" aria-label="Open ${text(project.name)} diagram at full size">${image}</a>`;
   }
   return '';
 }

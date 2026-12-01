@@ -114,19 +114,20 @@ html { scroll-behavior: smooth; }
 .detail-diagram { cursor: zoom-in; }
 .detail-diagram img { object-fit: contain; }
 .detail-diagram:focus-visible { outline-offset: -3px; }
-.diagram-expand {
-  position: absolute;
-  right: .65rem;
-  bottom: .65rem;
-  display: grid;
-  place-items: center;
-  width: 2rem;
-  height: 2rem;
-  border: 1px solid #c9d2d8;
-  border-radius: 50%;
-  background: #fff;
-  color: #22394c;
+.detail-diagram, .nodus-diagram-trigger, .logos-workflow-trigger, .diagram-close {
+  -webkit-tap-highlight-color: transparent;
 }
+.diagram-close {
+  appearance: none;
+  min-height: 44px;
+  padding: 0 .25rem;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.diagram-close:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: .2em; }
 .hero h1 {
   max-width: 48rem;
   margin: 0;

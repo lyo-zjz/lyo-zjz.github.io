@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.14.1
+Document version: 3.15.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -619,22 +619,20 @@ homepage footer `.project-thumbnail` tiles proportionally scaled Apple corners
 (`--work-thumb-radius`: `12 px` below 1024 px, `clamp(10 px, 0.972222vw, 18 px)`
 from 1024 px up, `corner-shape: squircle`).
 On the homepage and in the Projects directory, project names are plain headings.
-Clicking or tapping the preview surface, including its empty space, opens the
-same demo in a native modal on the current page. The original player returns to
-its tile on close. Escape, the close button and tapping the surrounding
-backdrop dismiss the modal and return keyboard focus to the preview.
-Only the top-right arrow links to `/projects/{slug}/`. Featured rows, footer
-thumbnails and directory rows use the same controls. Each arrow is a
-top-right frosted/liquid-glass rounded-square redirect badge
-(`.project-redirect`) containing the Apple SF Symbol `arrow.up.right` (Semibold)
-vector glyph. Both the badge inset and corner radius obey Apple’s concentric
-geometry (`--work-redirect-radius: calc(var(--work-media-radius) - var(--work-redirect-inset))`:
-`12 px` radius at `12 px` inset inside `24 px` outer corners at 1440 px desktop;
-`10 px` radius at `8 px` inset inside `18 px` outer corners on mobile). On
-hover-capable fine-pointer devices, reveal the badge when hovering or focusing
-the `.project-preview` (with a subtle 45° arrow nudge on hover, fading cleanly
-as homepage strips fold via `--band`); on touch / non-hover devices, keep the
-badge lightly visible (`opacity: 0.84`). In each compact half, size the preview from the row’s
+The full preview opens the existing player in a native dialog. In the ordinary
+tile, a bare top-right arrow links to the project detail page. Reveal the
+arrow on mouse hover or keyboard focus and keep it visible for touch. Its
+hit area is independent of its glyph. Mouse and touch activation do not
+paint a selection frame. Tab focus shows a short, underlined action label.
+
+In the enlarged viewer, leave the artwork clear. A click or tap anywhere
+on the demo or its backdrop closes it. Escape and the accessible Close demo
+action also dismiss it. Return the same player and keyboard focus to the
+original tile. Featured previews, footer thumbnails and directory rows share
+this behavior. The scrollable Nodus and Logos diagrams retain a plain Close
+text action; the RAG diagram links directly to its full-size SVG.
+
+In each compact half, size the preview from the row’s
 inner height and derive its width at 16:9. Give the caption the remaining
 space. Keep the natural width and size of the title lettering. Reserve enough
 space for the longest word in the first title, and keep “Student Archives”

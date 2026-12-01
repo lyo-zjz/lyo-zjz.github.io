@@ -483,9 +483,6 @@ export function renderLogosDetail(project) {
         <div class="logos-workflow-frame">
           <button type="button" class="logos-workflow-trigger" id="logos-workflow-zoom" aria-label="Open Logos workflow architecture diagram at full size" aria-haspopup="dialog">
             <img class="logos-workflow-svg" src="/project-homepage/project-logos-workflow.svg" alt="Logos four-stage workflow architecture showing monthly 1.3M+ consolidated global web catalog, confidence-ranked multi-source discovery and cross-validation, agentic taxonomy and deterministic rendering engine, and human-in-the-loop Workspace Preview with Markdown specification evolution" width="1680" height="945" loading="lazy" decoding="async">
-            <span class="diagram-expand" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
-            </span>
           </button>
         </div>
 
@@ -528,7 +525,7 @@ export function renderLogosDetail(project) {
   <dialog class="logos-lightbox" id="logos-lightbox" aria-label="Logos workflow diagram full view">
     <div class="logos-lightbox-bar">
       <span>Logos End-to-End Agentic &amp; Deterministic Workflow</span>
-      <button type="button" class="logos-lightbox-close" id="logos-lightbox-close" aria-label="Close diagram">Close ✕</button>
+      <button type="button" class="diagram-close" id="logos-lightbox-close" aria-label="Close diagram">Close</button>
     </div>
     <div class="logos-lightbox-stage">
       <img src="/project-homepage/project-logos-workflow.svg" alt="Logos workflow architecture full view" width="1680" height="945">

@@ -6,8 +6,6 @@ const close = document.createElement('button');
 close.type = 'button';
 close.className = 'project-demo-close';
 close.setAttribute('aria-label', 'Close demo');
-close.textContent = '×';
-close.autofocus = true;
 dialog.append(close);
 
 // WebKit otherwise redirects a tap on a plain caption to the nearby thumbnail.
@@ -32,14 +30,13 @@ document.addEventListener('click', event => {
   tile = player.parentElement;
   tile.closest('.projects').append(dialog);
   dialog.setAttribute('aria-label', tile.closest('li').querySelector('h2, h3').textContent + ' demo');
+  close.autofocus = event.detail === 0;
+  dialog.autofocus = !close.autofocus;
   dialog.showModal();
   movePlayer(dialog);
 });
 
 close.addEventListener('click', () => dialog.close());
-dialog.addEventListener('click', event => {
-  if (event.target === dialog) dialog.close();
-});
 dialog.addEventListener('close', () => {
   movePlayer(tile);
   dialog.remove();

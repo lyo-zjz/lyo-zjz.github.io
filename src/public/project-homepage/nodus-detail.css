@@ -1259,17 +1259,6 @@ html:has(.nodus-page) {
   font-weight: 500;
   color: var(--ink);
 }
-.nodus-lightbox-close {
-  appearance: none;
-  border: 1px solid var(--hairline-strong);
-  background: #ffffff;
-  color: var(--ink);
-  border-radius: 999px;
-  padding: 0.35rem 0.85rem;
-  font: 500 0.85rem/1.2 "OpenAI Sans", sans-serif;
-  cursor: pointer;
-}
-.nodus-lightbox-close:hover { background: var(--surface-tint); }
 .nodus-lightbox-stage {
   padding: 1rem;
   overflow: auto;
