@@ -1,0 +1,61 @@
+flowchart TD
+    subgraph APP["01 / iPhone Client Modules"]
+        CHAT["DeviceChatLiveSession (timeline/v5)"]
+        HCAC["HistoryCacheCoordinator (SQLite v20)"]
+        SPAC["Files Miller Columns (browse-v1)"]
+        HUBV["Event Hub + Project Telemetry"]
+        USGV["Usage Ledger + Account Quota"]
+    end
+
+    subgraph NET["02 / Direct Authenticated Transport"]
+        FLTM["Viarc Fleet Manifest v6"]
+        WSS["Direct Core WSS (127.0.0.1:8791)"]
+    end
+
+    subgraph CORE["03 / Per-Device Nodus Core + Native Harnesses"]
+        LANE["4 FIFO Request Lanes + RTT Writer"]
+        WGAT["WriterGate + Action Journal"]
+        CDXG["Nodus Codex Gateway"]
+        CLDR["Nodus Claude Runtime (ACP)"]
+        AGYS["Antigravity ACP Server"]
+        SSYN["Shared Sync Worker (10s Poll)"]
+        ECOL["Event Collector (fact-extract v4)"]
+        UCOL["Usage + Archive Collectors"]
+    end
+
+    subgraph CHGO["04 / Oracle Chicago Services + Storage"]
+        SHAR["lyo-nodus-shared (OAuth Auto-Renew)"]
+        EVTA["lyo-nodus-event-authority (LISTEN/NOTIFY)"]
+        USGA["lyo-nodus-token-usage (28-Col Postgres)"]
+        ORVI["Orvia (GitHub + gpt-6.2-sol Audits)"]
+        AUVR["Auvren Agent Access + Cloud Broker"]
+        APNS["Signed APN Push + Zstd NAS Archives"]
+    end
+
+    CHAT --> FLTM
+    HCAC --> FLTM
+    SPAC --> FLTM
+    FLTM --> WSS
+    WSS --> LANE
+    LANE --> WGAT
+    WGAT --> CDXG
+    WGAT --> CLDR
+    WGAT --> AGYS
+    CDXG --> ECOL
+    CLDR --> ECOL
+    AGYS --> ECOL
+    CDXG -.-> UCOL
+    CLDR -.-> UCOL
+    AGYS -.-> UCOL
+    ECOL --> EVTA
+    UCOL --> USGA
+    SHAR -.-> SSYN
+    SSYN -.-> CDXG
+    SSYN -.-> CLDR
+    SSYN -.-> AGYS
+    AUVR -.-> WGAT
+    EVTA --> HUBV
+    ORVI --> HUBV
+    USGA --> USGV
+    EVTA -.-> APNS
+    UCOL -.-> APNS

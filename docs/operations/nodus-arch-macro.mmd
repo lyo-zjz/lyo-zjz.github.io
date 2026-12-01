@@ -1,0 +1,49 @@
+flowchart TD
+    subgraph CTRL["01 / Mobile Control Plane (iOS 27)"]
+        IPH["Nodus iOS App"]
+        SQL["SQLite v20 Block Cache"]
+        DISP["User-Directed Dispatch"]
+    end
+
+    subgraph MESH["02 / Private Zero-Exposure Network"]
+        VIARC["Viarc Private Mesh (Tailscale)"]
+        MTLS["Ed25519 + Short-Lived mTLS"]
+    end
+
+    subgraph FLEET["03 / Distributed Personal Compute Fleet"]
+        MACM["Mac mini Core"]
+        MACA["MacBook Air Core"]
+        WIND["Win Desktop GPU + NAS"]
+        CHIC["Oracle Chicago Core"]
+        HARN["Native Harnesses (Codex / Claude / Antigravity)"]
+    end
+
+    subgraph DATA["04 / Centralized Lifecycle Data Plane"]
+        SHRD["Shared Hub (AGENTS.md + Skills + OAuth)"]
+        EVNT["Event Authority"]
+        USGE["Usage Financial Ledger"]
+        ORVA["Orvia Project Audits"]
+    end
+
+    IPH --> SQL
+    IPH --> DISP
+    DISP --> VIARC
+    VIARC --> MTLS
+    MTLS --> MACM
+    MTLS --> MACA
+    MTLS --> WIND
+    MTLS --> CHIC
+    MACM --> HARN
+    MACA --> HARN
+    WIND --> HARN
+    CHIC --> HARN
+    HARN -.-> EVNT
+    HARN -.-> USGE
+    SHRD -.-> MACM
+    SHRD -.-> MACA
+    SHRD -.-> WIND
+    SHRD -.-> CHIC
+    IPH --> SHRD
+    EVNT --> IPH
+    USGE --> IPH
+    ORVA --> IPH

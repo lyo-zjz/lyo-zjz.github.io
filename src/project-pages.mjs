@@ -1,4 +1,5 @@
 import { logosCatalogMediaPaths, renderLogosDetail } from './logos-page.mjs';
+import { nodusMediaPaths, renderNodusDetail } from './nodus-page.mjs';
 
 const projects = [
   {
@@ -147,6 +148,7 @@ export const projectMediaPaths = [
   }),
   '/project-homepage/project-logos-workflow.svg',
   ...logosCatalogMediaPaths,
+  ...nodusMediaPaths,
 ];
 
 function previewMedia(project, interactive = false) {
@@ -197,6 +199,7 @@ export function renderProjectDetail(html, slug) {
   const project = projects.find(item => item.slug === slug);
   if (!project) throw new Error('Unknown project detail: ' + slug);
   if (slug === 'logos') return renderLogosDetail(project);
+  if (slug === 'nodus') return renderNodusDetail(project);
   const media = previewMedia(project, true);
   const demo = media ? `<section class="detail-demo" aria-label="${text(project.name)} demo"><div class="detail-demo-frame">${media}</div></section>` : '';
   return html

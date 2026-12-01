@@ -7,7 +7,7 @@ import { staticAssetResponse } from '../src/static-asset.mjs';
 
 const uiFiles = [
   'index.html', 'projects.html', 'directory.mjs', 'media-loader.mjs', 'project-viewer.mjs', 'signature-font.css', 'style.css',
-  'detail.css', 'logos-detail.css', 'logos-detail.mjs', 'app.mjs', 'lenis.mjs', 'top-bar.mjs', 'bar-backdrop.mjs',
+  'detail.css', 'logos-detail.css', 'logos-detail.mjs', 'nodus-detail.css', 'nodus-detail.mjs', 'app.mjs', 'lenis.mjs', 'top-bar.mjs', 'bar-backdrop.mjs',
   'glasswork/material.css', 'glasswork/lens.mjs', 'glasswork/refract.mjs',
 ];
 const paintingPath = '/project-homepage/soft-horizon.webp';
@@ -34,9 +34,22 @@ const logosCatalogMedia = [
   'tiktok-horizontal', 'tiktok-vertical', 'youtube-pictorial', 'netflix-lettermark', 'sony-wordmark',
   'instagram-contained-symbol', 'linkedin-contained-lettermark', 'imdb-contained-wordmark', 'harvard-emblem',
 ].map((name) => [`/project-homepage/logos-catalog/${name}.svg`, 'image/svg+xml']);
+const nodusDiagrams = [
+  ['nodus-arch-macro.mmd', '/project-homepage/project-nodus-arch-macro.svg'],
+  ['nodus-arch-detail.mmd', '/project-homepage/project-nodus-arch-detail.svg'],
+  ['nodus-thread-sync.mmd', '/project-homepage/project-nodus-thread-sync.svg'],
+];
+const nodusDetailMedia = [
+  ...nodusDiagrams.map(([, path]) => [path, 'image/svg+xml']),
+  ...['ui-thread', 'ui-sidebar', 'ui-model-slider', 'ui-context-menu', 'ui-devices', 'ui-settings', 'nodus-icon',
+    'demo-ui-motion', 'demo-events', 'demo-files', 'demo-usage',
+  ].map((name) => [`/project-homepage/nodus/${name}.webp`, 'image/webp']),
+  ...['demo-ui-motion', 'demo-events', 'demo-files', 'demo-usage']
+    .map((name) => [`/project-homepage/nodus/${name}.mp4`, 'video/mp4']),
+];
 const directoryOnlyDemoMedia = [
   ...demoMedia('cartofolio'), ...demoMedia('swiftui-ios'), ...demoMedia('cards'), ...demoMedia('roven'),
-  [ragDiagram, 'image/svg+xml'], [logosWorkflowDiagram, 'image/svg+xml'], ...logosCatalogMedia,
+  [ragDiagram, 'image/svg+xml'], [logosWorkflowDiagram, 'image/svg+xml'], ...logosCatalogMedia, ...nodusDetailMedia,
 ];
 const projectDemoMedia = [...homepageDemoMedia, ...directoryOnlyDemoMedia];
 const mediaBytes = new Map(await Promise.all([...visionMedia, ...projectDemoMedia].map(async ([path, type]) => [
@@ -254,6 +267,57 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   assert.equal((await fetchPage('/project-homepage/logos-detail.css')).status, 200);
   assert.equal((await fetchPage('/project-homepage/logos-detail.mjs')).status, 200);
   assert.equal((await fetchPage(logosWorkflowDiagram)).status, 200);
+});
+
+test('Nodus detail serves scroll-zoom architecture, 5 parts, simulated 80%/83% Project UI, and Mermaid-matched SVGs', async () => {
+  for (const [mmdFile, svgPath] of nodusDiagrams) {
+    const mermaid = await readFile(new URL(`../docs/operations/${mmdFile}`, import.meta.url), 'utf8');
+    const svg = mediaBytes.get(svgPath).body.toString();
+    assert.match(svg, /viewBox="0 0 1680 945"/, svgPath);
+    assert.match(svg, /dur="18s"/, svgPath);
+    for (const [prefix, pattern] of [
+      ['group', /^\s*subgraph (\w+)\["([^"]+)"\]/gm],
+      ['node', /^\s*(\w+)\["([^"]+)"\]/gm],
+    ]) {
+      const definitions = [...mermaid.matchAll(pattern)];
+      const ids = [...svg.matchAll(new RegExp(`id="${prefix}-(\\w+)"`, 'g'))].map(m => m[1]);
+      assert.deepEqual(ids.sort(), definitions.map(m => m[1]).sort(), `${mmdFile} ${prefix}`);
+      for (const [, , label] of definitions) assert.ok(svg.includes('>' + label + '</text>'), `${mmdFile}: ${label}`);
+    }
+    const connections = [...mermaid.matchAll(/^\s*(\w+) (-->|-\.->) (\w+)$/gm)];
+    const paths = [...svg.matchAll(/<path id="edge-(\w+-\w+)"[^>]*>/g)];
+    assert.deepEqual(paths.map(m => m[1]).sort(), connections.map(([, a, , b]) => a + '-' + b).sort(), `${mmdFile} edges`);
+    for (const [, a, arrow, b] of connections) {
+      const path = paths.find(m => m[1] === a + '-' + b)[0];
+      assert.ok(path.includes('marker-end'), path);
+      assert.equal(path.includes('stroke-dasharray'), arrow === '-.->', path);
+    }
+  }
+
+  const response = await fetchPage('/projects/nodus/');
+  assert.equal(response.status, 200);
+  const csp = response.headers.get('content-security-policy');
+  assert.match(csp, /img-src 'self' data:;/);
+  const html = await response.text();
+  assert.match(html, new RegExp(`/project-homepage/nodus-detail\\.css\\?ui=${revision}`));
+  assert.match(html, new RegExp(`/project-homepage/nodus-detail\\.mjs\\?ui=${revision}`));
+  assert.match(html, /<nav class="top-bar" aria-label="Sections">/);
+  assert.ok(html.includes('$175K+'));
+  assert.ok(html.includes('id="architecture"'));
+  for (const partId of ['part-sync', 'part-ui', 'part-events-project', 'part-files', 'part-usage']) {
+    assert.ok(html.includes(`id="${partId}"`), partId);
+  }
+  assert.ok(html.includes('>80%</span>'), 'simulated Project UI displays 80% completion');
+  assert.ok(html.includes('83% active'), 'simulated Project UI displays 83% Git Pulse activity');
+  assert.ok(html.includes('Modules → Components → Atoms'), 'includes tokenized decomposition model');
+  assert.ok(html.includes('>ZJZ</a>'));
+  assert.doesNotMatch(html, /<video[^>]*\bautoplay\b/, 'all Nodus videos lazy-load');
+  for (const [mediaPath] of nodusDetailMedia) {
+    assert.ok(html.includes(`${mediaPath}?v=${mediaVersions.get(mediaPath)}`), `HTML includes hashed ${mediaPath}`);
+    assert.equal((await fetchPage(mediaPath)).status, 200, mediaPath);
+  }
+  assert.equal((await fetchPage('/project-homepage/nodus-detail.css')).status, 200);
+  assert.equal((await fetchPage('/project-homepage/nodus-detail.mjs')).status, 200);
 });
 
 test('the 1080p AV1 project demos fit within each existing 720p transfer budget', () => {

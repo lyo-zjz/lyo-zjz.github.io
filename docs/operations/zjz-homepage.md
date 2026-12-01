@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.13.1
+Document version: 3.14.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -258,6 +258,102 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   `01 / Monthly 1.3M+ Global Catalog`, `02 / Confidence-Ranked Discovery +
   Cross-Validation`, `03 / Agentic Taxonomy + Deterministic Engine v5.174`, and
   `04 / Human-in-the-Loop Preview + Markdown Evolution`.
+
+### Nodus project detail page
+
+The `/projects/nodus/` (and `/project/nodus/`) detail document renders through
+`src/nodus-page.mjs` (called by `src/project-pages.mjs` for `slug === "nodus"`)
+with the shared base stylesheet `/project-homepage/detail.css`, dedicated
+`/project-homepage/nodus-detail.css`, and client module
+`/project-homepage/nodus-detail.mjs`.
+
+- **Chrome, Scroll & Visual System**: Reuse the exact Logos light editorial
+  design language (`#ffffff` / `#f7f7f5` alternating surfaces, `OpenAI Sans`,
+  pure full-width Liquid Glass floating `<nav class="top-bar">` with zero
+  frosted half-mask, compact `--bar-type`, `ZJZ` breadcrumb and footer, and
+  `Lenis` `virtual-scroll` smooth scrolling with `scroll-behavior: auto`).
+  Admit `/project-homepage/detail-nodus.html` to `img-src 'self' data:` in
+  `src/handler.mjs` for the Liquid Glass displacement lens, and register
+  `.nodus-surface` and Nodus editorial headings in `bar-backdrop.mjs`. Expose
+  five balanced navigation anchors (`Overview`, `Architecture`, `Parts`,
+  `Philosophy`, `Projects`).
+- **Hero, Synced 4-Device Video & Core Thesis (`#overview`)**: Keep the
+  existing synced 4-device showcase video (`/project-homepage/project-nodus.mp4`,
+  `-1080p.mp4`, `-1080p-av1.mp4`, and poster `/project-homepage/project-nodus.webp`
+  driven by `media-loader.mjs`) in the Hero alongside four key engineering
+  metrics (`$175K+` token-tested philosophy, `< 3 s` per-turn thread history
+  sync, `3 Native` agent harnesses without rewrites, and `4 Nodes` on private
+  Viarc/Tailscale mesh). Frame Motivation around the three gaps in existing
+  tools (cluttered third-party UIs, linearly degrading thread sync, and neglect
+  of multi-device distributed compute + native Codex/Claude/Antigravity
+  harnesses) and six core engineering pillars: per-turn block sync, user-directed
+  distributed compute (explicit trade-off over fragile autonomous orchestrators),
+  zero-exposure private Tailscale mesh (`Viarc`), desk-free full mobile control,
+  Chicago auto-renewing credentials with one-tap multi-device switching, and the
+  centralized Shared `AGENTS.md` + Skills hub.
+- **Scroll-Driven Progressive Architecture (`#architecture`)**: Before the five
+  deep-dive Parts, mount a unified scroll-driven architecture stage pairing two
+  topology-verified 16:9 Notion-monochrome animated SVGs (`viewBox="0 0 1680 945"`,
+  `dur="18s"`):
+  (1) `docs/operations/nodus-arch-macro.mmd` → `/project-homepage/project-nodus-arch-macro.svg`
+  (Macro System Topology: iPhone Control Plane → Viarc Private Mesh → 4-Node
+  Fleet + Native Harnesses → Centralized Data Plane), and
+  (2) `docs/operations/nodus-arch-detail.mmd` → `/project-homepage/project-nodus-arch-detail.svg`
+  (Detailed Subsystem Architecture: `DeviceChatLiveSession`, `SQLite v20`,
+  `Files`, `Event Hub`, `Usage`, `Viarc Fleet v6`, `lyo-nodus-core` 4 FIFO
+  lanes + `WriterGate`, `Nodus Codex Gateway`, `Nodus Claude Runtime`,
+  `Antigravity ACP Server`, `Shared Sync`, `Event Collector`, `Usage + Archives`,
+  `Orvia`, `Auvren`, and `APN`). On desktop (`min-width: 960px`, motion
+  enabled), scrolling smoothly zooms and cross-transitions from the macro
+  topology into the detailed subsystem diagram inside a single sticky viewport
+  with interactive stage buttons and full-size lightbox inspection; mobile and
+  reduced-motion viewports present clean tab-switched/stacked diagrams with zero
+  scroll trapping.
+- **Five Vertical Parts with Horizontal Multi-Demo Stages (`#parts`)**: Stack
+  five vertical engineering Parts where multi-demo Parts glide horizontally:
+  1. **Part 01 — Thread Runtime Sync & Per-Turn Block Caching**: Desktop
+     sticky scroll-driven horizontal glide (plus direct buttons and mobile
+     horizontal swipe) starting on the live Thread operations UI capture
+     (`/project-homepage/nodus/ui-thread.webp`) and sliding left to reveal the
+     topology-verified animated Mermaid SVG
+     `/project-homepage/project-nodus-thread-sync.svg`
+     (`docs/operations/nodus-thread-sync.mmd`) illustrating `node-thread-timeline/v5`
+     (`page_limit=1`, 512-frame replay ring, 100 ms delta coalescing, writer
+     lease), `node-thread-history-cache/v2` (`P0 interactive + newest 8 turns`,
+     `P1 live`, `P2/P3 backfill`, 4-slot preemption), `Codex 1-item quantum`,
+     `64–512 KiB` RTT-paced bulk window, and RFC 8785 JCS SHA-256 SQLite v20
+     stop-and-wait commits.
+  2. **Part 02 — Mobile-First UI Design**: Horizontal multi-demo gallery
+     pairing a looping dynamic iPhone motion clip (`/project-homepage/nodus/demo-ui-motion.mp4`
+     + `.webp`) with five crisp static iOS 27 captures (`/project-homepage/nodus/ui-sidebar.webp`,
+     `ui-model-slider.webp`, `ui-context-menu.webp`, `ui-devices.webp`,
+     `ui-settings.webp`).
+  3. **Part 03 — Original Event Stream & Tokenized Project Architecture**:
+     Horizontal three-panel showcase combining: (a) the looping dynamic Event
+     Hub stream demo (`/project-homepage/nodus/demo-events.mp4` + `.webp`,
+     96-unit model-free extractive facts across User/Agent/Subagent tiers),
+     (b) an interactive high-fidelity simulated iPhone Project Hub demo modeled
+     on `Concentric Telemetry` (`80%` overall completion across `#5C6BFA`
+     Modules / `#B85CF2` Components / `#FF9414` Atoms rings with clickable
+     metric dots, real `/project-homepage/nodus/nodus-icon.webp`, `83%` active-day
+     Git Pulse heatmap with interactive `M / 3M / All` ranges, and `#29C780`
+     Verification Gates), and (c) an interactive `Modules → Components → Atoms`
+     tokenized decomposition explorer linking modules, components, verifiable
+     atoms, Git/Orvia evidence verifiers, and delivery gates.
+  4. **Part 04 — Remote Filesystem (`Files`)**: Looping iPhone recording
+     (`/project-homepage/nodus/demo-files.mp4` + `.webp`) showcasing 61.8%
+     golden-ratio Miller columns across physical Cores and Chicago cloud storage
+     (Garage S3, IDrive e2, Google Drive) with on-demand thumbnails and native
+     readers.
+  5. **Part 05 — Full-Lifecycle Usage Telemetry (`Usage`)**: Looping iPhone
+     recording (`/project-homepage/nodus/demo-usage.mp4` + `.webp`) showcasing
+     the 28-column append-only financial ledger, `Pulse` heatmap, 25-model
+     breakdown, per-event `Detail` cost rows with thread drilldown, and live
+     provider `Account` quotas.
+- **Closing Philosophy (`#philosophy`)**: Summarize the overarching capability
+  behind Nodus—full-lifecycle systems engineering, tokenized plugin-level
+  decomposition, and desk-free mobile control forged across `$175,000+` in
+  equivalent token consumption—above the `ZJZ` and `All projects ↗` footer.
 This presentation has no invented project descriptions.
 Unknown project paths stay 404. Do not change Workspace or VueLibre catalogue data,
 Selection, manufacture, publication, artwork, or running worker state.

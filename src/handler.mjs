@@ -11,6 +11,8 @@ const files = new Set([
   '/project-homepage/detail.css',
   '/project-homepage/logos-detail.css',
   '/project-homepage/logos-detail.mjs',
+  '/project-homepage/nodus-detail.css',
+  '/project-homepage/nodus-detail.mjs',
   ...detailSlugs.map((slug) => `/project-homepage/detail-${slug}.html`),
   '/project-homepage/index.html',
   '/project-homepage/style.css',
@@ -66,7 +68,7 @@ export function createHandler() {
       response.headers.set('cache-control', cacheControl);
       response.headers.set('x-content-type-options', 'nosniff');
       response.headers.set('referrer-policy', 'strict-origin-when-cross-origin');
-      const imageSource = ['/project-homepage/index.html', '/project-homepage/projects.html', '/project-homepage/detail-logos.html'].includes(url.pathname)
+      const imageSource = ['/project-homepage/index.html', '/project-homepage/projects.html', '/project-homepage/detail-logos.html', '/project-homepage/detail-nodus.html'].includes(url.pathname)
         ? "'self' data:"
         : "'self'";
       const fontSource = url.pathname === '/project-homepage/index.html'
