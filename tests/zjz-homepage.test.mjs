@@ -222,9 +222,11 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   assert.ok(html.includes(workflowUrl), 'Logos page embeds hashed workflow SVG');
   assert.match(html, /<nav class="top-bar" aria-label="Sections">/);
   assert.doesNotMatch(html, /Similarweb/i);
-  assert.equal([...html.matchAll(/class="mm-leaf"/g)].length, 8);
+  assert.doesNotMatch(html, /5\.174/);
+  assert.ok(html.includes('id="logos-apple-squircle"'));
+  assert.equal([...html.matchAll(/class="mm-leaf/g)].length, 13);
   assert.equal([...html.matchAll(/class="mm-ref-leaf"/g)].length, 3);
-  for (const branch of ['pictorial', 'lettermark', 'wordmark', 'contained', 'emblem-lockup']) {
+  for (const branch of ['lockup', 'lockup-horizontal', 'lockup-vertical', 'pictorial', 'lettermark', 'wordmark', 'contained', 'emblem', 'alternative']) {
     assert.ok(html.includes(`data-taxonomy="${branch}"`), branch);
   }
   for (const ref of ['site-favicon', 'apple-touch-icon', 'store-app-icons']) {
@@ -250,7 +252,7 @@ test('each project detail has both route prefixes, slash forms, and synced demo'
     assert.doesNotMatch(expected, /<!-- detail-/);
     assert.match(expected, new RegExp(`/project-homepage/detail\\.css\\?ui=${revision}`));
     assert.doesNotMatch(expected, /\/logos\/fonts\//);
-    if (slug === 'logos') assert.ok(expected.includes('src="https://vuelibre.com/logos/?embed=showcase"'));
+    if (slug === 'logos') assert.ok(expected.includes('src="https://vuelibre.com/logos/"'));
     if (slug === 'manitoba-student-archives') {
       for (const [path] of demoMedia('student-archives')) {
         assert.ok(expected.includes(path + '?v=' + mediaVersions.get(path)), 'Detail rendition ' + path);

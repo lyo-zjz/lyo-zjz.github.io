@@ -1,7 +1,7 @@
 <!-- Full-bleed pure Notion monochrome systems workflow diagram of docs/operations/logos-workflow.mmd. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1680" height="945" viewBox="0 0 1680 945" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', 'SF Pro Text', sans-serif" fill="#37352F">
   <title id="title">Logos End-to-End Agentic &amp; Deterministic Workflow</title>
-  <desc id="desc">Four-stage Logos architecture: monthly 1.3M+ consolidated global web catalog with immutable rank_id, confidence-ranked multi-source discovery and live icon cross-validation, agentic taxonomy classification and deterministic golden-ratio optical rendering engine v5.174, and human-in-the-loop Workspace Preview with Markdown specification evolution and VueLibre publication.</desc>
+  <desc id="desc">Four-stage Logos architecture: monthly 1.3M+ consolidated global web catalog with immutable rank_id, confidence-ranked multi-source discovery and live icon cross-validation, agentic taxonomy classification and deterministic golden-ratio optical rendering engine, and human-in-the-loop Workspace Preview with Markdown specification evolution and VueLibre publication.</desc>
   <defs>
     <marker id="arr-solid" viewBox="0 0 8 8" refX="7" refY="4" markerUnits="userSpaceOnUse" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0.8 1.2L7.2 4L0.8 6.8L2.2 4Z" fill="#37352F"/></marker>
     <marker id="arr-dash" viewBox="0 0 8 8" refX="7" refY="4" markerUnits="userSpaceOnUse" markerWidth="7" markerHeight="7" orient="auto"><path d="M0.8 1.2L7.2 4L0.8 6.8L2.2 4Z" fill="#787774"/></marker>
@@ -171,13 +171,13 @@
       <g transform="translate(1299 139)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M-5.5-1.2L0.2-5.8H5.5V-0.5L-0.2 5.5L-5.5 0.2Z"/><circle cx="2.5" cy="-2.8" r="1.1" fill="#37352F"/></g></g>
       <text x="1321" y="143.5" font-size="13.2" font-weight="650" letter-spacing="-0.2" fill="#191918">Agentic Taxonomy Classifier</text>
       <text x="1286" y="172" font-size="11.1" font-weight="450" fill="#787774">Automated brand mark classification:</text>
-      <text x="1286" y="191" font-size="11.1" font-weight="450" fill="#787774">Pictorial · Lettermark (1–3) · Wordmark (4+)</text>
-      <text x="1286" y="210" font-size="11.1" font-weight="450" fill="#787774">Contained · Vertical Lockup · Emblem / Badge</text>
-      <text x="1286" y="229" font-size="11.1" font-weight="450" fill="#787774">Assigns canonical slot for deterministic engine</text>
-      <rect x="1286" y="310" width="58" height="18" rx="4" fill="#F1F1EF"/>
-      <text x="1315" y="322.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.6" font-weight="500" fill="#37352F">8 slots</text>
-      <rect x="1350" y="310" width="94" height="18" rx="4" fill="#F1F1EF"/>
-      <text x="1397" y="322.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.6" font-weight="500" fill="#37352F">Standard 5.174</text>
+      <text x="1286" y="191" font-size="11.1" font-weight="450" fill="#787774">Lockup (Horizontal / Vertical) · Pictorial</text>
+      <text x="1286" y="210" font-size="11.1" font-weight="450" fill="#787774">Lettermark · Wordmark · Contained · Emblem</text>
+      <text x="1286" y="229" font-size="11.1" font-weight="450" fill="#787774">Alternative variants &amp; canonical slot routing</text>
+      <rect x="1286" y="310" width="68" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="1320" y="322.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.6" font-weight="500" fill="#37352F">taxonomy</text>
+      <rect x="1360" y="310" width="78" height="18" rx="4" fill="#F1F1EF"/>
+      <text x="1399" y="322.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.6" font-weight="500" fill="#37352F">slot router</text>
       <rect x="1272" y="114" width="360" height="224" rx="8" fill="none" stroke="#0B0B0A" stroke-width="2.4" opacity="0">
         <animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.3778;0.3944;0.4417;1" values="0;0;0.96;0;0"/>
       </rect>

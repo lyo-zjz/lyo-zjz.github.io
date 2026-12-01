@@ -38,6 +38,7 @@ html:has(.logos-page) {
 }
 .logos-page::-webkit-scrollbar { display: none; }
 .logos-page main { isolation: isolate; }
+.logos-svg-defs { position: absolute; width: 0; height: 0; overflow: hidden; pointer-events: none; }
 
 /* Pure Liquid Glass floating bar */
 .top-bar {
@@ -276,6 +277,7 @@ html:has(.logos-page) {
 .logos-demo-frame {
   width: 100%;
   border: 1px solid var(--hairline);
+  corner-shape: round;
 }
 .logos-scroll-hint {
   position: absolute;
@@ -489,28 +491,19 @@ html:has(.logos-page) {
 .mm-root {
   position: relative;
   flex: 0 0 auto;
-  display: flex;
-  flex-direction: column;
-  gap: 0.15rem;
-  padding: 0.85rem 1.2rem;
-  border-radius: 0.75rem;
-  background: #161616;
-  color: #ffffff;
-  min-width: 9.5rem;
-}
-.mm-root-subtle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.72rem 1.25rem;
+  border-radius: 0.7rem;
   background: #ffffff;
   color: var(--ink);
-  border: 1.5px solid var(--ink);
-}
-.mm-root-kicker {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.7rem;
-  opacity: 0.72;
-  letter-spacing: 0.01em;
+  border: 1.5px solid var(--tree-line);
+  min-width: 7.75rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
 }
 .mm-root-title {
-  font-size: 1rem;
+  font-size: 0.96rem;
   font-weight: 600;
   letter-spacing: -0.02em;
 }
@@ -585,17 +578,18 @@ html:has(.logos-page) {
   align-items: center;
   justify-content: space-between;
   gap: 1.25rem;
-  padding: 0.55rem 0.85rem 0.55rem 1rem;
+  padding: 0.5rem 0.75rem 0.5rem 1rem;
   border-radius: 0.75rem;
   background: #ffffff;
   border: 1px solid var(--hairline);
-  min-width: 23.5rem;
+  min-width: 22.5rem;
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
 }
-.mm-leaf-info {
-  display: flex;
-  flex-direction: column;
-  gap: 0.2rem;
+.mm-leaf-note {
+  justify-content: flex-start;
+  gap: 0.45rem 0.9rem;
+  flex-wrap: wrap;
+  padding: 0.58rem 1rem;
 }
 .mm-node-title {
   font-size: 0.925rem;
@@ -603,11 +597,6 @@ html:has(.logos-page) {
   letter-spacing: -0.015em;
   color: var(--ink);
   white-space: nowrap;
-}
-.mm-tier {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.74rem;
-  color: var(--muted);
 }
 .mm-example {
   display: inline-flex;
@@ -617,21 +606,51 @@ html:has(.logos-page) {
   border-radius: 0.6rem;
   background: var(--specimen-bg);
 }
+.mm-tile-shadow {
+  display: inline-flex;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.1));
+}
 .mm-tile {
   width: 2.15rem;
   height: 2.15rem;
   display: block;
   overflow: hidden;
   background: #ffffff;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08), inset 0 0 0 0.5px rgba(0, 0, 0, 0.06);
 }
 .mm-tile-circle { border-radius: 50%; }
-.mm-tile-squircle { border-radius: 22.37%; corner-shape: squircle; }
+.mm-tile-squircle { clip-path: url(#logos-apple-squircle); }
 .mm-tile img {
   width: 100%;
   height: 100%;
   display: block;
   object-fit: contain;
+}
+.mm-lockup-tile {
+  height: 2.15rem;
+  min-width: 4.8rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 0.45rem;
+  background: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06), inset 0 0 0 0.5px rgba(0, 0, 0, 0.06);
+}
+.mm-lockup-tile img {
+  max-height: 1.55rem;
+  max-width: 5.2rem;
+  width: auto;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+.mm-lockup-tall {
+  min-width: 2.6rem;
+  padding: 0.18rem 0.45rem;
+}
+.mm-lockup-tall img {
+  max-height: 1.8rem;
+  max-width: 2rem;
 }
 .mm-example-name {
   font-size: 0.8rem;

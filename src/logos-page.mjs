@@ -1,11 +1,38 @@
 const VUELIBRE_BASE = 'https://vuelibre.com/logos/product/products/';
 
+const APPLE_SQUIRCLE_PATH =
+  'M1 0.635742 C1 0.649651 1 0.663558 0.999918 0.677467 C0.99985 0.689182 0.999716 0.700894 0.999398 0.712606 C0.998706 0.738128 0.997204 0.76387 0.992668 0.789108 C0.988065 0.814711 0.980555 0.838539 0.968714 0.861801 C0.957076 0.884665 0.941869 0.905587 0.923728 0.923728 C0.905587 0.941869 0.884665 0.957076 0.861801 0.968714 C0.838539 0.980555 0.814711 0.988065 0.789108 0.992668 C0.76387 0.997204 0.738128 0.998706 0.712606 0.999398 C0.700894 0.999716 0.689182 0.99985 0.677467 0.999918 C0.663558 1 0.649651 1 0.635742 1 L0.364258 1 C0.350349 1 0.336442 1 0.322533 0.999918 C0.310818 0.99985 0.299105 0.999716 0.287393 0.999398 C0.261873 0.998706 0.23613 0.997204 0.210892 0.992668 C0.185289 0.988065 0.161461 0.980555 0.138199 0.968714 C0.115336 0.957076 0.094413 0.941869 0.076272 0.923728 C0.058131 0.905587 0.042925 0.884665 0.031286 0.861801 C0.019446 0.838539 0.011934 0.814711 0.007333 0.789108 C0.002796 0.76387 0.001294 0.738128 0.000602 0.712606 C0.000284 0.700894 0.000149 0.689182 0.000082 0.677467 C0 0.663558 0 0.649651 0 0.635742 L0 0.364258 C0 0.350349 0 0.336442 0.000082 0.322533 C0.000149 0.310818 0.000284 0.299105 0.000602 0.287393 C0.001294 0.261873 0.002796 0.23613 0.007333 0.210892 C0.011934 0.185289 0.019446 0.161461 0.031286 0.138199 C0.042925 0.115336 0.058131 0.094413 0.076272 0.076272 C0.094413 0.058131 0.115336 0.042925 0.138199 0.031286 C0.161461 0.019446 0.185289 0.011934 0.210892 0.007333 C0.23613 0.002796 0.261873 0.001294 0.287393 0.000601 C0.299105 0.000284 0.310818 0.000149 0.322533 0.000082 C0.336442 0 0.350349 0 0.364258 0 L0.635742 0 C0.649651 0 0.663558 0 0.677467 0.000082 C0.689182 0.000149 0.700894 0.000284 0.712606 0.000601 C0.738128 0.001294 0.76387 0.002796 0.789108 0.007333 C0.814711 0.011934 0.838539 0.019446 0.861801 0.031286 C0.884665 0.042925 0.905587 0.058131 0.923728 0.076272 C0.941869 0.094413 0.957076 0.115336 0.968714 0.138199 C0.980555 0.161461 0.988065 0.185289 0.992668 0.210892 C0.997204 0.23613 0.998706 0.261873 0.999398 0.287393 C0.999716 0.299105 0.99985 0.310818 0.999918 0.322533 C1 0.336442 1 0.350349 1 0.364258 Z';
+
 const TAXONOMY_TREE = [
+  {
+    id: 'lockup',
+    label: 'Lockup',
+    children: [
+      {
+        id: 'lockup-horizontal',
+        label: 'Horizontal Lockup',
+        example: {
+          kind: 'rect',
+          name: 'OpenAI',
+          rect: 'a91e96578c674da0b356120b2f1aa3f68583975a43171ff280d2caa7d0f9d70b.svg',
+        },
+      },
+      {
+        id: 'lockup-vertical',
+        label: 'Vertical Lockup',
+        example: {
+          kind: 'rect-tall',
+          name: 'Tesla',
+          rect: '67bc98d5a027a5606eb6216deb7bf42e4c42d6c2ecb77efa30c4a406984b4443.svg',
+        },
+      },
+    ],
+  },
   {
     id: 'pictorial',
     label: 'Pictorial',
-    tier: 'φ 0.786 · ↓0.740',
     example: {
+      kind: 'pair',
       name: 'Apple',
       circle: '06bff0b8401c23c99f3ddec6d041ca604a9118c4fb42f5520d0004436b357fc5.svg',
       square: '52af9d676fde93964df75dde23ccedbf95446e44dc32bfc7c2b9839a3a64a4a8.svg',
@@ -13,9 +40,9 @@ const TAXONOMY_TREE = [
   },
   {
     id: 'lettermark',
-    label: 'Lettermark (1–3)',
-    tier: 'φ 0.786 · ↓0.740',
+    label: 'Lettermark',
     example: {
+      kind: 'pair',
       name: 'Netflix',
       circle: '7863073c4585f5ab037496ab68d89b7135db934762bc0574ab1e64f1bea1d777.svg',
       square: 'dd1a16895b66239e3e75cbb59c65d3e041167d16366601c2b35f0fa0507e5206.svg',
@@ -23,9 +50,9 @@ const TAXONOMY_TREE = [
   },
   {
     id: 'wordmark',
-    label: 'Wordmark (4+)',
-    tier: 'φ 0.887',
+    label: 'Wordmark',
     example: {
+      kind: 'pair',
       name: 'Sony',
       circle: '73dfcb891b216050453ba5cebf8cfca96775ebd7b964efd64659a33ee810fffa.svg',
       square: 'aa528c6062a67c19a12b3f76db145e14b95b28064d994ddf4cc55f90fc9917b2.svg',
@@ -38,8 +65,8 @@ const TAXONOMY_TREE = [
       {
         id: 'contained-symbol',
         label: 'Symbol',
-        tier: 'φ 0.740',
         example: {
+          kind: 'pair',
           name: 'Instagram',
           circle: 'b922ec339fd8c43f9b8a330a75ce983008fef7ddcc1b5312db5028547f682660.svg',
           square: 'dd139b24e1b570a771b5570d6ad5bfd8013a59a3c36c1e10fadc53126b75f839.svg',
@@ -48,8 +75,8 @@ const TAXONOMY_TREE = [
       {
         id: 'contained-lettermark',
         label: 'Lettermark',
-        tier: 'φ 0.740',
         example: {
+          kind: 'pair',
           name: 'LinkedIn',
           circle: 'e3e03d556a2ea93d9cfbdc3bec802f40c2bc0d11f20e85469df9e35371f51944.svg',
           square: '93c0ac542fe1e580217d21e7eef156e02e6d8d6b1213b060efa061de21dd8560.svg',
@@ -58,8 +85,8 @@ const TAXONOMY_TREE = [
       {
         id: 'contained-wordmark',
         label: 'Wordmark',
-        tier: 'φ 0.887',
         example: {
+          kind: 'pair',
           name: 'IMDb',
           circle: '9d8b6b22bd257ff1a6d7843992429795fa970c6a87d7392432703987cdaa0868.svg',
           square: 'ab183c94e16b568812f6cb6c4d6f36fc97d64f97de1d4a732cd0890da960c483.svg',
@@ -68,29 +95,23 @@ const TAXONOMY_TREE = [
     ],
   },
   {
-    id: 'emblem-lockup',
-    label: 'Emblem & Lockup',
+    id: 'emblem',
+    label: 'Emblem',
+    example: {
+      kind: 'pair',
+      name: 'Harvard',
+      circle: '206cf8173c1553e37c62398a75d7ea209c05d1aedde1498df92d9b68a1ec0f7f.svg',
+      square: 'e0fa5e371e57fdff2a7c3b896f22ec204f24cc5e38dda8553445b7aaf701d127.svg',
+    },
+  },
+  {
+    id: 'alternative',
+    label: 'Alternative',
     children: [
-      {
-        id: 'emblem',
-        label: 'Emblem / Badge',
-        tier: 'φ 0.835',
-        example: {
-          name: 'Harvard',
-          circle: '206cf8173c1553e37c62398a75d7ea209c05d1aedde1498df92d9b68a1ec0f7f.svg',
-          square: 'e0fa5e371e57fdff2a7c3b896f22ec204f24cc5e38dda8553445b7aaf701d127.svg',
-        },
-      },
-      {
-        id: 'lockup',
-        label: 'Lockup',
-        tier: 'φ 0.786 / 0.740',
-        example: {
-          name: 'Adidas',
-          circle: '976d42c363aa06da0c96ae7f724743fe71d60865e17f19e4f5cf30bff4be6d7a.svg',
-          square: '30f697e41228cc76d69bd27ac46abc77c7163dfc1596c9deebf06f42569dc473.svg',
-        },
-      },
+      { id: 'alt-monochrome', label: 'Monochrome', note: 'Single-ink light & dark adaptation' },
+      { id: 'alt-secondary', label: 'Alternative Mark', note: 'Secondary or regional official artwork' },
+      { id: 'alt-parent', label: 'Parent Brand', note: 'Umbrella corporate identity' },
+      { id: 'alt-sub', label: 'Sub-brand', note: 'Product-line identity' },
     ],
   },
 ];
@@ -142,24 +163,38 @@ function topBarNav() {
 }
 
 function renderExampleChip(example) {
-  return `<div class="mm-example">
-      <span class="mm-tile mm-tile-circle"><img src="${VUELIBRE_BASE}${example.circle}" alt="${esc(example.name)} circle icon" width="1024" height="1024" loading="lazy" decoding="async"></span>
-      <span class="mm-tile mm-tile-squircle"><img src="${VUELIBRE_BASE}${example.square}" alt="${esc(example.name)} squircle icon" width="1024" height="1024" loading="lazy" decoding="async"></span>
+  if (example.kind === 'rect' || example.kind === 'rect-tall') {
+    const tall = example.kind === 'rect-tall' ? ' mm-lockup-tall' : '';
+    return `<div class="mm-example">
+      <span class="mm-lockup-tile${tall}"><img src="${VUELIBRE_BASE}${example.rect}" alt="${esc(example.name)} lockup" loading="lazy" decoding="async"></span>
       <span class="mm-example-name">${esc(example.name)}</span>
     </div>`;
+  }
+  return `<div class="mm-example">
+      <span class="mm-tile-shadow"><span class="mm-tile mm-tile-circle"><img src="${VUELIBRE_BASE}${example.circle}" alt="${esc(example.name)} circle icon" width="1024" height="1024" loading="lazy" decoding="async"></span></span>
+      <span class="mm-tile-shadow"><span class="mm-tile mm-tile-squircle"><img src="${VUELIBRE_BASE}${example.square}" alt="${esc(example.name)} squircle icon" width="1024" height="1024" loading="lazy" decoding="async"></span></span>
+      <span class="mm-example-name">${esc(example.name)}</span>
+    </div>`;
+}
+
+function renderLeaf(node) {
+  if (node.example) {
+    return `<div class="mm-leaf">
+                <span class="mm-node-title">${esc(node.label)}</span>
+                ${renderExampleChip(node.example)}
+              </div>`;
+  }
+  return `<div class="mm-leaf mm-leaf-note">
+                <span class="mm-node-title">${esc(node.label)}</span>
+                <span class="mm-ref-detail">${esc(node.note)}</span>
+              </div>`;
 }
 
 function renderTaxonomyBranches() {
   return TAXONOMY_TREE.map((branch) => {
     if (branch.children) {
       const subs = branch.children.map((child) => `<li class="mm-item" data-taxonomy="${child.id}">
-              <div class="mm-leaf">
-                <div class="mm-leaf-info">
-                  <span class="mm-node-title">${esc(child.label)}</span>
-                  <span class="mm-tier">${esc(child.tier)}</span>
-                </div>
-                ${renderExampleChip(child.example)}
-              </div>
+              ${renderLeaf(child)}
             </li>`).join('\n            ');
       return `<li class="mm-item mm-has-children" data-taxonomy="${branch.id}">
           <div class="mm-branch-node">
@@ -171,13 +206,7 @@ function renderTaxonomyBranches() {
         </li>`;
     }
     return `<li class="mm-item" data-taxonomy="${branch.id}">
-          <div class="mm-leaf">
-            <div class="mm-leaf-info">
-              <span class="mm-node-title">${esc(branch.label)}</span>
-              <span class="mm-tier">${esc(branch.tier)}</span>
-            </div>
-            ${renderExampleChip(branch.example)}
-          </div>
+          ${renderLeaf(branch)}
         </li>`;
   }).join('\n        ');
 }
@@ -209,6 +238,14 @@ export function renderLogosDetail(project) {
   <script type="module" src="/project-homepage/logos-detail.mjs"></script>
 </head>
 <body class="logos-page">
+  <svg class="logos-svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <clipPath id="logos-apple-squircle" clipPathUnits="objectBoundingBox">
+        <path d="${APPLE_SQUIRCLE_PATH}"/>
+      </clipPath>
+    </defs>
+  </svg>
+
   <a class="skip-link" href="#main">Skip to content</a>
 
   ${topBarNav()}
@@ -260,7 +297,7 @@ export function renderLogosDetail(project) {
     <section class="logos-demo logos-surface" aria-label="Logos live showcase">
       <div class="logos-demo-shell">
         <div class="detail-demo-frame logos-demo-frame" id="logos-demo-frame">
-          <iframe class="project-preview-embed" src="${esc(project.previewEmbed)}" title="${esc(project.name)} live preview" loading="lazy"></iframe>
+          <iframe class="project-preview-embed" src="https://vuelibre.com/logos/" title="${esc(project.name)} live preview" loading="lazy"></iframe>
           <div class="logos-scroll-hint" id="logos-scroll-hint" aria-hidden="true">
             <span class="logos-scroll-hint-track"><span class="logos-scroll-hint-thumb"></span></span>
             <span>Scroll</span>
@@ -316,16 +353,15 @@ export function renderLogosDetail(project) {
           <div>
             <p class="logos-eyebrow">02 · Brand Taxonomy &amp; References</p>
             <h2 id="taxonomy-title" class="logos-section-title">Every mark classified before a single pixel is fitted</h2>
-            <p class="logos-section-desc">Each verified asset is sorted into a canonical Standard 5.174 branch—one live example per type—and cross-checked against three independent live icon references.</p>
+            <p class="logos-section-desc">Each verified brand asset is organized into a clear visual hierarchy—one live example per type—and cross-checked against three independent live icon references.</p>
           </div>
         </div>
 
         <div class="mm-stack">
-          <div class="mm-card" aria-label="Brand Mark Taxonomy mind map">
+          <div class="mm-card" aria-label="Catalog taxonomy mind map">
             <div class="mm-tree">
               <div class="mm-root">
-                <span class="mm-root-kicker">Standard 5.174</span>
-                <span class="mm-root-title">Brand Mark</span>
+                <span class="mm-root-title">Catalog</span>
               </div>
               <ul class="mm-list">
                 ${renderTaxonomyBranches()}
@@ -335,9 +371,8 @@ export function renderLogosDetail(project) {
 
           <div class="mm-card mm-card-compact" aria-label="Visual References mind map">
             <div class="mm-tree">
-              <div class="mm-root mm-root-subtle">
-                <span class="mm-root-kicker">Cross-Validation</span>
-                <span class="mm-root-title">3 References</span>
+              <div class="mm-root">
+                <span class="mm-root-title">References</span>
               </div>
               <ul class="mm-list">
                 ${renderReferenceBranches()}
@@ -352,7 +387,7 @@ export function renderLogosDetail(project) {
       <div class="logos-container">
         <div class="logos-section-header logos-section-header-narrow">
           <div>
-            <p class="logos-eyebrow">03 · Rendering &amp; Optical Engine (v5.174)</p>
+            <p class="logos-eyebrow">03 · Rendering &amp; Optical Engine</p>
             <h2 id="engine-title" class="logos-section-title">Deterministic geometry instead of guesswork</h2>
             <p class="logos-section-desc">Built in Python with exact rational arithmetic, treating icon manufacturing as a reproducible geometric proof across heterogeneous brands.</p>
           </div>
@@ -484,7 +519,7 @@ export function renderLogosDetail(project) {
 
         <div class="logos-workflow-frame">
           <button type="button" class="logos-workflow-trigger" id="logos-workflow-zoom" aria-label="Open Logos workflow architecture diagram at full size" aria-haspopup="dialog">
-            <img class="logos-workflow-svg" src="/project-homepage/project-logos-workflow.svg" alt="Logos four-stage workflow architecture showing monthly 1.3M+ consolidated global web catalog, confidence-ranked multi-source discovery and cross-validation, agentic taxonomy and deterministic rendering engine v5.174, and human-in-the-loop Workspace Preview with Markdown specification evolution" width="1680" height="945" loading="lazy" decoding="async">
+            <img class="logos-workflow-svg" src="/project-homepage/project-logos-workflow.svg" alt="Logos four-stage workflow architecture showing monthly 1.3M+ consolidated global web catalog, confidence-ranked multi-source discovery and cross-validation, agentic taxonomy and deterministic rendering engine, and human-in-the-loop Workspace Preview with Markdown specification evolution" width="1680" height="945" loading="lazy" decoding="async">
             <span class="diagram-expand" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
             </span>
@@ -505,7 +540,7 @@ export function renderLogosDetail(project) {
           <li class="logos-stage-item">
             <span class="logos-stage-num">03</span>
             <h3>Taxonomy &amp; Optical Engine</h3>
-            <p>Sorts marks into Standard 5.174 branches and renders Circle, Squircle, and Brand SVGs verified by exact-source replay and 3-witness Proof.</p>
+            <p>Sorts marks into canonical catalog branches and renders Circle, Squircle, and Brand SVGs verified by exact-source replay and 3-witness Proof.</p>
           </li>
           <li class="logos-stage-item">
             <span class="logos-stage-num">04</span>

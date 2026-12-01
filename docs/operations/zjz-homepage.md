@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.11.0
+Document version: 3.12.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -202,31 +202,36 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   `Engine`, `Workflow`, `Live ↗` to `https://vuelibre.com/logos/`), paired with
   a minimal `ZJZ / Projects / Logos` breadcrumb and primary `Visit
   vuelibre.com/logos/ ↗` CTA in the Hero.
-- **Synced Showcase & Concise Narrative (`#overview`)**: Preserve the synced
-  live `https://vuelibre.com/logos/?embed=showcase` iframe beneath the Hero,
-  displaying a right-edge on-surface scroll hint whenever the demo enters the
-  focal viewport band (`threshold: 0.55`) and fading out cleanly after `4.5 s`
-  (or immediately on interaction), paired with the footer caption `Circle,
-  Squircle, and Brand SVGs.` and `Open Live ↗` action. Accompany the Hero with
-  four metrics: `1.3M+` (`Immutable Rank · Sustainable Maintenance`), `4 Stages`
-  (`Agentic Workflow`), `5 Tiers` (`Golden-Ratio Ladder`), and `7,091+`
-  (`Published Live Atlas`). Keep Motivation concise: three sharp bullets
-  (outdated third-party archives, fragmented favicons, and Auvren’s direct need
-  for unified brand icons), a concise thesis statement, and three pillars
-  (`Full-Stack Autonomous Pipeline`, `Deterministic Optical Engine`,
-  `Self-Evolving Manufacture Rules`) with all references framed as a
-  consolidated `1.3M+` global web index.
-- **Branching Brand Taxonomy & References Mind-Maps (`#taxonomy`)**: Present
-  two clean horizontal branching mind-maps instead of a large filterable grid:
-  (1) the `Brand Mark Taxonomy` tree showing each canonical `Standard 5.174`
-  type (`Pictorial`, `Lettermark`, `Wordmark`, `Contained Symbol / Lettermark /
-  Wordmark`, `Emblem`, and `Lockup`) paired with one live VueLibre SVG example
-  per type (`Circle` + `Squircle` tiles and `φ`-tier badge), and (2) a compact
-  `Visual References` tree branching into the three cross-validation surfaces
-  (`Site Favicon`, `Apple Touch Icon`, and `Store App Icons`). Scope
-  `img-src 'self' data: https://vuelibre.com` in `src/handler.mjs` exclusively
-  to `/project-homepage/detail-logos.html` so both the Liquid Glass displacement
-  lens and live VueLibre SVGs render under strict CSP.
+- **Interactive Live Showcase & Concise Narrative (`#overview`)**: Embed the
+  interactive `https://vuelibre.com/logos/` atlas directly inside `.logos-demo-frame`
+  on `/projects/logos/` (keeping `?embed=showcase` on `/` and `/projects/`
+  previews) so Chrome and Safari readers can scroll, select, and search brands
+  live in place. Override `corner-shape: round` on `.logos-demo-frame` to avoid
+  Chrome `corner-shape: squircle` corner notches, display a right-edge
+  on-surface scroll hint whenever the demo enters the focal viewport band
+  (`threshold: 0.55`) and fades out cleanly after `4.5 s` (or immediately on
+  interaction), and pair it with the footer caption `Circle, Squircle, and Brand
+  SVGs.` and `Open Live ↗` action. Accompany the Hero with four metrics: `1.3M+`
+  (`Immutable Rank · Sustainable Maintenance`), `4 Stages` (`Agentic Workflow`),
+  `5 Tiers` (`Golden-Ratio Ladder`), and `7,091+` (`Published Live Atlas`). Keep
+  Motivation concise: three sharp bullets (outdated third-party archives,
+  fragmented favicons, and Auvren’s direct need for unified brand icons), a
+  concise thesis statement, and three pillars (`Full-Stack Autonomous Pipeline`,
+  `Deterministic Optical Engine`, `Self-Evolving Manufacture Rules`) with all
+  references framed as a consolidated `1.3M+` global web index.
+- **Branching Catalog & References Mind-Maps (`#taxonomy`)**: Present two clean
+  light-surface horizontal branching mind-maps with zero internal standard
+  version numbers, zero parameter tags, and non-black white root nodes:
+  (1) `Catalog` ordered `Lockup` (`Horizontal Lockup`, `Vertical Lockup`) →
+  `Pictorial` → `Lettermark` → `Wordmark` → `Contained` (`Symbol`, `Lettermark`,
+  `Wordmark`) → `Emblem` → `Alternative` (`Monochrome`, `Alternative Mark`,
+  `Parent Brand`, `Sub-brand`), pairing each visual type with one live VueLibre
+  example clipped to Apple’s exact 40-cubic-segment `<clipPath id="logos-apple-squircle">`
+  (avoiding Chrome’s boxy CSS `corner-shape: squircle` mismatch), and (2) a
+  compact `References` tree branching into `Site Favicon`, `Apple Touch Icon`,
+  and `Store App Icons`. Scope `img-src 'self' data: https://vuelibre.com` in
+  `src/handler.mjs` exclusively to `/project-homepage/detail-logos.html` so both
+  the Liquid Glass displacement lens and live VueLibre SVGs render under strict CSP.
 - **Deterministic Rendering & Visual-Centre Engine (`#engine`)**: Present four
   crisp technical diagrams covering the `φ^(1/8)` 5-tier sizing ladder
   (`0.697`–`0.887`) and occupancy/concentric decision tree, the exact
