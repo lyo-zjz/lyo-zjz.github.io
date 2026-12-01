@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.13.0
+Document version: 3.13.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -203,17 +203,18 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   a minimal `ZJZ / Projects / Logos` breadcrumb and primary `Visit
   vuelibre.com/logos/ ↗` CTA in the Hero.
 - **Interactive Live Showcase & Concise Narrative (`#overview`)**: Embed the
-  interactive `https://vuelibre.com/logos/` atlas directly inside `.logos-demo-frame`
+  interactive `https://vuelibre.com/logos/` catalog directly inside `.logos-demo-frame`
   on `/projects/logos/` (keeping `?embed=showcase` on `/` and `/projects/`
   previews) so Chrome and Safari readers can scroll, select, and search brands
   live in place. Override `corner-shape: round` on `.logos-demo-frame` to avoid
-  Chrome `corner-shape: squircle` corner notches, display a right-edge
-  on-surface scroll hint whenever the demo enters the focal viewport band
-  (`threshold: 0.55`) and fades out cleanly after `4.5 s` (or immediately on
-  interaction), and pair it with the footer caption `Circle, Squircle, and Brand
-  SVGs.` and `Open Live ↗` action. Accompany the Hero with four metrics: `1.3M+`
-  (`Immutable Rank · Sustainable Maintenance`), `4 Stages` (`Agentic Workflow`),
-  `5 Tiers` (`Golden-Ratio Ladder`), and `7,091+` (`Published Live Atlas`). Keep
+  Chrome `corner-shape: squircle` corner notches, keep the frame free of floating
+  scroll-hint overlays, and pair it with the footer caption `Circle, Squircle,
+  and Brand SVGs.` and `Open Live ↗` action. Accompany the Hero with four
+  metrics: `1.3M+` (`Immutable Rank · Sustainable Maintenance`), `4 Stages`
+  (`Agentic Workflow`), `5 Tiers` (`Golden-Ratio Ladder`), and `10,000+`
+  (`Published Live`). Use `ZJZ` in both the Hero breadcrumb and footer brand
+  link, keep the closing CTA headline as `Browse all verified brands live`, and
+  avoid `Atlas` terminology across Logos copy and workflow nodes. Keep
   Motivation concise: three sharp bullets (outdated third-party archives,
   fragmented favicons, and Auvren’s direct need for unified brand icons), a
   concise thesis statement, and three pillars (`Full-Stack Autonomous Pipeline`,

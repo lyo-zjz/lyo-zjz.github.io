@@ -141,42 +141,6 @@ await document.fonts.ready;
 wheelScroll?.resize();
 schedule();
 
-// On-surface right-edge scroll hint for live demo frame:
-// triggers only when the demo is genuinely framed in the viewport (never on a bottom sliver),
-// replays cleanly if the reader leaves and returns, and auto-fades out after 4.5 s.
-const demoFrame = document.getElementById('logos-demo-frame');
-const scrollHint = document.getElementById('logos-scroll-hint');
-if (demoFrame && scrollHint) {
-  let activeInZone = false;
-  let hideTimer = 0;
-
-  const hideHint = () => {
-    clearTimeout(hideTimer);
-    scrollHint.classList.remove('is-visible');
-  };
-
-  const showHint = () => {
-    clearTimeout(hideTimer);
-    scrollHint.classList.add('is-visible');
-    hideTimer = window.setTimeout(hideHint, 4500);
-  };
-
-  const observer = new IntersectionObserver(([entry]) => {
-    if (entry.intersectionRatio >= 0.55) {
-      if (!activeInZone) {
-        activeInZone = true;
-        showHint();
-      }
-    } else if (entry.intersectionRatio < 0.1) {
-      activeInZone = false;
-      hideHint();
-    }
-  }, { threshold: [0.1, 0.55] });
-
-  observer.observe(demoFrame);
-  demoFrame.addEventListener('pointerdown', hideHint);
-}
-
 // Workflow diagram full-size lightbox
 const lightbox = document.getElementById('logos-lightbox');
 const openZoom = document.getElementById('logos-workflow-zoom');

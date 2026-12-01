@@ -197,7 +197,7 @@ export function renderLogosDetail(project) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="${esc(project.subtitle)}">
+  <meta name="description" content="Vector Brand Identity System">
   <title>ZJZ - Projects - ${esc(project.name)}</title>
   <link rel="canonical" href="https://zjz.one/projects/${esc(project.slug)}/">
   <link rel="icon" href="/project-homepage/favicon.svg" type="image/svg+xml">
@@ -248,8 +248,8 @@ export function renderLogosDetail(project) {
             <dd class="logos-metric-sub">Exact φ^(1/8) steps · 0.697 to 0.887</dd>
           </div>
           <div class="logos-metric">
-            <dt>Published Live Atlas</dt>
-            <dd class="logos-metric-value">7,091+</dd>
+            <dt>Published Live</dt>
+            <dd class="logos-metric-value">10,000+</dd>
             <dd class="logos-metric-sub">3 content-addressed SVGs per brand</dd>
           </div>
         </dl>
@@ -260,10 +260,6 @@ export function renderLogosDetail(project) {
       <div class="logos-demo-shell">
         <div class="detail-demo-frame logos-demo-frame" id="logos-demo-frame">
           <iframe class="project-preview-embed" src="https://vuelibre.com/logos/" title="${esc(project.name)} live preview" loading="lazy"></iframe>
-          <div class="logos-scroll-hint" id="logos-scroll-hint" aria-hidden="true">
-            <span class="logos-scroll-hint-track"><span class="logos-scroll-hint-thumb"></span></span>
-            <span>Scroll</span>
-          </div>
         </div>
         <div class="logos-demo-caption">
           <span>Live production feed from <strong>vuelibre.com/logos/</strong> — Circle, Squircle, and Brand SVGs.</span>
@@ -285,7 +281,7 @@ export function renderLogosDetail(project) {
               <li><strong>Fragmented favicons.</strong> Major browsers and search engines still mix blurry rasters, uneven padding, and off-center marks.</li>
               <li><strong>Built for Auvren.</strong> My credential vault needed crisp, consistent icons across thousands of sites—so I chose to build the system myself.</li>
             </ul>
-            <p class="logos-thesis"><strong>If I’m going to build it, I want to do it thoroughly.</strong> So I built a global brand SVG atlas from scratch—delivering ready-to-use <strong>Circle</strong>, <strong>Squircle</strong>, and <strong>Brand</strong> icons out of the box.</p>
+            <p class="logos-thesis"><strong>If I’m going to build it, I want to do it thoroughly.</strong> So I built a global brand SVG catalog from scratch—delivering ready-to-use <strong>Circle</strong>, <strong>Squircle</strong>, and <strong>Brand</strong> icons out of the box.</p>
           </div>
         </div>
 
@@ -518,10 +514,10 @@ export function renderLogosDetail(project) {
       </div>
     </section>
 
-    <section class="logos-cta logos-band-tinted logos-surface" aria-label="Explore live atlas">
+    <section class="logos-cta logos-band-tinted logos-surface" aria-label="Explore live catalog">
       <div class="logos-container logos-cta-inner">
         <div>
-          <h2>Browse all 7,091+ verified brands live</h2>
+          <h2>Browse all verified brands live</h2>
           <p>Inspect Circle, Squircle, and Brand SVGs directly on VueLibre.</p>
         </div>
         <a class="logos-btn logos-btn-primary" href="https://vuelibre.com/logos/" target="_blank" rel="noopener noreferrer">Visit vuelibre.com/logos/ <span aria-hidden="true">↗</span></a>
@@ -540,7 +536,7 @@ export function renderLogosDetail(project) {
   </dialog>
 
   <footer class="footer logos-footer">
-    <a class="brand" href="/" aria-label="ZJZ home">zjz<span>.</span></a>
+    <a class="brand" href="/" aria-label="ZJZ home">ZJZ</a>
     <div class="logos-footer-links">
       <a class="nav-link" href="https://vuelibre.com/logos/" target="_blank" rel="noopener noreferrer">vuelibre.com/logos/ <span aria-hidden="true">↗</span></a>
       <a class="nav-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a>

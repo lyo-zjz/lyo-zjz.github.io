@@ -236,6 +236,12 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   assert.doesNotMatch(html, /5\.174/);
   assert.doesNotMatch(html, /40-Segment|40-cubic/i);
   assert.doesNotMatch(html, /Parent Brand|Sub-brand/);
+  assert.doesNotMatch(html, /\bAtlas\b/i);
+  assert.doesNotMatch(html, /7,?091/);
+  assert.doesNotMatch(html, /logos-scroll-hint/);
+  assert.ok(html.includes('10,000+'));
+  assert.ok(html.includes('Browse all verified brands live'));
+  assert.ok(html.includes('>ZJZ</a>'));
   assert.ok(html.includes('φ 0.786'), 'preserves golden-ratio tier parameters');
   assert.equal([...html.matchAll(/class="mm-leaf(?:"| )/g)].length, 11);
   assert.equal([...html.matchAll(/class="mm-ref-leaf"/g)].length, 3);
