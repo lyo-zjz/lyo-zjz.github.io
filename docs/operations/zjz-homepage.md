@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.15.2
+Document version: 3.15.3
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -279,22 +279,20 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   Nodus editorial headings in `bar-backdrop.mjs`. Expose five balanced
   navigation anchors (`Overview`, `Architecture`, `Systems`, `Philosophy`,
   `Projects`).
-- **Hero, App Icon, Synced 4-Device Video & Core Thesis (`#overview`)**: Pair
-  the `Nodus` hero title directly with the high-resolution `512×512` Apple Icon
-  Composer PNG (`/project-homepage/nodus/app-icon.png`) on its left in a clean
-  iOS squircle frame, followed by a natural editorial lead covering native
-  Codex/Claude/Antigravity harnesses, per-turn block sync, refined event
-  streaming, full-lifecycle usage tracking, and tokenized project management.
-  Omit a Hero metrics strip so the Hero moves cleanly into the synced 4-device
-  showcase video (`/project-homepage/project-nodus.mp4`, `-1080p.mp4`,
-  `-1080p-av1.mp4`, and poster `/project-homepage/project-nodus.webp` driven by
-  `media-loader.mjs`). Frame Motivation around the three gaps in existing tools
-  (cluttered third-party UIs, linearly degrading thread sync, and neglect of
-  multi-device distributed compute + native harnesses) and six concise
-  engineering pillars: per-turn block sync, user-directed distributed compute,
-  zero-exposure private Tailscale mesh (`Viarc`), desk-free full mobile control,
-  Chicago auto-renewing credentials with one-tap device switching, and the
-  centralized Shared `AGENTS.md` + Skills hub.
+- **Hero, App Icon & Motivation (`#overview`)**: Pair the `Nodus` hero title
+  directly with the high-resolution `512×512` Apple Icon Composer PNG
+  (`/project-homepage/nodus/app-icon.png`) on its left in a clean iOS squircle
+  frame, followed by a natural editorial lead and two action links (`Inspect
+  architecture ↓`, `Explore systems ↓`). Omit both the Hero metrics strip and
+  the redundant 4-device overview video from `/projects/nodus/` (keeping
+  `project-nodus.mp4` synced on the `/` homepage and `/projects/` directory) so
+  the Hero flows straight into `01 · Motivation`. Frame Motivation around the
+  three direct pain points—overcrowded third-party interfaces lacking native iOS
+  calm and consistency, linearly degrading thread/turn sync across both
+  third-party clients and first-party Codex remote control, and essential
+  workflows missing from third-party and model-vendor apps alike (event-stream
+  monitoring, project management, full-lifecycle token tracking)—followed by the
+  desk-free mobile distributed-compute thesis and six engineering pillars.
 - **Scroll-Driven Progressive Architecture (`#architecture`)**: Before the five
   deep-dive Parts, mount a unified scroll-driven architecture stage pairing two
   topology-verified 16:9 Notion-monochrome animated SVGs (`viewBox="0 0 1680 945"`,

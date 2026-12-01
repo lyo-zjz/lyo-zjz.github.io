@@ -318,6 +318,7 @@ test('Nodus detail serves scroll-zoom architecture, 5 parts, simulated 80%/83% P
   assert.match(html, /<nav class="top-bar" aria-label="Sections">/);
   assert.ok(html.includes('href="#systems"'), 'top bar uses Systems tab');
   assert.doesNotMatch(html, /class="nodus-metrics"/, 'hero omits metrics strip');
+  assert.doesNotMatch(html, /class="nodus-hero-demo"/, 'hero omits redundant 4-device overview video');
   assert.ok(html.includes('class="nodus-hero-icon"'), 'hero includes Nodus app icon PNG');
   assert.ok(html.includes('$175,000+'));
   assert.ok(html.includes('id="architecture"'));
@@ -359,7 +360,7 @@ test('each project detail has both route prefixes, slash forms, and synced demo'
         assert.ok(expected.includes(path + '?v=' + mediaVersions.get(path)), 'Detail rendition ' + path);
       }
     }
-    if (['nodus', 'auvren', 'viarc', 'ios-ota', 'cartofolio', 'swiftui-ios', 'cards', 'roven'].includes(slug)) {
+    if (['auvren', 'viarc', 'ios-ota', 'cartofolio', 'swiftui-ios', 'cards', 'roven'].includes(slug)) {
       for (const [path] of demoMedia(slug)) {
         assert.ok(expected.includes(path + '?v=' + mediaVersions.get(path)), 'Detail rendition ' + path);
       }
@@ -367,10 +368,6 @@ test('each project detail has both route prefixes, slash forms, and synced demo'
     if (slug === 'cartofolio') {
       assert.ok(expected.includes('/project-homepage/project-cartofolio.mp4'));
       assert.ok(expected.includes('/project-homepage/project-cartofolio.webp'));
-    }
-    if (slug === 'nodus') {
-      assert.ok(expected.includes('/project-homepage/project-nodus.mp4'));
-      assert.ok(expected.includes('/project-homepage/project-nodus.webp'));
     }
     if (slug === 'ios-ota') {
       assert.ok(expected.includes('/project-homepage/project-ios-ota.mp4'));

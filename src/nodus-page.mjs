@@ -410,10 +410,6 @@ function renderSimulatedProjectPhone() {
 }
 
 export function renderNodusDetail(project) {
-  const v = project.previewVideo;
-  const stem = v.src.slice(0, -'.mp4'.length);
-  const heroVideo = `<video class="project-preview-video" data-src="${esc(v.src)}" data-hd="${esc(stem + '-1080p.mp4')}" data-av1="${esc(stem + '-1080p-av1.mp4')}" poster="${esc(v.poster)}" width="${v.width}" height="${v.height}" muted loop playsinline preload="none" aria-label="${esc(v.label)}"></video>`;
-
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -459,32 +455,20 @@ export function renderNodusDetail(project) {
       </div>
     </section>
 
-    <section class="nodus-hero-demo nodus-surface" aria-label="Nodus four-device showcase">
-      <div class="nodus-demo-shell">
-        <div class="detail-demo-frame nodus-demo-frame">
-          ${heroVideo}
-        </div>
-        <div class="nodus-demo-caption">
-          <span>Four live iOS 27 views: multi-harness sidebar, real-time Event Hub, Tailscale fleet telemetry, and active conversation controls.</span>
-          <a href="#systems">Jump to interactive demos <span aria-hidden="true">↓</span></a>
-        </div>
-      </div>
-    </section>
-
     <section class="nodus-section nodus-band-tinted nodus-surface" id="overview" aria-labelledby="overview-title">
       <div class="nodus-container">
         <div class="nodus-editorial-grid">
           <div class="nodus-editorial-head">
             <p class="nodus-eyebrow">01 · Motivation</p>
-            <h2 id="overview-title" class="nodus-section-title">Built because existing agent clients get the fundamentals wrong</h2>
+            <h2 id="overview-title" class="nodus-section-title">Built because existing agent clients and Codex remote control fall short</h2>
           </div>
           <div class="nodus-editorial-body">
             <ul class="nodus-bullets">
-              <li><strong>Cluttered third-party interfaces.</strong> Most agent apps cram every setting, log, and panel onto one screen instead of designing a calm mobile experience.</li>
-              <li><strong>Thread sync that degrades with length.</strong> As conversations grow, other clients stall and re-fetch history—a symptom of flawed sync and caching logic.</li>
-              <li><strong>Ignoring distributed compute and native harnesses.</strong> Too many tools rewrite fragile harnesses from scratch when Codex, Claude, and Antigravity already work best natively—while overlooking multi-machine workflows.</li>
+              <li><strong>Cluttered, inconsistent interfaces.</strong> I want software that feels minimal, calm, and native to iOS. Every third-party client I tried crammed too many controls onto the screen and broke visual consistency with the system.</li>
+              <li><strong>Painfully slow thread and turn sync.</strong> Across third-party apps—and even Codex’s own first-party remote control—the longer a thread grows, the slower it loads. Broken sync and caching turn mobile review into waiting.</li>
+              <li><strong>Missing workflows across third-party and vendor apps.</strong> Deep, everyday work with coding agents exposed capabilities neither third-party clients nor model vendors build—structured event-stream monitoring, real project management, and full-lifecycle token tracking.</li>
             </ul>
-            <p class="nodus-thesis"><strong>I never wanted software engineering to keep me tied to a desk.</strong> As models grow more capable, true mobile control isn’t a compromise—it’s the natural way to work. Nodus turns every personal machine into a private compute node you can steer effortlessly from an iPhone.</p>
+            <p class="nodus-thesis"><strong>I never wanted software engineering to keep me tied to a desk.</strong> Following that conviction—and refusing to settle for those three gaps—I built a complete mobile control plane for distributed personal compute.</p>
           </div>
         </div>
 
@@ -828,8 +812,8 @@ export function renderNodusDetail(project) {
       <div class="nodus-container">
         <div class="nodus-philosophy-inner">
           <p class="nodus-eyebrow">Engineering Philosophy</p>
-          <h2 id="philosophy-title" class="nodus-section-title">Beyond a single app: full-lifecycle horizontal engineering</h2>
-          <p class="nodus-philosophy-lead">What Nodus really represents isn’t a feature list—it’s an engineering philosophy shaped over <strong>$175,000+ in equivalent token consumption</strong>: decomposing complex systems into tokenized, plugin-scale units (<code>Modules → Components → Atoms</code>), refusing to let a desk limit where building happens, and knowing when to rely on native harnesses versus when to build clean personal infrastructure from first principles.</p>
+          <h2 id="philosophy-title" class="nodus-section-title">Beyond a single app: full-lifecycle engineering</h2>
+          <p class="nodus-philosophy-lead">More than a feature set, Nodus reflects a way of building shaped across <strong>$175,000+ in equivalent token consumption</strong>—breaking complex software into tokenized, plugin-scale units (<code>Modules → Components → Atoms</code>), refusing to let a desk define where engineering happens, and knowing when to trust native harnesses versus when to build clean personal infrastructure from first principles.</p>
           <div class="nodus-philosophy-tags">
             <span>Tokenized Decomposition</span>
             <span>Desk-Free Mobile Control</span>
