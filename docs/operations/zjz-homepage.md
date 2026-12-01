@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.10.0
+Document version: 3.10.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -188,7 +188,13 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   top bar (`<nav class="top-bar">` powered by `top-bar.mjs`, `bar-backdrop.mjs`,
   `glasswork/lens.mjs`, `glasswork/refract.mjs`, and `lenis.mjs`) over an
   OpenAI-inspired light editorial layout (`#ffffff` primary canvas, `#f7f7f5`
-  alternating editorial bands, `OpenAI Sans` typography). Extend
+  alternating editorial bands, `OpenAI Sans` typography). Drive smooth wheel
+  scrolling with the exact homepage `Lenis` pattern (`virtual-scroll` wakeup,
+  `cancelWheelMotion()` on navigation/keyboard/history transitions,
+  `ResizeObserver` sync, and `scroll-behavior: auto` on the Logos document so
+  CSS smooth scrolling never fights Lenis). Size the floating bar label
+  typography two steps smaller (`clamp(0.78rem, 0.92 * var(--bar-unit) + 0.12svh, 1rem)`)
+  for clean editorial proportion over light content. Extend
   `bar-backdrop.mjs` selectors cleanly for `.logos-surface` and editorial text
   so WebKit samples the light canvas faithfully beneath the floating glass pill.
   Expose five balanced links in the floating bar (`Overview`, `Taxonomy`,

@@ -13,31 +13,64 @@ function tick(time) {
   frame = 0;
   wheelScroll?.raf(time);
   updateTopBar();
-  if (wheelScroll?.isScrolling) schedule();
+  if (wheelScroll?.isScrolling === 'smooth') schedule();
 }
 
 function schedule() {
   if (!frame) frame = requestAnimationFrame(tick);
 }
 
-function syncWheelScroll() {
+function configureScrolling() {
   wheelScroll?.destroy();
-  wheelScroll = null;
-  if (reducedMotion.matches) return;
-  wheelScroll = new Lenis({ autoRaf: false, anchors: false });
-  wheelScroll.on('scroll', schedule);
+  wheelScroll = reducedMotion.matches ? null : new Lenis();
+  wheelScroll?.on('virtual-scroll', ({ event }) => {
+    if (event.type !== 'wheel' || event.ctrlKey) return;
+    // Start the damping clock at the input, including after an idle period.
+    if (wheelScroll.isScrolling !== 'smooth') wheelScroll.raf(performance.now());
+    schedule();
+  });
+  schedule();
 }
 
-window.addEventListener('scroll', schedule, { passive: true });
-window.addEventListener('resize', schedule, { passive: true });
-window.addEventListener('pageshow', schedule);
-reducedMotion.addEventListener('change', () => { syncWheelScroll(); schedule(); });
-
-for (const link of document.querySelectorAll('.top-bar a[href^="#"], .logos-hero-actions a[href^="#"]')) {
-  link.addEventListener('click', () => wheelScroll?.stop());
+function cancelWheelMotion() {
+  if (wheelScroll?.isScrolling !== 'smooth') return;
+  wheelScroll.stop();
+  wheelScroll.start();
 }
 
-syncWheelScroll();
+topBar?.addEventListener('click', cancelWheelMotion);
+for (const link of document.querySelectorAll('.logos-hero-actions a[href^="#"]')) {
+  link.addEventListener('click', cancelWheelMotion);
+}
+addEventListener('keydown', (event) => {
+  if (['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' '].includes(event.key)) {
+    cancelWheelMotion();
+  }
+});
+addEventListener('popstate', cancelWheelMotion);
+addEventListener('hashchange', cancelWheelMotion);
+addEventListener('pagehide', cancelWheelMotion);
+addEventListener('scroll', schedule, { passive: true });
+addEventListener('resize', () => {
+  wheelScroll?.resize();
+  schedule();
+}, { passive: true });
+addEventListener('pageshow', () => {
+  wheelScroll?.resize();
+  schedule();
+});
+
+const pageSize = new ResizeObserver(() => {
+  wheelScroll?.resize();
+  schedule();
+});
+const main = document.querySelector('main');
+if (main) pageSize.observe(main);
+
+reducedMotion.addEventListener('change', configureScrolling);
+configureScrolling();
+await document.fonts.ready;
+wheelScroll?.resize();
 schedule();
 
 // Interactive Taxonomy class filter
@@ -58,6 +91,7 @@ function selectCategory(tab) {
   }
   if (ruleTier && tab.dataset.tier) ruleTier.textContent = tab.dataset.tier;
   if (ruleText && tab.dataset.rule) ruleText.textContent = tab.dataset.rule;
+  wheelScroll?.resize();
   schedule();
 }
 
@@ -80,6 +114,7 @@ function selectSurfaceMode(mode) {
     if (pair) pair.hidden = showRect;
     if (rect) rect.hidden = !showRect;
   }
+  wheelScroll?.resize();
   schedule();
 }
 
@@ -98,6 +133,10 @@ if (lightbox && openZoom) {
     lightbox.showModal();
   });
   closeZoom?.addEventListener('click', () => lightbox.close());
+  lightbox.addEventListener('close', () => {
+    wheelScroll?.start();
+    schedule();
+  });
   lightbox.addEventListener('click', (event) => {
     if (event.target === lightbox) lightbox.close();
   });
