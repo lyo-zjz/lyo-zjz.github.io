@@ -221,9 +221,14 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   const workflowUrl = logosWorkflowDiagram + '?v=' + mediaVersions.get(logosWorkflowDiagram);
   assert.ok(html.includes(workflowUrl), 'Logos page embeds hashed workflow SVG');
   assert.match(html, /<nav class="top-bar" aria-label="Sections">/);
-  assert.equal([...html.matchAll(/class="logos-specimen"/g)].length, 20);
-  for (const category of ['pictorial', 'lettermark', 'wordmark', 'contained', 'emblem']) {
-    assert.ok(html.includes(`data-category="${category}"`), category);
+  assert.doesNotMatch(html, /Similarweb/i);
+  assert.equal([...html.matchAll(/class="mm-leaf"/g)].length, 8);
+  assert.equal([...html.matchAll(/class="mm-ref-leaf"/g)].length, 3);
+  for (const branch of ['pictorial', 'lettermark', 'wordmark', 'contained', 'emblem-lockup']) {
+    assert.ok(html.includes(`data-taxonomy="${branch}"`), branch);
+  }
+  for (const ref of ['site-favicon', 'apple-touch-icon', 'store-app-icons']) {
+    assert.ok(html.includes(`data-reference="${ref}"`), ref);
   }
   assert.equal((await fetchPage('/project-homepage/logos-detail.css')).status, 200);
   assert.equal((await fetchPage('/project-homepage/logos-detail.mjs')).status, 200);

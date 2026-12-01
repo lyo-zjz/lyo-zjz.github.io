@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.10.2
+Document version: 3.11.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -202,26 +202,31 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   `Engine`, `Workflow`, `Live ↗` to `https://vuelibre.com/logos/`), paired with
   a minimal `ZJZ / Projects / Logos` breadcrumb and primary `Visit
   vuelibre.com/logos/ ↗` CTA in the Hero.
-- **Synced Showcase & Polished Narrative (`#overview`)**: Preserve the synced
+- **Synced Showcase & Concise Narrative (`#overview`)**: Preserve the synced
   live `https://vuelibre.com/logos/?embed=showcase` iframe beneath the Hero,
-  displaying a transient right-edge on-surface scroll hint that appears on
-  viewport entry and fades out cleanly (or immediately on pointer interaction), paired
-  with the footer caption `Circle, Round Square, and Brand SVGs.` and `Open Live ↗`
-  action. Accompany the Hero with four concise metrics (`1.3M+` monthly
-  Similarweb domains, `4 Stages` agentic workflow, `5 Tiers` golden-ratio sizing
-  ladder, and `3 SVGs` Circle / Apple Round Square / Brand outputs) and editorial
-  copy explaining why outdated crowdsourced archives (Fandom/Wikipedia) and
-  fragmented big-tech favicons necessitated an end-to-end agentic brand factory.
-- **Categorized Brand Taxonomy Showcase (`#taxonomy`)**: Present 20 live
-  published VueLibre brands (`https://vuelibre.com/logos/product/products/<sha256>.svg`)
-  filterable across five `Standard 5.174` classes (`Pictorial`, `Lettermark`,
-  `Wordmark`, `Contained`, `Emblem & Lockup`) with a surface mode switcher
-  (`Favicon Pair` displaying Circle + Apple Squircle side-by-side vs. `Brand
-  Lockup` displaying the full-aspect rectangle). Each class documents its
-  starting `φ`-tier (`0.786`, `0.740`, `0.887`, `0.835`) and automatic downshift
-  or field-expansion rule. Scope `img-src 'self' data: https://vuelibre.com` in
-  `src/handler.mjs` exclusively to `/project-homepage/detail-logos.html` so both
-  the Liquid Glass displacement lens and live VueLibre SVGs render under strict CSP.
+  displaying a right-edge on-surface scroll hint whenever the demo enters the
+  focal viewport band (`threshold: 0.55`) and fading out cleanly after `4.5 s`
+  (or immediately on interaction), paired with the footer caption `Circle,
+  Squircle, and Brand SVGs.` and `Open Live ↗` action. Accompany the Hero with
+  four metrics: `1.3M+` (`Immutable Rank · Sustainable Maintenance`), `4 Stages`
+  (`Agentic Workflow`), `5 Tiers` (`Golden-Ratio Ladder`), and `7,091+`
+  (`Published Live Atlas`). Keep Motivation concise: three sharp bullets
+  (outdated third-party archives, fragmented favicons, and Auvren’s direct need
+  for unified brand icons), a concise thesis statement, and three pillars
+  (`Full-Stack Autonomous Pipeline`, `Deterministic Optical Engine`,
+  `Self-Evolving Manufacture Rules`) with all references framed as a
+  consolidated `1.3M+` global web index.
+- **Branching Brand Taxonomy & References Mind-Maps (`#taxonomy`)**: Present
+  two clean horizontal branching mind-maps instead of a large filterable grid:
+  (1) the `Brand Mark Taxonomy` tree showing each canonical `Standard 5.174`
+  type (`Pictorial`, `Lettermark`, `Wordmark`, `Contained Symbol / Lettermark /
+  Wordmark`, `Emblem`, and `Lockup`) paired with one live VueLibre SVG example
+  per type (`Circle` + `Squircle` tiles and `φ`-tier badge), and (2) a compact
+  `Visual References` tree branching into the three cross-validation surfaces
+  (`Site Favicon`, `Apple Touch Icon`, and `Store App Icons`). Scope
+  `img-src 'self' data: https://vuelibre.com` in `src/handler.mjs` exclusively
+  to `/project-homepage/detail-logos.html` so both the Liquid Glass displacement
+  lens and live VueLibre SVGs render under strict CSP.
 - **Deterministic Rendering & Visual-Centre Engine (`#engine`)**: Present four
   crisp technical diagrams covering the `φ^(1/8)` 5-tier sizing ladder
   (`0.697`–`0.887`) and occupancy/concentric decision tree, the exact

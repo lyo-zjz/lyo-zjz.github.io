@@ -1,289 +1,115 @@
 const VUELIBRE_BASE = 'https://vuelibre.com/logos/product/products/';
 
-const TAXONOMY_CATEGORIES = [
-  {
-    id: 'all',
-    label: 'All Classes',
-    tier: 'φ^(1/8) ladder',
-    rule: 'Standard 5.174 classifies every verified brand mark before rendering, routing each class through a deterministic golden-ratio sizing ladder (0.697 → 0.887) and optical-centre solver.',
-  },
+const TAXONOMY_TREE = [
   {
     id: 'pictorial',
     label: 'Pictorial',
-    tier: '0.786 · ↓0.740',
-    rule: 'Standalone brand symbols start at 0.786 (φ⁻¹/²), downshift one tier to 0.740 for concentric circular marks (≥70% radial occupancy / ≥0.855 roundness) or >50% outer contour, and calibrate asymmetric silhouettes by structural visual centre.',
+    tier: 'φ 0.786 · ↓0.740',
+    example: {
+      name: 'Apple',
+      circle: '06bff0b8401c23c99f3ddec6d041ca604a9118c4fb42f5520d0004436b357fc5.svg',
+      square: '52af9d676fde93964df75dde23ccedbf95446e44dc32bfc7c2b9839a3a64a4a8.svg',
+    },
   },
   {
     id: 'lettermark',
-    label: 'Lettermark',
-    tier: '0.786 · ↓0.740',
-    rule: '1–3 character monograms share the 0.786 starting tier, downshifting to 0.740 on circular shells (e.g., Google G) while preserving vertical and diagonal optical weight across narrow letterforms.',
+    label: 'Lettermark (1–3)',
+    tier: 'φ 0.786 · ↓0.740',
+    example: {
+      name: 'Netflix',
+      circle: '7863073c4585f5ab037496ab68d89b7135db934762bc0574ab1e64f1bea1d777.svg',
+      square: 'dd1a16895b66239e3e75cbb59c65d3e041167d16366601c2b35f0fa0507e5206.svg',
+    },
   },
   {
     id: 'wordmark',
-    label: 'Wordmark',
-    tier: '0.887',
-    rule: '4+ character typographic banners resolve at the top 0.887 (φ⁻¹/⁴) tier so wide horizontal lettering stays crisp at favicon scale, cancelling positive rightward optical bias.',
+    label: 'Wordmark (4+)',
+    tier: 'φ 0.887',
+    example: {
+      name: 'Sony',
+      circle: '73dfcb891b216050453ba5cebf8cfca96775ebd7b964efd64659a33ee810fffa.svg',
+      square: 'aa528c6062a67c19a12b3f76db145e14b95b28064d994ddf4cc55f90fc9917b2.svg',
+    },
   },
   {
     id: 'contained',
     label: 'Contained',
-    tier: '0.740 · 0.887',
-    rule: 'Full-bleed brand fields expand independently to the container edge with hole-closing to eliminate ghost edges: 0.740 for Contained Symbol & 1–2 Lettermark, 0.786 for Large/3–4 Lettermark, and 0.887 for Contained Wordmark.',
+    children: [
+      {
+        id: 'contained-symbol',
+        label: 'Symbol',
+        tier: 'φ 0.740',
+        example: {
+          name: 'Instagram',
+          circle: 'b922ec339fd8c43f9b8a330a75ce983008fef7ddcc1b5312db5028547f682660.svg',
+          square: 'dd139b24e1b570a771b5570d6ad5bfd8013a59a3c36c1e10fadc53126b75f839.svg',
+        },
+      },
+      {
+        id: 'contained-lettermark',
+        label: 'Lettermark',
+        tier: 'φ 0.740',
+        example: {
+          name: 'LinkedIn',
+          circle: 'e3e03d556a2ea93d9cfbdc3bec802f40c2bc0d11f20e85469df9e35371f51944.svg',
+          square: '93c0ac542fe1e580217d21e7eef156e02e6d8d6b1213b060efa061de21dd8560.svg',
+        },
+      },
+      {
+        id: 'contained-wordmark',
+        label: 'Wordmark',
+        tier: 'φ 0.887',
+        example: {
+          name: 'IMDb',
+          circle: '9d8b6b22bd257ff1a6d7843992429795fa970c6a87d7392432703987cdaa0868.svg',
+          square: 'ab183c94e16b568812f6cb6c4d6f36fc97d64f97de1d4a732cd0890da960c483.svg',
+        },
+      },
+    ],
   },
   {
-    id: 'emblem',
+    id: 'emblem-lockup',
     label: 'Emblem & Lockup',
-    tier: '0.835',
-    rule: 'Shields, crests, seals, and unified emblems render at 0.835 (φ⁻³/⁸) nominal on both surfaces with whole-shape optical anchoring and concave hull solidity protection.',
+    children: [
+      {
+        id: 'emblem',
+        label: 'Emblem / Badge',
+        tier: 'φ 0.835',
+        example: {
+          name: 'Harvard',
+          circle: '206cf8173c1553e37c62398a75d7ea209c05d1aedde1498df92d9b68a1ec0f7f.svg',
+          square: 'e0fa5e371e57fdff2a7c3b896f22ec204f24cc5e38dda8553445b7aaf701d127.svg',
+        },
+      },
+      {
+        id: 'lockup',
+        label: 'Lockup',
+        tier: 'φ 0.786 / 0.740',
+        example: {
+          name: 'Adidas',
+          circle: '976d42c363aa06da0c96ae7f724743fe71d60865e17f19e4f5cf30bff4be6d7a.svg',
+          square: '30f697e41228cc76d69bd27ac46abc77c7163dfc1596c9deebf06f42569dc473.svg',
+        },
+      },
+    ],
   },
 ];
 
-const SPECIMENS = [
-  // Pictorial / Symbol
+const REFERENCE_TREE = [
   {
-    category: 'pictorial',
-    categoryLabel: 'Pictorial',
-    domain: 'apple.com',
-    name: 'Apple',
-    rank: 56,
-    tier: '0.786',
-    note: 'Asymmetric silhouette · optical centre',
-    circle: '06bff0b8401c23c99f3ddec6d041ca604a9118c4fb42f5520d0004436b357fc5.svg',
-    square: '52af9d676fde93964df75dde23ccedbf95446e44dc32bfc7c2b9839a3a64a4a8.svg',
-    rect: 'b08382cf12f6c55aef112f255cedd0d04bd7be9b973c3c05bbfad6256e397200.svg',
+    id: 'site-favicon',
+    label: 'Site Favicon',
+    detail: '/favicon.ico & declared HTML <link rel="icon">',
   },
   {
-    category: 'pictorial',
-    categoryLabel: 'Pictorial',
-    domain: 'openai.com',
-    name: 'OpenAI',
-    rank: 152,
-    tier: '0.786',
-    note: 'Hexagonal blossom · rotational balance',
-    circle: 'b30d4a3e446623d275a7467720086cf9e0751e32261ee0f02b347d269162afb0.svg',
-    square: '8feec7a53c4619ff2597f9fc95f6a904c753fd7d1fccf6b64a29ed164dc951be.svg',
-    rect: 'a91e96578c674da0b356120b2f1aa3f68583975a43171ff280d2caa7d0f9d70b.svg',
+    id: 'apple-touch-icon',
+    label: 'Apple Touch Icon',
+    detail: 'First-party web clip verifying current mark & palette',
   },
   {
-    category: 'pictorial',
-    categoryLabel: 'Pictorial',
-    domain: 'github.com',
-    name: 'GitHub',
-    rank: 50,
-    tier: '0.740',
-    note: 'Circular mark · concentric downshift',
-    circle: '35e11fe07e1b6c32a11ef253e9442755cf66ea7d2370a18f54a8606cae659002.svg',
-    square: '172b27b2610610b4c1007ccb57176b442c84a77c53ecf079f7343d1413f001de.svg',
-    rect: '9d8581185ddc874251de66ae172520e3a7544b0c7f9ec07cf358ef0f14017a8a.svg',
-  },
-  {
-    category: 'pictorial',
-    categoryLabel: 'Pictorial',
-    domain: 'vercel.com',
-    name: 'Vercel',
-    rank: 1530,
-    tier: '0.786',
-    note: 'Equilateral triangle · centroid offset',
-    circle: 'c5d6b2ac9156ddd8f47d869fcc42987d2da25174217fca2bea8399565cbd19e2.svg',
-    square: 'f21c70ad20cbf5f917484d71b3753da91fcfe7cd60d86052f32ade94cd73958a.svg',
-    rect: '6d7eee78db4f94592cf41203445c0ad78536da7e8adeac455c10fd75e6fcf1c5.svg',
-  },
-  // Lettermark (1–3 chars)
-  {
-    category: 'lettermark',
-    categoryLabel: 'Lettermark',
-    domain: 'google.com',
-    name: 'Google',
-    rank: 1,
-    tier: '0.740',
-    note: 'Circular G · ≥70% radial occupancy',
-    circle: 'dd54a4c38b06ccb94ee1f30407551a0330cd5c3cc7742a71a7a61be03230a541.svg',
-    square: 'e604bcfbe54d598ca45d829c2d419801ef0709cb40904b40139fdea66233ce19.svg',
-    rect: 'd27889ea54fe2df0c56054a0a16208559cc8e11fb17cf5cbd5f51da168e50412.svg',
-  },
-  {
-    category: 'lettermark',
-    categoryLabel: 'Lettermark',
-    domain: 'netflix.com',
-    name: 'Netflix',
-    rank: 19,
-    tier: '0.786',
-    note: 'Vertical N ribbon · chord-bounded',
-    circle: '7863073c4585f5ab037496ab68d89b7135db934762bc0574ab1e64f1bea1d777.svg',
-    square: 'dd1a16895b66239e3e75cbb59c65d3e041167d16366601c2b35f0fa0507e5206.svg',
-    rect: '5aeb7e413fad944467b8160a770aca6f3536341e28be8167a542089ea580e98a.svg',
-  },
-  {
-    category: 'lettermark',
-    categoryLabel: 'Lettermark',
-    domain: 'paypal.com',
-    name: 'PayPal',
-    rank: 68,
-    tier: '0.786',
-    note: 'Overlapping P · diagonal visual centre',
-    circle: 'daf2ba1c50a069507abbcc27608429ce8f2687513836d024f0b3a2992b2a8489.svg',
-    square: 'db6567f8700d51726dea0c0f1175bf29af7e0e636ec7ae6626965a93492eff56.svg',
-    rect: 'f0617a1ebe8e760b5fbf06b4649ab23bb6d0ec52b883fcf9c96b66d9da9b5755.svg',
-  },
-  {
-    category: 'lettermark',
-    categoryLabel: 'Lettermark',
-    domain: 'louisvuitton.com',
-    name: 'Louis Vuitton',
-    rank: 2557,
-    tier: '0.786',
-    note: 'Interlocking LV monogram · diagonal span',
-    circle: '4196956367818f37b0a98619119c110d670f2d5b2b7ba20a71a8b9318586b535.svg',
-    square: 'd05ce69c5565039caaf265b9046f55c99b134dd4a449dd7f70bbd36ad44909d1.svg',
-    rect: '606918c023ae66bb3fe94e7d9368eca09749029ce0bd363b764b9ba2e3cfa402.svg',
-  },
-  // Wordmark (4+ chars)
-  {
-    category: 'wordmark',
-    categoryLabel: 'Wordmark',
-    domain: 'sony.com',
-    name: 'Sony',
-    rank: 1203,
-    tier: '0.887',
-    note: 'Serif banner · flat-axis extension',
-    circle: '73dfcb891b216050453ba5cebf8cfca96775ebd7b964efd64659a33ee810fffa.svg',
-    square: 'aa528c6062a67c19a12b3f76db145e14b95b28064d994ddf4cc55f90fc9917b2.svg',
-    rect: '12dd8e6e45fc52a21c4d181873487be4e993a0e3ba0810d3af4bf9f6ce5d0766.svg',
-  },
-  {
-    category: 'wordmark',
-    categoryLabel: 'Wordmark',
-    domain: 'visa.com',
-    name: 'Visa',
-    rank: 4675,
-    tier: '0.887',
-    note: 'Slanted wordmark · right-bias cancel',
-    circle: '996ad9cffaad1a821090e79996f2da02fa05cce71029635a84a1af77a2b42251.svg',
-    square: '9d5a7f88359cb6021fe8b75877e7f11844ab1b127c348b2ffa29577e187a0b54.svg',
-    rect: 'eeae6593a3ee636c7ff84e0aa72f01094fb361bb1aae842a138bcef4cf9d5c0e.svg',
-  },
-  {
-    category: 'wordmark',
-    categoryLabel: 'Wordmark',
-    domain: 'ebay.com',
-    name: 'eBay',
-    rank: 46,
-    tier: '0.887',
-    note: 'Multi-color baseline · 0.887 tier',
-    circle: '3003300aeb61909b3ca3acc84fe17ae984cf5a946df03cccd887ddc4eb9e2cd0.svg',
-    square: '2346c4ed2f85f75e3ff54e814e701b783226f967cab19957bf1a91e2d1c699b7.svg',
-    rect: '0c6384dab77ce1b9263fbc7f7a7919aabf57c342933c010fa8a4bf83a7a13f77.svg',
-  },
-  {
-    category: 'wordmark',
-    categoryLabel: 'Wordmark',
-    domain: 'fedex.com',
-    name: 'FedEx',
-    rank: 141,
-    tier: '0.887',
-    note: 'Heavy sans wordmark · chord envelope',
-    circle: 'c742df0cfa210f429964f020ba4e36e4bf12eb7a90f8ef90950c6648e5023d46.svg',
-    square: 'ac80fb6cdef8fe47acb4a8a08105ad0e7f1ccc483407ace617d79099ba411f6e.svg',
-    rect: '564629cf57792967e5666fcbafff62be43f42b192f49e30cf50d10c6ccc6b1f2.svg',
-  },
-  // Contained Marks
-  {
-    category: 'contained',
-    categoryLabel: 'Contained',
-    domain: 'instagram.com',
-    name: 'Instagram',
-    rank: 4,
-    tier: '0.740',
-    note: 'Full-bleed gradient field + glyph',
-    circle: 'b922ec339fd8c43f9b8a330a75ce983008fef7ddcc1b5312db5028547f682660.svg',
-    square: 'dd139b24e1b570a771b5570d6ad5bfd8013a59a3c36c1e10fadc53126b75f839.svg',
-    rect: '11681bf7bbfe1b6a91b9b9a5f34792f739bafeb62e42f227daae20166ffce015.svg',
-  },
-  {
-    category: 'contained',
-    categoryLabel: 'Contained',
-    domain: 'youtube.com',
-    name: 'YouTube',
-    rank: 2,
-    tier: '0.740',
-    note: 'Contained play mark · optical bias fix',
-    circle: '3391ea6cecad088d3699c6e0169cddd1e7ab27242fdaba86bd2eca547604be38.svg',
-    square: 'a09a999517908ddec6dd0931a098fe4215500ee3ef2e41e39a7051205b3c68cf.svg',
-    rect: 'c3d3c30b172d0d5c06c8ea6601ae2f7dc0f30f54638713253c6a7e771843dd04.svg',
-  },
-  {
-    category: 'contained',
-    categoryLabel: 'Contained',
-    domain: 'linkedin.com',
-    name: 'LinkedIn',
-    rank: 17,
-    tier: '0.740',
-    note: 'Contained 1–2 lettermark · field expand',
-    circle: 'e3e03d556a2ea93d9cfbdc3bec802f40c2bc0d11f20e85469df9e35371f51944.svg',
-    square: '93c0ac542fe1e580217d21e7eef156e02e6d8d6b1213b060efa061de21dd8560.svg',
-    rect: '3008698409aeb0661ce79191068d030dc2c2de5a8fddae556e24c847b2a8e983.svg',
-  },
-  {
-    category: 'contained',
-    categoryLabel: 'Contained',
-    domain: 'imdb.com',
-    name: 'IMDb',
-    rank: 49,
-    tier: '0.887',
-    note: 'Contained wordmark · high-contrast field',
-    circle: '9d8b6b22bd257ff1a6d7843992429795fa970c6a87d7392432703987cdaa0868.svg',
-    square: 'ab183c94e16b568812f6cb6c4d6f36fc97d64f97de1d4a732cd0890da960c483.svg',
-    rect: '7ca701adf20b2e4300eb269a92e8758161da98c35ae07ea5cf1bfae705252ad2.svg',
-  },
-  // Emblem & Lockup
-  {
-    category: 'emblem',
-    categoryLabel: 'Emblem',
-    domain: 'starbucks.com',
-    name: 'Starbucks',
-    rank: 2884,
-    tier: '0.835',
-    note: 'Circular siren seal · whole-shape anchor',
-    circle: '6253822bc0b5bfcfb7b942a6d93a3b8203a53cc023210cf7ba98a33df817d972.svg',
-    square: 'a17850899762cc037f9d1be5d3a7959c434a6f4b3911e94c6b713e01ceeb3a81.svg',
-    rect: 'eceb6ece691b7fce7752de23c4c6fd9b575368212e74987741ea927ea578c0be.svg',
-  },
-  {
-    category: 'emblem',
-    categoryLabel: 'Emblem',
-    domain: 'harvard.edu',
-    name: 'Harvard',
-    rank: 1556,
-    tier: '0.835',
-    note: 'Veritas shield crest · emblem tier',
-    circle: '206cf8173c1553e37c62398a75d7ea209c05d1aedde1498df92d9b68a1ec0f7f.svg',
-    square: 'e0fa5e371e57fdff2a7c3b896f22ec204f24cc5e38dda8553445b7aaf701d127.svg',
-    rect: 'af6cf2911df067adff67f5cfd9c826c111831f3b5e5e6834931eac0cf617e4ab.svg',
-  },
-  {
-    category: 'emblem',
-    categoryLabel: 'Emblem',
-    domain: 'ups.com',
-    name: 'UPS',
-    rank: 155,
-    tier: '0.835',
-    note: 'Shield badge · optical vertical anchor',
-    circle: 'cccf74588297876f0ffde89ace8844c43a9e2cf810d4017f3ac5e1f5d60b720b.svg',
-    square: '27659780a4385649847e4640ea8b7b156007d14039a0dad989b8f11437c59e8e.svg',
-    rect: 'de04732eb8a8e8cb4a457a22f5d341cc420385dd9b6d9c7c7f78dde3ea492533.svg',
-  },
-  {
-    category: 'emblem',
-    categoryLabel: 'Emblem',
-    domain: 'nfl.com',
-    name: 'NFL',
-    rank: 1256,
-    tier: '0.835',
-    note: 'Crest emblem · concave chord fitting',
-    circle: '8621251a3dc44640eff82ffd6354967f3c687dce0dbb5c285c4e0da6b8fcde5b.svg',
-    square: 'b9ae100e68cd2afb9f6e6323585b7a0f598b3c24037333735601f951cc56c0ef.svg',
-    rect: '3c45812a613a47853412e28110d166cd19f93adabbf8289372e81a06c6242215.svg',
+    id: 'store-app-icons',
+    label: 'Store App Icons',
+    detail: 'Official App Store & Google Play square artwork',
   },
 ];
 
@@ -315,48 +141,54 @@ function topBarNav() {
   </nav>`;
 }
 
-function renderTaxonomyTabs() {
-  return TAXONOMY_CATEGORIES.map((cat, idx) => {
-    const active = idx === 0;
-    return `<button type="button" class="logos-tab${active ? ' is-active' : ''}" role="tab" aria-selected="${active ? 'true' : 'false'}" data-category="${cat.id}" data-tier="${esc(cat.tier)}" data-rule="${esc(cat.rule)}">${esc(cat.label)}</button>`;
-  }).join('\n          ');
+function renderExampleChip(example) {
+  return `<div class="mm-example">
+      <span class="mm-tile mm-tile-circle"><img src="${VUELIBRE_BASE}${example.circle}" alt="${esc(example.name)} circle icon" width="1024" height="1024" loading="lazy" decoding="async"></span>
+      <span class="mm-tile mm-tile-squircle"><img src="${VUELIBRE_BASE}${example.square}" alt="${esc(example.name)} squircle icon" width="1024" height="1024" loading="lazy" decoding="async"></span>
+      <span class="mm-example-name">${esc(example.name)}</span>
+    </div>`;
 }
 
-function renderSpecimenCards() {
-  return SPECIMENS.map((item) => {
-    const circleUrl = VUELIBRE_BASE + item.circle;
-    const squareUrl = VUELIBRE_BASE + item.square;
-    const rectUrl = VUELIBRE_BASE + item.rect;
-    return `<article class="logos-specimen" data-category="${item.category}">
-          <div class="logos-specimen-stage">
-            <div class="logos-surface-pair">
-              <figure class="logos-icon-slot">
-                <span class="logos-tile logos-tile-circle">
-                  <img src="${circleUrl}" alt="${esc(item.name)} circle favicon" width="1024" height="1024" loading="lazy" decoding="async">
-                </span>
-                <figcaption>Circle</figcaption>
-              </figure>
-              <figure class="logos-icon-slot">
-                <span class="logos-tile logos-tile-squircle">
-                  <img src="${squareUrl}" alt="${esc(item.name)} Apple squircle favicon" width="1024" height="1024" loading="lazy" decoding="async">
-                </span>
-                <figcaption>Squircle</figcaption>
-              </figure>
-            </div>
-            <div class="logos-surface-rect" hidden>
-              <img src="${rectUrl}" alt="${esc(item.name)} brand rectangle lockup" loading="lazy" decoding="async">
-            </div>
+function renderTaxonomyBranches() {
+  return TAXONOMY_TREE.map((branch) => {
+    if (branch.children) {
+      const subs = branch.children.map((child) => `<li class="mm-item" data-taxonomy="${child.id}">
+              <div class="mm-leaf">
+                <div class="mm-leaf-info">
+                  <span class="mm-node-title">${esc(child.label)}</span>
+                  <span class="mm-tier">${esc(child.tier)}</span>
+                </div>
+                ${renderExampleChip(child.example)}
+              </div>
+            </li>`).join('\n            ');
+      return `<li class="mm-item mm-has-children" data-taxonomy="${branch.id}">
+          <div class="mm-branch-node">
+            <span class="mm-node-title">${esc(branch.label)}</span>
           </div>
-          <div class="logos-specimen-meta">
-            <div class="logos-specimen-head">
-              <h3>${esc(item.name)}</h3>
-              <span class="logos-tier-pill">φ ${esc(item.tier)}</span>
+          <ul class="mm-list mm-sublist">
+            ${subs}
+          </ul>
+        </li>`;
+    }
+    return `<li class="mm-item" data-taxonomy="${branch.id}">
+          <div class="mm-leaf">
+            <div class="mm-leaf-info">
+              <span class="mm-node-title">${esc(branch.label)}</span>
+              <span class="mm-tier">${esc(branch.tier)}</span>
             </div>
-            <p class="logos-specimen-domain">${esc(item.domain)} · #${item.rank}</p>
-            <p class="logos-specimen-note">${esc(item.note)}</p>
+            ${renderExampleChip(branch.example)}
           </div>
-        </article>`;
+        </li>`;
   }).join('\n        ');
+}
+
+function renderReferenceBranches() {
+  return REFERENCE_TREE.map((ref) => `<li class="mm-item" data-reference="${ref.id}">
+          <div class="mm-ref-leaf">
+            <span class="mm-node-title">${esc(ref.label)}</span>
+            <span class="mm-ref-detail">${esc(ref.detail)}</span>
+          </div>
+        </li>`).join('\n        ');
 }
 
 export function renderLogosDetail(project) {
@@ -393,7 +225,7 @@ export function renderLogosDetail(project) {
         </nav>
 
         <h1 id="project-name">${esc(project.name)}</h1>
-        <p class="logos-hero-lead">An autonomous brand-identity pipeline and deterministic favicon rendering engine—turning official brand kits into optically calibrated vector icons across 1.3M+ global websites.</p>
+        <p class="logos-hero-lead">An autonomous brand-identity pipeline and deterministic icon engine—turning official brand kits into optically calibrated vector SVGs across 1.3M+ consolidated global web domains.</p>
 
         <div class="logos-hero-actions">
           <a class="logos-btn logos-btn-primary" href="https://vuelibre.com/logos/" target="_blank" rel="noopener noreferrer">Visit vuelibre.com/logos/ <span aria-hidden="true">↗</span></a>
@@ -402,9 +234,9 @@ export function renderLogosDetail(project) {
 
         <dl class="logos-metrics" aria-label="Key system metrics">
           <div class="logos-metric">
-            <dt>Monthly Global Index</dt>
+            <dt>Global Web Index</dt>
             <dd class="logos-metric-value">1.3M+</dd>
-            <dd class="logos-metric-sub">Similarweb domains · immutable rank_id</dd>
+            <dd class="logos-metric-sub">Immutable Rank · Sustainable Maintenance</dd>
           </div>
           <div class="logos-metric">
             <dt>Agentic Workflow</dt>
@@ -417,9 +249,9 @@ export function renderLogosDetail(project) {
             <dd class="logos-metric-sub">Exact φ^(1/8) steps · 0.697 to 0.887</dd>
           </div>
           <div class="logos-metric">
-            <dt>Output Surfaces</dt>
-            <dd class="logos-metric-value">3 SVGs</dd>
-            <dd class="logos-metric-sub">Circle · Apple Round Square · Brand</dd>
+            <dt>Published Live Atlas</dt>
+            <dd class="logos-metric-value">7,091+</dd>
+            <dd class="logos-metric-sub">3 content-addressed SVGs per brand</dd>
           </div>
         </dl>
       </div>
@@ -435,7 +267,7 @@ export function renderLogosDetail(project) {
           </div>
         </div>
         <div class="logos-demo-caption">
-          <span>Live production feed from <strong>vuelibre.com/logos/</strong> — Circle, Round Square, and Brand SVGs.</span>
+          <span>Live production feed from <strong>vuelibre.com/logos/</strong> — Circle, Squircle, and Brand SVGs.</span>
           <a href="https://vuelibre.com/logos/" target="_blank" rel="noopener noreferrer">Open Live <span aria-hidden="true">↗</span></a>
         </div>
       </div>
@@ -449,27 +281,30 @@ export function renderLogosDetail(project) {
             <h2 id="overview-title" class="logos-section-title">Why the web still lacks a canonical brand icon system</h2>
           </div>
           <div class="logos-editorial-body">
-            <p>There is still no unified, continuously maintained brand catalog on the open web. Third-party logo sites proliferate with inconsistent redraws and stale files—even major community wikis such as Fandom’s Logopedia and Wikipedia regularly trail behind official rebrands and lack a single authoritative domain index.</p>
-            <p>Even the largest search engines and flagship platforms still surface a visual patchwork of favicons: low-resolution ICO files, wildly inconsistent margins, clipped wordmarks, and off-balance glyphs that make everyday search and browsing feel noisy.</p>
-            <p><strong>Logos solves both problems at the source.</strong> Instead of curating icons by hand, it pairs a monthly-refreshed 1.3M+ Similarweb domain registry with an agent-automated discovery pipeline, a formal brand taxonomy, a deterministic geometry and optical-centering rendering engine, and a human-in-the-loop review loop that encodes every visual correction back into permanent Markdown specifications.</p>
+            <ul class="logos-bullets">
+              <li><strong>Outdated directories.</strong> Third-party brand archives—including Fandom and Wikipedia—drift behind live rebrands and lack unified upkeep.</li>
+              <li><strong>Fragmented favicons.</strong> Major browsers and search engines still mix blurry rasters, uneven padding, and off-center marks.</li>
+              <li><strong>Built for Auvren.</strong> My credential vault needed crisp, consistent icons across thousands of sites—so I chose to build the system myself.</li>
+            </ul>
+            <p class="logos-thesis"><strong>If I’m going to build it, I want to do it thoroughly.</strong> So I built a global brand SVG atlas from scratch—delivering ready-to-use <strong>Circle</strong>, <strong>Squircle</strong>, and <strong>Brand</strong> icons out of the box.</p>
           </div>
         </div>
 
         <div class="logos-pillars">
           <div class="logos-pillar">
             <span class="logos-pillar-index">I</span>
-            <h3>Confidence-Ranked Official Sources</h3>
-            <p>Prioritizes official brand guidelines, press kits, and PDF/AI/EPS manuals before official HTML vectors, Logopedia, Wikimedia, and third-party indexes—cross-validating every candidate against live site favicons, Apple Touch Icons, and App Store / Google Play app icons.</p>
+            <h3>Full-Stack Autonomous Pipeline</h3>
+            <p>End-to-end agentic discovery across 1.3M+ consolidated global web domains—prioritizing official brand kits, HTML vectors, and multi-surface icon cross-validation.</p>
           </div>
           <div class="logos-pillar">
             <span class="logos-pillar-index">II</span>
             <h3>Deterministic Optical Engine</h3>
-            <p>Replaces ad-hoc padding with a strict mathematical decision tree: golden-ratio φ-tier sizing, 40-segment Apple squircle boundaries, exact rational convex-hull solidity, 3-member chord envelopes, and structural-consensus visual-centre calibration.</p>
+            <p>Golden-ratio φ-tier sizing, 40-curve Apple squircle bounds, exact rational convex-hull solidity, and structural visual-centre calibration.</p>
           </div>
           <div class="logos-pillar">
             <span class="logos-pillar-index">III</span>
-            <h3>Self-Evolving Markdown Memory</h3>
-            <p>Every reviewer comment in Workspace Preview triggers an agentic fix and distills the underlying geometric lesson into normative Markdown specs—so the entire factory improves permanently rather than accumulating one-off brand hacks.</p>
+            <h3>Self-Evolving Manufacture Rules</h3>
+            <p>Every review comment in Workspace Preview triggers agent iteration and distills the geometric fix into permanent Markdown specifications.</p>
           </div>
         </div>
       </div>
@@ -477,29 +312,38 @@ export function renderLogosDetail(project) {
 
     <section class="logos-section logos-surface" id="taxonomy" aria-labelledby="taxonomy-title">
       <div class="logos-container">
-        <div class="logos-section-header">
+        <div class="logos-section-header logos-section-header-narrow">
           <div>
-            <p class="logos-eyebrow">02 · Brand Taxonomy</p>
+            <p class="logos-eyebrow">02 · Brand Taxonomy &amp; References</p>
             <h2 id="taxonomy-title" class="logos-section-title">Every mark classified before a single pixel is fitted</h2>
-            <p class="logos-section-desc">Agents sort each verified brand into canonical Standard 5.174 classes so symbols, monograms, wide wordmarks, full-bleed badges, and heraldic crests each follow their own exact geometric sizing and optical anchoring rules.</p>
-          </div>
-          <div class="logos-surface-toggle" role="group" aria-label="Specimen surface mode">
-            <button type="button" class="logos-mode-btn is-active" data-surface-mode="pair" aria-pressed="true">Favicon Pair</button>
-            <button type="button" class="logos-mode-btn" data-surface-mode="rect" aria-pressed="false">Brand Lockup</button>
+            <p class="logos-section-desc">Each verified asset is sorted into a canonical Standard 5.174 branch—one live example per type—and cross-checked against three independent live icon references.</p>
           </div>
         </div>
 
-        <div class="logos-tabs" role="tablist" aria-label="Logo taxonomy classes">
-          ${renderTaxonomyTabs()}
-        </div>
+        <div class="mm-stack">
+          <div class="mm-card" aria-label="Brand Mark Taxonomy mind map">
+            <div class="mm-tree">
+              <div class="mm-root">
+                <span class="mm-root-kicker">Standard 5.174</span>
+                <span class="mm-root-title">Brand Mark</span>
+              </div>
+              <ul class="mm-list">
+                ${renderTaxonomyBranches()}
+              </ul>
+            </div>
+          </div>
 
-        <div class="logos-rule-bar" aria-live="polite">
-          <span class="logos-rule-tier" id="logos-rule-tier">${esc(TAXONOMY_CATEGORIES[0].tier)}</span>
-          <p class="logos-rule-text" id="logos-rule-text">${esc(TAXONOMY_CATEGORIES[0].rule)}</p>
-        </div>
-
-        <div class="logos-specimen-grid" id="logos-specimen-grid">
-          ${renderSpecimenCards()}
+          <div class="mm-card mm-card-compact" aria-label="Visual References mind map">
+            <div class="mm-tree">
+              <div class="mm-root mm-root-subtle">
+                <span class="mm-root-kicker">Cross-Validation</span>
+                <span class="mm-root-title">3 References</span>
+              </div>
+              <ul class="mm-list">
+                ${renderReferenceBranches()}
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -510,7 +354,7 @@ export function renderLogosDetail(project) {
           <div>
             <p class="logos-eyebrow">03 · Rendering &amp; Optical Engine (v5.174)</p>
             <h2 id="engine-title" class="logos-section-title">Deterministic geometry instead of guesswork</h2>
-            <p class="logos-section-desc">Built from first principles in Python and exact rational arithmetic, the Logos engine treats favicon manufacturing as a reproducible geometric proof—eliminating visual weight drift across thousands of heterogeneous brands.</p>
+            <p class="logos-section-desc">Built in Python with exact rational arithmetic, treating icon manufacturing as a reproducible geometric proof across heterogeneous brands.</p>
           </div>
         </div>
 
@@ -543,7 +387,7 @@ export function renderLogosDetail(project) {
               </svg>
             </div>
             <h3>Golden-Ratio φ^(1/8) 5-Tier Ladder</h3>
-            <p>Every scale target lives on one geometric progression: <code>0.697 · 0.740 · 0.786 · 0.835 · 0.887</code>. A deterministic decision tree inspects mark class, concentric roundness (<code>≥0.855</code>), radial occupancy (<code>≥70%</code>), and parallel span coverage (<code>≥60%</code>) to upshift or downshift by exact φ-steps.</p>
+            <p>Every target lives on one progression: <code>0.697 · 0.740 · 0.786 · 0.835 · 0.887</code>. Class, roundness (<code>≥0.855</code>), and occupancy (<code>≥70%</code>) deterministically step scale up or down.</p>
           </article>
 
           <article class="logos-engine-item">
@@ -570,7 +414,7 @@ export function renderLogosDetail(project) {
               </svg>
             </div>
             <h3>40-Segment Squircle &amp; 3-Member Chord</h3>
-            <p>Rejects superellipse approximations (<code>51.54 px</code> inset) in favor of Apple’s official 40-cubic-segment App Icon boundary (<code>110.45 px</code> at 1024 px). Scale is solved strictly against the longest visual diagonal, row, and column chords—converging within <code>±0.002</code> (<code>±2 px</code>).</p>
+            <p>Uses Apple’s official 40-cubic-segment boundary (<code>110.45 px</code> inset at 1024 px). Scale solves strictly against max diagonal, row, and column chords within <code>±0.002</code>.</p>
           </article>
 
           <article class="logos-engine-item">
@@ -596,7 +440,7 @@ export function renderLogosDetail(project) {
               </svg>
             </div>
             <h3>Exact Rational Convex-Hull Solidity</h3>
-            <p>Concave emblems, stars, and open chevrons visually collapse if scaled like solid blocks. An arbitrary-precision rational sweep-line union and monotone-chain convex hull evaluates <code>A / H &lt; 9535 / 10000</code> with zero floating-point tolerance drift to guard diagonal expansion.</p>
+            <p>Arbitrary-precision rational sweep-line union and convex hull evaluates <code>A / H &lt; 9535 / 10000</code> with zero float drift to protect concave marks from over-expansion.</p>
           </article>
 
           <article class="logos-engine-item">
@@ -622,7 +466,7 @@ export function renderLogosDetail(project) {
               </svg>
             </div>
             <h3>Structural-Consensus Visual Centre</h3>
-            <p>Bounding-box centering pushes triangles, play icons, and marks with tails visibly off-axis. The engine decomposes ink into <code>body</code>, <code>1/4</code>-weighted open <code>accessory</code>, and <code>&lt;5%</code> <code>detail</code>, solves three-scale fourth-power contours, and runs up to 6 source refits holding chord drift within <code>0.0015</code>.</p>
+            <p>Splits ink into <code>body</code>, <code>1/4</code>-weighted <code>accessory</code>, and <code>&lt;5%</code> <code>detail</code>, solves three-scale contours, and runs up to 6 refits holding chord drift within <code>0.0015</code>.</p>
           </article>
         </div>
       </div>
@@ -634,13 +478,13 @@ export function renderLogosDetail(project) {
           <div>
             <p class="logos-eyebrow">04 · End-to-End Architecture</p>
             <h2 id="workflow-title" class="logos-section-title">Four-stage agentic pipeline with human-in-the-loop evolution</h2>
-            <p class="logos-section-desc">From monthly 1.3M+ internet discovery through confidence-ordered cross-validation, deterministic vector manufacturing, and Workspace Preview review that permanently upgrades the Markdown rulebook.</p>
+            <p class="logos-section-desc">From monthly 1.3M+ consolidated web discovery through confidence-ordered cross-validation, deterministic manufacturing, and Workspace Preview review that upgrades the Markdown rulebook.</p>
           </div>
         </div>
 
         <div class="logos-workflow-frame">
           <button type="button" class="logos-workflow-trigger" id="logos-workflow-zoom" aria-label="Open Logos workflow architecture diagram at full size" aria-haspopup="dialog">
-            <img class="logos-workflow-svg" src="/project-homepage/project-logos-workflow.svg" alt="Logos four-stage workflow architecture showing monthly 1.3M+ catalog, confidence-ranked multi-source discovery and cross-validation, agentic taxonomy and deterministic rendering engine v5.174, and human-in-the-loop Workspace Preview with Markdown specification evolution" width="1680" height="945" loading="lazy" decoding="async">
+            <img class="logos-workflow-svg" src="/project-homepage/project-logos-workflow.svg" alt="Logos four-stage workflow architecture showing monthly 1.3M+ consolidated global web catalog, confidence-ranked multi-source discovery and cross-validation, agentic taxonomy and deterministic rendering engine v5.174, and human-in-the-loop Workspace Preview with Markdown specification evolution" width="1680" height="945" loading="lazy" decoding="async">
             <span class="diagram-expand" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
             </span>
@@ -651,22 +495,22 @@ export function renderLogosDetail(project) {
           <li class="logos-stage-item">
             <span class="logos-stage-num">01</span>
             <h3>Monthly 1.3M+ Global Catalog</h3>
-            <p>Ingests Similarweb’s monthly global traffic catalog of 1.3M+ domains into PostgreSQL under permanent, immutable <code>rank_id</code> identifiers—displaying live rank without ever destabilizing asset identity.</p>
+            <p>Consolidates 1.3M+ global web domains into PostgreSQL under permanent immutable <code>rank_id</code> keys for sustainable long-term maintenance.</p>
           </li>
           <li class="logos-stage-item">
             <span class="logos-stage-num">02</span>
-            <h3>Confidence-Ordered Discovery &amp; Cross-Validation</h3>
-            <p>Walks a strict confidence ladder: official brand manuals &amp; press ZIP/PDF/AI/EPS kits → official site HTML vectors → Logopedia &amp; Wikimedia → third-party indexes—verified against live favicons, Apple Touch Icons, and App Store / Google Play icons.</p>
+            <h3>Confidence-Ranked Discovery</h3>
+            <p>Official brand kits &amp; PDFs → site HTML → Logopedia &amp; Wikimedia → third-party indexes—cross-validated against favicons, Touch Icons, and Store App Icons.</p>
           </li>
           <li class="logos-stage-item">
             <span class="logos-stage-num">03</span>
-            <h3>Agentic Taxonomy &amp; Deterministic Engine</h3>
-            <p>Classifies every verified mark into canonical Standard 5.174 slots and manufactures Circle, Apple Round Square, and Brand Rectangle SVGs with exact-source replay and independent 3-witness Proof.</p>
+            <h3>Taxonomy &amp; Optical Engine</h3>
+            <p>Sorts marks into Standard 5.174 branches and renders Circle, Squircle, and Brand SVGs verified by exact-source replay and 3-witness Proof.</p>
           </li>
           <li class="logos-stage-item">
             <span class="logos-stage-num">04</span>
-            <h3>Human-in-the-Loop Preview &amp; Markdown Evolution</h3>
-            <p>Candidates land in Workspace Preview against a neutral <code>#ddd</code> surround. Clicking <strong>Submit</strong> publishes atomically with ETag guards to <code>vuelibre.com/logos/</code>; leaving <strong>Comments</strong> triggers agent revisions and folds generalized rules back into Markdown specs.</p>
+            <h3>Preview &amp; Markdown Evolution</h3>
+            <p><strong>Submit</strong> publishes atomically to <code>vuelibre.com/logos/</code>; <strong>Comments</strong> trigger agent fixes and fold generalized rules back into Markdown specs.</p>
           </li>
         </ol>
       </div>
@@ -676,7 +520,7 @@ export function renderLogosDetail(project) {
       <div class="logos-container logos-cta-inner">
         <div>
           <h2>Browse all 7,091+ verified brands live</h2>
-          <p>Inspect Circle favicons, Apple Squircle icons, and Brand Rectangles directly on VueLibre.</p>
+          <p>Inspect Circle, Squircle, and Brand SVGs directly on VueLibre.</p>
         </div>
         <a class="logos-btn logos-btn-primary" href="https://vuelibre.com/logos/" target="_blank" rel="noopener noreferrer">Visit vuelibre.com/logos/ <span aria-hidden="true">↗</span></a>
       </div>
