@@ -504,6 +504,8 @@ main { isolation: isolate; }
   --work-media-radius: 18px;
   --work-thumb-radius: 12px;
   --work-redirect-inset: 8px;
+  --work-redirect-radius: calc(var(--work-media-radius) - var(--work-redirect-inset));
+  --work-redirect-size: 34px;
   --work-subtitle: 14px;
   --work-detail: 18px;
   --work-button-width: clamp(5.5rem, 28vw, 11.875rem);
@@ -637,34 +639,89 @@ main { isolation: isolate; }
 .project-expand:focus-visible::after { content: "Enlarge"; }
 .project-demo-close:focus-visible::after { content: "Close"; }
 .project-redirect {
-  position: absolute;
+  --redirect-opacity: .84;
+  text-decoration: none;
   z-index: 1;
-  inset-block-start: 0;
-  inset-inline-end: 0;
+  position: absolute;
+  top: var(--work-redirect-inset);
+  right: var(--work-redirect-inset);
   display: grid;
-  place-items: start end;
-  box-sizing: border-box;
-  width: max(44px, 2.75rem);
-  height: max(44px, 2.75rem);
-  padding: var(--work-redirect-inset);
+  place-items: center;
+  width: var(--work-redirect-size);
+  height: var(--work-redirect-size);
+  border-radius: var(--work-redirect-radius);
+  corner-shape: squircle;
+  background: rgb(255 255 255 / 56%);
   color: var(--work-ink);
-  opacity: calc(1 - var(--band, 0));
+  -webkit-backdrop-filter: blur(14px) saturate(180%) brightness(1.06);
+  backdrop-filter: blur(14px) saturate(180%) brightness(1.06);
+  box-shadow:
+    inset 1.5px 1.5px 1px -1px #fff,
+    inset -1.5px -1.5px 1px -1px rgb(255 255 255 / .65),
+    inset 0 0 0 .5px rgb(255 255 255 / .42),
+    0 0 0 .5px rgb(9 20 35 / .1),
+    0 4px 16px rgb(9 20 35 / .12),
+    inset 0 6px 8px -6px rgb(255 255 255 / .55),
+    inset 0 -6px 8px -6px rgb(0 0 0 / .05);
+  opacity: calc(var(--redirect-opacity) * (1 - var(--band, 0)));
+  transition: opacity .24s cubic-bezier(.22, 1, .36, 1),
+    transform .32s cubic-bezier(.22, 1, .36, 1),
+    background-color .2s ease;
+}
+.project-redirect::before {
+  content: "";
+  position: absolute;
+  inset: min(0px, calc((var(--work-redirect-size) - 44px) / 2));
+}
+.project-redirect:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
 }
 .project-redirect-icon {
-  width: 1rem;
-  height: 1rem;
+  display: block;
+  width: 44%;
+  height: 44%;
   fill: currentColor;
-  stroke: white;
-  stroke-width: 1.5;
-  paint-order: stroke fill;
+  transition: transform .28s cubic-bezier(.22, 1, .36, 1);
 }
-.project-redirect:focus-visible { outline: none; }
-.project-redirect:focus-visible .project-redirect-icon { outline: 2px solid currentColor; outline-offset: 2px; }
 @media (hover: hover) and (pointer: fine) {
-  .project-player:not(:hover, :focus-within) .project-redirect { opacity: 0; }
+  .project-redirect {
+    --redirect-opacity: 0;
+    transform: scale(.92);
+  }
+  .project-player:is(:hover, :focus-within) .project-redirect {
+    --redirect-opacity: 1;
+    transform: scale(1);
+  }
+  .project-redirect:is(:hover, :focus-visible) {
+    background: rgb(255 255 255 / 72%);
+  }
+  .project-redirect:is(:hover, :focus-visible) .project-redirect-icon {
+    transform: translate(1.25px, -1.25px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project-redirect,
+  .project-redirect-icon { transition: none; }
+  .project-player .project-redirect,
+  .project-redirect:is(:hover, :focus-visible) .project-redirect-icon { transform: none; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .project-redirect {
+    background: #f8f8f8;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
 }
 @media (forced-colors: active) {
-  .project-redirect-icon { fill: LinkText; stroke: Canvas; }
+  .project-redirect {
+    background: Canvas;
+    color: CanvasText;
+    border: 1px solid ButtonText;
+    box-shadow: none;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
   .project-expand:focus-visible::after, .project-demo-close:focus-visible::after {
     color: HighlightText;
     background: Highlight;
@@ -690,6 +747,7 @@ html:has(.project-demo-dialog[open]) { overflow: hidden; }
 .project-demo-dialog[open] { display: grid; place-items: center; }
 .project-demo-dialog::backdrop { background: rgb(10 12 15 / 88%); }
 .project-demo-dialog .project-player {
+  pointer-events: none;
   position: relative;
   inset: auto;
   width: min(96vw, 165dvh);
@@ -698,7 +756,13 @@ html:has(.project-demo-dialog[open]) { overflow: hidden; }
   overflow: hidden;
   background: #eceef2;
 }
-.project-demo-dialog :is(.project-expand, .project-redirect) { display: none; }
+.project-demo-dialog .project-expand { display: none; }
+.project-demo-dialog .project-redirect {
+  --redirect-opacity: 1;
+  z-index: 2;
+  pointer-events: auto;
+  transform: none;
+}
 .project-demo-close {
   position: absolute;
   inset: 0;
@@ -772,6 +836,7 @@ html:has(.project-demo-dialog[open]) { overflow: hidden; }
     --work-media-radius: clamp(20px, 1.666667vw, 28px);
     --work-thumb-radius: clamp(10px, .972222vw, 18px);
     --work-redirect-inset: clamp(10px, .833333vw, 14px);
+    --work-redirect-size: clamp(36px, 2.777778vw, 44px);
     --work-subtitle: .972222222vw;
     --work-detail: 1.25vw;
     --work-copy: 32.847222vw;

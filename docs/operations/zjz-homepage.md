@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.15.1
+Document version: 3.15.2
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -619,17 +619,19 @@ homepage footer `.project-thumbnail` tiles proportionally scaled Apple corners
 (`--work-thumb-radius`: `12 px` below 1024 px, `clamp(10 px, 0.972222vw, 18 px)`
 from 1024 px up, `corner-shape: squircle`).
 On the homepage and in the Projects directory, project names are plain headings.
-The full preview opens the existing player in a native dialog. In the ordinary
-tile, a bare top-right arrow links to the project detail page. Reveal the
-arrow on mouse hover or keyboard focus and keep it visible for touch. Its
-hit area is independent of its glyph. Mouse and touch activation do not
-paint a selection frame. Tab focus shows a short, underlined action label.
+The full preview opens the existing player in a native dialog. A frosted,
+rounded-square arrow at the top right links directly to the project detail.
+On desktop the button fades in and scales up when the tile is hovered or
+focused. Hovering the button brightens the glass and nudges the arrow up and
+right. On touch the arrow stays visible with a hit area of at least 44 CSS px.
+Mouse and touch activation of the preview do not paint a selection frame.
+Tab focus on the preview shows a short, underlined action label.
 
-In the enlarged viewer, leave the artwork clear. A click or tap anywhere
-on the demo or its backdrop closes it. Escape and the accessible Close demo
-action also dismiss it. Return the player to the original tile. Restore
-keyboard focus to the opener after keyboard use. Touch follows the browser’s
-native focus behavior so dismissing the preview leaves the artwork clear.
+The enlarged viewer keeps the same project link in its top-right corner.
+Clicking the rest of the demo or its backdrop, pressing Escape or activating
+the accessible Close demo action dismisses it. Return the player to its
+original tile. Restore keyboard focus to the opener after keyboard use.
+Touch follows the browser’s native focus behavior.
 Featured previews, footer thumbnails and directory rows share this behavior.
 The scrollable Nodus and Logos diagrams retain a plain Close text action.
 The RAG diagram links directly to its full-size SVG.
