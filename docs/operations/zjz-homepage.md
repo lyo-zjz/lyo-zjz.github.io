@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.14.0
+Document version: 3.14.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -273,23 +273,27 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   frosted half-mask, compact `--bar-type`, `ZJZ` breadcrumb and footer, and
   `Lenis` `virtual-scroll` smooth scrolling with `scroll-behavior: auto`).
   Admit `/project-homepage/detail-nodus.html` to `img-src 'self' data:` in
-  `src/handler.mjs` for the Liquid Glass displacement lens, and register
-  `.nodus-surface` and Nodus editorial headings in `bar-backdrop.mjs`. Expose
-  five balanced navigation anchors (`Overview`, `Architecture`, `Parts`,
-  `Philosophy`, `Projects`).
-- **Hero, Synced 4-Device Video & Core Thesis (`#overview`)**: Keep the
-  existing synced 4-device showcase video (`/project-homepage/project-nodus.mp4`,
-  `-1080p.mp4`, `-1080p-av1.mp4`, and poster `/project-homepage/project-nodus.webp`
-  driven by `media-loader.mjs`) in the Hero alongside four key engineering
-  metrics (`$175K+` token-tested philosophy, `< 3 s` per-turn thread history
-  sync, `3 Native` agent harnesses without rewrites, and `4 Nodes` on private
-  Viarc/Tailscale mesh). Frame Motivation around the three gaps in existing
-  tools (cluttered third-party UIs, linearly degrading thread sync, and neglect
-  of multi-device distributed compute + native Codex/Claude/Antigravity
-  harnesses) and six core engineering pillars: per-turn block sync, user-directed
-  distributed compute (explicit trade-off over fragile autonomous orchestrators),
+  `src/handler.mjs` for the Liquid Glass displacement lens, admit `.png` in
+  `isImmutableStatic` (`src/ui-assets.mjs`) for content-hashed caching of
+  `/project-homepage/nodus/app-icon.png`, and register `.nodus-surface` and
+  Nodus editorial headings in `bar-backdrop.mjs`. Expose five balanced
+  navigation anchors (`Overview`, `Architecture`, `Systems`, `Philosophy`,
+  `Projects`).
+- **Hero, App Icon, Synced 4-Device Video & Core Thesis (`#overview`)**: Pair
+  the `Nodus` hero title directly with the high-resolution `512×512` Apple Icon
+  Composer PNG (`/project-homepage/nodus/app-icon.png`) on its left in a clean
+  iOS squircle frame, followed by a natural editorial lead covering native
+  Codex/Claude/Antigravity harnesses, per-turn block sync, refined event
+  streaming, full-lifecycle usage tracking, and tokenized project management.
+  Omit a Hero metrics strip so the Hero moves cleanly into the synced 4-device
+  showcase video (`/project-homepage/project-nodus.mp4`, `-1080p.mp4`,
+  `-1080p-av1.mp4`, and poster `/project-homepage/project-nodus.webp` driven by
+  `media-loader.mjs`). Frame Motivation around the three gaps in existing tools
+  (cluttered third-party UIs, linearly degrading thread sync, and neglect of
+  multi-device distributed compute + native harnesses) and six concise
+  engineering pillars: per-turn block sync, user-directed distributed compute,
   zero-exposure private Tailscale mesh (`Viarc`), desk-free full mobile control,
-  Chicago auto-renewing credentials with one-tap multi-device switching, and the
+  Chicago auto-renewing credentials with one-tap device switching, and the
   centralized Shared `AGENTS.md` + Skills hub.
 - **Scroll-Driven Progressive Architecture (`#architecture`)**: Before the five
   deep-dive Parts, mount a unified scroll-driven architecture stage pairing two
@@ -309,8 +313,8 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   with interactive stage buttons and full-size lightbox inspection; mobile and
   reduced-motion viewports present clean tab-switched/stacked diagrams with zero
   scroll trapping.
-- **Five Vertical Parts with Horizontal Multi-Demo Stages (`#parts`)**: Stack
-  five vertical engineering Parts where multi-demo Parts glide horizontally:
+- **Five Vertical Systems with Horizontal Multi-Demo Stages (`#systems`)**: Stack
+  five vertical core system walkthroughs where multi-demo sections glide horizontally:
   1. **Part 01 — Thread Runtime Sync & Per-Turn Block Caching**: Desktop
      sticky scroll-driven horizontal glide (plus direct buttons and mobile
      horizontal swipe) starting on the live Thread operations UI capture

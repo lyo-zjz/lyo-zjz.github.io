@@ -6,6 +6,7 @@ export const nodusDiagramPaths = [
 
 export const nodusMediaPaths = [
   ...nodusDiagramPaths,
+  '/project-homepage/nodus/app-icon.png',
   '/project-homepage/nodus/ui-thread.webp',
   '/project-homepage/nodus/ui-sidebar.webp',
   '/project-homepage/nodus/ui-model-slider.webp',
@@ -184,7 +185,7 @@ function topBarNav() {
     <div class="top-bar-group">
       ${link('#overview', 'Overview')}
       ${link('#architecture', 'Architecture')}
-      ${link('#parts', 'Parts')}
+      ${link('#systems', 'Systems')}
     </div>
     <div class="top-bar-group">
       ${link('#philosophy', 'Philosophy')}
@@ -445,36 +446,16 @@ export function renderNodusDetail(project) {
           <span aria-current="page">Nodus</span>
         </nav>
 
-        <h1 id="project-name">${esc(project.name)}</h1>
-        <p class="nodus-hero-lead">A desk-free mobile control plane for personal distributed compute—pairing native Codex, Claude, and Antigravity harnesses with sub-3-second per-turn block sync, private Tailscale networking, and tokenized project governance.</p>
+        <div class="nodus-title-lockup">
+          <img class="nodus-hero-icon" src="/project-homepage/nodus/app-icon.png" alt="Nodus app icon" width="512" height="512" decoding="async">
+          <h1 id="project-name">${esc(project.name)}</h1>
+        </div>
+        <p class="nodus-hero-lead">A desk-free mobile control plane for personal distributed compute—built on native Codex, Claude, and Antigravity harnesses, with per-turn block sync, a refined event stream, full-lifecycle usage tracking, and tokenized project management.</p>
 
         <div class="nodus-hero-actions">
           <a class="nodus-btn nodus-btn-primary" href="#architecture">Inspect architecture <span aria-hidden="true">↓</span></a>
-          <a class="nodus-btn nodus-btn-secondary" href="#parts">Explore 5 parts <span aria-hidden="true">↓</span></a>
+          <a class="nodus-btn nodus-btn-secondary" href="#systems">Explore systems <span aria-hidden="true">↓</span></a>
         </div>
-
-        <dl class="nodus-metrics" aria-label="Key engineering metrics">
-          <div class="nodus-metric">
-            <dt>Philosophy Foundation</dt>
-            <dd class="nodus-metric-value">$175K+</dd>
-            <dd class="nodus-metric-sub">Equivalent token consumption distilled into architecture</dd>
-          </div>
-          <div class="nodus-metric">
-            <dt>Thread History Sync</dt>
-            <dd class="nodus-metric-value">&lt; 3 s</dd>
-            <dd class="nodus-metric-sub">Per-turn block cache · SQLite v20 · RFC 8785</dd>
-          </div>
-          <div class="nodus-metric">
-            <dt>Native Harnesses</dt>
-            <dd class="nodus-metric-value">3 Runtimes</dd>
-            <dd class="nodus-metric-sub">Codex · Claude · Antigravity — zero rewrites</dd>
-          </div>
-          <div class="nodus-metric">
-            <dt>Private Mesh Fleet</dt>
-            <dd class="nodus-metric-value">4 Nodes</dd>
-            <dd class="nodus-metric-sub">Tailscale Viarc · direct mTLS · zero relay</dd>
-          </div>
-        </dl>
       </div>
     </section>
 
@@ -484,8 +465,8 @@ export function renderNodusDetail(project) {
           ${heroVideo}
         </div>
         <div class="nodus-demo-caption">
-          <span>Four live iOS 27 surfaces: multi-harness sidebar, real-time Event Hub, Tailscale fleet telemetry, and active conversation controls.</span>
-          <a href="#parts">Jump to interactive demos <span aria-hidden="true">↓</span></a>
+          <span>Four live iOS 27 views: multi-harness sidebar, real-time Event Hub, Tailscale fleet telemetry, and active conversation controls.</span>
+          <a href="#systems">Jump to interactive demos <span aria-hidden="true">↓</span></a>
         </div>
       </div>
     </section>
@@ -494,16 +475,16 @@ export function renderNodusDetail(project) {
       <div class="nodus-container">
         <div class="nodus-editorial-grid">
           <div class="nodus-editorial-head">
-            <p class="nodus-eyebrow">01 · Why Build Nodus</p>
+            <p class="nodus-eyebrow">01 · Motivation</p>
             <h2 id="overview-title" class="nodus-section-title">Built because existing agent clients get the fundamentals wrong</h2>
           </div>
           <div class="nodus-editorial-body">
             <ul class="nodus-bullets">
-              <li><strong>Overcrowded third-party UIs.</strong> Existing clients cram every control, log, and panel into one dense viewport instead of designing a calm mobile surface.</li>
-              <li><strong>Linearly degrading thread sync.</strong> As conversations grow longer, third-party apps stall and re-fetch history—exposing broken sync and caching designs.</li>
-              <li><strong>Neglecting distributed compute &amp; native harnesses.</strong> Most tools rewrite fragile custom harnesses while ignoring personal multi-machine fleets—when Codex, Claude, and Antigravity already run best natively.</li>
+              <li><strong>Cluttered third-party interfaces.</strong> Most agent apps cram every setting, log, and panel onto one screen instead of designing a calm mobile experience.</li>
+              <li><strong>Thread sync that degrades with length.</strong> As conversations grow, other clients stall and re-fetch history—a symptom of flawed sync and caching logic.</li>
+              <li><strong>Ignoring distributed compute and native harnesses.</strong> Too many tools rewrite fragile harnesses from scratch when Codex, Claude, and Antigravity already work best natively—while overlooking multi-machine workflows.</li>
             </ul>
-            <p class="nodus-thesis"><strong>I never wanted to be chained to a desk to build software.</strong> As foundation models scale, full mobile control isn’t a novelty—it’s the natural future of personal engineering. Nodus turns every personal machine into a private compute node you steer effortlessly from an iPhone.</p>
+            <p class="nodus-thesis"><strong>I never wanted software engineering to keep me tied to a desk.</strong> As models grow more capable, true mobile control isn’t a compromise—it’s the natural way to work. Nodus turns every personal machine into a private compute node you can steer effortlessly from an iPhone.</p>
           </div>
         </div>
 
@@ -511,32 +492,32 @@ export function renderNodusDetail(project) {
           <article class="nodus-pillar">
             <span class="nodus-pillar-index">01</span>
             <h3>Per-Turn Block Sync (&lt;3s)</h3>
-            <p>Splits live streaming (<code>timeline/v5</code>) from hierarchical per-turn caching (<code>history-cache/v2</code>). Latest turn renders first; older turns backfill progressively by time-series into SQLite v20.</p>
+            <p>Separates live streaming (<code>timeline/v5</code>) from per-turn block caching (<code>history-cache/v2</code>). The latest turn loads first while older turns backfill progressively by time-series into SQLite v20.</p>
           </article>
           <article class="nodus-pillar">
             <span class="nodus-pillar-index">02</span>
             <h3>User-Directed Distributed Compute</h3>
-            <p>Evaluated autonomous master-agent orchestrators and deliberately chose human dispatch: send multi-subagent runs to high-RAM rigs, ML workloads to GPUs, and iOS builds to Macs.</p>
+            <p>After testing autonomous master-agent orchestrators in real work, I chose deliberate human dispatch: route multi-subagent runs to high-RAM machines, ML jobs to GPUs, and iOS builds to Macs.</p>
           </article>
           <article class="nodus-pillar">
             <span class="nodus-pillar-index">03</span>
-            <h3>Private Mesh Zero-Exposure Security</h3>
-            <p>Runs strictly inside private Tailscale networking (<strong>Viarc</strong>) with short-lived Ed25519/mTLS device certs and zero public ingress—unreachable unless a device is physically stolen.</p>
+            <h3>Private Mesh Security (Tailscale)</h3>
+            <p>Runs strictly inside a private Tailscale network (<strong>Viarc</strong>) with short-lived Ed25519/mTLS device certificates and zero public exposure—unreachable unless a physical device is stolen.</p>
           </article>
           <article class="nodus-pillar">
             <span class="nodus-pillar-index">04</span>
             <h3>Auto-Renewing Credentials &amp; One-Tap Swap</h3>
-            <p>Chicago owns hourly OAuth refresh (&lt;24h) and weekly 7-day allowance activation. Switch accounts across any machine with one tap while reusable tokens never touch the phone.</p>
+            <p>Chicago handles silent OAuth renewal (&lt;24h) and weekly 7-day allowance activation. Switch accounts across any machine in one tap while reusable tokens never touch the phone.</p>
           </article>
           <article class="nodus-pillar">
             <span class="nodus-pillar-index">05</span>
             <h3>Shared AGENTS.md &amp; Skills Hub</h3>
-            <p>Edit one canonical rulebook or skill set on iPhone; <code>lyo-nodus-shared-sync</code> delivers it every 10 seconds to Codex, Claude (via <code>@import</code>), and Antigravity across every host.</p>
+            <p>Update global rules or skills once on iPhone; <code>lyo-nodus-shared-sync</code> propagates changes every 10 seconds across Codex, Claude (via <code>@import</code>), and Antigravity on every machine.</p>
           </article>
           <article class="nodus-pillar">
             <span class="nodus-pillar-index">06</span>
-            <h3>Tokenized Lifecycle &amp; Native Harnesses</h3>
-            <p>Breaks every codebase into verifiable <code>Modules → Components → Atoms</code>, tracks every token in an append-only financial ledger, and keeps Codex, Claude, and Antigravity strictly native.</p>
+            <h3>Tokenized Projects &amp; Native Harnesses</h3>
+            <p>Breaks every codebase into verifiable <code>Modules → Components → Atoms</code>, records every token in an append-only financial ledger, and keeps Codex, Claude, and Antigravity strictly native.</p>
           </article>
         </div>
       </div>
@@ -546,9 +527,9 @@ export function renderNodusDetail(project) {
       <div class="nodus-container">
         <div class="nodus-section-header">
           <div>
-            <p class="nodus-eyebrow">02 · Progressive System Architecture</p>
-            <h2 id="arch-title" class="nodus-section-title">Scroll to zoom from macro fleet topology into subsystem plumbing</h2>
-            <p class="nodus-section-desc">One unified control plane without central execution relays: every machine runs <code>lyo-nodus-core</code> behind private mTLS, while Oracle Chicago handles shared state, event ingestion, usage accounting, and automated Git audits.</p>
+            <p class="nodus-eyebrow">02 · System Architecture</p>
+            <h2 id="arch-title" class="nodus-section-title">Scroll to zoom from fleet overview into subsystem detail</h2>
+            <p class="nodus-section-desc">Direct, zero-relay control: each machine runs <code>lyo-nodus-core</code> behind private mTLS, while Oracle Chicago coordinates shared configuration, event ingestion, usage accounting, and automated Git audits.</p>
           </div>
           <div class="nodus-stage-controls" role="group" aria-label="Architecture detail depth">
             <button type="button" class="nodus-stage-pill is-active" data-arch-step="0" aria-pressed="true">01 Macro Overview</button>
@@ -590,30 +571,30 @@ export function renderNodusDetail(project) {
       <div class="nodus-container">
         <div class="nodus-arch-footnotes">
           <div>
-            <strong>Zero Execution Relay</strong>
-            <p>Your phone connects straight to each Core over Viarc private TCP → loopback <code>127.0.0.1:8791</code> with P-256 server certs auto-renewed before 7 days remain.</p>
+            <strong>Direct Private Transport</strong>
+            <p>The iPhone connects straight to each Core over Viarc private TCP → loopback <code>127.0.0.1:8791</code> with P-256 certificates renewed automatically before 7 days remain.</p>
           </div>
           <div>
-            <strong>3 Native Harnesses, Zero Wrappers Rewriting Logic</strong>
-            <p>Singleton <code>Nodus Codex Gateway</code> (shared with Codex Desktop), <code>Nodus Claude Runtime</code> over local ACP stdio, and <code>Antigravity ACP Server</code> with file-backed tokens.</p>
+            <strong>Three Native Harnesses</strong>
+            <p>A shared singleton <code>Nodus Codex Gateway</code> (coexisting with Codex Desktop), <code>Nodus Claude Runtime</code> over ACP stdio, and <code>Antigravity ACP Server</code> with file-backed tokens.</p>
           </div>
           <div>
-            <strong>Isolated Chicago Data Services</strong>
-            <p>Dedicated PostgreSQL 16 databases for <code>viarc_fleet</code>, <code>lyo_nodus_profile</code>, <code>lyo_nodus_event</code>, <code>lyo_nodus_token_usage</code>, and <code>orvia</code> behind least-privilege roles.</p>
+            <strong>Isolated Chicago Services</strong>
+            <p>Dedicated PostgreSQL 16 databases for <code>viarc_fleet</code>, <code>lyo_nodus_profile</code>, <code>lyo_nodus_event</code>, <code>lyo_nodus_token_usage</code>, and <code>orvia</code> under least-privilege roles.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <div id="parts" class="nodus-parts-root">
-      <!-- PART 01: Thread Runtime Sync & Per-Turn Block Caching (Scroll-driven Horizontal Glide) -->
+    <div id="systems" class="nodus-parts-root">
+      <!-- 01: Thread Runtime Sync & Per-Turn Block Caching (Scroll-driven Horizontal Glide) -->
       <section class="nodus-section nodus-band-tinted nodus-surface nodus-part nodus-part-sync" id="part-sync" aria-labelledby="part-1-title">
         <div class="nodus-container">
           <div class="nodus-section-header">
             <div>
-              <p class="nodus-eyebrow">Part 01 · Thread Runtime Sync &amp; Block Cache</p>
-              <h2 id="part-1-title" class="nodus-section-title">Per-turn block caching that syncs history in under 3 seconds</h2>
-              <p class="nodus-section-desc">Opening a thread never waits on old history. The active Turn streams first over <code>node-thread-timeline/v5</code> with 100 ms delta coalescing, while <code>node-thread-history-cache/v2</code> schedules older Turns in strict priority order—verifying every unit with RFC 8785 JCS SHA-256 before committing to SQLite v20.</p>
+              <p class="nodus-eyebrow">01 · Thread Sync &amp; Block Cache</p>
+              <h2 id="part-1-title" class="nodus-section-title">Per-turn block sync that loads history in under 3 seconds</h2>
+              <p class="nodus-section-desc">Opening a thread never waits on older history. The active Turn streams first over <code>node-thread-timeline/v5</code> with 100 ms delta coalescing, while <code>node-thread-history-cache/v2</code> backfills older Turns by priority—verifying every unit with RFC 8785 JCS SHA-256 before committing to SQLite v20.</p>
             </div>
             <div class="nodus-stage-controls" role="group" aria-label="Thread sync panels">
               <button type="button" class="nodus-stage-pill is-active" data-sync-step="0" aria-pressed="true">01 Live Thread UI</button>
@@ -638,12 +619,12 @@ export function renderNodusDetail(project) {
                       <div class="nodus-sync-notes">
                         <span class="nodus-slide-tag">01 / Live Thread Operations</span>
                         <h3>Latest Turn first. Zero blank screens.</h3>
-                        <p>While restoring a live connection, iOS keeps the last verified SQLite timeline mounted, stages recovery frames off-screen, and swaps atomically behind a per-thread <code>selectedWriters</code> lease.</p>
+                        <p>While reconnecting, iOS keeps the last verified SQLite timeline on screen, stages recovery frames in memory, and commits atomically behind a per-thread <code>selectedWriters</code> lease.</p>
                         <dl class="nodus-spec-list">
                           <div><dt>Latest-Turn Open</dt><dd><code>page_limit = 1</code> + 512-frame / 8 MiB replay ring</dd></div>
                           <div><dt>Delta Coalescer</dt><dd>100 ms flush window · 32 KiB wire chunks</dd></div>
                           <div><dt>Priority Preemption</dt><dd>4 concurrent jobs (max 1/thread) · P0 newest 8 Turns preempt P2/P3 backfill</dd></div>
-                          <div><dt>Codex Native Quantum</dt><dd>Reads 1 Item per RPC so history never blocks interactive Turns</dd></div>
+                          <div><dt>Codex Native Quantum</dt><dd>Reads 1 Item per RPC so history never stalls interactive Turns</dd></div>
                           <div><dt>Transport QoS</dt><dd>4 FIFO Core lanes + RTT-paced 64–512 KiB bulk window</dd></div>
                         </dl>
                       </div>
@@ -672,14 +653,14 @@ export function renderNodusDetail(project) {
         </div>
       </section>
 
-      <!-- PART 02: UI Design (Horizontal Gallery: Dynamic Motion + 5 Static iOS 27 Surfaces) -->
+      <!-- 02: UI Design (Horizontal Gallery: Dynamic Motion + 5 Static iOS 27 Surfaces) -->
       <section class="nodus-section nodus-surface nodus-part" id="part-ui" aria-labelledby="part-2-title">
         <div class="nodus-container">
           <div class="nodus-section-header">
             <div>
-              <p class="nodus-eyebrow">Part 02 · Mobile-First UI Design</p>
+              <p class="nodus-eyebrow">02 · Mobile UI Design</p>
               <h2 id="part-2-title" class="nodus-section-title">Calm iOS 27 ergonomics across every control surface</h2>
-              <p class="nodus-section-desc">Designed against Xcode 27 and native Liquid Glass—stripping away desktop dashboard clutter so multi-harness threads, discrete model/reasoning sliders, device rings, and global Shared settings remain effortless one-handed.</p>
+              <p class="nodus-section-desc">Designed natively for Xcode 27 and Liquid Glass—stripping away desktop clutter so multi-harness threads, stepped model and reasoning sliders, fleet telemetry, and global settings stay effortless one-handed.</p>
             </div>
             <div class="nodus-rail-nav" aria-label="Scroll UI gallery">
               <button type="button" class="nodus-rail-btn" data-rail-prev="ui-rail" aria-label="Previous UI screen">←</button>
@@ -716,8 +697,8 @@ export function renderNodusDetail(project) {
               </div>
               <div class="nodus-tile-meta">
                 <span class="nodus-tile-badge">Static UI</span>
-                <h3>Discrete Model &amp; Effort Sliders</h3>
-                <p>Haptic stepped sliders for model family, reasoning depth, and speed tier directly over the keyboard.</p>
+                <h3>Model &amp; Reasoning Sliders</h3>
+                <p>Stepped tactile sliders for model family, reasoning depth, and speed tier right above the keyboard.</p>
               </div>
             </article>
 
@@ -727,8 +708,8 @@ export function renderNodusDetail(project) {
               </div>
               <div class="nodus-tile-meta">
                 <span class="nodus-tile-badge">Static UI</span>
-                <h3>Native Thread Fork &amp; Actions</h3>
-                <p>Fork transcripts natively, move across projects, or share deep links without leaving the sidebar.</p>
+                <h3>Native Thread Actions</h3>
+                <p>Fork conversations natively, move across projects, or copy deep links straight from the sidebar.</p>
               </div>
             </article>
 
@@ -738,8 +719,8 @@ export function renderNodusDetail(project) {
               </div>
               <div class="nodus-tile-meta">
                 <span class="nodus-tile-badge">Static UI</span>
-                <h3>Distributed Fleet Telemetry</h3>
-                <p>Live CPU, Memory, Storage rings, throughput, RTT latency, and synchronized runtime versions across 4 nodes.</p>
+                <h3>Fleet Telemetry</h3>
+                <p>Live CPU, Memory, and Storage rings alongside throughput, latency, and runtime versions across 4 nodes.</p>
               </div>
             </article>
 
@@ -749,22 +730,22 @@ export function renderNodusDetail(project) {
               </div>
               <div class="nodus-tile-meta">
                 <span class="nodus-tile-badge">Static UI</span>
-                <h3>Global Control Plane</h3>
-                <p>One entry point for auto-renewing OAuth credentials, Shared <code>AGENTS.md</code>, Voice, and Module Health.</p>
+                <h3>Global Settings</h3>
+                <p>One control surface for auto-renewing credentials, Shared <code>AGENTS.md</code>, Voice, and Module Health.</p>
               </div>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- PART 03: Original Event Stream & Tokenized Project Management -->
+      <!-- 03: Original Event Stream & Tokenized Project Management -->
       <section class="nodus-section nodus-band-tinted nodus-surface nodus-part" id="part-events-project" aria-labelledby="part-3-title">
         <div class="nodus-container">
           <div class="nodus-section-header">
             <div>
-              <p class="nodus-eyebrow">Part 03 · Event Stream &amp; Tokenized Projects</p>
-              <h2 id="part-3-title" class="nodus-section-title">Know what every agent is doing—without reading raw diffs</h2>
-              <p class="nodus-section-desc"><code>lyo-nodus-event</code> extracts model-free 96-unit progress facts across User, Agent, and Subagent tiers—while <strong>Project Hub</strong> pairs concentric completion telemetry (<code>80%</code>) and Git Pulse activity (<code>83%</code>) with a verifiable <code>Modules → Components → Atoms</code> decomposition model.</p>
+              <p class="nodus-eyebrow">03 · Event Stream &amp; Tokenized Projects</p>
+              <h2 id="part-3-title" class="nodus-section-title">Follow what every agent is doing—without reading raw code</h2>
+              <p class="nodus-section-desc"><code>lyo-nodus-event</code> distills live work into crisp 96-unit progress updates across User, Agent, and Subagent tiers—while <strong>Project Hub</strong> combines concentric completion telemetry (<code>80%</code>) and Git Pulse activity (<code>83%</code>) with a verifiable <code>Modules → Components → Atoms</code> model.</p>
             </div>
             <div class="nodus-rail-nav" aria-label="Scroll Event and Project demos">
               <button type="button" class="nodus-rail-btn" data-rail-prev="hub-rail" aria-label="Previous Hub panel">←</button>
@@ -780,8 +761,8 @@ export function renderNodusDetail(project) {
               </div>
               <div class="nodus-tile-meta">
                 <span class="nodus-tile-badge">Dynamic · Event Stream</span>
-                <h3>Original 3-Tier Event Hub</h3>
-                <p>Strips shell noise, tool calls, and raw diffs—admitting only crisp 96-unit human facts with long-press Turn Focus and exact item deep-jump.</p>
+                <h3>Refined 3-Tier Event Hub</h3>
+                <p>Filters out shell noise, tool calls, and diffs—showing clear progress milestones with long-press Turn Focus and direct deep-jumps into chat.</p>
               </div>
             </article>
 
@@ -803,19 +784,19 @@ export function renderNodusDetail(project) {
         </div>
       </section>
 
-      <!-- PART 04: Remote Filesystem (Files Video Demo) -->
+      <!-- 04: Remote Filesystem (Files Video Demo) -->
       <section class="nodus-section nodus-surface nodus-part" id="part-files" aria-labelledby="part-4-title">
         <div class="nodus-container">
           <div class="nodus-split-demo">
             <div class="nodus-split-copy">
-              <p class="nodus-eyebrow">Part 04 · Remote Filesystem</p>
+              <p class="nodus-eyebrow">04 · Remote Filesystem</p>
               <h2 id="part-4-title" class="nodus-section-title">Every machine and cloud bucket in golden-ratio Miller columns</h2>
-              <p class="nodus-section-desc">Browse local filesystems across Mac mini, MacBook Air, Windows Desktop, and Oracle Chicago alongside Garage S3, IDrive e2, and Google Drive—with zero raw cloud keys on the phone.</p>
+              <p class="nodus-section-desc">Navigate local files across Mac mini, MacBook Air, Windows Desktop, and Oracle Chicago alongside Garage S3, IDrive e2, and Google Drive—without ever storing raw cloud keys on the phone.</p>
               <dl class="nodus-spec-list">
-                <div><dt>61.8% Miller Columns</dt><dd>Ancestor column stays visible on the left; Liquid Glass path capsule offers instant sibling jumps</dd></div>
-                <div><dt>On-Demand Thumbnails</dt><dd>128 px / 48 KiB server-rendered previews (Quick Look, Windows Shell, PDF, FFmpeg) cached by revision</dd></div>
+                <div><dt>61.8% Miller Columns</dt><dd>Keeps the parent column visible on the left; the Liquid Glass path pill switches siblings in one tap</dd></div>
+                <div><dt>On-Demand Thumbnails</dt><dd>128 px / 48 KiB server previews (Quick Look, Windows Shell, PDF, FFmpeg) cached by file revision</dd></div>
                 <div><dt>Native Readers</dt><dd>Quick Look, syntax-highlighted code, MarkdownUI, CSV tables, AVPlayer range streaming, ZIP, and Readium EPUB</dd></div>
-                <div><dt>Atomic Remote Edit</dt><dd><code>space/write-v1</code> edits UTF-8 text up to 1 MiB with conditional ETag conflict protection and offline Local Library copies</dd></div>
+                <div><dt>Safe Remote Editing</dt><dd><code>space/write-v1</code> edits UTF-8 text up to 1 MiB with conditional ETag conflict checks and offline Local Library copies</dd></div>
               </dl>
             </div>
             <div class="nodus-split-media">
@@ -827,7 +808,7 @@ export function renderNodusDetail(project) {
         </div>
       </section>
 
-      <!-- PART 05: Full-Lifecycle Usage Telemetry (Usage Video Demo) -->
+      <!-- 05: Full-Lifecycle Usage Telemetry (Usage Video Demo) -->
       <section class="nodus-section nodus-band-tinted nodus-surface nodus-part" id="part-usage" aria-labelledby="part-5-title">
         <div class="nodus-container">
           <div class="nodus-split-demo nodus-split-demo-reverse">
@@ -837,14 +818,14 @@ export function renderNodusDetail(project) {
               </div>
             </div>
             <div class="nodus-split-copy">
-              <p class="nodus-eyebrow">Part 05 · Full-Lifecycle Usage Telemetry</p>
-              <h2 id="part-5-title" class="nodus-section-title">Audit-grade token and cost accounting across every harness</h2>
+              <p class="nodus-eyebrow">05 · Full-Lifecycle Usage</p>
+              <h2 id="part-5-title" class="nodus-section-title">Clear token and cost accounting across every harness</h2>
               <p class="nodus-section-desc">Most coding clients treat usage as an afterthought. Nodus runs independent collectors on every host feeding a 28-column append-only PostgreSQL ledger with exact <code>numeric(30,18)</code> USD valuation.</p>
               <dl class="nodus-spec-list">
-                <div><dt>All Sources Unified</dt><dd>Codex rollouts + Zstd NAS archives, Claude SDK transcripts, Antigravity SQLite, and Orvia OpenAI API calls</dd></div>
-                <div><dt>Cache &amp; Reasoning Split</dt><dd>Tracks inclusive input, cached input, cache writes, output, and reasoning tokens without double-counting</dd></div>
-                <div><dt>Usage · Detail · Account</dt><dd>Activity trends, Pulse heatmap, 25-model rankings, per-request cost rows jumping straight to the originating Thread, plus live subscription quotas</dd></div>
-                <div><dt>Conflict Custody</dt><dd>Sealed 8 MiB WAL cursors isolate malformed rows via binary subdivision without stalling live ingest</dd></div>
+                <div><dt>Every Source Unified</dt><dd>Codex rollouts + Zstd NAS archives, Claude SDK transcripts, Antigravity SQLite, and Orvia OpenAI API calls</dd></div>
+                <div><dt>Cache &amp; Reasoning Split</dt><dd>Separates inclusive input, cached input, cache writes, output, and reasoning tokens with zero double-counting</dd></div>
+                <div><dt>Usage · Detail · Account</dt><dd>Activity trends, Pulse heatmap, 25-model rankings, per-request cost rows linking straight back to the Thread, plus live quotas</dd></div>
+                <div><dt>Resilient Ingestion</dt><dd>Sealed 8 MiB WAL cursors isolate bad rows via binary subdivision so live accounting never stalls</dd></div>
               </dl>
             </div>
           </div>
@@ -855,9 +836,9 @@ export function renderNodusDetail(project) {
     <section class="nodus-section nodus-surface nodus-philosophy" id="philosophy" aria-labelledby="philosophy-title">
       <div class="nodus-container">
         <div class="nodus-philosophy-inner">
-          <p class="nodus-eyebrow">06 · Engineering Philosophy</p>
-          <h2 id="philosophy-title" class="nodus-section-title">Beyond a single app: full-lifecycle horizontal systems thinking</h2>
-          <p class="nodus-philosophy-lead">What Nodus really represents isn’t a feature checklist—it’s a disciplined architecture shaped across <strong>$175,000+ in equivalent token consumption</strong>: breaking complex products into tokenized plugin-level units (<code>Modules → Components → Atoms</code>), refusing physical desk confinement as AI capability compounds, and knowing exactly where to rely on native harnesses versus where to build deterministic personal infrastructure from first principles.</p>
+          <p class="nodus-eyebrow">Engineering Philosophy</p>
+          <h2 id="philosophy-title" class="nodus-section-title">Beyond a single app: full-lifecycle horizontal engineering</h2>
+          <p class="nodus-philosophy-lead">What Nodus really represents isn’t a feature list—it’s an engineering philosophy shaped over <strong>$175,000+ in equivalent token consumption</strong>: decomposing complex systems into tokenized, plugin-scale units (<code>Modules → Components → Atoms</code>), refusing to let a desk limit where building happens, and knowing when to rely on native harnesses versus when to build clean personal infrastructure from first principles.</p>
           <div class="nodus-philosophy-tags">
             <span>Tokenized Decomposition</span>
             <span>Desk-Free Mobile Control</span>

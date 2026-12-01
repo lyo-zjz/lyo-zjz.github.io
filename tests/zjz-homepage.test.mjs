@@ -41,6 +41,7 @@ const nodusDiagrams = [
 ];
 const nodusDetailMedia = [
   ...nodusDiagrams.map(([, path]) => [path, 'image/svg+xml']),
+  ['/project-homepage/nodus/app-icon.png', 'image/png'],
   ...['ui-thread', 'ui-sidebar', 'ui-model-slider', 'ui-context-menu', 'ui-devices', 'ui-settings', 'nodus-icon',
     'demo-ui-motion', 'demo-events', 'demo-files', 'demo-usage',
   ].map((name) => [`/project-homepage/nodus/${name}.webp`, 'image/webp']),
@@ -302,8 +303,12 @@ test('Nodus detail serves scroll-zoom architecture, 5 parts, simulated 80%/83% P
   assert.match(html, new RegExp(`/project-homepage/nodus-detail\\.css\\?ui=${revision}`));
   assert.match(html, new RegExp(`/project-homepage/nodus-detail\\.mjs\\?ui=${revision}`));
   assert.match(html, /<nav class="top-bar" aria-label="Sections">/);
-  assert.ok(html.includes('$175K+'));
+  assert.ok(html.includes('href="#systems"'), 'top bar uses Systems tab');
+  assert.doesNotMatch(html, /class="nodus-metrics"/, 'hero omits metrics strip');
+  assert.ok(html.includes('class="nodus-hero-icon"'), 'hero includes Nodus app icon PNG');
+  assert.ok(html.includes('$175,000+'));
   assert.ok(html.includes('id="architecture"'));
+  assert.ok(html.includes('id="systems"'));
   for (const partId of ['part-sync', 'part-ui', 'part-events-project', 'part-files', 'part-usage']) {
     assert.ok(html.includes(`id="${partId}"`), partId);
   }
