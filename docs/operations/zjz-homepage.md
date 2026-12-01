@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.10.1
+Document version: 3.10.2
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -184,13 +184,14 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
 `/project-homepage/logos-detail.css`, and client module
 `/project-homepage/logos-detail.mjs`.
 
-- **Chrome & Visual System**: Mount the exact `zjz.one` Liquid Glass floating
-  top bar (`<nav class="top-bar">` powered by `top-bar.mjs`, `bar-backdrop.mjs`,
-  `glasswork/lens.mjs`, `glasswork/refract.mjs`, and `lenis.mjs`) over an
-  OpenAI-inspired light editorial layout (`#ffffff` primary canvas, `#f7f7f5`
-  alternating editorial bands, `OpenAI Sans` typography). Drive smooth wheel
-  scrolling with the exact homepage `Lenis` pattern (`virtual-scroll` wakeup,
-  `cancelWheelMotion()` on navigation/keyboard/history transitions,
+- **Chrome & Visual System**: Mount a pure full-width Liquid Glass floating
+  top bar (`<nav class="top-bar">` powered by `glasswork/lens.mjs`,
+  `glasswork/refract.mjs`, `bar-backdrop.mjs`, and `lenis.mjs`, with no frosted
+  glass half-mask so the entire pill stays clear Liquid Glass from scroll top to
+  bottom) over an OpenAI-inspired light editorial layout (`#ffffff` primary
+  canvas, `#f7f7f5` alternating editorial bands, `OpenAI Sans` typography). Drive
+  smooth wheel scrolling with the exact homepage `Lenis` pattern (`virtual-scroll`
+  wakeup, `cancelWheelMotion()` on navigation/keyboard/history transitions,
   `ResizeObserver` sync, and `scroll-behavior: auto` on the Logos document so
   CSS smooth scrolling never fights Lenis). Size the floating bar label
   typography two steps smaller (`clamp(0.78rem, 0.92 * var(--bar-unit) + 0.12svh, 1rem)`)
@@ -199,14 +200,17 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   so WebKit samples the light canvas faithfully beneath the floating glass pill.
   Expose five balanced links in the floating bar (`Overview`, `Taxonomy`,
   `Engine`, `Workflow`, `Live ↗` to `https://vuelibre.com/logos/`), paired with
-  a minimal `zjz. / Projects / Logos` breadcrumb and primary `Visit
+  a minimal `ZJZ / Projects / Logos` breadcrumb and primary `Visit
   vuelibre.com/logos/ ↗` CTA in the Hero.
 - **Synced Showcase & Polished Narrative (`#overview`)**: Preserve the synced
   live `https://vuelibre.com/logos/?embed=showcase` iframe beneath the Hero,
-  accompanied by concise metrics (`1.3M+` monthly Similarweb domains keyed by
-  immutable `rank_id`, `7,091+` published brands, `5` golden-ratio sizing tiers,
-  and `40`-segment official Apple App Icon squircle) and editorial copy
-  explaining why outdated crowdsourced archives (Fandom/Wikipedia) and
+  displaying a transient right-edge on-surface scroll hint that appears on
+  viewport entry and fades out cleanly (or immediately on pointer interaction), paired
+  with the footer caption `Circle, Round Square, and Brand SVGs.` and `Open Live ↗`
+  action. Accompany the Hero with four concise metrics (`1.3M+` monthly
+  Similarweb domains, `4 Stages` agentic workflow, `5 Tiers` golden-ratio sizing
+  ladder, and `3 SVGs` Circle / Apple Round Square / Brand outputs) and editorial
+  copy explaining why outdated crowdsourced archives (Fandom/Wikipedia) and
   fragmented big-tech favicons necessitated an end-to-end agentic brand factory.
 - **Categorized Brand Taxonomy Showcase (`#taxonomy`)**: Present 20 live
   published VueLibre brands (`https://vuelibre.com/logos/product/products/<sha256>.svg`)

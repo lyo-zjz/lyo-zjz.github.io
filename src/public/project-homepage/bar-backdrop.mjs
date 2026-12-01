@@ -44,9 +44,10 @@ function paintCopy(source, isSurface) {
 }
 
 export function createBarBackdrop(bar) {
-  const frost = sampleLayer(bar.querySelector('.top-bar-frost-mask'));
+  const frostHost = bar.querySelector('.top-bar-frost-mask');
+  const frost = frostHost ? sampleLayer(frostHost) : null;
   const native = sampleLayer(bar.querySelector('.top-bar-glass-mask'));
-  const layers = [frost, native];
+  const layers = frost ? [frost, native] : [native];
   const selector = fields.map(([selectors]) => selectors).join(',');
   const content = [...document.querySelector('main').querySelectorAll(selector)].map((element, order) => ({
     element, order, isSurface:element.matches(fields[0][0]), clip:element.closest('.project-item'), copies:null,
@@ -93,7 +94,7 @@ export function createBarBackdrop(bar) {
     }
   }
   bar.classList.add('top-bar-sampled');
-  return {surface:native.surface, frostSurface:frost.surface, draw, destroy() {
+  return {surface:native.surface, frostSurface:frost?.surface ?? null, draw, destroy() {
     bar.classList.remove('top-bar-sampled');
     layers.forEach(layer => layer.clip.remove());
   }};

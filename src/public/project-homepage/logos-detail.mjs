@@ -1,13 +1,82 @@
 import Lenis from './lenis.mjs';
-import { nativeRim } from '/project-homepage/glasswork/refract.mjs';
-import { mountTopBar } from './top-bar.mjs';
+import { isLensSupported, liquidGlass } from '/project-homepage/glasswork/lens.mjs';
+import { nativeMaterial, materialOptics, cssBackdrop, surfaceShadow, nativeRim } from '/project-homepage/glasswork/refract.mjs';
+import { createBarBackdrop } from './bar-backdrop.mjs';
 
 const topBar = document.querySelector('.top-bar');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
 let frame = 0;
 let wheelScroll;
-const updateTopBar = topBar ? mountTopBar(topBar, schedule, nativeRim) : () => {};
+
+function mountPureLiquidBar(bar, onChange, rimLight) {
+  const glass = bar.querySelector('.top-bar-glass');
+  const brightRelief = rimLight?.brightRelief;
+  const plain = matchMedia('(prefers-reduced-transparency: reduce), (forced-colors: active)');
+  const links = [...bar.querySelectorAll('a[href^="#"]')];
+  const targets = links.map((link) => document.getElementById(link.hash.slice(1)));
+
+  let lens = null;
+  let sample = null;
+  let height = null;
+  let current = -1;
+
+  function clear() {
+    lens?.destroy();
+    sample?.destroy();
+    lens = null;
+    sample = null;
+    height = null;
+    glass?.removeAttribute('style');
+  }
+
+  plain.addEventListener('change', () => { clear(); onChange(); });
+  window.addEventListener('hashchange', onChange);
+  document.addEventListener('focusin', onChange);
+
+  return function update() {
+    const page = document.scrollingElement;
+    const distance = page.scrollHeight - page.clientHeight;
+    const bounds = bar.getBoundingClientRect();
+    const readingLine = bounds.bottom + 1;
+
+    let index;
+    if (distance - scrollY <= 1) {
+      const focused = targets.indexOf(document.activeElement);
+      index = focused >= 0 && targets[focused]?.matches(':target') && targets[focused].getBoundingClientRect().top >= readingLine
+        ? focused : targets.length - 1;
+    } else {
+      index = Math.max(0, targets.findLastIndex((target) => target && target.getBoundingClientRect().top <=
+        Math.max(readingLine, parseFloat(getComputedStyle(target).scrollMarginTop) + 1)));
+    }
+    if (index !== current && links[index]) {
+      links[current]?.removeAttribute('aria-current');
+      links[index].setAttribute('aria-current', 'location');
+      current = index;
+    }
+
+    if (plain.matches || !glass || !bounds.height) return;
+    if (!sample && !isLensSupported()) sample = createBarBackdrop(bar);
+    sample?.draw();
+    if (bounds.height === height) return;
+    height = bounds.height;
+    const optics = materialOptics(nativeMaterial, height);
+    if (lens) lens.update(optics);
+    else lens = liquidGlass(glass, { ...optics, minSize: 24, localScene: true, rimLight, brightRelief }, sample?.surface);
+
+    const blur = lens.onScene ? 0 : optics.blur;
+    const litLens = rimLight && lens.supported;
+    const backing = litLens ? { opacity: 0, filter: `blur(${blur}px)` } : cssBackdrop({ ...nativeMaterial, blur }, optics);
+    glass.style.setProperty('--glass-filter', backing.filter);
+    glass.style.setProperty('--glass-tint', backing.opacity);
+    if (!litLens) {
+      glass.style.boxShadow = surfaceShadow(nativeMaterial, height);
+      if (sample) sample.surface.parentElement.style.filter = backing.filter;
+    }
+  };
+}
+
+const updateTopBar = topBar ? mountPureLiquidBar(topBar, schedule, nativeRim) : () => {};
 
 function tick(time) {
   frame = 0;
@@ -25,7 +94,6 @@ function configureScrolling() {
   wheelScroll = reducedMotion.matches ? null : new Lenis();
   wheelScroll?.on('virtual-scroll', ({ event }) => {
     if (event.type !== 'wheel' || event.ctrlKey) return;
-    // Start the damping clock at the input, including after an idle period.
     if (wheelScroll.isScrolling !== 'smooth') wheelScroll.raf(performance.now());
     schedule();
   });
@@ -72,6 +140,27 @@ configureScrolling();
 await document.fonts.ready;
 wheelScroll?.resize();
 schedule();
+
+// Transient on-surface scroll hint for live demo frame
+const demoFrame = document.getElementById('logos-demo-frame');
+const scrollHint = document.getElementById('logos-scroll-hint');
+if (demoFrame && scrollHint) {
+  let shown = false;
+  let hideTimer = 0;
+  const hideHint = () => {
+    clearTimeout(hideTimer);
+    scrollHint.classList.remove('is-visible');
+  };
+  const observer = new IntersectionObserver(([entry]) => {
+    if (shown || !entry.isIntersecting) return;
+    shown = true;
+    observer.disconnect();
+    scrollHint.classList.add('is-visible');
+    hideTimer = window.setTimeout(hideHint, 3600);
+  }, { threshold: 0.35 });
+  observer.observe(demoFrame);
+  demoFrame.addEventListener('pointerdown', hideHint, { once: true });
+}
 
 // Interactive Taxonomy class filter
 const tabs = [...document.querySelectorAll('.logos-tab')];

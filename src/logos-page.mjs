@@ -302,7 +302,6 @@ function topBarNav() {
     return `<a href="${href}"${extra}><span class="top-bar-label"><span>${esc(label)}</span><span aria-hidden="true">${esc(label)}</span></span></a>`;
   };
   return `<nav class="top-bar" aria-label="Sections">
-    <div class="top-bar-frost-mask" aria-hidden="true"><div class="top-bar-frost"></div></div>
     <div class="top-bar-glass-mask" aria-hidden="true"><div class="top-bar-glass"></div></div>
     <div class="top-bar-group">
       ${link('#overview', 'Overview')}
@@ -386,7 +385,7 @@ export function renderLogosDetail(project) {
     <section class="logos-hero logos-surface" aria-labelledby="project-name">
       <div class="logos-container">
         <nav class="logos-breadcrumb" aria-label="Breadcrumb">
-          <a href="/">zjz.</a>
+          <a href="/">ZJZ</a>
           <span aria-hidden="true">/</span>
           <a href="/projects/">Projects</a>
           <span aria-hidden="true">/</span>
@@ -408,9 +407,9 @@ export function renderLogosDetail(project) {
             <dd class="logos-metric-sub">Similarweb domains · immutable rank_id</dd>
           </div>
           <div class="logos-metric">
-            <dt>Published Live Atlas</dt>
-            <dd class="logos-metric-value">7,091+</dd>
-            <dd class="logos-metric-sub">3 content-addressed SVGs per brand</dd>
+            <dt>Agentic Workflow</dt>
+            <dd class="logos-metric-value">4 Stages</dd>
+            <dd class="logos-metric-sub">Discovery · Taxonomy · Engine · Preview</dd>
           </div>
           <div class="logos-metric">
             <dt>Golden-Ratio Ladder</dt>
@@ -418,9 +417,9 @@ export function renderLogosDetail(project) {
             <dd class="logos-metric-sub">Exact φ^(1/8) steps · 0.697 to 0.887</dd>
           </div>
           <div class="logos-metric">
-            <dt>Apple Squircle Geometry</dt>
-            <dd class="logos-metric-value">40 Curves</dd>
-            <dd class="logos-metric-sub">Official 110.45 px diagonal inset</dd>
+            <dt>Output Surfaces</dt>
+            <dd class="logos-metric-value">3 SVGs</dd>
+            <dd class="logos-metric-sub">Circle · Apple Round Square · Brand</dd>
           </div>
         </dl>
       </div>
@@ -428,12 +427,16 @@ export function renderLogosDetail(project) {
 
     <section class="logos-demo logos-surface" aria-label="Logos live showcase">
       <div class="logos-demo-shell">
-        <div class="detail-demo-frame logos-demo-frame">
+        <div class="detail-demo-frame logos-demo-frame" id="logos-demo-frame">
           <iframe class="project-preview-embed" src="${esc(project.previewEmbed)}" title="${esc(project.name)} live preview" loading="lazy"></iframe>
+          <div class="logos-scroll-hint" id="logos-scroll-hint" aria-hidden="true">
+            <span class="logos-scroll-hint-track"><span class="logos-scroll-hint-thumb"></span></span>
+            <span>Scroll</span>
+          </div>
         </div>
         <div class="logos-demo-caption">
-          <span>Live production feed from <strong>vuelibre.com/logos/</strong> — Circle, Apple Round Square, and Brand Rectangle SVGs.</span>
-          <a href="https://vuelibre.com/logos/" target="_blank" rel="noopener noreferrer">Open full atlas ↗</a>
+          <span>Live production feed from <strong>vuelibre.com/logos/</strong> — Circle, Round Square, and Brand SVGs.</span>
+          <a href="https://vuelibre.com/logos/" target="_blank" rel="noopener noreferrer">Open Live <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
