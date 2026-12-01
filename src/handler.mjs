@@ -66,11 +66,9 @@ export function createHandler() {
       response.headers.set('cache-control', cacheControl);
       response.headers.set('x-content-type-options', 'nosniff');
       response.headers.set('referrer-policy', 'strict-origin-when-cross-origin');
-      const imageSource = ['/project-homepage/index.html', '/project-homepage/projects.html'].includes(url.pathname)
+      const imageSource = ['/project-homepage/index.html', '/project-homepage/projects.html', '/project-homepage/detail-logos.html'].includes(url.pathname)
         ? "'self' data:"
-        : url.pathname === '/project-homepage/detail-logos.html'
-          ? "'self' data: https://vuelibre.com"
-          : "'self'";
+        : "'self'";
       const fontSource = url.pathname === '/project-homepage/index.html'
         ? "'self' https://cdn.prod.website-files.com"
         : "'self'";

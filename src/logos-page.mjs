@@ -1,7 +1,16 @@
-const VUELIBRE_BASE = 'https://vuelibre.com/logos/product/products/';
+const CATALOG_ASSETS = {
+  tiktokHorizontal: '/project-homepage/logos-catalog/tiktok-horizontal.svg',
+  tiktokVertical: '/project-homepage/logos-catalog/tiktok-vertical.svg',
+  youtubePictorial: '/project-homepage/logos-catalog/youtube-pictorial.svg',
+  netflixLettermark: '/project-homepage/logos-catalog/netflix-lettermark.svg',
+  sonyWordmark: '/project-homepage/logos-catalog/sony-wordmark.svg',
+  instagramContained: '/project-homepage/logos-catalog/instagram-contained-symbol.svg',
+  linkedinContained: '/project-homepage/logos-catalog/linkedin-contained-lettermark.svg',
+  imdbContained: '/project-homepage/logos-catalog/imdb-contained-wordmark.svg',
+  harvardEmblem: '/project-homepage/logos-catalog/harvard-emblem.svg',
+};
 
-const APPLE_SQUIRCLE_PATH =
-  'M1 0.635742 C1 0.649651 1 0.663558 0.999918 0.677467 C0.99985 0.689182 0.999716 0.700894 0.999398 0.712606 C0.998706 0.738128 0.997204 0.76387 0.992668 0.789108 C0.988065 0.814711 0.980555 0.838539 0.968714 0.861801 C0.957076 0.884665 0.941869 0.905587 0.923728 0.923728 C0.905587 0.941869 0.884665 0.957076 0.861801 0.968714 C0.838539 0.980555 0.814711 0.988065 0.789108 0.992668 C0.76387 0.997204 0.738128 0.998706 0.712606 0.999398 C0.700894 0.999716 0.689182 0.99985 0.677467 0.999918 C0.663558 1 0.649651 1 0.635742 1 L0.364258 1 C0.350349 1 0.336442 1 0.322533 0.999918 C0.310818 0.99985 0.299105 0.999716 0.287393 0.999398 C0.261873 0.998706 0.23613 0.997204 0.210892 0.992668 C0.185289 0.988065 0.161461 0.980555 0.138199 0.968714 C0.115336 0.957076 0.094413 0.941869 0.076272 0.923728 C0.058131 0.905587 0.042925 0.884665 0.031286 0.861801 C0.019446 0.838539 0.011934 0.814711 0.007333 0.789108 C0.002796 0.76387 0.001294 0.738128 0.000602 0.712606 C0.000284 0.700894 0.000149 0.689182 0.000082 0.677467 C0 0.663558 0 0.649651 0 0.635742 L0 0.364258 C0 0.350349 0 0.336442 0.000082 0.322533 C0.000149 0.310818 0.000284 0.299105 0.000602 0.287393 C0.001294 0.261873 0.002796 0.23613 0.007333 0.210892 C0.011934 0.185289 0.019446 0.161461 0.031286 0.138199 C0.042925 0.115336 0.058131 0.094413 0.076272 0.076272 C0.094413 0.058131 0.115336 0.042925 0.138199 0.031286 C0.161461 0.019446 0.185289 0.011934 0.210892 0.007333 C0.23613 0.002796 0.261873 0.001294 0.287393 0.000601 C0.299105 0.000284 0.310818 0.000149 0.322533 0.000082 C0.336442 0 0.350349 0 0.364258 0 L0.635742 0 C0.649651 0 0.663558 0 0.677467 0.000082 C0.689182 0.000149 0.700894 0.000284 0.712606 0.000601 C0.738128 0.001294 0.76387 0.002796 0.789108 0.007333 C0.814711 0.011934 0.838539 0.019446 0.861801 0.031286 C0.884665 0.042925 0.905587 0.058131 0.923728 0.076272 C0.941869 0.094413 0.957076 0.115336 0.968714 0.138199 C0.980555 0.161461 0.988065 0.185289 0.992668 0.210892 C0.997204 0.23613 0.998706 0.261873 0.999398 0.287393 C0.999716 0.299105 0.99985 0.310818 0.999918 0.322533 C1 0.336442 1 0.350349 1 0.364258 Z';
+export const logosCatalogMediaPaths = Object.values(CATALOG_ASSETS);
 
 const TAXONOMY_TREE = [
   {
@@ -11,52 +20,34 @@ const TAXONOMY_TREE = [
       {
         id: 'lockup-horizontal',
         label: 'Horizontal Lockup',
-        example: {
-          kind: 'rect',
-          name: 'OpenAI',
-          rect: 'a91e96578c674da0b356120b2f1aa3f68583975a43171ff280d2caa7d0f9d70b.svg',
-        },
+        tier: 'Brand rectangle',
+        example: { name: 'TikTok', src: CATALOG_ASSETS.tiktokHorizontal, shape: 'wide' },
       },
       {
         id: 'lockup-vertical',
         label: 'Vertical Lockup',
-        example: {
-          kind: 'rect-tall',
-          name: 'Tesla',
-          rect: '67bc98d5a027a5606eb6216deb7bf42e4c42d6c2ecb77efa30c4a406984b4443.svg',
-        },
+        tier: 'φ 0.786 / 0.740',
+        example: { name: 'TikTok', src: CATALOG_ASSETS.tiktokVertical, shape: 'square' },
       },
     ],
   },
   {
     id: 'pictorial',
     label: 'Pictorial',
-    example: {
-      kind: 'pair',
-      name: 'Apple',
-      circle: '06bff0b8401c23c99f3ddec6d041ca604a9118c4fb42f5520d0004436b357fc5.svg',
-      square: '52af9d676fde93964df75dde23ccedbf95446e44dc32bfc7c2b9839a3a64a4a8.svg',
-    },
+    tier: 'φ 0.786 · ↓0.740',
+    example: { name: 'YouTube', src: CATALOG_ASSETS.youtubePictorial, shape: 'mark' },
   },
   {
     id: 'lettermark',
     label: 'Lettermark',
-    example: {
-      kind: 'pair',
-      name: 'Netflix',
-      circle: '7863073c4585f5ab037496ab68d89b7135db934762bc0574ab1e64f1bea1d777.svg',
-      square: 'dd1a16895b66239e3e75cbb59c65d3e041167d16366601c2b35f0fa0507e5206.svg',
-    },
+    tier: 'φ 0.786 · ↓0.740',
+    example: { name: 'Netflix', src: CATALOG_ASSETS.netflixLettermark, shape: 'mark' },
   },
   {
     id: 'wordmark',
     label: 'Wordmark',
-    example: {
-      kind: 'pair',
-      name: 'Sony',
-      circle: '73dfcb891b216050453ba5cebf8cfca96775ebd7b964efd64659a33ee810fffa.svg',
-      square: 'aa528c6062a67c19a12b3f76db145e14b95b28064d994ddf4cc55f90fc9917b2.svg',
-    },
+    tier: 'φ 0.887',
+    example: { name: 'Sony', src: CATALOG_ASSETS.sonyWordmark, shape: 'wide' },
   },
   {
     id: 'contained',
@@ -65,53 +56,35 @@ const TAXONOMY_TREE = [
       {
         id: 'contained-symbol',
         label: 'Symbol',
-        example: {
-          kind: 'pair',
-          name: 'Instagram',
-          circle: 'b922ec339fd8c43f9b8a330a75ce983008fef7ddcc1b5312db5028547f682660.svg',
-          square: 'dd139b24e1b570a771b5570d6ad5bfd8013a59a3c36c1e10fadc53126b75f839.svg',
-        },
+        tier: 'φ 0.740 · 0.786',
+        example: { name: 'Instagram', src: CATALOG_ASSETS.instagramContained, shape: 'badge' },
       },
       {
         id: 'contained-lettermark',
         label: 'Lettermark',
-        example: {
-          kind: 'pair',
-          name: 'LinkedIn',
-          circle: 'e3e03d556a2ea93d9cfbdc3bec802f40c2bc0d11f20e85469df9e35371f51944.svg',
-          square: '93c0ac542fe1e580217d21e7eef156e02e6d8d6b1213b060efa061de21dd8560.svg',
-        },
+        tier: 'φ 0.740 · 0.786',
+        example: { name: 'LinkedIn', src: CATALOG_ASSETS.linkedinContained, shape: 'badge' },
       },
       {
         id: 'contained-wordmark',
         label: 'Wordmark',
-        example: {
-          kind: 'pair',
-          name: 'IMDb',
-          circle: '9d8b6b22bd257ff1a6d7843992429795fa970c6a87d7392432703987cdaa0868.svg',
-          square: 'ab183c94e16b568812f6cb6c4d6f36fc97d64f97de1d4a732cd0890da960c483.svg',
-        },
+        tier: 'φ 0.887',
+        example: { name: 'IMDb', src: CATALOG_ASSETS.imdbContained, shape: 'badge' },
       },
     ],
   },
   {
     id: 'emblem',
     label: 'Emblem',
-    example: {
-      kind: 'pair',
-      name: 'Harvard',
-      circle: '206cf8173c1553e37c62398a75d7ea209c05d1aedde1498df92d9b68a1ec0f7f.svg',
-      square: 'e0fa5e371e57fdff2a7c3b896f22ec204f24cc5e38dda8553445b7aaf701d127.svg',
-    },
+    tier: 'φ 0.835',
+    example: { name: 'Harvard', src: CATALOG_ASSETS.harvardEmblem, shape: 'mark' },
   },
   {
     id: 'alternative',
     label: 'Alternative',
     children: [
-      { id: 'alt-monochrome', label: 'Monochrome', note: 'Single-ink light & dark adaptation' },
-      { id: 'alt-secondary', label: 'Alternative Mark', note: 'Secondary or regional official artwork' },
-      { id: 'alt-parent', label: 'Parent Brand', note: 'Umbrella corporate identity' },
-      { id: 'alt-sub', label: 'Sub-brand', note: 'Product-line identity' },
+      { id: 'alt-monochrome', label: 'Monochrome', note: 'Single-ink light & dark surface adaptation' },
+      { id: 'alt-others', label: 'Others', note: 'Secondary, regional, or special-edition official marks' },
     ],
   },
 ];
@@ -162,17 +135,11 @@ function topBarNav() {
   </nav>`;
 }
 
-function renderExampleChip(example) {
-  if (example.kind === 'rect' || example.kind === 'rect-tall') {
-    const tall = example.kind === 'rect-tall' ? ' mm-lockup-tall' : '';
-    return `<div class="mm-example">
-      <span class="mm-lockup-tile${tall}"><img src="${VUELIBRE_BASE}${example.rect}" alt="${esc(example.name)} lockup" loading="lazy" decoding="async"></span>
-      <span class="mm-example-name">${esc(example.name)}</span>
-    </div>`;
-  }
-  return `<div class="mm-example">
-      <span class="mm-tile-shadow"><span class="mm-tile mm-tile-circle"><img src="${VUELIBRE_BASE}${example.circle}" alt="${esc(example.name)} circle icon" width="1024" height="1024" loading="lazy" decoding="async"></span></span>
-      <span class="mm-tile-shadow"><span class="mm-tile mm-tile-squircle"><img src="${VUELIBRE_BASE}${example.square}" alt="${esc(example.name)} squircle icon" width="1024" height="1024" loading="lazy" decoding="async"></span></span>
+function renderRawCandidate(example) {
+  return `<div class="mm-raw">
+      <span class="mm-raw-art mm-raw-${example.shape}">
+        <img src="${example.src}" alt="${esc(example.name)} original SVG candidate" loading="lazy" decoding="async">
+      </span>
       <span class="mm-example-name">${esc(example.name)}</span>
     </div>`;
 }
@@ -180,8 +147,11 @@ function renderExampleChip(example) {
 function renderLeaf(node) {
   if (node.example) {
     return `<div class="mm-leaf">
-                <span class="mm-node-title">${esc(node.label)}</span>
-                ${renderExampleChip(node.example)}
+                <div class="mm-leaf-info">
+                  <span class="mm-node-title">${esc(node.label)}</span>
+                  ${node.tier ? `<span class="mm-tier">${esc(node.tier)}</span>` : ''}
+                </div>
+                ${renderRawCandidate(node.example)}
               </div>`;
   }
   return `<div class="mm-leaf mm-leaf-note">
@@ -238,14 +208,6 @@ export function renderLogosDetail(project) {
   <script type="module" src="/project-homepage/logos-detail.mjs"></script>
 </head>
 <body class="logos-page">
-  <svg class="logos-svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
-    <defs>
-      <clipPath id="logos-apple-squircle" clipPathUnits="objectBoundingBox">
-        <path d="${APPLE_SQUIRCLE_PATH}"/>
-      </clipPath>
-    </defs>
-  </svg>
-
   <a class="skip-link" href="#main">Skip to content</a>
 
   ${topBarNav()}
@@ -336,7 +298,7 @@ export function renderLogosDetail(project) {
           <div class="logos-pillar">
             <span class="logos-pillar-index">II</span>
             <h3>Deterministic Optical Engine</h3>
-            <p>Golden-ratio φ-tier sizing, 40-curve Apple squircle bounds, exact rational convex-hull solidity, and structural visual-centre calibration.</p>
+            <p>Golden-ratio φ-tier sizing, 3-witness chord fitting, exact rational convex-hull solidity, structural visual-centre calibration, and independent Proof verification.</p>
           </div>
           <div class="logos-pillar">
             <span class="logos-pillar-index">III</span>
@@ -352,8 +314,8 @@ export function renderLogosDetail(project) {
         <div class="logos-section-header logos-section-header-narrow">
           <div>
             <p class="logos-eyebrow">02 · Brand Taxonomy &amp; References</p>
-            <h2 id="taxonomy-title" class="logos-section-title">Every mark classified before a single pixel is fitted</h2>
-            <p class="logos-section-desc">Each verified brand asset is organized into a clear visual hierarchy—one live example per type—and cross-checked against three independent live icon references.</p>
+            <h2 id="taxonomy-title" class="logos-section-title">Every raw SVG classified before a single pixel is fitted</h2>
+            <p class="logos-section-desc">Incoming original SVG candidates are sorted into canonical catalog branches—each with its golden-ratio sizing tier—and cross-checked against three live icon references.</p>
           </div>
         </div>
 
@@ -389,7 +351,7 @@ export function renderLogosDetail(project) {
           <div>
             <p class="logos-eyebrow">03 · Rendering &amp; Optical Engine</p>
             <h2 id="engine-title" class="logos-section-title">Deterministic geometry instead of guesswork</h2>
-            <p class="logos-section-desc">Built in Python with exact rational arithmetic, treating icon manufacturing as a reproducible geometric proof across heterogeneous brands.</p>
+            <p class="logos-section-desc">Built from first principles as a four-stage geometric solver: size-tier selection, 3-witness chord fitting, structural optical centering, and gradient-aware field isolation with independent Proof.</p>
           </div>
         </div>
 
@@ -421,61 +383,35 @@ export function renderLogosDetail(project) {
                 </g>
               </svg>
             </div>
-            <h3>Golden-Ratio φ^(1/8) 5-Tier Ladder</h3>
-            <p>Every target lives on one progression: <code>0.697 · 0.740 · 0.786 · 0.835 · 0.887</code>. Class, roundness (<code>≥0.855</code>), and occupancy (<code>≥70%</code>) deterministically step scale up or down.</p>
+            <h3>Golden-Ratio φ^(1/8) Ladder &amp; Morphology Tree</h3>
+            <p>Targets live on five exact geometric steps (<code>0.697 · 0.740 · 0.786 · 0.835 · 0.887</code>). Outer-contour occupancy (<code>&gt;50%</code>), concentric roundness (<code>≥0.855</code>), and exact rational hull solidity (<code>A/H &lt; 9535/10000</code>) deterministically step scale up or down.</p>
           </article>
 
           <article class="logos-engine-item">
             <div class="logos-engine-visual" aria-hidden="true">
               <svg viewBox="0 0 460 176" width="460" height="176" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect x="0.5" y="0.5" width="459" height="175" rx="12" fill="#FFFFFF" stroke="#E5E4DF"/>
-                <g transform="translate(88 22)">
-                  <rect x="0" y="0" width="132" height="132" rx="34" fill="#F7F6F3" stroke="#161616" stroke-width="1.6"/>
-                  <rect x="6" y="6" width="120" height="120" rx="22" fill="none" stroke="#B6B4AC" stroke-width="1" stroke-dasharray="4 3"/>
-                  <circle cx="66" cy="66" r="52" fill="none" stroke="#D5D3CB" stroke-width="1"/>
-                  <line x1="20" y1="20" x2="112" y2="112" stroke="#161616" stroke-width="1.4"/>
-                  <line x1="14" y1="66" x2="118" y2="66" stroke="#787774" stroke-width="1.1" stroke-dasharray="3 3"/>
-                  <line x1="66" y1="14" x2="66" y2="118" stroke="#787774" stroke-width="1.1" stroke-dasharray="3 3"/>
-                  <circle cx="20" cy="20" r="3" fill="#161616"/>
-                  <circle cx="112" cy="112" r="3" fill="#161616"/>
+                <g transform="translate(76 22)">
+                  <circle cx="66" cy="66" r="58" fill="#F7F6F3" stroke="#D5D3CB" stroke-width="1.2"/>
+                  <rect x="24" y="24" width="84" height="84" fill="none" stroke="#C5C3BB" stroke-width="1" stroke-dasharray="3 3"/>
+                  <polygon points="34,26 104,48 94,106 28,96" fill="#161616" fill-opacity="0.1" stroke="#161616" stroke-width="1.5"/>
+                  <line x1="34" y1="26" x2="94" y2="106" stroke="#161616" stroke-width="1.6"/>
+                  <line x1="28" y1="66" x2="100" y2="66" stroke="#787774" stroke-width="1.2" stroke-dasharray="4 2.5"/>
+                  <line x1="66" y1="36" x2="66" y2="102" stroke="#787774" stroke-width="1.2" stroke-dasharray="4 2.5"/>
+                  <circle cx="34" cy="26" r="3" fill="#161616"/>
+                  <circle cx="94" cy="106" r="3" fill="#161616"/>
                 </g>
-                <g transform="translate(248 48)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#37352F">
-                  <text x="0" y="14" font-weight="600" fill="#161616">40-cubic Apple squircle</text>
-                  <text x="0" y="34" fill="#686762">110.45 px diagonal inset</text>
-                  <text x="0" y="56" font-weight="600" fill="#161616">3-member chord envelope</text>
-                  <text x="0" y="76" fill="#686762">max(diag, row, col) ±0.002</text>
-                  <text x="0" y="96" fill="#686762">never bbox-constrained</text>
-                </g>
-              </svg>
-            </div>
-            <h3>40-Segment Squircle &amp; 3-Member Chord</h3>
-            <p>Uses Apple’s official 40-cubic-segment boundary (<code>110.45 px</code> inset at 1024 px). Scale solves strictly against max diagonal, row, and column chords within <code>±0.002</code>.</p>
-          </article>
-
-          <article class="logos-engine-item">
-            <div class="logos-engine-visual" aria-hidden="true">
-              <svg viewBox="0 0 460 176" width="460" height="176" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect x="0.5" y="0.5" width="459" height="175" rx="12" fill="#FFFFFF" stroke="#E5E4DF"/>
-                <g transform="translate(76 26)">
-                  <polygon points="74,4 136,42 118,120 26,120 10,46" fill="#F7F6F3" stroke="#161616" stroke-width="1.3" stroke-dasharray="5 3"/>
-                  <polygon points="74,10 128,44 96,68 114,114 74,90 32,114 48,66 18,46 56,42" fill="#161616" fill-opacity="0.12" stroke="#161616" stroke-width="1.6"/>
-                  <circle cx="74" cy="4" r="2.8" fill="#161616"/>
-                  <circle cx="136" cy="42" r="2.8" fill="#161616"/>
-                  <circle cx="118" cy="120" r="2.8" fill="#161616"/>
-                  <circle cx="26" cy="120" r="2.8" fill="#161616"/>
-                  <circle cx="10" cy="46" r="2.8" fill="#161616"/>
-                </g>
-                <g transform="translate(248 48)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#37352F">
-                  <text x="0" y="14" font-weight="600" fill="#161616">Exact rational union</text>
-                  <text x="0" y="34" fill="#686762">sweep-line · zero float drift</text>
-                  <text x="0" y="56" font-weight="600" fill="#161616">Convex hull solidity</text>
-                  <text x="0" y="76" fill="#686762">A / H &lt; 9535 / 10000</text>
-                  <text x="0" y="96" fill="#686762">gates diagonal expansion</text>
+                <g transform="translate(238 44)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#37352F">
+                  <text x="0" y="14" font-weight="600" fill="#161616">3-witness chord envelope</text>
+                  <text x="0" y="34" fill="#686762">1. longest internal chord</text>
+                  <text x="0" y="52" fill="#686762">2. max horizontal row span</text>
+                  <text x="0" y="70" fill="#686762">3. max vertical column span</text>
+                  <text x="0" y="94" font-weight="600" fill="#161616">converges within ±0.002</text>
                 </g>
               </svg>
             </div>
-            <h3>Exact Rational Convex-Hull Solidity</h3>
-            <p>Arbitrary-precision rational sweep-line union and convex hull evaluates <code>A / H &lt; 9535 / 10000</code> with zero float drift to protect concave marks from over-expansion.</p>
+            <h3>3-Witness Same-Line Chord Envelope</h3>
+            <p>Never fits by bounding box. Supersampled search measures the foreground’s longest diagonal chord alongside its maximum horizontal and vertical same-line chords, converging within <code>±0.002</code> (<code>±2 px</code> at 1024 px).</p>
           </article>
 
           <article class="logos-engine-item">
@@ -491,17 +427,48 @@ export function renderLogosDetail(project) {
                   <circle cx="64" cy="64" r="3.6" fill="#161616"/>
                   <path d="M74 54L64 54" stroke="#161616" stroke-width="1.2"/>
                 </g>
-                <g transform="translate(248 44)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#37352F">
+                <g transform="translate(238 44)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#37352F">
                   <text x="0" y="14" font-weight="600" fill="#161616">Structural consensus</text>
                   <text x="0" y="34" fill="#686762">body 1.0× · accessory 0.25×</text>
-                  <text x="0" y="54" fill="#686762">detail &lt;5% ink ignored</text>
-                  <text x="0" y="76" font-weight="600" fill="#161616">3-scale contour + refit</text>
-                  <text x="0" y="96" fill="#686762">up to 6 refits · err ≤ 0.0015</text>
+                  <text x="0" y="52" fill="#686762">detail &lt;5% ink ignored</text>
+                  <text x="0" y="74" font-weight="600" fill="#161616">Iterative source refit</text>
+                  <text x="0" y="94" fill="#686762">up to 6 refits · err ≤ 0.0015</text>
                 </g>
               </svg>
             </div>
-            <h3>Structural-Consensus Visual Centre</h3>
-            <p>Splits ink into <code>body</code>, <code>1/4</code>-weighted <code>accessory</code>, and <code>&lt;5%</code> <code>detail</code>, solves three-scale contours, and runs up to 6 refits holding chord drift within <code>0.0015</code>.</p>
+            <h3>Structural-Consensus Visual Centre &amp; Refit</h3>
+            <p>Decomposes ink into <code>body</code>, <code>0.25×</code> open <code>accessory</code>, and <code>&lt;5%</code> <code>detail</code>, solves three-scale fourth-power contours, and runs up to 6 source refits holding post-translation chord drift within <code>0.0015</code>.</p>
+          </article>
+
+          <article class="logos-engine-item">
+            <div class="logos-engine-visual" aria-hidden="true">
+              <svg viewBox="0 0 460 176" width="460" height="176" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="0.5" y="0.5" width="459" height="175" rx="12" fill="#FFFFFF" stroke="#E5E4DF"/>
+                <g transform="translate(46 28)">
+                  <rect x="0" y="10" width="84" height="84" rx="20" fill="#ECEBE6" stroke="#161616" stroke-width="1.3"/>
+                  <circle cx="42" cy="52" r="22" fill="#FFFFFF" stroke="#161616" stroke-width="1.3"/>
+                  <text x="42" y="112" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#686762">field + mark</text>
+
+                  <path d="M96 52H118M114 48L118 52L114 56" stroke="#787774" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+
+                  <rect x="130" y="4" width="54" height="40" rx="9" fill="#ECEBE6" stroke="#9C9A92" stroke-dasharray="3 2.5"/>
+                  <text x="157" y="28" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#52514E">field</text>
+
+                  <rect x="130" y="54" width="54" height="44" rx="9" fill="#FFFFFF" stroke="#161616" stroke-width="1.3"/>
+                  <circle cx="157" cy="76" r="13" fill="#161616" fill-opacity="0.14" stroke="#161616" stroke-width="1.3"/>
+                  <text x="157" y="112" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#686762">isolated</text>
+                </g>
+                <g transform="translate(248 44)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#37352F">
+                  <text x="0" y="14" font-weight="600" fill="#161616">Gradient-aware isolation</text>
+                  <text x="0" y="34" fill="#686762">inward walk + hull spans</text>
+                  <text x="0" y="52" fill="#686762">full-bleed field expand</text>
+                  <text x="0" y="74" font-weight="600" fill="#161616">Independent 3-witness Proof</text>
+                  <text x="0" y="94" fill="#686762">re-measured from output</text>
+                </g>
+              </svg>
+            </div>
+            <h3>Gradient-Aware Field Isolation &amp; Independent Proof</h3>
+            <p>Walks inward along low color gradients with convex-hull spans to decouple swept fields and knockouts from internal marks—expanding fields independently before verifying the final SVG via an independent 3-witness Proof.</p>
           </article>
         </div>
       </div>

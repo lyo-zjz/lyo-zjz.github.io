@@ -577,19 +577,24 @@ html:has(.logos-page) {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1.25rem;
-  padding: 0.5rem 0.75rem 0.5rem 1rem;
+  gap: 1.5rem;
+  padding: 0.6rem 1.05rem;
   border-radius: 0.75rem;
   background: #ffffff;
   border: 1px solid var(--hairline);
-  min-width: 22.5rem;
+  min-width: 24.5rem;
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+.mm-leaf-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.18rem;
 }
 .mm-leaf-note {
   justify-content: flex-start;
   gap: 0.45rem 0.9rem;
   flex-wrap: wrap;
-  padding: 0.58rem 1rem;
+  padding: 0.62rem 1.05rem;
 }
 .mm-node-title {
   font-size: 0.925rem;
@@ -598,65 +603,42 @@ html:has(.logos-page) {
   color: var(--ink);
   white-space: nowrap;
 }
-.mm-example {
+.mm-tier {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.73rem;
+  color: var(--muted);
+}
+.mm-raw {
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  padding: 0.3rem 0.65rem 0.3rem 0.35rem;
-  border-radius: 0.6rem;
-  background: var(--specimen-bg);
+  gap: 0.75rem;
 }
-.mm-tile-shadow {
-  display: inline-flex;
-  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.1));
-}
-.mm-tile {
-  width: 2.15rem;
-  height: 2.15rem;
-  display: block;
-  overflow: hidden;
-  background: #ffffff;
-}
-.mm-tile-circle { border-radius: 50%; }
-.mm-tile-squircle { clip-path: url(#logos-apple-squircle); }
-.mm-tile img {
-  width: 100%;
-  height: 100%;
-  display: block;
-  object-fit: contain;
-}
-.mm-lockup-tile {
-  height: 2.15rem;
-  min-width: 4.8rem;
-  padding: 0.25rem 0.6rem;
-  border-radius: 0.45rem;
-  background: #ffffff;
+.mm-raw-art {
+  height: 2.35rem;
+  min-width: 3rem;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06), inset 0 0 0 0.5px rgba(0, 0, 0, 0.06);
 }
-.mm-lockup-tile img {
-  max-height: 1.55rem;
-  max-width: 5.2rem;
+.mm-raw-art img {
+  max-height: 2.15rem;
+  max-width: 6.2rem;
   width: auto;
   height: auto;
   display: block;
   object-fit: contain;
 }
-.mm-lockup-tall {
-  min-width: 2.6rem;
-  padding: 0.18rem 0.45rem;
-}
-.mm-lockup-tall img {
-  max-height: 1.8rem;
-  max-width: 2rem;
-}
+.mm-raw-wide { min-width: 5.8rem; }
+.mm-raw-wide img { max-height: 1.75rem; max-width: 6.4rem; }
+.mm-raw-square img { max-height: 2.35rem; max-width: 2.8rem; }
+.mm-raw-mark img { max-height: 2.1rem; max-width: 2.6rem; }
+.mm-raw-badge img { max-height: 2.15rem; max-width: 2.15rem; }
 .mm-example-name {
   font-size: 0.8rem;
   font-weight: 500;
-  color: var(--ink);
-  min-width: 3.7rem;
+  color: var(--muted);
+  min-width: 4.1rem;
+  text-align: right;
 }
 
 .mm-ref-leaf {

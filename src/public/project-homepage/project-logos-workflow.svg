@@ -196,7 +196,7 @@
       <g transform="translate(75 535)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><circle cx="-4.2" cy="-4.2" r="1.8"/><circle cx="4.2" cy="-4.2" r="1.8"/><circle cx="0" cy="4.5" r="1.8"/><path d="M-4.2-2.4V0C-4.2 1.5-1.6 1.8 0 2.7M4.2-2.4V0C4.2 1.5 1.6 1.8 0 2.7"/></g></g>
       <text x="97" y="539.5" font-size="13.2" font-weight="650" letter-spacing="-0.2" fill="#191918">Class Decision Tree</text>
       <text x="62" y="568" font-size="11.1" font-weight="450" fill="#787774">Routes each slot to its render rule</text>
-      <text x="62" y="586" font-size="11.1" font-weight="450" fill="#787774">Independent field expansion + hole closing</text>
+      <text x="62" y="586" font-size="11.1" font-weight="450" fill="#787774">Gradient-aware field isolation + hole closing</text>
       <rect x="62" y="624" width="86" height="18" rx="4" fill="#F1F1EF"/>
       <text x="105" y="636.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.6" font-weight="500" fill="#37352F">deterministic</text>
       <rect x="48" y="510" width="282" height="142" rx="8" fill="none" stroke="#0B0B0A" stroke-width="2.4" opacity="0">
@@ -213,7 +213,7 @@
       <g transform="translate(391 535)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="4.8"/><path d="M0-6.5V6.5"/></g></g>
       <text x="413" y="539.5" font-size="13.2" font-weight="650" letter-spacing="-0.2" fill="#191918">Golden-Ratio Tier Engine</text>
       <text x="378" y="568" font-size="11.1" font-weight="450" fill="#787774">5 tiers: 0.697 · 0.740 · 0.786 · 0.835 · 0.887</text>
-      <text x="378" y="586" font-size="11.1" font-weight="450" fill="#787774">Occupancy &amp; concentric roundness downshift</text>
+      <text x="378" y="586" font-size="11.1" font-weight="450" fill="#787774">Occupancy, roundness &amp; hull downshift</text>
       <rect x="378" y="624" width="90" height="18" rx="4" fill="#F1F1EF"/>
       <text x="423" y="636.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.6" font-weight="500" fill="#37352F">φ^(1/8) ladder</text>
       <rect x="364" y="510" width="282" height="142" rx="8" fill="none" stroke="#0B0B0A" stroke-width="2.4" opacity="0">
@@ -229,8 +229,8 @@
       <rect x="694" y="522" width="26" height="26" rx="6" fill="#F7F6F3" stroke="#E6E4DD" stroke-width="0.9"/>
       <g transform="translate(707 535)"><g fill="none" stroke="#37352F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><polygon points="-5.5,-3 1,-6 6,-1 3.5,5.5 -4,4.5"/><circle cx="0" cy="0" r="1.2" fill="#37352F"/></g></g>
       <text x="729" y="539.5" font-size="13.2" font-weight="650" letter-spacing="-0.2" fill="#191918">Chord + Hull Geometry</text>
-      <text x="694" y="568" font-size="11.1" font-weight="450" fill="#787774">40-segment Apple squircle (110.45 px inset)</text>
-      <text x="694" y="586" font-size="11.1" font-weight="450" fill="#787774">3-member chord ±0.002 · A/H &lt; 9535/10000</text>
+      <text x="694" y="568" font-size="11.1" font-weight="450" fill="#787774">3-witness chord envelope (±0.002)</text>
+      <text x="694" y="586" font-size="11.1" font-weight="450" fill="#787774">Exact rational solidity A/H &lt; 9535/10000</text>
       <rect x="694" y="624" width="90" height="18" rx="4" fill="#F1F1EF"/>
       <text x="739" y="636.2" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.6" font-weight="500" fill="#37352F">exact rational</text>
       <rect x="680" y="510" width="280" height="142" rx="8" fill="none" stroke="#0B0B0A" stroke-width="2.4" opacity="0">

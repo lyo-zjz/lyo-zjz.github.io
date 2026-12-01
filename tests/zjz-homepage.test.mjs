@@ -30,7 +30,14 @@ function demoMedia(slug) {
 const homepageDemoMedia = ['student-archives', 'nodus', 'auvren', 'viarc', 'ios-ota'].flatMap(demoMedia);
 const ragDiagram = '/project-homepage/project-rag.svg';
 const logosWorkflowDiagram = '/project-homepage/project-logos-workflow.svg';
-const directoryOnlyDemoMedia = [...demoMedia('cartofolio'), ...demoMedia('swiftui-ios'), ...demoMedia('cards'), ...demoMedia('roven'), [ragDiagram, 'image/svg+xml'], [logosWorkflowDiagram, 'image/svg+xml']];
+const logosCatalogMedia = [
+  'tiktok-horizontal', 'tiktok-vertical', 'youtube-pictorial', 'netflix-lettermark', 'sony-wordmark',
+  'instagram-contained-symbol', 'linkedin-contained-lettermark', 'imdb-contained-wordmark', 'harvard-emblem',
+].map((name) => [`/project-homepage/logos-catalog/${name}.svg`, 'image/svg+xml']);
+const directoryOnlyDemoMedia = [
+  ...demoMedia('cartofolio'), ...demoMedia('swiftui-ios'), ...demoMedia('cards'), ...demoMedia('roven'),
+  [ragDiagram, 'image/svg+xml'], [logosWorkflowDiagram, 'image/svg+xml'], ...logosCatalogMedia,
+];
 const projectDemoMedia = [...homepageDemoMedia, ...directoryOnlyDemoMedia];
 const mediaBytes = new Map(await Promise.all([...visionMedia, ...projectDemoMedia].map(async ([path, type]) => [
   path, { body: await readFile(new URL(`../src/public${path}`, import.meta.url)), type },
@@ -213,20 +220,26 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   const response = await fetchPage('/projects/logos/');
   assert.equal(response.status, 200);
   const csp = response.headers.get('content-security-policy');
-  assert.match(csp, /img-src 'self' data: https:\/\/vuelibre\.com;/);
+  assert.match(csp, /img-src 'self' data:;/);
   assert.match(csp, /frame-src 'self' https:\/\/vuelibre\.com;/);
   const html = await response.text();
   assert.match(html, new RegExp(`/project-homepage/logos-detail\\.css\\?ui=${revision}`));
   assert.match(html, new RegExp(`/project-homepage/logos-detail\\.mjs\\?ui=${revision}`));
   const workflowUrl = logosWorkflowDiagram + '?v=' + mediaVersions.get(logosWorkflowDiagram);
   assert.ok(html.includes(workflowUrl), 'Logos page embeds hashed workflow SVG');
+  for (const [catalogPath] of logosCatalogMedia) {
+    assert.ok(html.includes(`${catalogPath}?v=${mediaVersions.get(catalogPath)}`), catalogPath);
+    assert.equal((await fetchPage(catalogPath)).status, 200, catalogPath);
+  }
   assert.match(html, /<nav class="top-bar" aria-label="Sections">/);
   assert.doesNotMatch(html, /Similarweb/i);
   assert.doesNotMatch(html, /5\.174/);
-  assert.ok(html.includes('id="logos-apple-squircle"'));
-  assert.equal([...html.matchAll(/class="mm-leaf/g)].length, 13);
+  assert.doesNotMatch(html, /40-Segment|40-cubic/i);
+  assert.doesNotMatch(html, /Parent Brand|Sub-brand/);
+  assert.ok(html.includes('φ 0.786'), 'preserves golden-ratio tier parameters');
+  assert.equal([...html.matchAll(/class="mm-leaf(?:"| )/g)].length, 11);
   assert.equal([...html.matchAll(/class="mm-ref-leaf"/g)].length, 3);
-  for (const branch of ['lockup', 'lockup-horizontal', 'lockup-vertical', 'pictorial', 'lettermark', 'wordmark', 'contained', 'emblem', 'alternative']) {
+  for (const branch of ['lockup', 'lockup-horizontal', 'lockup-vertical', 'pictorial', 'lettermark', 'wordmark', 'contained', 'emblem', 'alternative', 'alt-monochrome', 'alt-others']) {
     assert.ok(html.includes(`data-taxonomy="${branch}"`), branch);
   }
   for (const ref of ['site-favicon', 'apple-touch-icon', 'store-app-icons']) {

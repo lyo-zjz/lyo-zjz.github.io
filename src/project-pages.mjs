@@ -1,4 +1,4 @@
-import { renderLogosDetail } from './logos-page.mjs';
+import { logosCatalogMediaPaths, renderLogosDetail } from './logos-page.mjs';
 
 const projects = [
   {
@@ -146,6 +146,7 @@ export const projectMediaPaths = [
     return previewImage ? [previewImage.src] : [];
   }),
   '/project-homepage/project-logos-workflow.svg',
+  ...logosCatalogMediaPaths,
 ];
 
 function previewMedia(project, interactive = false) {

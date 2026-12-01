@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.12.0
+Document version: 3.13.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -220,27 +220,35 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   `Deterministic Optical Engine`, `Self-Evolving Manufacture Rules`) with all
   references framed as a consolidated `1.3M+` global web index.
 - **Branching Catalog & References Mind-Maps (`#taxonomy`)**: Present two clean
-  light-surface horizontal branching mind-maps with zero internal standard
-  version numbers, zero parameter tags, and non-black white root nodes:
+  light-surface horizontal branching mind-maps with non-black white root nodes,
+  preserving the `φ` golden-ratio tier indicators while omitting internal
+  standard build numbers:
   (1) `Catalog` ordered `Lockup` (`Horizontal Lockup`, `Vertical Lockup`) →
   `Pictorial` → `Lettermark` → `Wordmark` → `Contained` (`Symbol`, `Lettermark`,
-  `Wordmark`) → `Emblem` → `Alternative` (`Monochrome`, `Alternative Mark`,
-  `Parent Brand`, `Sub-brand`), pairing each visual type with one live VueLibre
-  example clipped to Apple’s exact 40-cubic-segment `<clipPath id="logos-apple-squircle">`
-  (avoiding Chrome’s boxy CSS `corner-shape: squircle` mismatch), and (2) a
-  compact `References` tree branching into `Site Favicon`, `Apple Touch Icon`,
-  and `Store App Icons`. Scope `img-src 'self' data: https://vuelibre.com` in
-  `src/handler.mjs` exclusively to `/project-homepage/detail-logos.html` so both
-  the Liquid Glass displacement lens and live VueLibre SVGs render under strict CSP.
-- **Deterministic Rendering & Visual-Centre Engine (`#engine`)**: Present four
-  crisp technical diagrams covering the `φ^(1/8)` 5-tier sizing ladder
-  (`0.697`–`0.887`) and occupancy/concentric decision tree, the exact
-  40-cubic-segment Apple App Icon squircle (`110.45 px` diagonal inset) &
-  3-member same-line chord envelope (`±0.002`), exact rational convex-hull
-  solidity (`A/H < 9535/10000`), and structural-consensus visual-centre
-  calibration (`body`, `1/4`-weighted open `accessory`, `<5%` `detail`,
-  three-scale painted contours, fourth-power span weighting, and iterative
-  refits holding chord ratio drift within `0.0015`).
+  `Wordmark`) → `Emblem` → `Alternative` (`Monochrome`, `Others`), displaying
+  authentic raw transparent-background Workspace SVG candidates bundled under
+  `/project-homepage/logos-catalog/` directly on clean white leaf nodes with
+  no grey backing box (TikTok transparent horizontal & vertical lockups, YouTube
+  official transparent pictorial, Netflix lettermark, Sony wordmark, Instagram /
+  LinkedIn / IMDb contained marks, and Harvard emblem), and (2) a compact
+  `References` tree branching into `Site Favicon`, `Apple Touch Icon`, and
+  `Store App Icons`. Keep strict `img-src 'self' data:` CSP on
+  `/project-homepage/detail-logos.html` so all bundled SVGs and the Liquid Glass
+  displacement lens load with zero external image dependencies.
+- **Deterministic Rendering & Optical Engine (`#engine`)**: Present four core
+  algorithmic pillars in a clean 2×2 diagram layout covering the full
+  manufacturing loop: (1) **Golden-Ratio `φ^(1/8)` 5-Tier Ladder & Morphology
+  Decision Tree** (class tiers + outer-contour area occupancy `>50%`,
+  concentric roundness `≥0.855`, and exact rational convex-hull solidity
+  `A/H < 9535/10000`), (2) **3-Witness Same-Line Chord Envelope** (all-direction
+  longest visual line + horizontal row chord + vertical column chord converging
+  within `±0.002` without bounding-box compromise), (3) **Structural-Consensus
+  Visual Centre & Iterative Refit Loop** (`body 1.0×`, open `accessory 0.25×`,
+  `<5% detail`, three-scale contours + fourth-power span weighting, up to 6
+  source refits holding chord drift `≤ 0.0015`), and (4) **Gradient-Aware Field
+  Isolation & Independent 3-Witness Proof** (inward low-gradient walk + convex
+  hull span reconstruction to decouple fields from internal marks, independent
+  full-bleed field expansion with hole closing, and post-render 3-witness Proof).
 - **Animated Four-Stage Workflow Diagram (`#workflow`)**: Author
   `docs/operations/logos-workflow.mmd` and its full-bleed 16:9 Notion-monochrome
   animated SVG `/project-homepage/project-logos-workflow.svg` (`viewBox="0 0 1680 945"`,
