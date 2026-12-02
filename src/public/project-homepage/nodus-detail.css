@@ -1447,3 +1447,20 @@ html:has(.nodus-page) {
   .nodus-hub-card-phone { flex: 0 0 19.25rem; }
   .nodus-hub-card-wide { flex: 0 0 88vw; }
 }
+
+.nodus-app-map-preview {
+  overflow-x: auto;
+  border: 1px solid var(--hairline);
+  border-radius: 0.75rem;
+  background: white;
+}
+.nodus-app-map-preview:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.nodus-app-map-preview img {
+  display: block;
+  width: 100%;
+  min-width: 47rem;
+  height: auto;
+}

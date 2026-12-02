@@ -1,4 +1,5 @@
 import { isImmutableStatic, isMutableUI } from './ui-assets.mjs';
+import { nodusAppMap, nodusAppPreview } from './nodus-page.mjs';
 import { detailSlugs, projectMediaPaths } from './project-pages.mjs';
 
 const files = new Set([
@@ -84,6 +85,14 @@ export function createHandler() {
         'content-security-policy',
         `default-src 'self'; script-src 'self'; style-src 'self'; font-src ${fontSource}; img-src ${imageSource}; object-src 'none';${frameSource} base-uri 'self'; frame-ancestors 'none'`
       );
+      if (url.pathname === nodusAppMap || url.pathname === nodusAppPreview) {
+        // These are the two executable blocks in the reviewed Archify viewer.
+        const scripts = url.pathname === nodusAppMap
+          ? "'sha256-2bHRpy6NCJnBMLP1uWLpzCNclUMg79W5Fzj8fNLlOAI=' 'sha256-NiNb5McdHm9KBxit7j5gR2lVDAyO1JDfT3Uv5vwWggo='"
+          : "'none'";
+        response.headers.set('content-security-policy',
+          `default-src 'none'; script-src ${scripts}; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; base-uri 'none'; frame-ancestors 'none'; form-action 'none'`);
+      }
       return response;
     },
   };

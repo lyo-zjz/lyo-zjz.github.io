@@ -1,11 +1,16 @@
 import { renderNeuralArchitectureGraph } from './nodus-neural-graph.mjs';
 
+export const nodusAppMap = '/project-homepage/nodus/app-architecture.html';
+export const nodusAppPreview = '/project-homepage/nodus/app-architecture.svg';
+
 export const nodusDiagramPaths = [
   '/project-homepage/project-nodus-thread-sync.svg',
 ];
 
 export const nodusMediaPaths = [
   ...nodusDiagramPaths,
+  nodusAppMap,
+  nodusAppPreview,
   '/project-homepage/nodus/app-icon.png',
   '/project-homepage/nodus/ui-thread.webp',
   '/project-homepage/nodus/ui-sidebar.webp',
@@ -818,6 +823,21 @@ export function renderNodusDetail(project) {
             <span>Private Mesh Sovereignty</span>
             <span>Full-Lifecycle Telemetry</span>
           </div>
+        </div>
+      </div>
+    </section>
+    <section class="nodus-section nodus-band-tinted" id="app-architecture" aria-labelledby="app-architecture-title">
+      <div class="nodus-container">
+        <div class="nodus-section-header">
+          <div>
+            <h2 class="nodus-section-title" id="app-architecture-title">Inside the Nodus app</h2>
+            <p class="nodus-section-desc">Follow a chat turn to the selected machine, a thread back to the iPhone’s local history, or a project review to Orvia.</p>
+          </div>
+          <a class="nodus-btn nodus-btn-secondary" href="${nodusAppMap}">Explore the map <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="nodus-app-map-preview" role="region" aria-label="App architecture overview" tabindex="0">
+          <img src="${nodusAppPreview}" width="1097" height="800" loading="lazy" decoding="async"
+            alt="Nodus for iOS connects Device and Files to Nodus Core on the selected machine. Core dispatches to agent runtimes and file sources. The iPhone caches thread history in SQLite. Hub and Usage read the Event and Usage APIs and Orvia. Fleet supplies scoped access.">
         </div>
       </div>
     </section>

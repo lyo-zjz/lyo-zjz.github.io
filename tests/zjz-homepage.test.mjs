@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { createHandler } from '../src/handler.mjs';
 import { prepareUIAssets } from '../src/ui-assets.mjs';
@@ -71,6 +72,11 @@ source.set('/project-homepage/detail.html', {
   body: await readFile(new URL('../src/public/project-homepage/detail.html', import.meta.url)),
   type: 'text/html; charset=utf-8',
 });
+const mapRoot = '/project-homepage/nodus/app-architecture';
+for (const [ext, type] of [['html', 'text/html; charset=utf-8'], ['svg', 'image/svg+xml']]) {
+  const path = mapRoot + '.' + ext;
+  source.set(path, { body: await readFile(new URL('../src/public' + path, import.meta.url)), type });
+}
 source.set(paintingPath, { body: painting, type: 'image/webp' });
 source.set(faviconPath, { body: favicon, type: 'image/svg+xml' });
 for (const [path, asset] of mediaBytes) source.set(path, asset);
@@ -445,4 +451,28 @@ test('allowlist, host boundary, bundled fonts, glasswork, favicon, and MP4 byte-
       assert.deepEqual(Buffer.from(await partial.arrayBuffer()), body.subarray(0, 1024), path);
     }
   }
+});
+
+test('the last Nodus section opens the reviewed Archify document and loads its vector overview lazily', async () => {
+  for (const alias of ['/projects/nodus/', '/project/nodus']) {
+    const html = await (await fetchPage(alias)).text();
+    const lastSection = html.match(/id="app-architecture"([\s\S]*?)<\/main>/)?.[1];
+    assert.ok(lastSection);
+    assert.doesNotMatch(lastSection, /<section\b/);
+    assert.ok(lastSection.includes(mapRoot + '.html?ui=' + revision));
+    assert.ok(lastSection.includes(mapRoot + '.svg?v=' + mediaVersions.get(mapRoot + '.svg')));
+    assert.match(lastSection, /loading="lazy"/);
+  }
+  const viewer = await fetchPage(mapRoot + '.html');
+  assert.equal(viewer.status, 200);
+  const html = await viewer.text();
+  assert.equal(html, source.get(mapRoot + '.html').body.toString());
+  const scriptHashes = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)]
+    .map(([, body]) => "'sha256-" + createHash('sha256').update(body).digest('base64') + "'");
+  assert.ok(scriptHashes.length > 0);
+  assert.ok(viewer.headers.get('content-security-policy').includes('script-src ' + scriptHashes.join(' ') + ';'));
+  const preview = await fetchPage(mapRoot + '.svg');
+  assert.equal(preview.headers.get('content-type'), 'image/svg+xml');
+  assert.match(preview.headers.get('content-security-policy'), /script-src 'none'/);
+  assert.match(await preview.text(), /data-quality-profile="showcase"/);
 });

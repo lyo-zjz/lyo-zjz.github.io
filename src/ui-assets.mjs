@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import { nodusAppMap } from './nodus-page.mjs';
 import { detailSlugs, renderProjectDetail, renderProjectPage } from './project-pages.mjs';
 
 export function isMutableUI(path) {
@@ -54,7 +55,8 @@ export function prepareUIAssets(input) {
     assets.set(path, { ...assets.get(path), mediaVersion: digest });
   }
   for (const [path, asset] of mutable) {
-    if (path.endsWith('.svg')) {
+    // Archify ships a standalone document with hash-authorized inline scripts.
+    if (path === nodusAppMap || path.endsWith('.svg')) {
       assets.set(path, { ...asset, revision });
       continue;
     }

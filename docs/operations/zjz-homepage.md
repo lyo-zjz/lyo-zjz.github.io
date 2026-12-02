@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.16.0
+Document version: 3.17.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -293,6 +293,22 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   from third-party and model-vendor apps alike) plus the desk-free thesis
   statement. Incorporate all six system introductions directly into their
   corresponding `#systems` modules rather than under Motivation.
+- **App architecture at the foot of the Nodus page**. The last section of
+  `/projects/nodus/`, after Engineering Philosophy, is anchored at
+  `#app-architecture`. It presents the native app's runtime architecture as a
+  responsive vector overview with a link to the full interactive Archify map.
+  The map identifies the iPhone, the selected execution host, and account
+  services. Edit `docs/operations/nodus-app.architecture.json`. It records the
+  exact Nodus source revision and the source ranges for each component.
+  Regenerate the standalone HTML with Archify 3.3.4 (`3dccf816`) using
+  `archify finalize architecture` with the Nodus checkout as `--repo-root`,
+  then run Archify’s `bin/export-svg.mjs` on the HTML with the light theme.
+  Ship both outputs under `/project-homepage/nodus/`. Hydrate a fresh checkout
+  by downloading both files named in `docs/operations/nodus-app-architecture.sha256`
+  from that public path to `src/public/project-homepage/nodus/` and checking
+  the manifest in that directory. When the Archify runtime changes, update
+  its two script hashes in `src/handler.mjs`. The diagram opens
+  without third-party assets. The page loads its vector preview lazily.
 - **Scroll-Driven Radial Neural-Cell Architecture (`#architecture`)**: Replace
   box-flowchart Mermaid diagrams in `#architecture` with a pure-vector,
   organic radial neural-cell architecture graph (`viewBox="0 0 1600 940"`)
