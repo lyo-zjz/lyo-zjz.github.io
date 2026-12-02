@@ -358,250 +358,18 @@ html:has(.nodus-page) {
 .nodus-stage-pill.is-active { background: #161616; color: #ffffff; }
 
 /* ==========================================================================
-   Scroll-Driven Radial Neural-Cell Architecture (#architecture)
+   Source-Backed Archify System Architecture (#architecture)
    ========================================================================== */
-.nodus-arch-scroll {
-  --arch-p: 0;
-  position: relative;
-}
-.nodus-neural-stage {
+.nodus-arch-stage {
   border-radius: 1.25rem;
   border: 1px solid var(--hairline-strong);
-  background: radial-gradient(circle at 50% 48%, #ffffff 0%, #fafaf8 62%, #f4f4f1 100%);
-  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.05);
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-}
-.nodus-neural-legend {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 0.55rem 1.35rem;
-  padding: 0.78rem 1.25rem;
-  border-bottom: 1px solid var(--hairline);
-  background: rgba(255, 255, 255, 0.88);
-  font-size: 0.78rem;
-  font-weight: 500;
-  color: var(--muted);
-}
-.nodus-neural-legend span { display: inline-flex; align-items: center; gap: 0.4rem; }
-.nc-leg-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
-.nc-leg-dot.core { background: #161616; }
-.nc-leg-dot.harness { background: #10b981; }
-.nc-leg-dot.mod { background: var(--mod-indigo); }
-.nc-leg-dot.comp { background: var(--comp-purple); }
-.nc-leg-dot.atom { background: var(--atom-amber); }
-
-.nodus-neural-canvas {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 1600 / 960;
-  overflow: hidden;
-}
-.nc-svg {
-  display: block;
-  width: 100%;
-  height: 100%;
-  transform-origin: 50% 50%;
-  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
-  user-select: none;
-}
-
-/* Concentric cellular guide rings */
-.nc-ring {
-  fill: none;
-  stroke: rgba(22, 22, 22, 0.075);
-  stroke-width: 1;
-  stroke-dasharray: 4 6;
-}
-.nc-ring-2, .nc-ring-3 { transition: opacity 280ms ease; }
-
-/* Central Soma (Nodus Core) */
-.nc-soma { cursor: pointer; outline: none; }
-.nc-soma-outer {
-  fill: rgba(92, 107, 250, 0.06);
-  stroke: rgba(92, 107, 250, 0.22);
-  stroke-width: 1.2;
-}
-.nc-soma-shell {
-  fill: #ffffff;
-  stroke: #161616;
-  stroke-width: 2;
-  filter: drop-shadow(0 8px 18px rgba(22, 22, 22, 0.09));
-  transition: stroke-width 180ms ease;
-}
-.nc-soma:is(:hover, :focus-visible) .nc-soma-shell { stroke-width: 2.8; }
-.nc-icon-rim { fill: none; stroke: rgba(22, 22, 22, 0.09); stroke-width: 1; }
-.nc-soma-title {
-  font-size: 14.5px;
-  font-weight: 650;
-  letter-spacing: -0.02em;
-  fill: #161616;
-}
-.nc-soma-sub {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 8.6px;
-  font-weight: 500;
-  fill: #6e6e6a;
-}
-
-/* Neural Axons & Travelling Synaptic Pulses */
-.nc-axon {
-  fill: none;
-  stroke-linecap: round;
-  transition: opacity 240ms ease, stroke-width 200ms ease;
-}
-.nc-axon-l1.nc-kind-harness { stroke: rgba(16, 185, 129, 0.45); stroke-width: 2.1; }
-.nc-axon-l1.nc-kind-mod { stroke: rgba(92, 107, 250, 0.44); stroke-width: 2.1; }
-.nc-axon-l2 { stroke: rgba(184, 92, 242, 0.42); stroke-width: 1.5; }
-.nc-axon-l3 { stroke: rgba(255, 148, 20, 0.48); stroke-width: 1.15; stroke-dasharray: 3.5 3.5; }
-.nc-pulse.nc-kind-harness { fill: #10b981; opacity: 0.85; }
-.nc-pulse.nc-kind-mod { fill: var(--mod-indigo); opacity: 0.85; }
-
-/* Ring 1 Nodes: 3 Native Harnesses + 6 Modules */
-.nc-node { cursor: pointer; outline: none; transition: opacity 240ms ease; }
-.nc-node-l1.nc-kind-harness .nc-halo { fill: rgba(16, 185, 129, 0.14); }
-.nc-node-l1.nc-kind-harness .nc-orb { fill: #ffffff; stroke: #10b981; stroke-width: 2.4; }
-.nc-node-l1.nc-kind-harness .nc-core-dot { fill: #10b981; }
-.nc-node-l1.nc-kind-mod .nc-halo { fill: rgba(92, 107, 250, 0.14); }
-.nc-node-l1.nc-kind-mod .nc-orb { fill: #ffffff; stroke: var(--mod-indigo); stroke-width: 2.4; }
-.nc-node-l1.nc-kind-mod .nc-core-dot { fill: var(--mod-indigo); }
-.nc-l1-title { font-size: 13.5px; font-weight: 650; letter-spacing: -0.02em; fill: #161616; }
-.nc-l1-sub { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 9.8px; fill: #6e6e6a; }
-
-/* Ring 2 Nodes: 18 Components */
-.nc-halo-l2 { fill: rgba(184, 92, 242, 0.14); }
-.nc-orb-l2 { fill: #ffffff; stroke: var(--comp-purple); stroke-width: 2; }
-.nc-core-dot-l2 { fill: var(--comp-purple); }
-.nc-l2-title { font-size: 11.4px; font-weight: 600; letter-spacing: -0.015em; fill: #2b2b29; }
-
-/* Ring 3 Nodes: 36 Atoms */
-.nc-halo-l3 { fill: rgba(255, 148, 20, 0.16); }
-.nc-orb-l3 { fill: var(--atom-amber); stroke: #ffffff; stroke-width: 1.3; }
-.nc-l3-title {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 9.5px;
-  font-weight: 500;
-  fill: #5a5955;
-}
-
-/* Hover / Focus feedback */
-.nc-node:is(:hover, :focus-visible) .nc-orb,
-.nc-node:is(:hover, :focus-visible) .nc-orb-l2 { stroke-width: 3.2; }
-
-/* Progressive depth reveal (mobile/manual stage classes) */
-.nc-layer-2, .nc-layer-3 { transition: opacity 320ms ease; }
-.nodus-neural-stage[data-neural-stage="0"] .nc-svg { transform: scale(1.22); }
-.nodus-neural-stage[data-neural-stage="0"] .nc-layer-2,
-.nodus-neural-stage[data-neural-stage="0"] .nc-ring-2 { opacity: 0.08; pointer-events: none; }
-.nodus-neural-stage[data-neural-stage="0"] .nc-layer-3,
-.nodus-neural-stage[data-neural-stage="0"] .nc-ring-3 { opacity: 0; pointer-events: none; }
-
-.nodus-neural-stage[data-neural-stage="1"] .nc-svg { transform: scale(1.08); }
-.nodus-neural-stage[data-neural-stage="1"] .nc-layer-2,
-.nodus-neural-stage[data-neural-stage="1"] .nc-ring-2 { opacity: 1; pointer-events: auto; }
-.nodus-neural-stage[data-neural-stage="1"] .nc-layer-3,
-.nodus-neural-stage[data-neural-stage="1"] .nc-ring-3 { opacity: 0.08; pointer-events: none; }
-
-.nodus-neural-stage[data-neural-stage="2"] .nc-svg { transform: scale(1); }
-.nodus-neural-stage[data-neural-stage="2"] .nc-layer-2,
-.nodus-neural-stage[data-neural-stage="2"] .nc-ring-2,
-.nodus-neural-stage[data-neural-stage="2"] .nc-layer-3,
-.nodus-neural-stage[data-neural-stage="2"] .nc-ring-3 { opacity: 1; pointer-events: auto; }
-
-/* Continuous Desktop Scroll-Driven Neural Bloom */
-@media (min-width: 960px) and (prefers-reduced-motion: no-preference) {
-  .nodus-arch-scroll {
-    min-height: 245vh;
-  }
-  .nodus-arch-sticky {
-    position: sticky;
-    top: calc(var(--bar-bottom) + 0.85rem);
-    padding-bottom: 1.25rem;
-  }
-  .nodus-neural-canvas {
-    max-height: calc(100svh - var(--bar-bottom) - 9.25rem);
-  }
-  .nodus-neural-stage .nc-svg,
-  .nodus-neural-stage .nc-layer-2,
-  .nodus-neural-stage .nc-layer-3,
-  .nodus-neural-stage .nc-ring-2,
-  .nodus-neural-stage .nc-ring-3 {
-    transition: none;
-  }
-  .nodus-neural-stage .nc-svg {
-    --nc-zoom: calc(1.24 - 0.24 * var(--arch-p, 0));
-    transform: scale(var(--nc-zoom));
-    will-change: transform;
-  }
-  .nodus-neural-stage .nc-layer-2,
-  .nodus-neural-stage .nc-ring-2 {
-    --l2-op: clamp(0.08, calc(0.08 + 0.92 * (var(--arch-p, 0) - 0.16) / 0.34), 1);
-    opacity: var(--l2-op);
-    pointer-events: auto;
-  }
-  .nodus-neural-stage .nc-layer-3,
-  .nodus-neural-stage .nc-ring-3 {
-    --l3-op: clamp(0, calc((var(--arch-p, 0) - 0.56) / 0.32), 1);
-    opacity: var(--l3-op);
-    pointer-events: auto;
-  }
-}
-
-/* Lineage spotlighting when a branch is clicked */
-.nc-svg[data-active-branch] .nc-node,
-.nc-svg[data-active-branch] .nc-axon,
-.nc-svg[data-active-branch] .nc-pulse { opacity: 0.16; }
-.nc-svg[data-active-branch="codex"] [data-branch="codex"],
-.nc-svg[data-active-branch="claude"] [data-branch="claude"],
-.nc-svg[data-active-branch="antigravity"] [data-branch="antigravity"],
-.nc-svg[data-active-branch="sync"] [data-branch="sync"],
-.nc-svg[data-active-branch="files"] [data-branch="files"],
-.nc-svg[data-active-branch="usage"] [data-branch="usage"],
-.nc-svg[data-active-branch="projects"] [data-branch="projects"],
-.nc-svg[data-active-branch="events"] [data-branch="events"],
-.nc-svg[data-active-branch="shared"] [data-branch="shared"] { opacity: 1; }
-.nc-svg[data-active-branch="codex"] .nc-axon[data-branch="codex"],
-.nc-svg[data-active-branch="claude"] .nc-axon[data-branch="claude"],
-.nc-svg[data-active-branch="antigravity"] .nc-axon[data-branch="antigravity"],
-.nc-svg[data-active-branch="sync"] .nc-axon[data-branch="sync"],
-.nc-svg[data-active-branch="files"] .nc-axon[data-branch="files"],
-.nc-svg[data-active-branch="usage"] .nc-axon[data-branch="usage"],
-.nc-svg[data-active-branch="projects"] .nc-axon[data-branch="projects"],
-.nc-svg[data-active-branch="events"] .nc-axon[data-branch="events"],
-.nc-svg[data-active-branch="shared"] .nc-axon[data-branch="shared"] { stroke-width: 2.6; }
-
-/* Neural Inspector Bar */
-.nodus-neural-inspector {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.85rem 1.5rem;
-  padding: 0.9rem 1.25rem;
-  border-top: 1px solid var(--hairline);
   background: #ffffff;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.045);
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
 }
-.nodus-neural-inspector-copy {
-  display: flex;
-  flex-direction: column;
-  gap: 0.18rem;
-  min-width: 0;
-  flex: 1 1 24rem;
-}
-.nodus-neural-inspector-copy strong {
-  font-size: 0.9rem;
-  font-weight: 600;
-  letter-spacing: -0.015em;
-  color: var(--ink);
-}
-.nodus-neural-inspector-copy span {
-  font-size: 0.84rem;
-  line-height: 1.45;
-  color: var(--muted);
-}
+.nodus-arch-stage::-webkit-scrollbar { display: none; }
 
 .nodus-diagram-trigger {
   position: relative;
@@ -619,23 +387,18 @@ html:has(.nodus-page) {
   height: 100%;
   object-fit: contain;
 }
-.nodus-diagram-trigger:focus-visible { outline: 2px solid var(--ink); outline-offset: -3px; }
-
-.nodus-arch-progress-track {
-  flex: 0 0 clamp(7rem, 16vw, 12rem);
-  height: 3px;
-  border-radius: 999px;
-  background: var(--hairline);
-  overflow: hidden;
+.nodus-arch-trigger {
+  width: max-content;
+  min-width: 100%;
+  height: auto;
+  padding: clamp(0.5rem, 1.5vw, 1.1rem);
 }
-.nodus-arch-progress-fill {
-  display: block;
+.nodus-arch-trigger img {
+  height: auto;
   width: 100%;
-  height: 100%;
-  background: var(--ink);
-  transform-origin: left center;
-  transform: scaleX(max(0.08, var(--arch-p, 0)));
+  min-width: 48rem;
 }
+.nodus-diagram-trigger:focus-visible { outline: 2px solid var(--ink); outline-offset: -3px; }
 
 /* System 02 Control Plane Cards (Distributed Compute, Tailscale, Credentials, Shared) */
 .nodus-sys-grid {

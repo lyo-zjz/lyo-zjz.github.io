@@ -35,10 +35,13 @@ const logosCatalogMedia = [
   'tiktok-horizontal', 'tiktok-vertical', 'youtube-pictorial', 'netflix-lettermark', 'sony-wordmark',
   'instagram-contained-symbol', 'linkedin-contained-lettermark', 'imdb-contained-wordmark', 'harvard-emblem',
 ].map((name) => [`/project-homepage/logos-catalog/${name}.svg`, 'image/svg+xml']);
+const nodusSystemArchDiagram = '/project-homepage/project-nodus-arch.svg';
+const nodusSystemMapPath = '/project-homepage/nodus/system-architecture.html';
 const nodusDiagrams = [
   ['nodus-thread-sync.mmd', '/project-homepage/project-nodus-thread-sync.svg'],
 ];
 const nodusDetailMedia = [
+  [nodusSystemArchDiagram, 'image/svg+xml'],
   ...nodusDiagrams.map(([, path]) => [path, 'image/svg+xml']),
   ['/project-homepage/nodus/app-icon.png', 'image/png'],
   ...['ui-thread', 'ui-sidebar', 'ui-model-slider', 'ui-context-menu', 'ui-devices', 'ui-settings', 'nodus-icon',
@@ -77,6 +80,10 @@ for (const [ext, type] of [['html', 'text/html; charset=utf-8'], ['svg', 'image/
   const path = mapRoot + '.' + ext;
   source.set(path, { body: await readFile(new URL('../src/public' + path, import.meta.url)), type });
 }
+source.set(nodusSystemMapPath, {
+  body: await readFile(new URL('../src/public' + nodusSystemMapPath, import.meta.url)),
+  type: 'text/html; charset=utf-8',
+});
 source.set(paintingPath, { body: painting, type: 'image/webp' });
 source.set(faviconPath, { body: favicon, type: 'image/svg+xml' });
 for (const [path, asset] of mediaBytes) source.set(path, asset);
@@ -325,10 +332,25 @@ test('Nodus detail serves scroll-zoom architecture, 5 parts, simulated 80%/83% P
   assert.doesNotMatch(html, /class="nodus-hero-demo"/, 'hero omits redundant 4-device overview video');
   assert.doesNotMatch(html, /class="nodus-pillars"/, 'motivation omits system pillars grid');
   assert.ok(html.includes('class="nodus-sys-grid"'), 'systems section incorporates distributed fleet, mesh, credentials, and shared cards');
-  assert.ok(html.includes('id="nodus-neural-svg"'), 'architecture renders radial neural-cell graph');
-  assert.equal([...html.matchAll(/class="nc-node nc-node-l1/g)].length, 9, '3 harnesses + 6 modules in neural ring 1');
-  assert.equal([...html.matchAll(/class="nc-node nc-node-l2/g)].length, 18, '18 components in neural ring 2');
-  assert.equal([...html.matchAll(/class="nc-node nc-node-l3/g)].length, 36, '36 atoms in neural ring 3');
+  assert.doesNotMatch(html, /id="nodus-neural-svg"/, 'superseded radial neural graph is removed');
+  const archSpec = JSON.parse(await readFile(new URL('../docs/operations/nodus-architecture.archify.json', import.meta.url), 'utf8'));
+  const archSvg = mediaBytes.get(nodusSystemArchDiagram).body.toString();
+  assert.match(archSvg, /data-quality-profile="showcase"/);
+  assert.doesNotMatch(archSvg, /<script\b/i, 'baked Archify system SVG carries no scripts');
+  assert.ok(archSvg.includes('#5463f0') && archSvg.includes('#3f4859'), 'Archify SVG uses custom ZJZ editorial palette');
+  for (const component of archSpec.components) {
+    assert.ok(archSvg.includes(`data-node-id="${component.id}"`), `Archify SVG contains ${component.id}`);
+  }
+  assert.ok(html.includes(`${nodusSystemMapPath}?theme=light&amp;ui=${revision}`) || html.includes(`${nodusSystemMapPath}?theme=light&ui=${revision}`), 'architecture links to custom light interactive Archify map');
+  const systemViewer = await fetchPage(nodusSystemMapPath);
+  assert.equal(systemViewer.status, 200);
+  const systemViewerHtml = await systemViewer.text();
+  assert.equal(systemViewerHtml, source.get(nodusSystemMapPath).body.toString());
+  assert.match(systemViewerHtml, /data-theme="light"/, 'interactive system architecture defaults to light theme');
+  const systemScriptHashes = [...systemViewerHtml.matchAll(/<script>([\s\S]*?)<\/script>/g)]
+    .map(([, body]) => "'sha256-" + createHash('sha256').update(body).digest('base64') + "'");
+  assert.equal(systemScriptHashes.length, 2);
+  assert.ok(systemViewer.headers.get('content-security-policy').includes('script-src ' + systemScriptHashes.join(' ') + ';'));
   assert.ok(html.includes('class="nodus-hero-icon"'), 'hero includes Nodus app icon PNG');
   assert.ok(html.includes('$175,000+'));
   assert.ok(html.includes('id="architecture"'));

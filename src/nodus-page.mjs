@@ -1,14 +1,16 @@
-import { renderNeuralArchitectureGraph } from './nodus-neural-graph.mjs';
-
+export const nodusSystemMap = '/project-homepage/nodus/system-architecture.html';
+export const nodusSystemArchDiagram = '/project-homepage/project-nodus-arch.svg';
 export const nodusAppMap = '/project-homepage/nodus/app-architecture.html';
 export const nodusAppPreview = '/project-homepage/nodus/app-architecture.svg';
 
 export const nodusDiagramPaths = [
+  nodusSystemArchDiagram,
   '/project-homepage/project-nodus-thread-sync.svg',
 ];
 
 export const nodusMediaPaths = [
   ...nodusDiagramPaths,
+  nodusSystemMap,
   nodusAppMap,
   nodusAppPreview,
   '/project-homepage/nodus/app-icon.png',
@@ -484,60 +486,30 @@ export function renderNodusDetail(project) {
         <div class="nodus-section-header">
           <div>
             <p class="nodus-eyebrow">02 · System Architecture</p>
-            <h2 id="arch-title" class="nodus-section-title">A neural-cell graph radiating from Nodus Core to every atom</h2>
-            <p class="nodus-section-desc">Scroll to expand from the central <code>Nodus Core</code> soma through three native harnesses and six core modules into 18 components and 36 verifiable atoms. Click any node to trace its lineage.</p>
+            <h2 id="arch-title" class="nodus-section-title">Direct mobile control over native harnesses and independent authorities</h2>
+            <p class="nodus-section-desc">iPhone sessions terminate TLS directly at the selected personal compute host over Tailscale LyoNet, while authenticated Chicago PostgreSQL and Garage S3 authorities track Fleet manifests, Shared rules and OAuth, live Events, financial Usage, and Orvia project audits.</p>
           </div>
-          <div class="nodus-stage-controls" role="group" aria-label="Architecture neural depth">
-            <button type="button" class="nodus-stage-pill is-active" data-arch-step="0" aria-pressed="true">01 Core &amp; Modules</button>
-            <button type="button" class="nodus-stage-pill" data-arch-step="1" aria-pressed="false">02 + Components</button>
-            <button type="button" class="nodus-stage-pill" data-arch-step="2" aria-pressed="false">03 + Atoms</button>
-          </div>
+          <a class="nodus-btn nodus-btn-secondary" href="${nodusSystemMap}?theme=light">Explore interactive map <span aria-hidden="true">↗</span></a>
         </div>
-      </div>
 
-      <div class="nodus-arch-scroll" id="nodus-arch-scroll">
-        <div class="nodus-arch-sticky">
-          <div class="nodus-container">
-            <div class="nodus-neural-stage" id="nodus-neural-stage" data-neural-stage="0">
-              <div class="nodus-neural-legend" aria-label="Neural layer legend">
-                <span><i class="nc-leg-dot core"></i>Nodus Core</span>
-                <span><i class="nc-leg-dot harness"></i>3 Native Harnesses</span>
-                <span><i class="nc-leg-dot mod"></i>6 Modules</span>
-                <span><i class="nc-leg-dot comp"></i>18 Components</span>
-                <span><i class="nc-leg-dot atom"></i>36 Atoms</span>
-              </div>
-
-              <div class="nodus-neural-canvas">
-                ${renderNeuralArchitectureGraph()}
-              </div>
-
-              <div class="nodus-neural-inspector" id="nodus-neural-inspector" aria-live="polite">
-                <div class="nodus-neural-inspector-copy">
-                  <strong id="nodus-neural-title">Nodus Core · Central Execution Soma</strong>
-                  <span id="nodus-neural-detail">Direct mTLS control plane connecting the iOS 27 app to 3 native harnesses (Codex, Claude, Antigravity) and 6 modular subsystems.</span>
-                </div>
-                <div class="nodus-arch-progress-track" aria-hidden="true">
-                  <span class="nodus-arch-progress-fill" id="nodus-arch-progress"></span>
-                </div>
-              </div>
-            </div>
-          </div>
+        <div class="nodus-arch-stage">
+          <button type="button" class="nodus-diagram-trigger nodus-arch-trigger" data-lightbox-src="${nodusSystemArchDiagram}" data-lightbox-title="Nodus System Architecture" aria-haspopup="dialog" aria-label="Open full-size Nodus System Architecture diagram">
+            <img src="${nodusSystemArchDiagram}" alt="Nodus System Architecture: Nodus iOS 27 connects directly over Viarc LyoNet Tailscale mesh to Nodus Core on the selected compute host (Mac mini, MacBook Air, Win GPU, or Oracle Linux), routing into Codex Gateway, Claude Runtime, Antigravity ACP, and Files & NAS Archives, while Viarc Ingress bridges authenticated Oracle Chicago PostgreSQL and Garage S3 authorities for Fleet, Shared, Event, Usage, Orvia, and APN/OTA." width="1738" height="868" decoding="async">
+          </button>
         </div>
-      </div>
 
-      <div class="nodus-container">
         <div class="nodus-arch-footnotes">
           <div>
-            <strong>Central Soma · Nodus Core</strong>
-            <p>Each personal machine runs <code>lyo-nodus-core</code> behind private Viarc mTLS (<code>127.0.0.1:8791</code>)—zero central execution relay, direct from iPhone to host.</p>
+            <strong>Direct Private Control</strong>
+            <p>iPhone connects directly to the selected machine’s <code>lyo-nodus-core</code> over Viarc Tailscale LyoNet (<code>127.0.0.1:8791</code>)—zero central execution relay.</p>
           </div>
           <div>
-            <strong>Three Native Harnesses</strong>
-            <p>Connects directly to singleton <code>Codex Gateway</code>, <code>Claude ACP Runtime</code>, and <code>Antigravity ACP Server</code> without rewriting vendor agent loops.</p>
+            <strong>Native Multi-Harness Execution</strong>
+            <p>Core routes each Thread to singleton <code>Codex Gateway</code>, pinned <code>Claude Runtime</code>, or <code>Antigravity ACP</code> with <code>WriterGate</code> and 4 FIFO lanes.</p>
           </div>
           <div>
-            <strong>Consistent Tokenized Depth</strong>
-            <p>Every subsystem follows the exact same <code>Modules → Components → Atoms</code> decomposition verified across Project Hub and Orvia audits.</p>
+            <strong>Independent Chicago Authorities</strong>
+            <p>Authenticated <code>viarc.lyo.dev</code> ingress fronts separate PostgreSQL 16 and Garage S3 stores for Fleet manifests, Shared rules/OAuth, Events, Usage, and Orvia.</p>
           </div>
         </div>
       </div>

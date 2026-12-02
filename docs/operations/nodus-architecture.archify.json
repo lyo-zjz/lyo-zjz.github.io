@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Nodus System Architecture",
+    "output": "nodus-architecture.html",
+    "quality_profile": "showcase",
+    "locale": "en",
+    "feedback_links": false,
+    "repository": {
+      "url": "https://github.com/lyo-zjz/Nodus.git",
+      "provider": "github",
+      "link_mode": "local-only",
+      "revision": "5abe9da9ed9e97e93290c120014cc6cb1801145f"
+    },
+    "legend": {
+      "mode": "auto",
+      "entries": {
+        "frontend": { "label": "iOS Client" },
+        "backend": { "label": "Core & Harnesses" },
+        "security": { "label": "Identity & Mesh" },
+        "cloud": { "label": "Ingress & Shared" },
+        "messagebus": { "label": "Event Stream" },
+        "database": { "label": "Stores & Ledger" },
+        "external": { "label": "Apple Push & OTA" }
+      }
+    }
+  },
+  "layout": {
+    "mode": "auto"
+  },
+  "components": [
+    {
+      "id": "ios_app",
+      "type": "frontend",
+      "label": "Nodus iOS 27",
+      "sublabel": "Swift 6 · Chat, Files, Voice",
+      "tag": "SQLite v20 + JCS",
+      "emphasis": true,
+      "sources": [
+        { "path": "docs/architecture/00-system-overview.md", "line": 10, "end_line": 27 },
+        { "path": "docs/modules/device-chat-architecture.md", "line": 1, "end_line": 40 }
+      ]
+    },
+    {
+      "id": "lyo_sso",
+      "type": "security",
+      "label": "Lyo SSO",
+      "sublabel": "Supabase Auth · owner binding",
+      "tag": "Cloudflare",
+      "sources": [
+        { "path": "modules/lyo-sso/README.md", "line": 1, "end_line": 40 },
+        { "path": "docs/architecture/oracle-data-services.md", "line": 41, "end_line": 41 }
+      ]
+    },
+    {
+      "id": "viarc_net",
+      "type": "security",
+      "label": "Viarc LyoNet",
+      "sublabel": "Tailscale mesh · WSS :443",
+      "tag": "mTLS :8790",
+      "sources": [
+        { "path": "docs/architecture/01-cluster-topology.md", "line": 20, "end_line": 28 },
+        { "path": "docs/modules/connectivity.md", "line": 10, "end_line": 26 }
+      ]
+    },
+    {
+      "id": "cf_ingress",
+      "type": "cloud",
+      "label": "Viarc Ingress",
+      "sublabel": "viarc.lyo.dev · HTTPS tunnel",
+      "tag": "Cloudflare edge",
+      "sources": [
+        { "path": "docs/architecture/oracle-data-services.md", "line": 17, "end_line": 18 },
+        { "path": "docs/architecture/oracle-data-services.md", "line": 40, "end_line": 40 }
+      ]
+    },
+    {
+      "id": "nodus_core",
+      "type": "backend",
+      "label": "Nodus Core",
+      "sublabel": "noduscope-node/v8 · 4 FIFO lanes",
+      "tag": "WriterGate · SQLite v12",
+      "emphasis": true,
+      "sources": [
+        { "path": "docs/architecture/18-noduscope-core.md", "line": 1, "end_line": 45 },
+        { "path": "modules/lyo-nodus-core/src/lyo_nodus_core/viarc_connection.py", "line": 1, "end_line": 40 }
+      ]
+    },
+    {
+      "id": "codex_gw",
+      "type": "backend",
+      "label": "Codex Gateway",
+      "sublabel": "shared App Server singleton",
+      "tag": "1-item quantum",
+      "sources": [
+        { "path": "modules/lyo-nodus-core/src/lyo_nodus_core/codex_gateway.py", "line": 1, "end_line": 45 },
+        { "path": "docs/architecture/00-system-overview.md", "line": 13, "end_line": 17 }
+      ]
+    },
+    {
+      "id": "claude_rt",
+      "type": "backend",
+      "label": "Claude Runtime",
+      "sublabel": "pinned Agent SDK · ACP stdio",
+      "tag": "realtime WAL",
+      "sources": [
+        { "path": "modules/nodus-claude-runtime" },
+        { "path": "docs/architecture/00-system-overview.md", "line": 14, "end_line": 15 }
+      ]
+    },
+    {
+      "id": "ag_acp",
+      "type": "backend",
+      "label": "Antigravity ACP",
+      "sublabel": "file-backed tokens · replay",
+      "tag": "native harness",
+      "sources": [
+        { "path": "modules/lyo-nodus-core" },
+        { "path": "docs/architecture/17-noduscope-node.md", "line": 1, "end_line": 30 }
+      ]
+    },
+    {
+      "id": "local_files",
+      "type": "database",
+      "label": "Files & NAS Archives",
+      "sublabel": "Miller local FS · Zstd cold",
+      "tag": "ETag · Win NAS",
+      "sources": [
+        { "path": "modules/app/Packages/LyoNodusClientCore/Sources/LyoNodusFilesFeature" },
+        { "path": "docs/modules/sessions-backup.md", "line": 1, "end_line": 40 }
+      ]
+    },
+    {
+      "id": "viarc_fleet",
+      "type": "security",
+      "label": "Viarc Fleet",
+      "sublabel": "viarc_fleet PG · manifests",
+      "tag": "device directory",
+      "sources": [
+        { "path": "docs/architecture/oracle-data-services.md", "line": 16, "end_line": 18 }
+      ]
+    },
+    {
+      "id": "shared_svc",
+      "type": "cloud",
+      "label": "Lyo Nodus Shared",
+      "sublabel": "lyo_nodus_profile · Garage S3",
+      "tag": "AGENTS.md · OAuth",
+      "sources": [
+        { "path": "docs/modules/shared-rules.md", "line": 1, "end_line": 40 },
+        { "path": "docs/modules/provider-oauth.md", "line": 1, "end_line": 40 }
+      ]
+    },
+    {
+      "id": "event_auth",
+      "type": "messagebus",
+      "label": "Event Authority",
+      "sublabel": "fact-extract/v4 · LISTEN/NOTIFY",
+      "tag": "lyo_nodus_event",
+      "sources": [
+        { "path": "docs/modules/event-hub.md", "line": 1, "end_line": 40 }
+      ]
+    },
+    {
+      "id": "usage_ledger",
+      "type": "database",
+      "label": "Nodus Usage",
+      "sublabel": "28-col numeric(30,18) USD",
+      "tag": "PostgreSQL 16",
+      "sources": [
+        { "path": "docs/modules/token-usage.md", "line": 1, "end_line": 40 },
+        { "path": "modules/token-usage" }
+      ]
+    },
+    {
+      "id": "orvia_hub",
+      "type": "backend",
+      "label": "Orvia & Hub",
+      "sublabel": "GitHub webhooks · repo audits",
+      "tag": "orvia PG · Project",
+      "sources": [
+        { "path": "docs/modules/orvia.md", "line": 1, "end_line": 40 },
+        { "path": "modules/orvia" }
+      ]
+    },
+    {
+      "id": "apn_ota",
+      "type": "external",
+      "label": "APN & iOS Install",
+      "sublabel": "stateless push · signed OTA",
+      "tag": "Apple APN / R2",
+      "sources": [
+        { "path": "docs/modules/nodus-notifications.md", "line": 1, "end_line": 40 },
+        { "path": "docs/architecture/oracle-data-services.md", "line": 23, "end_line": 27 }
+      ]
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Selected Compute Core · Mac mini · MacBook Air · Win GPU · Oracle Linux",
+      "wraps": ["nodus_core", "codex_gw", "claude_rt", "ag_acp", "local_files"]
+    },
+    {
+      "kind": "security-group",
+      "label": "Local Provider Runtimes",
+      "wraps": ["codex_gw", "claude_rt", "ag_acp"]
+    },
+    {
+      "kind": "region",
+      "label": "Oracle Chicago · Centralized Authorities (PostgreSQL 16 + Garage S3)",
+      "wraps": ["viarc_fleet", "shared_svc", "event_auth", "usage_ledger", "orvia_hub", "apn_ota"]
+    }
+  ],
+  "connections": [
+    { "id": "app-sso", "from": "ios_app", "to": "lyo_sso", "label": "Auth session", "variant": "security" },
+    { "id": "app-lyonet", "from": "ios_app", "to": "viarc_net", "label": "WSS v8 direct", "variant": "emphasis" },
+    { "id": "app-ingress", "from": "ios_app", "to": "cf_ingress", "label": "Hub / Fleet API", "variant": "default" },
+    { "id": "lyonet-core", "from": "viarc_net", "to": "nodus_core", "label": "TLS → :8791", "variant": "emphasis" },
+    { "id": "core-codex", "from": "nodus_core", "to": "codex_gw", "label": "Codex turns", "variant": "emphasis" },
+    { "id": "core-claude", "from": "nodus_core", "to": "claude_rt", "label": "ACP stdio", "variant": "emphasis" },
+    { "id": "core-ag", "from": "nodus_core", "to": "ag_acp", "label": "ACP replay", "variant": "emphasis" },
+    { "id": "core-files", "from": "nodus_core", "to": "local_files", "label": "FS & Zstd", "variant": "default" },
+    { "id": "core-ingress", "from": "nodus_core", "to": "cf_ingress", "label": "sync & ingest", "variant": "dashed" },
+    { "id": "ingress-fleet", "from": "cf_ingress", "to": "viarc_fleet", "label": "manifests", "variant": "security" },
+    { "id": "ingress-shared", "from": "cf_ingress", "to": "shared_svc", "label": "rules / OAuth", "variant": "security" },
+    { "id": "ingress-event", "from": "cf_ingress", "to": "event_auth", "label": "Event feed", "variant": "default" },
+    { "id": "ingress-usage", "from": "cf_ingress", "to": "usage_ledger", "label": "USD ledger", "variant": "default" },
+    { "id": "ingress-orvia", "from": "cf_ingress", "to": "orvia_hub", "label": "Projects", "variant": "default" },
+    { "id": "ingress-apn", "from": "cf_ingress", "to": "apn_ota", "label": "APN / OTA", "variant": "dashed" }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Direct Private Control",
+      "items": [
+        "iPhone connects directly to the user-selected Core over Tailscale LyoNet",
+        "Zero cloud Session relay; TLS terminates at 127.0.0.1:8791",
+        "Per-turn block sync with RFC 8785 JCS SHA-256 verification"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Native Multi-Harness Execution",
+      "items": [
+        "Core routes each Thread to Codex Gateway, Claude Runtime, or Antigravity ACP",
+        "WriterGate + SQLite v12 action journal guarantees idempotent mutations",
+        "4 FIFO lanes with RTT-paced 64–512 KiB writer prevent head-of-line stalls"
+      ]
+    },
+    {
+      "dot": "violet",
+      "title": "Independent Chicago Authorities",
+      "items": [
+        "PostgreSQL 16 stores Fleet, Shared, Event, Usage, and Orvia independently",
+        "Garage S3 holds encrypted Shared bundles, provider packages, and artifacts",
+        "Mobile control plane updates AGENTS.md, skills, and swaps OAuth credentials"
+      ]
+    }
+  ]
+}

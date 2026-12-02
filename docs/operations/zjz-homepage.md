@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.17.0
+Document version: 3.18.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -309,28 +309,29 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   the manifest in that directory. When the Archify runtime changes, update
   its two script hashes in `src/handler.mjs`. The diagram opens
   without third-party assets. The page loads its vector preview lazily.
-- **Scroll-Driven Radial Neural-Cell Architecture (`#architecture`)**: Replace
-  box-flowchart Mermaid diagrams in `#architecture` with a pure-vector,
-  organic radial neural-cell architecture graph (`viewBox="0 0 1600 940"`)
-  sharing the exact `Concentric Telemetry` palette (`#161616` core nucleus,
-  `#10B981` native harnesses, `#5C6BFA` Modules, `#B85CF2` Components, `#FF9414`
-  Atoms) so the system architecture and `Modules → Components → Atoms` project
-  model form one consistent visual language. Place `Nodus Core` (with the Nodus
-  app icon) at the central soma radiating organic curved bezier axons across
-  three progressive scroll-driven concentric depths:
-  (1) **Stage 01 · Core, Harnesses & Modules**: central `Nodus Core` branching
-  into the 3 native harnesses (`Codex`, `Claude`, `Antigravity`) and 6 core
-  modules (`Thread Sync`, `Files`, `Usage`, `Project Hub`, `Event Hub`,
-  `Shared & Fleet`),
-  (2) **Stage 02 · + Components**: scrolling smoothly pulls back and blooms 18
-  orchid-purple component dendrites around the perimeter, and
-  (3) **Stage 03 · + Atoms**: scrolling deeper illuminates 36 amber synaptic
-  atom terminals (`page_limit=1`, `RFC 8785 JCS`, `SQLite v20 WAL`, `git_path
-  proof`, `gpt-6.2-sol`, `<24h refresh`, `P-256 cert`, etc.). Clicking any
-  node spotlights its connected neural lineage and displays its subsystem
-  detail in the footer bar; three stage pills allow direct depth jumping on both
-  desktop and mobile/reduced-motion viewports. Remove the superseded
-  `nodus-arch-macro.*` and `nodus-arch-detail.*` files.
+- **Source-Backed Archify System Architecture (`#architecture`)**: Replace the
+  superseded radial neural-cell graph (`src/nodus-neural-graph.mjs`, removed)
+  in `#architecture` with a source-backed **Archify 3.3.4** system architecture
+  diagram authored from the live Nodus repository
+  (`docs/operations/nodus-architecture.archify.json`, pinned to Nodus commit
+  `5abe9da9ed9e97e93290c120014cc6cb1801145f` with 28 verified source ranges).
+  Apply the custom ZJZ / Nodus light-editorial palette (`#ffffff` canvas,
+  `#f8f8f6` alabaster deployment boundaries, `#161616` obsidian primary control
+  path, `#3f4859` deep slate security/mesh nodes, and subtle Nodus Concentric
+  Telemetry accents: `#5463f0` Indigo, `#1e9662` Emerald, `#854bd0` Orchid, and
+  `#cc7410` Amber) instead of Archify's stock dark neon or parchment palettes.
+  Ship the baked, Camo-safe standalone SVG directly at
+  `/project-homepage/project-nodus-arch.svg` (rendered inside a click-to-zoom
+  lightbox trigger without a boxed expand icon) alongside the matching
+  custom-palette interactive Archify HTML viewer at
+  `/project-homepage/nodus/system-architecture.html` (linked via
+  `Explore interactive map ↗` with `?theme=light` and protected by the same
+  strict two-script SHA-256 CSP policy in `src/handler.mjs`). Hydrate a fresh
+  checkout's `system-architecture.html` from
+  `docs/operations/nodus-system-architecture.sha256` into
+  `src/public/project-homepage/nodus/`. Three concise footnotes below the stage
+  summarize Direct Private Control, Native Multi-Harness Execution, and
+  Independent Chicago Authorities.
 - **Five Vertical Systems with Horizontal Multi-Demo Stages (`#systems`)**: Stack
   five vertical core system walkthroughs where multi-demo sections glide horizontally:
   1. **Part 01 — Thread Runtime Sync & Per-Turn Block Caching**: Desktop
