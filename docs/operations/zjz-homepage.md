@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.20.1
+Document version: 3.20.2
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -437,13 +437,13 @@ Set the first paragraph (“Human civilization is still in an early stage…”)
 L’Étude’s introductory studio statement in OpenAI Sans Bold (700) with 1.05
 leading and a fluid 20–32 px size. The second paragraph (“My ultimate direction
 is twofold…”) occupies the next orange-red panel, using OpenAI Sans Semibold
-(600) with 0.9 leading at the main Vision body scale (24–56 px). Highlight the inline `<strong>` emphasis phrases (`value capture`, the first two
-occurrences of `artificial friction` in the second and third paragraphs,
-`invisible underlying infrastructure`, and `lifelong pursuit`) using the About
-section’s biography beige **#F6E9D9** (`var(--letude-beige)`) while inheriting
-each paragraph’s exact font weight and size; leave the final two occurrences of
-`artificial friction` in the fourth paragraph and closing parenthetical note in
-primary blue. Retain the supplied wording, using
+(600) with 0.9 leading at the main Vision body scale (24–56 px). Highlight the inline `<strong>` emphasis phrases (`value capture`,
+`systemic and coordination friction` in the second paragraph, `unnecessary
+friction` in the third paragraph, `invisible underlying infrastructure`, and
+`lifelong pursuit`) using the About section’s biography beige **#F6E9D9**
+(`var(--letude-beige)`) while inheriting each paragraph’s exact font weight and
+size; leave the final two mentions of `unnecessary friction` in the fourth
+paragraph and closing parenthetical note in primary blue. Retain the supplied wording, using
 typographic apostrophes (`’`) and the site’s non-breaking spaced en dash
 (`&nbsp;– `) convention consistently across Vision so no line begins with an
 orphaned dash. Allow either panel to grow if the text exceeds the viewport.
@@ -467,7 +467,7 @@ glass light motion), aligned at the top—and close with the fourth Vision
 paragraph (“Ultimately, AI should become invisible underlying infrastructure…
 Building toward this is my lifelong pursuit.”) set in the large emphasis scale
 (32–80 px, columns 3 through 18 on desktop) directly above the warm closing
-parenthetical note (“(Honestly, if we can truly eliminate artificial friction
+parenthetical note (“(Honestly, if we can truly eliminate unnecessary friction
 and I get to contribute to that movement, I’d already be more than content :) )”)
 set in a calmer editorial note scale with zero first-line indent. Preserve all
 supplied words and inline emphasis phrases while applying the same typographic

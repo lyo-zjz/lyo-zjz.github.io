@@ -140,11 +140,13 @@ test('all Homepage paths serve the same document with synced project demos and s
     assert.equal([...indexBlock[1].matchAll(/<li>/g)].length, 4, '#index has 4 destination links');
     assert.ok(!indexBlock[1].includes('https://zjz.one/workspace/logos/'), '#index omits workspace link');
     assert.ok(html.includes('<p class="vision-caption"><span>human</span> <span>AI</span> <span>blueprint</span></p>'), 'Vision uses HUMAN AI BLUEPRINT caption');
-    assert.ok(html.includes('inverted <strong>value capture</strong>&nbsp;– where means steadily replace ends.'), 'Vision bolds value capture');
-    assert.equal([...html.matchAll(/<strong>artificial friction<\/strong>/g)].length, 2, 'Vision highlights only the first two occurrences of artificial friction');
-    assert.ok(html.includes('<strong>invisible underlying infrastructure</strong>'), 'Vision bolds invisible underlying infrastructure');
-    assert.ok(html.includes('<strong>lifelong pursuit</strong>'), 'Vision bolds lifelong pursuit');
-    assert.ok(html.includes('I’d already be more than content :) )'), 'Vision includes closing parenthetical note');
+    assert.ok(html.includes('inverted <strong>value capture</strong>&nbsp;– where means steadily replace ends.'), 'Vision highlights value capture');
+    assert.ok(html.includes('eliminate all <strong>systemic and coordination friction</strong>'), 'Vision highlights systemic and coordination friction');
+    assert.equal([...html.matchAll(/<strong>unnecessary friction<\/strong>/g)].length, 1, 'Vision highlights only the third-paragraph mention of unnecessary friction');
+    assert.doesNotMatch(html, /artificial friction/i, 'Vision replaces artificial friction everywhere');
+    assert.ok(html.includes('<strong>invisible underlying infrastructure</strong>'), 'Vision highlights invisible underlying infrastructure');
+    assert.ok(html.includes('<strong>lifelong pursuit</strong>'), 'Vision highlights lifelong pursuit');
+    assert.ok(html.includes('eliminate unnecessary friction and I get to contribute to that movement, I’d already be more than content :) )'), 'Vision includes closing parenthetical note');
     const css = await (await fetchPage('/project-homepage/style.css')).text();
     assert.match(css, /#vision strong\s*\{[^}]*font-weight:\s*inherit;[^}]*color:\s*var\(--letude-beige\);/, 'Vision emphasis phrases inherit weight and use About beige');
     const head = await fetchPage(path, 'HEAD');
