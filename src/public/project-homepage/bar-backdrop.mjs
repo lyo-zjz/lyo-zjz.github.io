@@ -2,7 +2,7 @@
 // Paint only the backgrounds and content that intersect this small aperture,
 // at their actual viewport positions. Both filters sample the same geometry.
 const fields = [
-  ['.opening-painting, .about, .vision-human, .scene--vision, .vision-frame, .vision-frame > img, .vision-frame > video, .projects, .project-preview, .project-thumbnail, .story, .index-panel, .logos-surface, .logos-specimen-stage, .logos-workflow-frame, .nodus-surface, .nodus-arch-viewport, .nodus-diagram-card', 'surface'],
+  ['.opening-painting, .about, .vision-human, .scene--vision, .vision-frame, .vision-frame > img, .vision-frame > video, .projects, .project-preview, .project-thumbnail, .story, .index-panel, .logos-surface, .logos-specimen-stage, .logos-workflow-frame, .nodus-surface, .nodus-neural-stage, .nodus-diagram-card', 'surface'],
   ['.opening-line, .about-stencil, .about-copy, .vision-masthead h2, .vision-caption span, .vision-macro, .vision-micro, .vision-copy p, .projects-title, .project-name, .project-subtitle, .project-detail, .project-additional h3, .project-more, .story-title, .story-act-pill, .story-year, .story-body, .story-closing p, .index-link-label, .logos-hero h1, .logos-hero-lead, .logos-section-title, .logos-metric-value, .nodus-hero h1, .nodus-hero-lead, .nodus-section-title', 'content'],
 ];
 const paintProperties = [

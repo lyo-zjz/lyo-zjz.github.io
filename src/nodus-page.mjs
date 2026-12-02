@@ -1,6 +1,6 @@
+import { renderNeuralArchitectureGraph } from './nodus-neural-graph.mjs';
+
 export const nodusDiagramPaths = [
-  '/project-homepage/project-nodus-arch-macro.svg',
-  '/project-homepage/project-nodus-arch-detail.svg',
   '/project-homepage/project-nodus-thread-sync.svg',
 ];
 
@@ -471,39 +471,6 @@ export function renderNodusDetail(project) {
             <p class="nodus-thesis"><strong>I never wanted software engineering to keep me tied to a desk.</strong> Following that conviction—and refusing to settle for those three gaps—I built a complete mobile control plane for distributed personal compute.</p>
           </div>
         </div>
-
-        <div class="nodus-pillars">
-          <article class="nodus-pillar">
-            <span class="nodus-pillar-index">01</span>
-            <h3>Per-Turn Block Sync (&lt;3s)</h3>
-            <p>Separates live streaming (<code>timeline/v5</code>) from per-turn block caching (<code>history-cache/v2</code>). The latest turn loads first while older turns backfill progressively by time-series into SQLite v20.</p>
-          </article>
-          <article class="nodus-pillar">
-            <span class="nodus-pillar-index">02</span>
-            <h3>User-Directed Distributed Compute</h3>
-            <p>After testing autonomous master-agent orchestrators in real work, I chose deliberate human dispatch: route multi-subagent runs to high-RAM machines, ML jobs to GPUs, and iOS builds to Macs.</p>
-          </article>
-          <article class="nodus-pillar">
-            <span class="nodus-pillar-index">03</span>
-            <h3>Private Mesh Security (Tailscale)</h3>
-            <p>Runs strictly inside a private Tailscale network (<strong>Viarc</strong>) with short-lived Ed25519/mTLS device certificates and zero public exposure—unreachable unless a physical device is stolen.</p>
-          </article>
-          <article class="nodus-pillar">
-            <span class="nodus-pillar-index">04</span>
-            <h3>Auto-Renewing Credentials &amp; One-Tap Swap</h3>
-            <p>Chicago handles silent OAuth renewal (&lt;24h) and weekly 7-day allowance activation. Switch accounts across any machine in one tap while reusable tokens never touch the phone.</p>
-          </article>
-          <article class="nodus-pillar">
-            <span class="nodus-pillar-index">05</span>
-            <h3>Shared AGENTS.md &amp; Skills Hub</h3>
-            <p>Update global rules or skills once on iPhone; <code>lyo-nodus-shared-sync</code> propagates changes every 10 seconds across Codex, Claude (via <code>@import</code>), and Antigravity on every machine.</p>
-          </article>
-          <article class="nodus-pillar">
-            <span class="nodus-pillar-index">06</span>
-            <h3>Tokenized Projects &amp; Native Harnesses</h3>
-            <p>Breaks every codebase into verifiable <code>Modules → Components → Atoms</code>, records every token in an append-only financial ledger, and keeps Codex, Claude, and Antigravity strictly native.</p>
-          </article>
-        </div>
       </div>
     </section>
 
@@ -512,12 +479,13 @@ export function renderNodusDetail(project) {
         <div class="nodus-section-header">
           <div>
             <p class="nodus-eyebrow">02 · System Architecture</p>
-            <h2 id="arch-title" class="nodus-section-title">Scroll to zoom from fleet overview into subsystem detail</h2>
-            <p class="nodus-section-desc">Direct, zero-relay control: each machine runs <code>lyo-nodus-core</code> behind private mTLS, while Oracle Chicago coordinates shared configuration, event ingestion, usage accounting, and automated Git audits.</p>
+            <h2 id="arch-title" class="nodus-section-title">A neural-cell graph radiating from Nodus Core to every atom</h2>
+            <p class="nodus-section-desc">Scroll to expand from the central <code>Nodus Core</code> soma through three native harnesses and six core modules into 18 components and 36 verifiable atoms. Click any node to trace its lineage.</p>
           </div>
-          <div class="nodus-stage-controls" role="group" aria-label="Architecture detail depth">
-            <button type="button" class="nodus-stage-pill is-active" data-arch-step="0" aria-pressed="true">01 Macro Overview</button>
-            <button type="button" class="nodus-stage-pill" data-arch-step="1" aria-pressed="false">02 Detailed Subsystems</button>
+          <div class="nodus-stage-controls" role="group" aria-label="Architecture neural depth">
+            <button type="button" class="nodus-stage-pill is-active" data-arch-step="0" aria-pressed="true">01 Core &amp; Modules</button>
+            <button type="button" class="nodus-stage-pill" data-arch-step="1" aria-pressed="false">02 + Components</button>
+            <button type="button" class="nodus-stage-pill" data-arch-step="2" aria-pressed="false">03 + Atoms</button>
           </div>
         </div>
       </div>
@@ -525,22 +493,28 @@ export function renderNodusDetail(project) {
       <div class="nodus-arch-scroll" id="nodus-arch-scroll">
         <div class="nodus-arch-sticky">
           <div class="nodus-container">
-            <div class="nodus-arch-viewport" id="nodus-arch-viewport">
-              <figure class="nodus-arch-layer nodus-arch-macro">
-                <button type="button" class="nodus-diagram-trigger" data-lightbox-src="/project-homepage/project-nodus-arch-macro.svg" data-lightbox-title="Nodus Macro System Architecture" aria-label="Open macro system architecture diagram at full size" aria-haspopup="dialog">
-                  <img src="/project-homepage/project-nodus-arch-macro.svg" alt="Nodus macro system architecture showing iPhone iOS 27 control plane, Viarc private Tailscale mesh and mTLS, four personal compute nodes running native Codex, Claude, and Antigravity harnesses, and centralized Shared, Event, Usage, and Orvia services" width="1680" height="945" loading="lazy" decoding="async">
-                </button>
-              </figure>
-              <figure class="nodus-arch-layer nodus-arch-detail">
-                <button type="button" class="nodus-diagram-trigger" data-lightbox-src="/project-homepage/project-nodus-arch-detail.svg" data-lightbox-title="Nodus Detailed Multi-Device Subsystem Architecture" aria-label="Open detailed subsystem architecture diagram at full size" aria-haspopup="dialog">
-                  <img src="/project-homepage/project-nodus-arch-detail.svg" alt="Nodus detailed subsystem architecture showing iPhone feature clients, Viarc Fleet v6 mTLS WebSockets, 4 FIFO Core lanes and WriterGate, Codex Gateway, Claude ACP Runtime, Antigravity ACP Server, per-device collectors, and Oracle Chicago PostgreSQL services" width="1680" height="945" loading="lazy" decoding="async">
-                </button>
-              </figure>
-            </div>
+            <div class="nodus-neural-stage" id="nodus-neural-stage" data-neural-stage="0">
+              <div class="nodus-neural-legend" aria-label="Neural layer legend">
+                <span><i class="nc-leg-dot core"></i>Nodus Core</span>
+                <span><i class="nc-leg-dot harness"></i>3 Native Harnesses</span>
+                <span><i class="nc-leg-dot mod"></i>6 Modules</span>
+                <span><i class="nc-leg-dot comp"></i>18 Components</span>
+                <span><i class="nc-leg-dot atom"></i>36 Atoms</span>
+              </div>
 
-            <div class="nodus-arch-bar" aria-hidden="true">
-              <span class="nodus-arch-caption" id="nodus-arch-caption">Layer 01 · High-level fleet &amp; private mesh topology</span>
-              <div class="nodus-arch-progress-track"><span class="nodus-arch-progress-fill" id="nodus-arch-progress"></span></div>
+              <div class="nodus-neural-canvas">
+                ${renderNeuralArchitectureGraph()}
+              </div>
+
+              <div class="nodus-neural-inspector" id="nodus-neural-inspector" aria-live="polite">
+                <div class="nodus-neural-inspector-copy">
+                  <strong id="nodus-neural-title">Nodus Core · Central Execution Soma</strong>
+                  <span id="nodus-neural-detail">Direct mTLS control plane connecting the iOS 27 app to 3 native harnesses (Codex, Claude, Antigravity) and 6 modular subsystems.</span>
+                </div>
+                <div class="nodus-arch-progress-track" aria-hidden="true">
+                  <span class="nodus-arch-progress-fill" id="nodus-arch-progress"></span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -549,16 +523,16 @@ export function renderNodusDetail(project) {
       <div class="nodus-container">
         <div class="nodus-arch-footnotes">
           <div>
-            <strong>Direct Private Transport</strong>
-            <p>The iPhone connects straight to each Core over Viarc private TCP → loopback <code>127.0.0.1:8791</code> with P-256 certificates renewed automatically before 7 days remain.</p>
+            <strong>Central Soma · Nodus Core</strong>
+            <p>Each personal machine runs <code>lyo-nodus-core</code> behind private Viarc mTLS (<code>127.0.0.1:8791</code>)—zero central execution relay, direct from iPhone to host.</p>
           </div>
           <div>
             <strong>Three Native Harnesses</strong>
-            <p>A shared singleton <code>Nodus Codex Gateway</code> (coexisting with Codex Desktop), <code>Nodus Claude Runtime</code> over ACP stdio, and <code>Antigravity ACP Server</code> with file-backed tokens.</p>
+            <p>Connects directly to singleton <code>Codex Gateway</code>, <code>Claude ACP Runtime</code>, and <code>Antigravity ACP Server</code> without rewriting vendor agent loops.</p>
           </div>
           <div>
-            <strong>Isolated Chicago Services</strong>
-            <p>Dedicated PostgreSQL 16 databases for <code>viarc_fleet</code>, <code>lyo_nodus_profile</code>, <code>lyo_nodus_event</code>, <code>lyo_nodus_token_usage</code>, and <code>orvia</code> under least-privilege roles.</p>
+            <strong>Consistent Tokenized Depth</strong>
+            <p>Every subsystem follows the exact same <code>Modules → Components → Atoms</code> decomposition verified across Project Hub and Orvia audits.</p>
           </div>
         </div>
       </div>
@@ -628,14 +602,14 @@ export function renderNodusDetail(project) {
         </div>
       </section>
 
-      <!-- 02: UI Design (Horizontal Gallery: Dynamic Motion + 5 Static iOS 27 Surfaces) -->
+      <!-- 02: UI Design, Distributed Fleet, Shared & Credentials -->
       <section class="nodus-section nodus-surface nodus-part" id="part-ui" aria-labelledby="part-2-title">
         <div class="nodus-container">
           <div class="nodus-section-header">
             <div>
-              <p class="nodus-eyebrow">02 · Mobile UI Design</p>
-              <h2 id="part-2-title" class="nodus-section-title">Calm iOS 27 ergonomics across every control surface</h2>
-              <p class="nodus-section-desc">Designed natively for Xcode 27 and Liquid Glass—stripping away desktop clutter so multi-harness threads, stepped model and reasoning sliders, fleet telemetry, and global settings stay effortless one-handed.</p>
+              <p class="nodus-eyebrow">02 · Mobile UI, Fleet &amp; Control Plane</p>
+              <h2 id="part-2-title" class="nodus-section-title">Calm iOS 27 ergonomics backed by private distributed systems</h2>
+              <p class="nodus-section-desc">Designed natively for Xcode 27 and Liquid Glass—stripping away desktop clutter so multi-harness threads, stepped model sliders, distributed compute nodes, auto-renewing credentials, and Shared rules remain effortless one-handed.</p>
             </div>
             <div class="nodus-rail-nav" aria-label="Scroll UI gallery">
               <button type="button" class="nodus-rail-btn" data-rail-prev="ui-rail" aria-label="Previous UI screen">←</button>
@@ -708,6 +682,29 @@ export function renderNodusDetail(project) {
                 <h3>Global Settings</h3>
                 <p>One control surface for auto-renewing credentials, Shared <code>AGENTS.md</code>, Voice, and Module Health.</p>
               </div>
+            </article>
+          </div>
+
+          <div class="nodus-sys-grid" aria-label="Control plane systems">
+            <article class="nodus-sys-card">
+              <span class="nodus-sys-index">Distributed Compute</span>
+              <h3>User-Directed Fleet Dispatch</h3>
+              <p>After evaluating autonomous master-agent orchestrators in real work, I chose deliberate human dispatch: route multi-subagent runs to high-RAM rigs, ML workloads to GPUs, and iOS builds to Macs.</p>
+            </article>
+            <article class="nodus-sys-card">
+              <span class="nodus-sys-index">Private Networking</span>
+              <h3>Zero-Exposure Tailscale Mesh</h3>
+              <p>Runs strictly inside a private Tailscale network (<strong>Viarc</strong>) with short-lived Ed25519/mTLS device certificates and zero public ingress—unreachable unless a physical device is stolen.</p>
+            </article>
+            <article class="nodus-sys-card">
+              <span class="nodus-sys-index">Credentials Lifecycle</span>
+              <h3>Auto-Renew &amp; One-Tap Device Swap</h3>
+              <p>Chicago owns silent OAuth renewal (&lt;24h) and weekly 7-day allowance activation. Switch accounts across any enrolled machine in one tap while reusable tokens never touch the phone.</p>
+            </article>
+            <article class="nodus-sys-card">
+              <span class="nodus-sys-index">Shared Hub</span>
+              <h3>Unified AGENTS.md &amp; Skills Sync</h3>
+              <p>Edit global instructions or pinned skills once on iPhone; <code>lyo-nodus-shared-sync</code> delivers changes every 10 seconds to Codex, Claude (via <code>@import</code>), and Antigravity across every host.</p>
             </article>
           </div>
         </div>
@@ -832,7 +829,7 @@ export function renderNodusDetail(project) {
       <button type="button" class="diagram-close" id="nodus-lightbox-close" aria-label="Close diagram">Close</button>
     </div>
     <div class="nodus-lightbox-stage">
-      <img id="nodus-lightbox-img" src="/project-homepage/project-nodus-arch-macro.svg" alt="Nodus architecture diagram full view" width="1680" height="945">
+      <img id="nodus-lightbox-img" src="/project-homepage/project-nodus-thread-sync.svg" alt="Nodus diagram full view" width="1680" height="945">
     </div>
   </dialog>
 

@@ -82,58 +82,125 @@ function mountPureLiquidBar(bar, onChange, rimLight) {
   };
 }
 
-// 1. Progressive Architecture Scroll-Zoom (Macro -> Detailed)
+// 1. Scroll-Driven Radial Neural-Cell Architecture (Core -> Components -> Atoms)
 const archScroll = document.getElementById('nodus-arch-scroll');
-const archViewport = document.getElementById('nodus-arch-viewport');
-const archCaption = document.getElementById('nodus-arch-caption');
+const neuralStage = document.getElementById('nodus-neural-stage');
+const neuralSvg = document.getElementById('nodus-neural-svg');
+const neuralTitle = document.getElementById('nodus-neural-title');
+const neuralDetail = document.getElementById('nodus-neural-detail');
 const archButtons = [...document.querySelectorAll('[data-arch-step]')];
 let archStepManual = 0;
+let pinnedNode = null;
 
-function setArchUI(isDetail) {
-  archViewport?.classList.toggle('is-detail-active', isDetail);
+const STAGE_SUMMARIES = [
+  [
+    'Depth 01 · Nodus Core, 3 Native Harnesses & 6 Modules',
+    'Central mTLS soma radiating directly into Codex, Claude, Antigravity, and six modular control subsystems.',
+  ],
+  [
+    'Depth 02 · + 18 Subsystem Components',
+    'Each harness and module branches into independently testable components—from Live Lane v5 and Block Cache v2 to Orvia Audits and OAuth Auto-Renew.',
+  ],
+  [
+    'Depth 03 · + 36 Verifiable Atoms',
+    'Outer synaptic terminals map the exact atomic proofs: page_limit=1, RFC 8785 JCS, SQLite v20 WAL, git_path proofs, numeric(30,18), and P-256 mTLS certs.',
+  ],
+];
+
+function setInspector(title, detail) {
+  if (neuralTitle) neuralTitle.textContent = title;
+  if (neuralDetail) neuralDetail.textContent = detail;
+}
+
+function setArchStageUI(stage) {
+  if (neuralStage) neuralStage.dataset.neuralStage = String(stage);
   archButtons.forEach((btn) => {
-    const active = (btn.dataset.archStep === '1') === isDetail;
+    const active = Number(btn.dataset.archStep) === stage;
     btn.classList.toggle('is-active', active);
     btn.setAttribute('aria-pressed', String(active));
   });
-  if (archCaption) {
-    archCaption.textContent = isDetail
-      ? 'Layer 02 · Detailed multi-device Core, harnesses & Oracle Chicago subsystems'
-      : 'Layer 01 · High-level fleet & private mesh topology';
+  if (!pinnedNode) {
+    const [t, d] = STAGE_SUMMARIES[stage] ?? STAGE_SUMMARIES[0];
+    setInspector(t, d);
   }
 }
 
 function updateArchitecture() {
   if (!archScroll) return;
   if (!desktopMotion.matches || reducedMotion.matches) {
-    archScroll.style.setProperty('--arch-p', String(archStepManual));
-    setArchUI(archStepManual === 1);
+    const manualP = archStepManual / 2;
+    archScroll.style.setProperty('--arch-p', manualP.toFixed(2));
+    setArchStageUI(archStepManual);
     return;
   }
   const rect = archScroll.getBoundingClientRect();
-  const stickyTop = (topBar?.getBoundingClientRect().bottom ?? 72) + 16;
+  const stickyTop = (topBar?.getBoundingClientRect().bottom ?? 72) + 14;
   const travel = Math.max(1, rect.height - (window.innerHeight - stickyTop));
-  const p = clamp01((stickyTop - rect.top) / travel);
+  const raw = clamp01((stickyTop - rect.top) / travel);
+  const p = clamp01((raw - 0.04) / 0.88);
   archScroll.style.setProperty('--arch-p', p.toFixed(4));
-  setArchUI(p >= 0.5);
+  const stage = p < 0.34 ? 0 : p < 0.72 ? 1 : 2;
+  setArchStageUI(stage);
 }
 
 archButtons.forEach((btn) => {
   btn.addEventListener('click', () => {
     const targetStep = Number(btn.dataset.archStep);
     archStepManual = targetStep;
+    pinnedNode = null;
+    neuralSvg?.removeAttribute('data-active-branch');
     if (!desktopMotion.matches || reducedMotion.matches || !archScroll) {
-      setArchUI(targetStep === 1);
-      archScroll?.style.setProperty('--arch-p', String(targetStep));
+      setArchStageUI(targetStep);
+      archScroll?.style.setProperty('--arch-p', (targetStep / 2).toFixed(2));
       return;
     }
     cancelWheelMotion();
-    const stickyTop = (topBar?.getBoundingClientRect().bottom ?? 72) + 16;
+    const stickyTop = (topBar?.getBoundingClientRect().bottom ?? 72) + 14;
     const topY = archScroll.getBoundingClientRect().top + window.scrollY - stickyTop;
     const travel = Math.max(0, archScroll.offsetHeight - (window.innerHeight - stickyTop));
-    window.scrollTo({ top: topY + (targetStep === 1 ? travel * 0.92 : 0), behavior: 'smooth' });
+    const ratios = [0, 0.50, 0.96];
+    window.scrollTo({ top: topY + travel * (ratios[targetStep] ?? 0), behavior: 'smooth' });
   });
 });
+
+// Interactive Neural Node Lineage Highlighting
+if (neuralSvg) {
+  const selectNeuralNode = (el) => {
+    const branch = el.dataset.branch;
+    if (!branch || branch === 'core' || pinnedNode === el) {
+      pinnedNode = null;
+      neuralSvg.removeAttribute('data-active-branch');
+      const currentStage = Number(neuralStage?.dataset.neuralStage ?? 0);
+      const [t, d] = STAGE_SUMMARIES[currentStage] ?? STAGE_SUMMARIES[0];
+      setInspector(t, d);
+      return;
+    }
+    pinnedNode = el;
+    neuralSvg.setAttribute('data-active-branch', branch);
+    setInspector(el.dataset.title || branch, el.dataset.detail || '');
+  };
+
+  for (const node of neuralSvg.querySelectorAll('.nc-node, .nc-soma')) {
+    node.addEventListener('click', (event) => {
+      event.stopPropagation();
+      selectNeuralNode(node);
+    });
+    node.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        selectNeuralNode(node);
+      }
+    });
+  }
+  neuralSvg.addEventListener('click', () => {
+    if (!pinnedNode) return;
+    pinnedNode = null;
+    neuralSvg.removeAttribute('data-active-branch');
+    const currentStage = Number(neuralStage?.dataset.neuralStage ?? 0);
+    const [t, d] = STAGE_SUMMARIES[currentStage] ?? STAGE_SUMMARIES[0];
+    setInspector(t, d);
+  });
+}
 
 // 2. Part 01 Scroll-Driven Horizontal Glide (Thread UI -> Per-Turn Block Cache Mermaid)
 const syncScroll = document.getElementById('nodus-sync-scroll');

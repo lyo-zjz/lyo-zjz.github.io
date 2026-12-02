@@ -35,8 +35,6 @@ const logosCatalogMedia = [
   'instagram-contained-symbol', 'linkedin-contained-lettermark', 'imdb-contained-wordmark', 'harvard-emblem',
 ].map((name) => [`/project-homepage/logos-catalog/${name}.svg`, 'image/svg+xml']);
 const nodusDiagrams = [
-  ['nodus-arch-macro.mmd', '/project-homepage/project-nodus-arch-macro.svg'],
-  ['nodus-arch-detail.mmd', '/project-homepage/project-nodus-arch-detail.svg'],
   ['nodus-thread-sync.mmd', '/project-homepage/project-nodus-thread-sync.svg'],
 ];
 const nodusDetailMedia = [
@@ -319,6 +317,12 @@ test('Nodus detail serves scroll-zoom architecture, 5 parts, simulated 80%/83% P
   assert.ok(html.includes('href="#systems"'), 'top bar uses Systems tab');
   assert.doesNotMatch(html, /class="nodus-metrics"/, 'hero omits metrics strip');
   assert.doesNotMatch(html, /class="nodus-hero-demo"/, 'hero omits redundant 4-device overview video');
+  assert.doesNotMatch(html, /class="nodus-pillars"/, 'motivation omits system pillars grid');
+  assert.ok(html.includes('class="nodus-sys-grid"'), 'systems section incorporates distributed fleet, mesh, credentials, and shared cards');
+  assert.ok(html.includes('id="nodus-neural-svg"'), 'architecture renders radial neural-cell graph');
+  assert.equal([...html.matchAll(/class="nc-node nc-node-l1/g)].length, 9, '3 harnesses + 6 modules in neural ring 1');
+  assert.equal([...html.matchAll(/class="nc-node nc-node-l2/g)].length, 18, '18 components in neural ring 2');
+  assert.equal([...html.matchAll(/class="nc-node nc-node-l3/g)].length, 36, '36 atoms in neural ring 3');
   assert.ok(html.includes('class="nodus-hero-icon"'), 'hero includes Nodus app icon PNG');
   assert.ok(html.includes('$175,000+'));
   assert.ok(html.includes('id="architecture"'));

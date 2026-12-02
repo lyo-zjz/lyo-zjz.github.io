@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.15.3
+Document version: 3.16.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -279,38 +279,42 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   Nodus editorial headings in `bar-backdrop.mjs`. Expose five balanced
   navigation anchors (`Overview`, `Architecture`, `Systems`, `Philosophy`,
   `Projects`).
-- **Hero, App Icon & Motivation (`#overview`)**: Pair the `Nodus` hero title
+- **Hero, App Icon & Pure Motivation (`#overview`)**: Pair the `Nodus` hero title
   directly with the high-resolution `512×512` Apple Icon Composer PNG
   (`/project-homepage/nodus/app-icon.png`) on its left in a clean iOS squircle
   frame, followed by a natural editorial lead and two action links (`Inspect
   architecture ↓`, `Explore systems ↓`). Omit both the Hero metrics strip and
   the redundant 4-device overview video from `/projects/nodus/` (keeping
   `project-nodus.mp4` synced on the `/` homepage and `/projects/` directory) so
-  the Hero flows straight into `01 · Motivation`. Frame Motivation around the
-  three direct pain points—overcrowded third-party interfaces lacking native iOS
-  calm and consistency, linearly degrading thread/turn sync across both
-  third-party clients and first-party Codex remote control, and essential
-  workflows missing from third-party and model-vendor apps alike (event-stream
-  monitoring, project management, full-lifecycle token tracking)—followed by the
-  desk-free mobile distributed-compute thesis and six engineering pillars.
-- **Scroll-Driven Progressive Architecture (`#architecture`)**: Before the five
-  deep-dive Parts, mount a unified scroll-driven architecture stage pairing two
-  topology-verified 16:9 Notion-monochrome animated SVGs (`viewBox="0 0 1680 945"`,
-  `dur="18s"`):
-  (1) `docs/operations/nodus-arch-macro.mmd` → `/project-homepage/project-nodus-arch-macro.svg`
-  (Macro System Topology: iPhone Control Plane → Viarc Private Mesh → 4-Node
-  Fleet + Native Harnesses → Centralized Data Plane), and
-  (2) `docs/operations/nodus-arch-detail.mmd` → `/project-homepage/project-nodus-arch-detail.svg`
-  (Detailed Subsystem Architecture: `DeviceChatLiveSession`, `SQLite v20`,
-  `Files`, `Event Hub`, `Usage`, `Viarc Fleet v6`, `lyo-nodus-core` 4 FIFO
-  lanes + `WriterGate`, `Nodus Codex Gateway`, `Nodus Claude Runtime`,
-  `Antigravity ACP Server`, `Shared Sync`, `Event Collector`, `Usage + Archives`,
-  `Orvia`, `Auvren`, and `APN`). On desktop (`min-width: 960px`, motion
-  enabled), scrolling smoothly zooms and cross-transitions from the macro
-  topology into the detailed subsystem diagram inside a single sticky viewport
-  with interactive stage buttons and full-size lightbox inspection; mobile and
-  reduced-motion viewports present clean tab-switched/stacked diagrams with zero
-  scroll trapping.
+  the Hero flows straight into a pure `01 · Motivation` section: three direct
+  pain points (overcrowded third-party interfaces lacking native iOS calm and
+  consistency, linearly degrading thread/turn sync across both third-party
+  clients and first-party Codex remote control, and essential workflows missing
+  from third-party and model-vendor apps alike) plus the desk-free thesis
+  statement. Incorporate all six system introductions directly into their
+  corresponding `#systems` modules rather than under Motivation.
+- **Scroll-Driven Radial Neural-Cell Architecture (`#architecture`)**: Replace
+  box-flowchart Mermaid diagrams in `#architecture` with a pure-vector,
+  organic radial neural-cell architecture graph (`viewBox="0 0 1600 940"`)
+  sharing the exact `Concentric Telemetry` palette (`#161616` core nucleus,
+  `#10B981` native harnesses, `#5C6BFA` Modules, `#B85CF2` Components, `#FF9414`
+  Atoms) so the system architecture and `Modules → Components → Atoms` project
+  model form one consistent visual language. Place `Nodus Core` (with the Nodus
+  app icon) at the central soma radiating organic curved bezier axons across
+  three progressive scroll-driven concentric depths:
+  (1) **Stage 01 · Core, Harnesses & Modules**: central `Nodus Core` branching
+  into the 3 native harnesses (`Codex`, `Claude`, `Antigravity`) and 6 core
+  modules (`Thread Sync`, `Files`, `Usage`, `Project Hub`, `Event Hub`,
+  `Shared & Fleet`),
+  (2) **Stage 02 · + Components**: scrolling smoothly pulls back and blooms 18
+  orchid-purple component dendrites around the perimeter, and
+  (3) **Stage 03 · + Atoms**: scrolling deeper illuminates 36 amber synaptic
+  atom terminals (`page_limit=1`, `RFC 8785 JCS`, `SQLite v20 WAL`, `git_path
+  proof`, `gpt-6.2-sol`, `<24h refresh`, `P-256 cert`, etc.). Clicking any
+  node spotlights its connected neural lineage and displays its subsystem
+  detail in the footer bar; three stage pills allow direct depth jumping on both
+  desktop and mobile/reduced-motion viewports. Remove the superseded
+  `nodus-arch-macro.*` and `nodus-arch-detail.*` files.
 - **Five Vertical Systems with Horizontal Multi-Demo Stages (`#systems`)**: Stack
   five vertical core system walkthroughs where multi-demo sections glide horizontally:
   1. **Part 01 — Thread Runtime Sync & Per-Turn Block Caching**: Desktop
