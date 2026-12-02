@@ -1195,10 +1195,13 @@ html:has(.project-demo-dialog[open]) { overflow: hidden; }
   --vision-emphasis-size: clamp(2rem, 9.5vw, 3rem);
   --vision-intro-size: clamp(1.25rem, 6vw, 1.5rem);
   color: var(--letude-blue);
-  font: 400 var(--vision-body-size)/.96 "OpenAI Sans", sans-serif;
+  font: 600 var(--vision-body-size)/.9 "OpenAI Sans", sans-serif;
   letter-spacing: -.02em;
 }
-#vision strong { font-weight: 700; }
+#vision strong {
+  font-weight: inherit;
+  color: var(--letude-beige);
+}
 .vision-grid {
   display: grid;
   grid-template-columns: repeat(var(--vision-columns), minmax(0, 1fr));
@@ -1240,9 +1243,9 @@ html:has(.project-demo-dialog[open]) { overflow: hidden; }
   margin: 0;
   padding-inline-end: 12px;
   font-size: var(--vision-intro-size);
-  font-weight: 400;
+  font-weight: 700;
   letter-spacing: normal;
-  line-height: 1.12;
+  line-height: 1.05;
 }
 .vision-reflection {
   align-content: center;
@@ -1273,7 +1276,7 @@ html:has(.project-demo-dialog[open]) { overflow: hidden; }
 .vision-closing > .vision-aside {
   margin-top: clamp(28px, 3.2vw, 48px);
   font-size: var(--vision-intro-size);
-  line-height: 1.25;
+  line-height: 1.15;
   letter-spacing: -.01em;
 }
 .vision-pair {
@@ -1306,7 +1309,7 @@ html:has(.project-demo-dialog[open]) { overflow: hidden; }
   .vision-macro { grid-column: 3 / -3; padding-inline-end: 0; letter-spacing: -.01em; text-align: center; }
   .vision-copy { row-gap: clamp(88px, 8vw, 120px); }
   .vision-copy > .vision-lead { grid-column: 2 / -2; }
-  .vision-copy > .vision-closing { grid-column: 3 / span 20; }
+  .vision-copy > .vision-closing { grid-column: 3 / span 16; }
   .vision-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(32px, 6.5vw, 96px); }
   .vision-frame { --frame-columns: 11; }
   .vision-square { place-self: end start; }

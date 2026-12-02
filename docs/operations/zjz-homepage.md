@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.19.0
+Document version: 3.20.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -433,21 +433,23 @@ L’Étude homepage grid. On desktop the wordmark and caption share columns 6 to
 the grid and the first paragraph uses columns 1 to −2, left aligned. Place the
 wordmark below the fixed top bar.
 
-Set all Vision body copy in OpenAI Sans Regular (400) so inline `<strong>`
-emphasis phrases (`value capture`, `artificial friction`, `invisible underlying
-infrastructure`, and `lifelong pursuit`) stand out unmistakably in OpenAI Sans
-Bold (700) without faux-bold synthesis. Set the first paragraph
-(“Human civilization is still in an early stage…”) with 1.12 leading and a fluid
-20–32 px size. The second paragraph (“My ultimate direction is twofold…”)
-occupies the next orange-red panel, using the main Vision body scale (24–56 px).
-Retain the supplied wording, using typographic apostrophes (`’`) and the site’s
-non-breaking spaced en dash (`&nbsp;– `) convention consistently across Vision
-so no line begins with an orphaned dash. Allow either panel to grow if the text
-exceeds the viewport.
+Set the first paragraph (“Human civilization is still in an early stage…”) like
+L’Étude’s introductory studio statement in OpenAI Sans Bold (700) with 1.05
+leading and a fluid 20–32 px size. The second paragraph (“My ultimate direction
+is twofold…”) occupies the next orange-red panel, using OpenAI Sans Semibold
+(600) with 0.9 leading at the main Vision body scale (24–56 px). Highlight the
+inline `<strong>` emphasis phrases (`value capture`, `artificial friction`,
+`invisible underlying infrastructure`, and `lifelong pursuit`) using the About
+section’s biography beige **#F6E9D9** (`var(--letude-beige)`) while inheriting
+each paragraph’s exact font weight and size. Retain the supplied wording, using
+typographic apostrophes (`’`) and the site’s non-breaking spaced en dash
+(`&nbsp;– `) convention consistently across Vision so no line begins with an
+orphaned dash. Allow either panel to grow if the text exceeds the viewport.
 
 Present the AI blueprint essay in two main paragraphs plus its closing
-parenthetical note on L’Étude gray **#9597A7** in primary blue **#012094**.
-Open the gray panel with the first unlabeled AI illustration pair—square
+parenthetical note on L’Étude gray **#9597A7** in primary blue **#012094**,
+with the same **#F6E9D9** beige emphasis on inline `<strong>` phrases. Open the
+gray panel with the first unlabeled AI illustration pair—square
 (`vision-orchestration.webp`, static modular compute routing still) and 4:10
 portrait (`vision-compute-stack.mp4` with `vision-compute-stack.webp` poster,
 vertical compute tower with subtle downward Klein-blue optical routing pulse
@@ -462,16 +464,16 @@ Logos / Viarc / Auvren multi-agent control plane with subtle live spinner and
 glass light motion), aligned at the top—and close with the fourth Vision
 paragraph (“Ultimately, AI should become invisible underlying infrastructure…
 Building toward this is my lifelong pursuit.”) set in the large emphasis scale
-(32–80 px, columns 3 through 22 on desktop) directly above the warm closing
+(32–80 px, columns 3 through 18 on desktop) directly above the warm closing
 parenthetical note (“(Honestly, if we can truly eliminate artificial friction
 and I get to contribute to that movement, I’d already be more than content :) )”)
 set in a calmer editorial note scale with zero first-line indent. Preserve all
-supplied words and inline bold phrases while applying the same typographic
+supplied words and inline emphasis phrases while applying the same typographic
 apostrophes and spaced en dash (`&nbsp;– `) convention. Serve all six media
 files under `/project-homepage/` through the exact `src/handler.mjs` allowlist,
 pause looping videos at their static posters when
 `prefers-reduced-motion: reduce` is active, and sample their WebP stills/posters
-and inline bold typography in `bar-backdrop.mjs` for WebKit liquid glass
+and inline emphasis color in `bar-backdrop.mjs` for WebKit liquid glass
 refraction.
 
 Match the centered 1800 px maximum-width grid of [L’Étude](https://letude.group/)
@@ -480,7 +482,7 @@ with 16 px internal gutters (26 columns at 768 px and wider; 10 columns below
 third, and fourth prose paragraphs by two reference columns, calculated from
 the container width before padding, while keeping the closing parenthetical
 aside flush left with the closing emphasis column. Use tight tracking in OpenAI
-Sans Regular (400) with Bold (700) emphasis, 32 px paragraph padding,
+Sans Semibold (600) with Bold (700) intro copy, 32 px paragraph padding,
 responsive row spacing and individual media column widths. Preserve ordinary
 reading order and the reserved frame sizes with scripting disabled or reduced
 motion enabled.
