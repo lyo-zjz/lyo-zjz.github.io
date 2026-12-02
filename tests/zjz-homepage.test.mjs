@@ -144,6 +144,7 @@ test('all Homepage paths serve the same document with synced project demos and s
     assert.ok(html.includes('eliminate all <strong>systemic and coordination friction</strong>'), 'Vision highlights systemic and coordination friction');
     assert.equal([...html.matchAll(/<strong>unnecessary friction<\/strong>/g)].length, 1, 'Vision highlights only the third-paragraph mention of unnecessary friction');
     assert.doesNotMatch(html, /artificial friction/i, 'Vision replaces artificial friction everywhere');
+    assert.doesNotMatch(html, /Mobile control here is a concept/, 'Vision omits mobile-control gloss sentence');
     assert.ok(html.includes('<strong>invisible underlying infrastructure</strong>'), 'Vision highlights invisible underlying infrastructure');
     assert.ok(html.includes('<strong>lifelong pursuit</strong>'), 'Vision highlights lifelong pursuit');
     assert.ok(html.includes('eliminate unnecessary friction and I get to contribute to that movement, I’d already be more than content :) )'), 'Vision includes closing parenthetical note');

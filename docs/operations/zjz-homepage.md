@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.20.2
+Document version: 3.20.3
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -457,7 +457,9 @@ portrait (`vision-compute-stack.mp4` with `vision-compute-stack.webp` poster,
 vertical compute tower with subtle downward Klein-blue optical routing pulse
 and vermilion center node response), aligned at the bottom on desktop—followed
 by the third Vision paragraph (“AI makes this possible through a three-part
-blueprint…”, positioned on columns 2 through 25 at 768 px and wider). Follow it
+blueprint…”, moving directly from the three-part blueprint to recursive
+self-improvement without a separate mobile-control gloss, positioned on columns
+2 through 25 at 768 px and wider). Follow it
 with the second illustration pair—21:9 landscape (`vision-agent-trace.webp`,
 static dark-mode upright iPhone close-up displaying the live agent
 tool-execution trace) and 16:9 landscape (`vision-control-plane.mp4` with
