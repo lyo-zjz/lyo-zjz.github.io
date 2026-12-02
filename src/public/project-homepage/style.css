@@ -1195,9 +1195,10 @@ html:has(.project-demo-dialog[open]) { overflow: hidden; }
   --vision-emphasis-size: clamp(2rem, 9.5vw, 3rem);
   --vision-intro-size: clamp(1.25rem, 6vw, 1.5rem);
   color: var(--letude-blue);
-  font: 600 var(--vision-body-size)/.9 "OpenAI Sans", sans-serif;
+  font: 400 var(--vision-body-size)/.96 "OpenAI Sans", sans-serif;
   letter-spacing: -.02em;
 }
+#vision strong { font-weight: 700; }
 .vision-grid {
   display: grid;
   grid-template-columns: repeat(var(--vision-columns), minmax(0, 1fr));
@@ -1239,9 +1240,9 @@ html:has(.project-demo-dialog[open]) { overflow: hidden; }
   margin: 0;
   padding-inline-end: 12px;
   font-size: var(--vision-intro-size);
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: normal;
-  line-height: 1.05;
+  line-height: 1.12;
 }
 .vision-reflection {
   align-content: center;
@@ -1257,13 +1258,24 @@ html:has(.project-demo-dialog[open]) { overflow: hidden; }
   row-gap: clamp(32px, 14vw, 56px);
   padding-block: clamp(88px, 13.5vw, 256px) clamp(64px, 5.5vw, 96px);
 }
-.vision-copy > p {
+.vision-copy > p,
+.vision-closing {
   grid-column: 1 / -1;
   margin: 0;
   padding-block: 32px;
+}
+.vision-copy > p,
+.vision-closing > .vision-edge {
   text-indent: var(--vision-inset);
 }
+.vision-closing > p { margin: 0; }
 .vision-edge { font-size: var(--vision-emphasis-size); letter-spacing: -.03em; }
+.vision-closing > .vision-aside {
+  margin-top: clamp(28px, 3.2vw, 48px);
+  font-size: var(--vision-intro-size);
+  line-height: 1.25;
+  letter-spacing: -.01em;
+}
 .vision-pair {
   grid-column: 1 / -1;
   display: grid;
@@ -1294,8 +1306,7 @@ html:has(.project-demo-dialog[open]) { overflow: hidden; }
   .vision-macro { grid-column: 3 / -3; padding-inline-end: 0; letter-spacing: -.01em; text-align: center; }
   .vision-copy { row-gap: clamp(88px, 8vw, 120px); }
   .vision-copy > .vision-lead { grid-column: 2 / -2; }
-  .vision-copy > .vision-models { grid-column: 6 / -2; }
-  .vision-copy > .vision-edge { grid-column: 3 / span 16; }
+  .vision-copy > .vision-closing { grid-column: 3 / span 20; }
   .vision-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(32px, 6.5vw, 96px); }
   .vision-frame { --frame-columns: 11; }
   .vision-square { place-self: end start; }

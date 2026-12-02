@@ -139,6 +139,12 @@ test('all Homepage paths serve the same document with synced project demos and s
     assert.ok(indexBlock, 'homepage renders #index link list');
     assert.equal([...indexBlock[1].matchAll(/<li>/g)].length, 4, '#index has 4 destination links');
     assert.ok(!indexBlock[1].includes('https://zjz.one/workspace/logos/'), '#index omits workspace link');
+    assert.ok(html.includes('<p class="vision-caption"><span>human</span> <span>AI</span> <span>blueprint</span></p>'), 'Vision uses HUMAN AI BLUEPRINT caption');
+    assert.ok(html.includes('inverted <strong>value capture</strong>&nbsp;– where means steadily replace ends.'), 'Vision bolds value capture');
+    assert.equal([...html.matchAll(/<strong>artificial friction<\/strong>/g)].length, 4, 'Vision bolds every occurrence of artificial friction');
+    assert.ok(html.includes('<strong>invisible underlying infrastructure</strong>'), 'Vision bolds invisible underlying infrastructure');
+    assert.ok(html.includes('<strong>lifelong pursuit</strong>'), 'Vision bolds lifelong pursuit');
+    assert.ok(html.includes('I’d already be more than content :) )'), 'Vision includes closing parenthetical note');
     const head = await fetchPage(path, 'HEAD');
     assert.equal(head.status, 200);
     assert.equal(await head.text(), '');

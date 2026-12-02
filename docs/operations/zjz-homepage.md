@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.18.0
+Document version: 3.19.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -423,56 +423,67 @@ Use the Index hover beige **#F6E9D9** through “in” or “by” and deep gree
 the final word on each line. Use flat lettering throughout, without shadows,
 outlines or blur.
 
-After the biography, open Vision with the supplied two paragraphs on humanity.
-Use L’Étude’s orange-red **#EE382B** ground and primary-blue **#012094** ink across
-two reading panels. At the top of the first panel, place the **VISION** wordmark
-with the caption ATTITUDE, HUMANS, AI spread across one line beneath it.
-Follow the L’Étude homepage grid. On desktop
-the wordmark and caption share columns 6 to −6 and the first paragraph uses
-columns 3 to −3. On phones the wordmark spans the grid and the first paragraph
-uses columns 1 to −2, left aligned. Place the wordmark below the fixed top bar.
+After the biography, open Vision with the supplied two paragraphs on humanity
+and ultimate direction. Use L’Étude’s orange-red **#EE382B** ground and
+primary-blue **#012094** ink across two reading panels. At the top of the first
+panel, place the **VISION** wordmark with the caption `HUMAN AI BLUEPRINT`
+(`human`, `AI`, `blueprint`) spread across one line beneath it. Follow the
+L’Étude homepage grid. On desktop the wordmark and caption share columns 6 to
+−6 and the first paragraph uses columns 3 to −3. On phones the wordmark spans
+the grid and the first paragraph uses columns 1 to −2, left aligned. Place the
+wordmark below the fixed top bar.
 
-Set the first human paragraph like L’Étude’s introductory studio statement in
-OpenAI Sans Bold with 1.05 leading and a fluid 20–32 px size. The second
-paragraph occupies the next orange-red panel, using the same semibold type
-scale as the middle AI paragraph (24–56 px). Retain the supplied wording, using
-typographic apostrophes (`’`) and the site’s non-breaking spaced en dash
-(`&nbsp;– `) convention consistently across Vision so no line begins with an
-orphaned dash. Allow either panel to grow if the text exceeds the viewport.
+Set all Vision body copy in OpenAI Sans Regular (400) so inline `<strong>`
+emphasis phrases (`value capture`, `artificial friction`, `invisible underlying
+infrastructure`, and `lifelong pursuit`) stand out unmistakably in OpenAI Sans
+Bold (700) without faux-bold synthesis. Set the first paragraph
+(“Human civilization is still in an early stage…”) with 1.12 leading and a fluid
+20–32 px size. The second paragraph (“My ultimate direction is twofold…”)
+occupies the next orange-red panel, using the main Vision body scale (24–56 px).
+Retain the supplied wording, using typographic apostrophes (`’`) and the site’s
+non-breaking spaced en dash (`&nbsp;– `) convention consistently across Vision
+so no line begins with an orphaned dash. Allow either panel to grow if the text
+exceeds the viewport.
 
-Present the AI essay in three paragraphs on L’Étude gray **#9597A7** in
-primary blue **#012094**. The first ends at “architecturally wasteful.”, the
-second begins “As foundation models grow stronger” and ends at “today.”, and
-the third begins “In this architecture”. Preserve all words while applying the
-same typographic apostrophes and spaced en dash (`&nbsp;– `) convention.
-Between each pair of paragraphs, populate two unlabeled AI illustration frames
-combining static editorial stills and silent seamless looping video in L’Étude’s
-visual cadence. The first pair is square (`vision-orchestration.webp`, static
-modular compute routing still) and 4:10 portrait (`vision-compute-stack.mp4`
-with `vision-compute-stack.webp` poster, vertical compute tower with subtle
-downward Klein-blue optical routing pulse and vermilion center node response),
-aligned at the bottom on desktop. The next pair is 21:9 landscape
-(`vision-agent-trace.webp`, static dark-mode upright iPhone close-up displaying
-the live agent tool-execution trace) and 16:9 landscape (`vision-control-plane.mp4` with
+Present the AI blueprint essay in two main paragraphs plus its closing
+parenthetical note on L’Étude gray **#9597A7** in primary blue **#012094**.
+Open the gray panel with the first unlabeled AI illustration pair—square
+(`vision-orchestration.webp`, static modular compute routing still) and 4:10
+portrait (`vision-compute-stack.mp4` with `vision-compute-stack.webp` poster,
+vertical compute tower with subtle downward Klein-blue optical routing pulse
+and vermilion center node response), aligned at the bottom on desktop—followed
+by the third Vision paragraph (“AI makes this possible through a three-part
+blueprint…”, positioned on columns 2 through 25 at 768 px and wider). Follow it
+with the second illustration pair—21:9 landscape (`vision-agent-trace.webp`,
+static dark-mode upright iPhone close-up displaying the live agent
+tool-execution trace) and 16:9 landscape (`vision-control-plane.mp4` with
 `vision-control-plane.webp` poster, angled hero iPhone displaying the Nodus /
 Logos / Viarc / Auvren multi-agent control plane with subtle live spinner and
-glass light motion), aligned at the top. Serve all six files under
-`/project-homepage/` through the exact `worker.mjs` allowlist, pause looping
-videos at their static posters when `prefers-reduced-motion: reduce` is active,
-and sample their WebP stills/posters in `bar-backdrop.mjs` for WebKit liquid
-glass refraction.
+glass light motion), aligned at the top—and close with the fourth Vision
+paragraph (“Ultimately, AI should become invisible underlying infrastructure…
+Building toward this is my lifelong pursuit.”) set in the large emphasis scale
+(32–80 px, columns 3 through 22 on desktop) directly above the warm closing
+parenthetical note (“(Honestly, if we can truly eliminate artificial friction
+and I get to contribute to that movement, I’d already be more than content :) )”)
+set in a calmer editorial note scale with zero first-line indent. Preserve all
+supplied words and inline bold phrases while applying the same typographic
+apostrophes and spaced en dash (`&nbsp;– `) convention. Serve all six media
+files under `/project-homepage/` through the exact `src/handler.mjs` allowlist,
+pause looping videos at their static posters when
+`prefers-reduced-motion: reduce` is active, and sample their WebP stills/posters
+and inline bold typography in `bar-backdrop.mjs` for WebKit liquid glass
+refraction.
 
-Match the three prose positions of [L’Étude](https://letude.group/) (Our
-vision, Our expertise, Our culture). Center its 1800 px maximum-width grid
-with 16 px internal gutters. At 768 px and wider, position prose on columns
-2 through 25, 6 through 25, and 3 through 18 of 26. Below 768 px, use all
-10 columns and stack each illustration pair. Indent every first line by two
-reference columns, calculated from the container width before padding.
-Use the reference’s big type scale for the first two AI paragraphs, then its
-large emphasis scale (32–80 px) for the final smartphone paragraph. Use tight
-tracking in OpenAI Sans Semibold. Use its 32 px paragraph padding, responsive row spacing and
-individual media column widths. Preserve ordinary reading order and the
-reserved frame sizes with scripting disabled or reduced motion enabled.
+Match the centered 1800 px maximum-width grid of [L’Étude](https://letude.group/)
+with 16 px internal gutters (26 columns at 768 px and wider; 10 columns below
+768 px, stacking each illustration pair). Indent the first line of the second,
+third, and fourth prose paragraphs by two reference columns, calculated from
+the container width before padding, while keeping the closing parenthetical
+aside flush left with the closing emphasis column. Use tight tracking in OpenAI
+Sans Regular (400) with Bold (700) emphasis, 32 px paragraph padding,
+responsive row spacing and individual media column widths. Preserve ordinary
+reading order and the reserved frame sizes with scripting disabled or reduced
+motion enabled.
 
 The fixed top bar sits outside the scenes. Scale the Vision wordmark to its grid column. Hide persistent scroll indicators without disabling scrolling.
 
@@ -921,9 +932,10 @@ Use the shared scroll frame for these transitions and recalculate their bounds
 on resize, font load and history restoration. Reduced motion and script-free
 reading retain the static Vision layout.
 
-The two orange-red panels scroll directly into the gray AI essay and its four
-illustration frames. Keep all five paragraphs in the same native reading order
-on desktop, mobile, with reduced motion and with scripting disabled.
+The two orange-red panels scroll directly into the gray AI blueprint essay and
+its four illustration frames. Keep all four main paragraphs and the closing
+parenthetical note in the same native reading order on desktop, mobile, with
+reduced motion and with scripting disabled.
 
 ## Acceptance and publication
 
