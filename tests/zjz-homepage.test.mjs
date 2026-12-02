@@ -141,7 +141,7 @@ test('all Homepage paths serve the same document with synced project demos and s
     assert.ok(!indexBlock[1].includes('https://zjz.one/workspace/logos/'), '#index omits workspace link');
     assert.ok(html.includes('<p class="vision-caption"><span>human</span> <span>AI</span> <span>blueprint</span></p>'), 'Vision uses HUMAN AI BLUEPRINT caption');
     assert.ok(html.includes('inverted <strong>value capture</strong>&nbsp;– where means steadily replace ends.'), 'Vision highlights value capture');
-    assert.ok(html.includes('eliminate all <strong>systemic and coordination friction</strong>'), 'Vision highlights systemic and coordination friction');
+    assert.ok(html.includes('eliminate all <strong>systemic and coordination friction</strong>, and free people from physical workplaces'), 'Vision highlights systemic and coordination friction and uses grounded wording');
     assert.equal([...html.matchAll(/<strong>unnecessary friction<\/strong>/g)].length, 1, 'Vision highlights only the third-paragraph mention of unnecessary friction');
     assert.doesNotMatch(html, /artificial friction/i, 'Vision replaces artificial friction everywhere');
     assert.doesNotMatch(html, /Mobile control here is a concept/, 'Vision omits mobile-control gloss sentence');

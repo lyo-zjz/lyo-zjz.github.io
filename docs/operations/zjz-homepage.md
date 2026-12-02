@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.20.3
+Document version: 3.20.4
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -436,7 +436,8 @@ wordmark below the fixed top bar.
 Set the first paragraph (“Human civilization is still in an early stage…”) like
 L’Étude’s introductory studio statement in OpenAI Sans Bold (700) with 1.05
 leading and a fluid 20–32 px size. The second paragraph (“My ultimate direction
-is twofold…”) occupies the next orange-red panel, using OpenAI Sans Semibold
+is twofold: eliminate all systemic and coordination friction, and free people
+from…”) occupies the next orange-red panel, using OpenAI Sans Semibold
 (600) with 0.9 leading at the main Vision body scale (24–56 px). Highlight the inline `<strong>` emphasis phrases (`value capture`,
 `systemic and coordination friction` in the second paragraph, `unnecessary
 friction` in the third paragraph, `invisible underlying infrastructure`, and
