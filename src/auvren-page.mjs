@@ -1,3 +1,4 @@
+import { projectPhilosophy } from './project-philosophy.mjs';
 import { topBarNav } from './editorial-navigation.mjs';
 export const auvrenSystemMap = '/project-homepage/auvren/system-architecture.html';
 export const auvrenSystemArchDiagram = '/project-homepage/project-auvren-arch.svg';
@@ -467,20 +468,10 @@ export function renderAuvrenDetail(project) {
       </section>
     </div>
 
-    <section class="auvren-section auvren-band-tinted auvren-philosophy auvren-surface" id="philosophy" aria-labelledby="philosophy-title">
-      <div class="auvren-container auvren-philosophy-inner">
-        <p class="auvren-eyebrow">Engineering Philosophy</p>
-        <h2 id="philosophy-title" class="auvren-section-title">Calm on the surface. Zero-exposure underneath.</h2>
-        <p class="auvren-philosophy-lead">Auvren treats personal identity and agent authorization as one coherent infrastructure problem. Keep the human interface quiet and strictly native to Apple platforms, unify every account, key, wallet, card, and bill into one encrypted graph, and isolate every credentialed AI request behind dual-worker Decrypt &amp; Inject boundaries—so autonomous agents can act on your behalf without ever seeing a secret.</p>
-        <div class="auvren-philosophy-tags" aria-label="Core engineering themes">
-          <span>Dual-Worker Decrypt &amp; Inject</span>
-          <span>1,499 Pre-Configured Providers</span>
-          <span>5-Entity Encrypted Graph</span>
-          <span>Logos Vector Unity</span>
-          <span>Native iOS 27 SwiftUI</span>
-        </div>
-      </div>
-    </section>
+    ${projectPhilosophy(
+      `Auvren treats personal identity and agent authorization as one coherent infrastructure problem. Keep the human interface quiet and strictly native to Apple platforms, unify every account, key, wallet, card, and bill into one encrypted graph, and isolate every credentialed AI request behind dual-worker Decrypt &amp; Inject boundaries—so autonomous agents can act on your behalf without ever seeing a secret.`,
+      'auvren-surface auvren-band-tinted'
+    )}
   </main>
 
   <dialog class="auvren-lightbox" id="auvren-lightbox" aria-label="Auvren diagram full view">

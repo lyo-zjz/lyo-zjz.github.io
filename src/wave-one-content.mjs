@@ -15,17 +15,10 @@ export const waveOneContent = {
         note: 'Layouts varied even within one school, so each page was classified separately.',
         alt: 'Split files into pages and seed common templates. Review clusters of five unfamiliar pages for study. Return low-confidence pages to source for rescanning, file matches and hold unknown pages.' },
     ],
-    tags: [
-      "Fixed-width decoding",
-      "Template study",
-      "Confidence margins",
-      "Archival receipts"
-    ],
 
     lead: 'Turning four decades of student records into structured data for transcripts and an archive portal.',
     overview: 'Three formats across four decades',
     intro: 'I decoded Black Hole records directly and preprocessed the two scanned collections for OCR. Since the data platform and portal both ran on Power Platform, I used Power Automate to send classified scans to Document Intelligence and deliver the extracted records to the portal.',
-    philosophy: 'My philosophy',
     closing: 'Some decisions on this project rested with senior leadership, and I don’t think the overall workflow was ideal. I did my best to carry out the tasks they set for me, and I still see a lot of room to improve the process. One of my strengths is finding the most effective workflow in a real production environment. I write targeted fixes for specific cases so I can automate as much of the work as possible. My ultimate goal is to improve efficiency, and I’m always looking for the right balance between cost, speed, and quality.',
   },
   viarc: {
@@ -113,12 +106,6 @@ export const waveOneContent = {
         "The demo workspace journals host window changes for restoration."
       ]
     ],
-    tags: [
-      "Private mesh",
-      "Remote Link",
-      "Hardware encoding",
-      "Core Location"
-    ],
 
     icon: '/project-homepage/viarc/app-icon.png',
     lead: 'A native client for private networking, encrypted desktop streaming, and host-backed iPhone location control.',
@@ -130,7 +117,6 @@ export const waveOneContent = {
       ['Remote control', 'Stream the desktop or adapt a window for a phone', 'The desktop stream uses Moonlight and Sunshine for encrypted media and input. The version shown in the project demo also implemented a Mac phone workspace. It moved the selected window onto a portrait virtual display sized to the phone, switched the Sunshine capture source, and waited for a fresh keyframe. A journal supported restoring host window placement when the session ended. The current checked-in controller opens the Desktop stream.'],
       ['Location', 'Keep the selected target on the host', 'The iPhone chooses a coordinate in MapKit and sends Set or Restore over pinned HTTPS. The iOS OTA host applies the intent through its existing paired developer session and retains it across reconnects until Restore. The app distinguishes a selected destination, a host acknowledgement, and a fresh Core Location observation. Bluetooth in the bundled remote client supports mouse input.'],
     ],
-    philosophy: 'Keep network access, display sessions and device state independent',
     closing: 'Give each session its own lifecycle so disconnecting a stream does not change the mesh or the location intent.',
   },
   'ios-ota': {
@@ -218,12 +204,6 @@ export const waveOneContent = {
         "Closing a sampling stream preserves the outer paired session."
       ]
     ],
-    tags: [
-      "RemotePairing",
-      "InstallationProxy",
-      "Native XCTest",
-      "Instruments"
-    ],
 
     lead: 'Install signed iOS builds, exercise real UI interactions, and collect live diagnostics through one paired macOS bridge.',
     overview: 'A persistent bridge for install, control and debugging',
@@ -234,7 +214,6 @@ export const waveOneContent = {
       ['Remote control', 'Run signed XCTest interactions on the paired phone', 'The controller runs selected methods, an installed test bundle, or an Xcode test plan. Signed UI tests exercise taps, swipes and scrolling. XCTest attachments and native Instruments screenshots capture the result. Test control is scoped to the signed run, with explicit completion and per-case outcomes.'],
       ['Live debugging', 'Inspect the running app or sample device metrics', 'The Instruments client resolves the bundle to a running process and streams CPU and physical memory observations for that PID. FPS and network observations have device scope. The collector records observed coverage and drops, and treats a missing sample as missing. Closing the diagnostic service leaves the paired connection available.'],
     ],
-    philosophy: 'Verify each operation at the device boundary',
     closing: 'An install receipt proves installed identity, a test report records what ran, and a trace records what the device actually reported.',
   },
 };

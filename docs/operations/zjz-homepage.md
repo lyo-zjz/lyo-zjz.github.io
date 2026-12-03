@@ -1,9 +1,9 @@
 # ZJZ Homepage
 
-Document version: 3.29.3
+Document version: 3.30.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
-All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer.
+All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
 
 ## Student Archives Systems gallery
 
@@ -32,7 +32,7 @@ grouping) and the rule-based implementation that shipped. The original
 Windows classifier renders a page at 192 × 272, extracts ink/edge features
 and compares normalized sample vectors by cosine distance. More learned
 samples increase the resident feature set. Nearly identical layouts can leave
-too little separation between the top two matches. The closing Engineering Philosophy follows the author’s first-person account of
+too little separation between the top two matches. The closing My Philosophy section follows the author’s first-person account of
 leadership decisions, the work assigned, and the room for improvement. It
 describes finding effective workflows in production, writing targeted fixes
 for specific cases, and balancing cost, speed, and quality.
@@ -106,8 +106,7 @@ and semibold OpenAI Sans, and registers its surfaces with the glass sampler.
 Student Archives opens with Background and three dated accounts in the order
 Black Hole (1989–1994), Microfiche (1955–1969), Saved Paper Files (1969–1989).
 The other Wave 1 pages open with three motivations and a thesis. Each has diagram notes, numbered systems,
-an accessible specification tablist, four engineering highlights and philosophy
-tags. Demo playback uses the viewport-aware media loader and a rounded frame.
+an accessible specification tablist, four engineering highlights and a closing philosophy paragraph. Demo playback uses the viewport-aware media loader and a rounded frame.
 Regenerate the Wave 1 diagrams with
 `node docs/operations/render-wave-one-diagrams.mjs`. Each has independently
 routed edges. Student Archives presents three separate full-width figures: Black
@@ -451,8 +450,8 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   from third-party and model-vendor apps alike) plus the desk-free thesis
   statement. Incorporate all six system introductions directly into their
   corresponding `#systems` modules rather than under Motivation.
-- **App architecture at the foot of the Nodus page**. The last section of
-  `/projects/nodus/`, after Engineering Philosophy, is anchored at
+- **Nodus app architecture**. The section immediately before My Philosophy on
+  `/projects/nodus/` is anchored at
   `#app-architecture`. It presents the native app's runtime architecture as a
   responsive vector overview with a link to the full interactive Archify map.
   The map identifies the iPhone, the selected execution host, and account

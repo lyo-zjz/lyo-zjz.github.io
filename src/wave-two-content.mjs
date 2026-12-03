@@ -22,7 +22,7 @@ export const waveTwoContent = {
       ['Interaction','Keep map work bounded while the camera moves','Published JSON snapshots decode into resident indexes. The map queries the visible region, and a selected search result commits the reference point. The camera reducer defers commands while inactive and cancels stale movement when a gesture takes over.',[['Viewport','Use the resident spatial index for visible places.'],['Selection','Commit a reference coordinate after choosing a search result.'],['Camera','Replay only the latest pending command after activation.']]],
     ],
     highlights:[['Source-aware position','The same coordinate stays unchanged on a map using its own datum.'],['Guide fidelity','Restaurant awards retain their issuing guide.'],['Resident indexes','Snapshot decoding is shared across subsequent viewport reads.'],['Gesture priority','A user gesture can cancel a superseded camera animation.']],
-    philosophy:'Make a map feel immediate by doing less on each gesture',closing:'Index the collection once, preserve the meaning of its rankings, and let the latest interaction decide what appears.',tags:['Coordinate spaces','Spatial index','Guide distinctions','Camera reducer'],
+    closing:'Index the collection once, preserve the meaning of its rankings, and let the latest interaction decide what appears.',
   }),
   'swiftui-ios': project({
     media:'swiftui-ios',icon:'/project-homepage/swiftui-ios/app-icon.png',
@@ -39,7 +39,7 @@ export const waveTwoContent = {
       ['Native preview','Open the compiled interaction and inspect recorded states','A gallery entry links real device-state images to its compiled native example. Tapping opens the full-screen demo. Project selections persist locally, scoped by tenant, registered project and example.',[['Preview','Compiled framework renderer owns its interaction and layout.'],['Evidence','Device-state captures are distinct from live rendering.'],['Project choices','SwiftData stores tenant, project ID and example ID.']]],
     ],
     highlights:[['Two paths to one example','Framework and design menus share the same underlying identity.'],['Visible coverage','The recorded publication checkpoint covers 231 examples and 517 states.'],['Native interaction','Live examples retain their own navigation and layout.'],['Inspectable evidence','An agent can follow the manifest back to source and the SDK declaration.']],
-    philosophy:'Let the platform specify the interaction',closing:'A compiled native example gives humans a behavior to try and agents a concrete implementation to inspect.',tags:['SDK declarations','Framework ownership','Compiled renderers','Device evidence'],
+    closing:'A compiled native example gives humans a behavior to try and agents a concrete implementation to inspect.',
   }),
   cards: project({
     media:'cards',icon:'/project-homepage/cards/app-icon.png',
@@ -56,7 +56,7 @@ export const waveTwoContent = {
       ['Authoring & delivery','Keep candidate generation, presentation and wallet use distinct','The optional Firefly MCP authoring plugin accepts a prompt and reference images. Downloaded bytes enter candidate selection. The 2D face assembly is the QA unit. The recorded 3D studio showcase presents faces in motion. Auvren persists the chosen face ID; the available repositories establish no automatic delivery of approved bytes to the wallet.',[['Firefly input','A prompt with up to six optional reference images.'],['Production identity','The reviewed bank, product and variant name identify a background; exact bytes identify the candidate.'],['Consumer boundary','Auvren persists selectedCardFaceID. Approval and artwork distribution have separate evidence.']]],
     ],
     highlights:[['Reusable components','One valid component may serve multiple faces and products.'],['Traceable color review','Compare candidate appearance with issuer references before accepting the assembly.'],['Review loop','A maintenance change goes back to bank-scoped review.'],['2D to 3D presentation','The studio demo shows card artwork in depth while QA evaluates the assembled face.']],
-    philosophy:'Scale the library by preserving what each variant shares',closing:'A token names an asset. The assembly specifies where it belongs. A human decision identifies exactly which assembled face can ship.',tags:['Issuer references','Component tokens','Layer geometry','Human QA'],
+    closing:'A token names an asset. The assembly specifies where it belongs. A human decision identifies exactly which assembled face can ship.',
   }),
   rag: project({
     media:'rag',diagram:'/project-homepage/project-rag.svg',
@@ -75,6 +75,6 @@ export const waveTwoContent = {
       ['Governance','Feed falsification and usage back into retention','Recall and selection events, usage evidence and audit findings feed falsification rollups. Adaptive decay and redecision can change future promotion or the standing of formal items.',[['Observe','Recall, selection and downstream usage.'],['Challenge','Audit and falsification rollups identify contradictory evidence.'],['Revise','Adaptive decay and redecision update domain items and promotion.']]],
     ],
     highlights:[['Tenant scope','Context begins at a scoped gateway.'],['Non-blocking capture','The archive can be enriched after the turn.'],['Six worker roles','Review, promotion and indexing have separate ownership.'],['Measured outcome','The retrospective reports historical Top-3 recall above 90%.']],
-    philosophy:'Archived after evaluating the cost of remembered fixes',closing:'In the author’s production experience, frontier models could navigate a clean, modular Git repository directly. Maintaining recalled fixes introduced stale advice even after Top-3 recall exceeded 90%. That tradeoff led to the decision to archive the project.',tags:['Archived','Context Pack v3','OpenViking','Falsification','Adaptive decay'],
+    closing:'In the author’s production experience, frontier models could navigate a clean, modular Git repository directly. Maintaining recalled fixes introduced stale advice even after Top-3 recall exceeded 90%. That tradeoff led to the decision to archive the project.',
   }),
 };

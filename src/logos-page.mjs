@@ -1,3 +1,4 @@
+import { projectPhilosophy } from './project-philosophy.mjs';
 const CATALOG_ASSETS = {
   tiktokHorizontal: '/project-homepage/logos-catalog/tiktok-horizontal.svg',
   tiktokVertical: '/project-homepage/logos-catalog/tiktok-vertical.svg',
@@ -283,7 +284,7 @@ export function renderLogosDetail(project) {
               <li><strong>Fragmented favicons.</strong> Major browsers and search engines still mix blurry rasters, uneven padding, and off-center marks.</li>
               <li><strong>Built for Auvren.</strong> My credential vault needed crisp, consistent icons across thousands of sites—so I chose to build the system myself.</li>
             </ul>
-            <p class="logos-thesis"><strong>If I’m going to build it, I want to do it thoroughly.</strong> So I built a global brand SVG catalog from scratch—delivering ready-to-use <strong>Circle</strong>, <strong>Squircle</strong>, and <strong>Brand</strong> icons out of the box.</p>
+            <p class="logos-thesis">I built a global brand SVG catalog from scratch—delivering ready-to-use <strong>Circle</strong>, <strong>Squircle</strong>, and <strong>Brand</strong> icons out of the box.</p>
           </div>
         </div>
 
@@ -521,6 +522,7 @@ export function renderLogosDetail(project) {
         <a class="logos-btn logos-btn-primary" href="https://vuelibre.com/logos/" target="_blank" rel="noopener noreferrer">Visit vuelibre.com/logos/ <span aria-hidden="true">↗</span></a>
       </div>
     </section>
+    ${projectPhilosophy('If I’m going to build it, I want to do it thoroughly. Every icon should be traceable to its source, and its fit should be reproducible.', 'logos-surface')}
   </main>
 
   <dialog class="logos-lightbox" id="logos-lightbox" aria-label="Logos workflow diagram full view">

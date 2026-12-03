@@ -1,3 +1,4 @@
+import { projectPhilosophy } from './project-philosophy.mjs';
 import { topBarNav } from './editorial-navigation.mjs';
 import { renderStudentArchiveSystems, studentArchiveMediaPaths } from './student-archives-systems.mjs';
 import { waveOneContent } from './wave-one-content.mjs';
@@ -108,12 +109,7 @@ export function renderEditorialDetail(project, video) {
       </section>`;
       }).join('')}
     </div>
-    <section class="editorial-section editorial-surface editorial-philosophy" id="philosophy" aria-labelledby="philosophy-title">
-      <div class="editorial-container editorial-philosophy-inner">
-        <p class="editorial-eyebrow">Engineering Philosophy</p><h2 class="editorial-section-title" id="philosophy-title">${entry.philosophy}</h2>
-        <p class="editorial-philosophy-lead">${entry.closing}</p><div class="editorial-philosophy-tags">${entry.tags.map(tag => `<span>${tag}</span>`).join('')}</div>
-      </div>
-    </section>
+    ${projectPhilosophy(entry.closing, 'editorial-surface')}
   </main>
   <dialog class="editorial-lightbox" id="editorial-lightbox" aria-label="${project.name} architecture">
     <div class="editorial-lightbox-bar">

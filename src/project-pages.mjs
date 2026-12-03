@@ -1,3 +1,4 @@
+import { projectPhilosophy } from './project-philosophy.mjs';
 import { renderEditorialDetail, editorialMediaPaths, editorialSlugs } from './editorial-project-page.mjs';
 import { auvrenMediaPaths, renderAuvrenDetail } from './auvren-page.mjs';
 import { logosCatalogMediaPaths, renderLogosDetail } from './logos-page.mjs';
@@ -131,6 +132,7 @@ const projects = [
       label: "Minimalist light world map showing 3D dashed flight arcs from Vancouver to Shanghai and Chengdu paired with accelerated street-level urban GPS trails"
     },
     subtitle: "Lifelong Footprint & Milestones",
+    closing: "A travel record is worth keeping when it captures a lifetime of movement and still leaves the phone’s battery available for the journey.",
     detail: "An application built to record a lifetime of movement across the globe without draining the battery. Carefully tuned background sampling and accuracy filtering capture durable trajectories at minimal energy cost, while external APIs, transport detection, and user input cleanly separate flights, rail journeys, and everyday travel. Multi-layered milestones turn years of raw coordinates into a legible, extensible personal geography."
   }
 ];
@@ -224,7 +226,8 @@ export function renderProjectDetail(html, slug) {
     .replace('<!-- detail-name -->', text(project.name))
     .replace('<!-- detail-subtitle -->', text(project.subtitle))
     .replace('<!-- detail-demo -->', demo)
-    .replace('<!-- detail-copy -->', text(project.detail));
+    .replace('<!-- detail-copy -->', text(project.detail))
+    .replace('<!-- detail-philosophy -->', projectPhilosophy(text(project.closing)));
 }
 
 function navigation() {

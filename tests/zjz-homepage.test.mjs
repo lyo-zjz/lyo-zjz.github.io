@@ -486,7 +486,11 @@ test('each project detail has both route prefixes, slash forms, and synced demo'
       const regions = [...expected.matchAll(new RegExp('<' + section + '\\b[^>]*>([\\s\\S]*?)</' + section + '>', 'g'))];
       assert.ok(regions.some(([, body]) => /<a(?: class="brand")? href="\/">Homepage<\/a>/.test(body)), slug + ' ' + section);
     }
-    assert.doesNotMatch(expected, /<!-- detail-/);
+    const closing = expected.slice(expected.indexOf('id="philosophy"'), expected.indexOf('</main>'));
+    assert.equal((expected.match(/id="philosophy"/g) || []).length, 1, slug);
+    assert.match(closing, /<h2 id="philosophy-title">My Philosophy<\/h2>\s*<p>[\s\S]+?<\/p>\s*<\/div>\s*<\/section>\s*$/, slug);
+    assert.doesNotMatch(closing, /<section\b|eyebrow|philosophy-tags|<span\b/, slug);
+    assert.doesNotMatch(expected, /Engineering Philosophy|<!-- detail-/);
     assert.match(expected, new RegExp(`/project-homepage/detail\\.css\\?ui=${revision}`));
     assert.doesNotMatch(expected, /\/logos\/fonts\//);
     if (slug === 'logos') assert.ok(expected.includes('src="https://vuelibre.com/logos/"'));
@@ -579,15 +583,15 @@ test('allowlist, host boundary, bundled fonts, glasswork, favicon, and MP4 byte-
   }
 });
 
-test('the last Nodus section opens the reviewed Archify document and loads its vector overview lazily', async () => {
+test('the Nodus app architecture section opens the reviewed Archify document and loads its vector overview lazily', async () => {
   for (const alias of ['/projects/nodus/', '/project/nodus']) {
     const html = await (await fetchPage(alias)).text();
-    const lastSection = html.match(/id="app-architecture"([\s\S]*?)<\/main>/)?.[1];
-    assert.ok(lastSection);
-    assert.doesNotMatch(lastSection, /<section\b/);
-    assert.ok(lastSection.includes(mapRoot + '.html?ui=' + revision));
-    assert.ok(lastSection.includes(mapRoot + '.svg?v=' + mediaVersions.get(mapRoot + '.svg')));
-    assert.match(lastSection, /loading="lazy"/);
+    const archSection = html.match(/id="app-architecture"([\s\S]*?)<\/section>/)?.[1];
+    assert.ok(archSection);
+    assert.doesNotMatch(archSection, /<section\b/);
+    assert.ok(archSection.includes(mapRoot + '.html?ui=' + revision));
+    assert.ok(archSection.includes(mapRoot + '.svg?v=' + mediaVersions.get(mapRoot + '.svg')));
+    assert.match(archSection, /loading="lazy"/);
   }
   const viewer = await fetchPage(mapRoot + '.html');
   assert.equal(viewer.status, 200);
@@ -651,7 +655,7 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
       assert.match(overview, /01 · Background[\s\S]+Black Hole \(1989–1994\)[\s\S]+Microfiche \(1955–1969\)[\s\S]+Saved Paper Files \(1969–1989\)/);
       assert.match(overview, /more than 300 distinct layouts/);
     }
-    for (const label of [assetSlug === 'student-archives' ? '01 · Background' : '01 · Motivation', '02 · System Architecture', 'Engineering Philosophy']) assert.ok(html.includes(label));
+    for (const label of [assetSlug === 'student-archives' ? '01 · Background' : '01 · Motivation', '02 · System Architecture', 'My Philosophy']) assert.ok(html.includes(label));
     assert.equal((html.match(/role="tab"/g) || []).length, assetSlug === 'student-archives' ? 0 : 3);
     assert.equal((html.match(/role="tabpanel"/g) || []).length, assetSlug === 'student-archives' ? 0 : 3);
     assert.equal((html.match(/<article>/g) || []).length, assetSlug === 'student-archives' ? 0 : 4);
@@ -706,7 +710,7 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
       assert.doesNotMatch(paper, /18 learned layouts visible together/);
       assert.match(paper, /<video[^>]+saved-paper-files\.mp4[^>]+muted loop playsinline preload="none"[^>]*>[\s\S]*How the classifier recognizes a form[\s\S]*<details>[\s\S]*Personal insight[\s\S]*Hugging Face/);
       assert.match(paper, /4,230 values[\s\S]*1\.30[\s\S]*1\.15[\s\S]*0\.06[\s\S]*medoids/);
-      assert.match(html.match(/id="philosophy"[\s\S]*?<\/section>/)[0], /My philosophy[\s\S]*senior leadership[\s\S]*my best to carry out the tasks[\s\S]*room to improve[\s\S]*real production environment[\s\S]*targeted fixes[\s\S]*automate as much[\s\S]*cost, speed, and quality/);
+      assert.match(html.match(/id="philosophy"[\s\S]*?<\/section>/)[0], /My Philosophy[\s\S]*senior leadership[\s\S]*my best to carry out the tasks[\s\S]*room to improve[\s\S]*real production environment[\s\S]*targeted fixes[\s\S]*automate as much[\s\S]*cost, speed, and quality/);
       const classifier = await fetchPage(paperClassifierDiagram);
       assert.equal(classifier.status, 200);
       const algorithm = await classifier.text();
@@ -750,7 +754,7 @@ for (const [slug, sectionCount] of [['cartofolio',3], ['swiftui-ios',3], ['cards
     assert.equal((html.match(/role="tab"/g) || []).length, sectionCount);
     assert.equal((html.match(/role="tabpanel"/g) || []).length, sectionCount);
     assert.equal((html.match(/<article>/g) || []).length, 4);
-    assert.match(html, /01 · Motivation[\s\S]*02 · System Architecture[\s\S]*Engineering Philosophy/);
+    assert.match(html, /01 · Motivation[\s\S]*02 · System Architecture[\s\S]*My Philosophy/);
     const diagramPath = slug === 'rag' ? ragDiagram : `/project-homepage/project-${slug}-architecture.svg`;
     assert.ok(html.includes(diagramPath + '?v=' + mediaVersions.get(diagramPath)));
     const diagram = await fetchPage(diagramPath);

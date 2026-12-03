@@ -1,3 +1,4 @@
+import { projectPhilosophy } from './project-philosophy.mjs';
 export const nodusSystemMap = '/project-homepage/nodus/system-architecture.html';
 export const nodusSystemArchDiagram = '/project-homepage/project-nodus-arch.svg';
 export const nodusAppMap = '/project-homepage/nodus/app-architecture.html';
@@ -770,22 +771,6 @@ export function renderNodusDetail(project) {
       </section>
     </div>
 
-    <section class="nodus-section nodus-surface nodus-philosophy" id="philosophy" aria-labelledby="philosophy-title">
-      <div class="nodus-container">
-        <div class="nodus-philosophy-inner">
-          <p class="nodus-eyebrow">Engineering Philosophy</p>
-          <h2 id="philosophy-title" class="nodus-section-title">Beyond a single app: full-lifecycle engineering</h2>
-          <p class="nodus-philosophy-lead">More than a feature set, Nodus reflects a way of building shaped across <strong>$175,000+ in equivalent token consumption</strong>—breaking complex software into tokenized, plugin-scale units (<code>Modules → Components → Atoms</code>), refusing to let a desk define where engineering happens, and knowing when to trust native harnesses versus when to build clean personal infrastructure from first principles.</p>
-          <div class="nodus-philosophy-tags">
-            <span>Tokenized Decomposition</span>
-            <span>Desk-Free Mobile Control</span>
-            <span>Native Harness Fidelity</span>
-            <span>Private Mesh Sovereignty</span>
-            <span>Full-Lifecycle Telemetry</span>
-          </div>
-        </div>
-      </div>
-    </section>
     <section class="nodus-section nodus-band-tinted" id="app-architecture" aria-labelledby="app-architecture-title">
       <div class="nodus-container">
         <div class="nodus-section-header">
@@ -800,6 +785,10 @@ export function renderNodusDetail(project) {
           alt="Nodus for iOS connects Device and Files to Nodus Core on the selected machine. Core dispatches to agent runtimes and file sources. The iPhone caches thread history in SQLite. Hub and Usage read the Event and Usage APIs and Orvia. Fleet supplies scoped access.">
       </div>
     </section>
+    ${projectPhilosophy(
+      `More than a feature set, Nodus reflects a way of building shaped across <strong>$175,000+ in equivalent token consumption</strong>—breaking complex software into tokenized, plugin-scale units (<code>Modules → Components → Atoms</code>), refusing to let a desk define where engineering happens, and knowing when to trust native harnesses versus when to build clean personal infrastructure from first principles.`,
+      'nodus-surface'
+    )}
   </main>
 
   <dialog class="nodus-lightbox" id="nodus-lightbox" aria-label="Architecture diagram full view">
