@@ -1,14 +1,20 @@
 import { projectPhilosophy } from './project-philosophy.mjs';
+const GOLDEN_RATIO = (1 + Math.sqrt(5)) / 2;
+const TIER_STEP = GOLDEN_RATIO ** (1 / 8);
+// Published fitting targets from Logos' asset-pipeline ratio-tiers module.
+const OPTICAL_TIERS = [0.6971477, 0.7403132, 0.7861514, 0.8348278, 0.8866518];
+const eighthRoot = '<math aria-label="eighth root of phi" alttext="⁸√φ"><mroot><mi>φ</mi><mn>8</mn></mroot></math>';
+
 const CATALOG_ASSETS = {
   tiktokHorizontal: '/project-homepage/logos-catalog/tiktok-horizontal.svg',
   tiktokVertical: '/project-homepage/logos-catalog/tiktok-vertical.svg',
   youtubePictorial: '/project-homepage/logos-catalog/youtube-pictorial.svg',
   netflixLettermark: '/project-homepage/logos-catalog/netflix-lettermark.svg',
   sonyWordmark: '/project-homepage/logos-catalog/sony-wordmark.svg',
-  instagramContained: '/project-homepage/logos-catalog/instagram-contained-symbol.svg',
-  linkedinContained: '/project-homepage/logos-catalog/linkedin-contained-lettermark.svg',
-  imdbContained: '/project-homepage/logos-catalog/imdb-contained-wordmark.svg',
-  harvardEmblem: '/project-homepage/logos-catalog/harvard-emblem.svg',
+  airbnbContained: '/project-homepage/logos-catalog/airbnb-contained-symbol.svg',
+  adobeContained: '/project-homepage/logos-catalog/adobe-contained-lettermark.svg',
+  fordContained: '/project-homepage/logos-catalog/ford-contained-wordmark.svg',
+  upsEmblem: '/project-homepage/logos-catalog/ups-emblem.svg',
   siteFavicon: '/project-homepage/logos-catalog/wikipedia-favicon.png',
   appleTouchIcon: '/project-homepage/logos-catalog/wikipedia-touch.png',
   storeAppIcon: '/project-homepage/logos-catalog/wikipedia-store.png',
@@ -62,19 +68,19 @@ const TAXONOMY_TREE = [
         id: 'contained-symbol',
         label: 'Symbol',
         tier: 'φ 0.740 · 0.786',
-        example: { name: 'Instagram', src: CATALOG_ASSETS.instagramContained, shape: 'badge' },
+        example: { name: 'Airbnb', src: CATALOG_ASSETS.airbnbContained, shape: 'badge' },
       },
       {
         id: 'contained-lettermark',
         label: 'Lettermark',
         tier: 'φ 0.740 · 0.786',
-        example: { name: 'LinkedIn', src: CATALOG_ASSETS.linkedinContained, shape: 'badge' },
+        example: { name: 'Adobe', src: CATALOG_ASSETS.adobeContained, shape: 'badge' },
       },
       {
         id: 'contained-wordmark',
         label: 'Wordmark',
         tier: 'φ 0.887',
-        example: { name: 'IMDb', src: CATALOG_ASSETS.imdbContained, shape: 'badge' },
+        example: { name: 'Ford', src: CATALOG_ASSETS.fordContained, shape: 'badge' },
       },
     ],
   },
@@ -82,7 +88,7 @@ const TAXONOMY_TREE = [
     id: 'emblem',
     label: 'Emblem',
     tier: 'φ 0.835',
-    example: { name: 'Harvard', src: CATALOG_ASSETS.harvardEmblem, shape: 'mark' },
+    example: { name: 'UPS', src: CATALOG_ASSETS.upsEmblem, shape: 'mark' },
   },
   {
     id: 'alternative',
@@ -250,7 +256,12 @@ export function renderLogosDetail(project) {
           <div class="logos-metric">
             <dt>Golden-Ratio Ladder</dt>
             <dd class="logos-metric-value">5 Tiers</dd>
-            <dd class="logos-metric-sub">0.697 to 0.887</dd>
+            <dd class="logos-metric-sub">${eighthRoot} ≈ ${TIER_STEP.toFixed(6)}</dd>
+            <dd class="logos-metric-sub">
+              <ol class="logos-metric-ratios" aria-label="Five optical sizing ratios">
+                ${OPTICAL_TIERS.map(ratio => `<li>${ratio.toFixed(7)}</li>`).join('')}
+              </ol>
+            </dd>
           </div>
           <div class="logos-metric">
             <dt>Published Live</dt>
@@ -338,15 +349,23 @@ export function renderLogosDetail(project) {
 
         <div class="logos-engine-grid">
           <article class="logos-engine-item">
-            <div><h3>Choose the scale</h3><p>The logo type sets the starting optical size. Shape and surface rules can move the mark up or down a tier.</p></div>
-            <svg viewBox="0 0 500 110" aria-hidden="true">
-              ${[['Lower tier',85,19],['Starting tier',250,23],['Higher tier',415,27]].map(([label,x,radius]) =>
-                `<g transform="translate(${x} 39)">
-                  <rect x="-34" y="-34" width="68" height="68" class="engine-guide"/>
-                  <circle r="${radius}" fill="currentColor"/>
-                  <text y="58">${label}</text>
-                </g>`).join('')}
-            </svg>
+            <div>
+              <h3>Choose the scale</h3>
+              <p>The logo type sets the starting optical size. Shape and surface rules can move the mark up or down a tier.</p>
+              <p>The golden ratio is φ = (1 + √5) / 2 ≈ ${GOLDEN_RATIO.toFixed(6)}. Its reciprocal is 1/φ ≈ ${(1 / GOLDEN_RATIO).toFixed(6)}. An ideal step up multiplies by the eighth root, ${eighthRoot} ≈ ${TIER_STEP.toFixed(6)}. A step down multiplies by its reciprocal, about ${(1 / TIER_STEP).toFixed(6)}.</p>
+            </div>
+            <figure class="logos-scale-figure">
+              <ol class="logos-scale-steps" aria-label="Optical tiers from smallest to largest">
+                ${OPTICAL_TIERS.map(ratio => `<li>
+                  <svg viewBox="-1 -1 102 102" aria-hidden="true">
+                    <rect width="100" height="100" class="engine-guide"/>
+                    <circle cx="50" cy="50" r="${(ratio * 50).toFixed(7)}" fill="currentColor"/>
+                  </svg>
+                  <span>${ratio.toFixed(7)}</span>
+                </li>`).join('')}
+              </ol>
+              <figcaption>Circle diameter ÷ canvas width, using the five production ratios.</figcaption>
+            </figure>
           </article>
           <article class="logos-engine-item">
             <div><h3>Read the silhouette</h3><p>Logos traces the outer contour, measures the area it encloses, and uses the convex hull to describe the mark’s overall shape.</p></div>
@@ -410,7 +429,7 @@ export function renderLogosDetail(project) {
         <a class="logos-btn logos-btn-primary" href="https://vuelibre.com/logos/" target="_blank" rel="noopener noreferrer">Visit vuelibre.com/logos/ <span aria-hidden="true">↗</span></a>
       </div>
     </section>
-    ${projectPhilosophy('If I’m going to build it, I want to do it thoroughly. Every icon should be traceable to its source, and its fit should be reproducible.', 'logos-surface')}
+    ${projectPhilosophy('I like order and consistency. When I look at tabs in Google Chrome, Edge, and Safari, I notice how uneven the favicons look in the same small space. Their visual sizes have no common standard. The web is full of details like this, and Logos is my way of bringing a little order to one of them.', 'logos-surface')}
   </main>
 
   <footer class="footer logos-footer">

@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.35.2
+Document version: 3.35.3
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -386,7 +386,9 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   on portrait phones so the catalog can render at its native interactive scale.
   The caption and Open Live link share the frame edges. The outer gutters
   scroll the article. The hero presents catalog size, output roles, optical
-  tiers and published coverage, followed by three motivation bullets.
+  tiers and published coverage, followed by three motivation bullets. The
+  Golden-Ratio Ladder metric lists all five published ratios below its eighth-root
+  step symbol; it shares the tier data with the Engine figure.
 - **Branching Catalog & References Mind-Maps (`#taxonomy`)**: Present two clean
   light-surface horizontal branching mind-maps with non-black white root nodes,
   preserving the `φ` golden-ratio tier indicators while omitting internal
@@ -397,11 +399,13 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   authentic raw transparent-background Workspace SVG candidates bundled under
   `/project-homepage/logos-catalog/` directly on clean white leaf nodes with
   no grey backing box (TikTok transparent horizontal & vertical lockups, YouTube
-  official transparent pictorial, Netflix lettermark, Sony wordmark, Instagram /
-  LinkedIn / IMDb contained marks, and Harvard emblem), and (2) a compact
+  official transparent pictorial, Netflix lettermark, Sony wordmark, Airbnb /
+  Adobe / Ford contained marks, and the UPS shield), and (2) a compact
   `References` tree branching into `Site Favicon`, `Apple Touch Icon`, and
   `Store App Icons`. Place each classification label first and its sample artwork to the right.
-  Align the artwork to one common left edge, with a 0.625rem gap after the label column. Frame padded source vectors to their painted
+  Center the sample rows within each panel. Their right half starts at the
+  panel midpoint; this is the common left edge of the Catalog and References
+  artwork. Leave a 0.625rem gutter on the label side. Frame padded source vectors to their painted
   bounds in the example viewport, preserving the source paths. Use brand names
   as accessible image names only. The
   reference leaves each show an actual Wikipedia icon from its corresponding
@@ -416,11 +420,14 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   supplies the store artwork. Keep strict `img-src 'self' data:` CSP on
   `/project-homepage/detail-logos.html` so all bundled SVGs and the Liquid Glass
   displacement lens load with zero external image dependencies.
-- **03 · Optical engine**. Show how logo type sets the starting optical size,
-  how shape and surface rules adjust the tier, and how the engine measures the
-  contour, enclosed area and convex hull. Explain visual centering for asymmetric
-  marks using the original Source → Refit triangle illustration. Keep the three
-  explanations general and stack them on mobile.
+- **03 · Optical engine**. Explain the golden ratio φ, its reciprocal and the
+  ideal eighth-root step, ⁸√φ ≈ 1.061997. Draw five equal-width reference
+  canvases. Each circle's diameter divided by the canvas width must equal the
+  corresponding value from the Logos engine’s `modules/asset-pipeline/src/ratio-tiers.mjs`:
+  0.6971477, 0.7403132, 0.7861514, 0.8348278 and 0.8866518. The other two
+  illustrations cover the silhouette and the visual center of asymmetric marks.
+  My Philosophy expresses the author's preference for order and consistency
+  and the small part of the web's visual details that Logos seeks to unify.
 - **04 · Workflow**. Render a source-backed Archify 3.3.4 map, in the same light
   monochrome treatment as Nodus and Auvren. Preserve the four original groups,
   19 stages and their review loops: rank registry and dispatch; four discovery
