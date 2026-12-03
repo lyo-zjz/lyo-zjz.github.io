@@ -171,33 +171,7 @@ tokTabs.forEach((tab) => {
   });
 });
 
-// 6. Full-size SVG Lightbox (supports all 3 Mermaid diagrams)
-const lightbox = document.getElementById('nodus-lightbox');
-const lightboxImg = document.getElementById('nodus-lightbox-img');
-const lightboxTitle = document.getElementById('nodus-lightbox-title');
-const closeZoom = document.getElementById('nodus-lightbox-close');
-
-for (const trigger of document.querySelectorAll('[data-lightbox-src]')) {
-  trigger.addEventListener('click', () => {
-    if (!lightbox || !lightboxImg) return;
-    const imgInside = trigger.querySelector('img');
-    lightboxImg.src = imgInside?.currentSrc || imgInside?.getAttribute('src') || trigger.dataset.lightboxSrc;
-    lightboxImg.alt = trigger.dataset.lightboxTitle || 'Nodus diagram full view';
-    if (lightboxTitle) lightboxTitle.textContent = trigger.dataset.lightboxTitle || 'Nodus Architecture Diagram';
-    wheelScroll?.stop();
-    lightbox.showModal();
-  });
-}
-closeZoom?.addEventListener('click', () => lightbox?.close());
-lightbox?.addEventListener('close', () => {
-  wheelScroll?.start();
-  schedule();
-});
-lightbox?.addEventListener('click', (event) => {
-  if (event.target === lightbox) lightbox.close();
-});
-
-// 7. Lenis smooth scroll + unified RAF clock (exact Logos / zjz.one contract)
+// 6. Lenis smooth scroll + unified RAF clock (exact Logos / zjz.one contract)
 const updateTopBar = topBar ? mountPureLiquidBar(topBar, schedule, nativeRim) : () => {};
 
 function tick(time) {

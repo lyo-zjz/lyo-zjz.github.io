@@ -59,7 +59,7 @@ export const waveTwoContent = {
     closing:'A token names an asset. The assembly specifies where it belongs. A human decision identifies exactly which assembled face can ship.',
   }),
   rag: project({
-    media:'rag',diagram:'/project-homepage/project-rag.svg',
+    media:'rag',diagram:'/project-homepage/project-rag.svg',diagramWidth:2480,diagramHeight:960,
     lead:'An archived experiment in tenant-scoped retrieval, asynchronous memory capture and evidence-driven revision of what agents recall.',
     overview:'A memory system has to decide what to forget',
     motives:['A useful context pack must fit the current tenant, workspace and task.','Recording a turn must leave the agent free to continue working.','A recovered engineering fix can become stale even when retrieval continues to rank it highly.'],

@@ -255,9 +255,9 @@ export function renderAuvrenDetail(project) {
       </div>
 
       <div class="auvren-arch-stage">
-        <button type="button" class="auvren-diagram-trigger auvren-arch-trigger" data-lightbox-src="${auvrenSystemArchDiagram}" data-lightbox-title="Auvren Agent Access Architecture" aria-haspopup="dialog" aria-label="Open full-size Auvren Agent Access Architecture diagram">
+        <div class="auvren-diagram-canvas auvren-arch-trigger">
           <img src="${auvrenSystemArchDiagram}" alt="Auvren Agent Access Architecture: AI Agent MCP Client sends reference-only requests to Worker 1 Decrypt Worker (API &amp; MCP Gateway, Vault Decrypt &amp; Admission, Response Scrubber &amp; Audit, Approval &amp; Push Queue, Encrypted Vault &amp; Stores) which triggers Face ID confirmation on the Auvren app and calls Worker 2 Inject Worker over private Service Binding RPC (Auth &amp; Header Injector, 1,499-provider / 16,921-action Provider &amp; Header Catalog across 1,518 lazy ES modules, Egress &amp; SSRF Guard, and First-Pass Redactor) before dispatching HTTPS to Upstream APIs and returning a double-scrubbed receipt." width="2092" height="774" decoding="async">
-        </button>
+        </div>
       </div>
 
       <div class="auvren-container">
@@ -384,16 +384,6 @@ export function renderAuvrenDetail(project) {
       'auvren-surface auvren-band-tinted'
     )}
   </main>
-
-  <dialog class="auvren-lightbox" id="auvren-lightbox" aria-label="Auvren diagram full view">
-    <div class="auvren-lightbox-bar">
-      <span id="auvren-lightbox-title">Auvren Agent Access Architecture</span>
-      <button type="button" class="diagram-close" id="auvren-lightbox-close" aria-label="Close diagram">Close</button>
-    </div>
-    <div class="auvren-lightbox-stage">
-      <img id="auvren-lightbox-img" src="${auvrenSystemArchDiagram}" alt="Auvren Agent Access Architecture full view" width="2092" height="774">
-    </div>
-  </dialog>
 
   <footer class="footer auvren-footer">
     <a class="brand" href="/">Homepage</a>

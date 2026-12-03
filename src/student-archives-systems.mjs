@@ -14,11 +14,11 @@ const classifierDiagram = '/project-homepage/project-paper-classifier-architectu
 export const studentArchiveMediaPaths = [...captures, microfiche].map(capture => root + capture.file + '.webp')
   .concat(paperPoster, Object.values(paperVideo), classifierDiagram);
 
-function screenshot({ file, title, alt, width, height }) {
+function screenshot({ file, alt, width, height }) {
   const src = root + file + '.webp';
-  return `<button class="archives-shot" type="button" aria-haspopup="dialog" aria-label="Enlarge ${title}" data-lightbox-src="${src}" data-lightbox-title="${title}">
+  return `<div class="archives-shot">
     <img src="${src}" loading="lazy" decoding="async" width="${width}" height="${height}" alt="${alt}">
-  </button>`;
+  </div>`;
 }
 
 function recording(sources, poster, label, loop) {
@@ -66,9 +66,9 @@ export function renderStudentArchiveSystems(project, video) {
         <h3 class="editorial-section-title" id="classifier-title">How the classifier recognizes a form</h3>
         <p class="editorial-section-desc">Handwriting changes from student to student. The printed lines, columns and boxes tell me which form I’m looking at. The classifier measures that layout before OCR reads a word.</p>
         <div class="editorial-arch-stage" role="region" aria-label="Scrollable classifier diagram" data-lenis-prevent>
-          <button class="editorial-diagram-trigger editorial-arch-trigger" type="button" data-lightbox-src="${classifierDiagram}" data-lightbox-title="Saved Paper Files classification algorithm" aria-haspopup="dialog" aria-label="Enlarge the classification algorithm">
+          <div class="editorial-diagram-canvas editorial-arch-trigger">
             <img src="${classifierDiagram}" alt="A page fingerprint is compared with learned examples. The match margin determines filing. Groups of unfamiliar pages can return to the library after human study." width="2120" height="648" decoding="async">
-          </button>
+          </div>
         </div>
         <details><summary>Build the page fingerprint</summary>
           <p>Classify streams the folder in batches of 64. It reads the first page of each split PDF, keeps its proportions and centers it on a white 192 × 272 canvas. A 32 × 45 grid records average ink density and a thresholded ink mask. A 24 × 34 grid records edges. Row and column profiles capture where headings, rules and tables sit.</p>

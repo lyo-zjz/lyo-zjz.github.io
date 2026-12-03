@@ -77,39 +77,6 @@ const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 let frame = 0;
 let wheelScroll;
 
-// Full-size diagram
-const lightbox = document.querySelector('dialog[aria-label]');
-const lightboxImg = lightbox?.querySelector('img');
-const lightboxTitle = lightbox?.querySelector('span');
-const closeZoom = lightbox?.querySelector('.diagram-close');
-
-for (const trigger of document.querySelectorAll('[data-lightbox-src]')) {
-  trigger.addEventListener('click', () => {
-    if (!lightbox || !lightboxImg) return;
-    const imgInside = trigger.querySelector('img');
-    lightboxImg.src = imgInside?.currentSrc || imgInside?.getAttribute('src') || trigger.dataset.lightboxSrc;
-    lightboxImg.alt = imgInside?.alt || trigger.dataset.lightboxTitle || 'Project diagram full view';
-    if (imgInside?.hasAttribute('width') && imgInside.hasAttribute('height')) {
-      lightboxImg.setAttribute('width', imgInside.getAttribute('width'));
-      lightboxImg.setAttribute('height', imgInside.getAttribute('height'));
-    }
-    lightbox.setAttribute('aria-label', trigger.dataset.lightboxTitle || 'Project architecture');
-    closeZoom?.setAttribute('aria-label', 'Close ' + lightbox.getAttribute('aria-label'));
-    if (lightboxTitle) lightboxTitle.textContent = trigger.dataset.lightboxTitle || 'Project architecture';
-    wheelScroll?.stop();
-    lightbox.showModal();
-    lightboxImg.parentElement.scrollTo(0, 0);
-  });
-}
-closeZoom?.addEventListener('click', () => lightbox?.close());
-lightbox?.addEventListener('close', () => {
-  wheelScroll?.start();
-  schedule();
-});
-lightbox?.addEventListener('click', (event) => {
-  if (event.target === lightbox) lightbox.close();
-});
-
 // Lenis and glass share the same animation frame.
 const updateTopBar = topBar ? mountPureLiquidBar(topBar, schedule, nativeRim) : () => {};
 

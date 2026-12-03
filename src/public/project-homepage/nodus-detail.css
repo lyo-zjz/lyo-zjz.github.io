@@ -342,17 +342,15 @@ html:has(.nodus-page) {
 }
 .nodus-arch-stage::-webkit-scrollbar { display: none; }
 
-.nodus-diagram-trigger {
+.nodus-diagram-canvas {
   position: relative;
   display: block;
   width: 100%;
   height: 100%;
   padding: 0;
-  border: 0;
   background: #ffffff;
-  cursor: zoom-in;
 }
-.nodus-diagram-trigger img {
+.nodus-diagram-canvas img {
   display: block;
   width: 100%;
   height: 100%;
@@ -368,7 +366,6 @@ html:has(.nodus-page) {
   height: auto;
   width: 100%;
 }
-.nodus-diagram-trigger:focus-visible { outline: 2px solid var(--ink); outline-offset: -3px; }
 
 /* System 02 Control Plane Cards (Distributed Compute, Tailscale, Credentials, Shared) */
 .nodus-sys-grid {
@@ -512,7 +509,7 @@ html:has(.nodus-page) {
 .nodus-sync-diagram-stage {
   background: #ffffff;
 }
-.nodus-sync-diagram-stage .nodus-diagram-trigger {
+.nodus-sync-diagram-stage .nodus-diagram-canvas {
   background: #ffffff;
   padding: clamp(0.75rem, 1.6vw, 1.5rem) 0;
 }
@@ -1041,43 +1038,6 @@ html:has(.nodus-page) {
   grid-template-columns: minmax(17rem, 22rem) minmax(0, 1.15fr);
 }
 .nodus-split-copy .nodus-spec-list { margin-top: 1.75rem; }
-
-/* Closing Philosophy */
-
-/* Lightbox dialog */
-.nodus-lightbox {
-  width: min(96vw, 108rem);
-  max-width: 96vw;
-  max-height: 92vh;
-  padding: 0;
-  border: 1px solid var(--hairline-strong);
-  border-radius: 1rem;
-  background: #ffffff;
-  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.25);
-  overflow: hidden;
-}
-.nodus-lightbox::backdrop {
-  background: rgba(16, 16, 16, 0.55);
-  backdrop-filter: blur(6px);
-}
-.nodus-lightbox-bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0.85rem 1.25rem;
-  border-bottom: 1px solid var(--hairline);
-  font-size: 0.9rem;
-  font-weight: 500;
-  color: var(--ink);
-}
-.nodus-lightbox-stage {
-  padding: 1rem;
-  overflow: auto;
-  max-height: calc(92vh - 3.6rem);
-  background: #ffffff;
-}
-.nodus-lightbox-stage img { display: block; width: 100%; min-width: 56rem; height: auto; }
 
 /* Footer */
 .nodus-footer {

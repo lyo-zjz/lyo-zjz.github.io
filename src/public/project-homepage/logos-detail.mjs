@@ -196,28 +196,3 @@ for (const stage of document.querySelectorAll('[data-workflow-pan]')) {
     stage.scrollLeft += event.deltaY * unit;
   }, { passive: false });
 }
-
-// Workflow diagram full-size lightbox
-const lightbox = document.getElementById('logos-lightbox');
-const openZoom = document.getElementById('logos-workflow-zoom');
-const closeZoom = document.getElementById('logos-lightbox-close');
-
-if (lightbox && openZoom) {
-  openZoom.addEventListener('click', () => {
-    wheelScroll?.stop();
-    const stage = lightbox.querySelector('.logos-lightbox-stage');
-    const inline = openZoom.parentElement;
-    lightbox.showModal();
-    const inlineTravel = inline.scrollWidth - inline.clientWidth;
-    const progress = inlineTravel > 0 ? inline.scrollLeft / inlineTravel : 0;
-    stage.scrollLeft = progress * (stage.scrollWidth - stage.clientWidth);
-  });
-  closeZoom?.addEventListener('click', () => lightbox.close());
-  lightbox.addEventListener('close', () => {
-    wheelScroll?.start();
-    schedule();
-  });
-  lightbox.addEventListener('click', (event) => {
-    if (event.target === lightbox) lightbox.close();
-  });
-}

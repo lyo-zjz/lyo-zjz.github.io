@@ -115,9 +115,9 @@ const projects = [
   {
     name: "Agentic Memory System", slug: "rag",
     previewImage: {
-      src: "/project-homepage/project-rag.svg",
+      src: "/project-homepage/project-rag-preview.svg",
       alt: "Agentic Memory System architecture showing MCP multi-tenant gateway, OpenViking three-tier retrieval, memory/knowledge/skill separation, six-worker pipeline, and closed-loop governance",
-      width: 2480, height: 960,
+      width: 1680, height: 945,
     },
     subtitle: "Three-Tier Agent Retrieval Architecture · Archived",
     detail: "Extending OpenViking’s three-tier retrieval and multi-tenant core, this system separates memory, knowledge, and skill while eliminating write-blocking through an async writer. A six-worker pipeline handles promotion, invocation auditing, decay, and adaptive down-ranking, pushing Top-3 retrieval accuracy past 90%. Yet long-term production use exposed a deeper architectural truth: with Git and a clean modular codebase, modern models already orient themselves effortlessly. Cached engineering fixes quickly turn stale and constrain stronger foundation models, while personal-assistant memory is increasingly solved natively by frontier platforms\u00A0– leading to a deliberate decision to stop building and archive the experiment."
@@ -176,9 +176,7 @@ function previewMedia(project, interactive = false) {
   }
   if (project.previewImage) {
     const { src, alt, width, height } = project.previewImage;
-    const image = `<img class="project-preview-image" src="${text(src)}" alt="${text(alt)}" width="${width}" height="${height}" loading="lazy" decoding="async">`;
-    if (!interactive) return image;
-    return `<a class="detail-diagram" href="${text(src)}" aria-label="Open ${text(project.name)} diagram at full size">${image}</a>`;
+    return `<img class="project-preview-image" src="${text(src)}" alt="${text(alt)}" width="${width}" height="${height}" loading="lazy" decoding="async">`;
   }
   return '';
 }

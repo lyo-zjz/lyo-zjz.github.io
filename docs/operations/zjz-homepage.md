@@ -1,9 +1,17 @@
 # ZJZ Homepage
 
-Document version: 3.34.6
+Document version: 3.35.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
+
+## Restored RAG Directory Preview & Non-Enlargeable Detail Diagrams/Images (v3.35.0)
+
+- **Separated Agentic Memory System Preview vs. Detail Architecture**:
+  - Restores the original 16:9 (`1680 × 945`) monochrome Mermaid SVG from commit `25123b4` as `src/public/project-homepage/project-rag-preview.svg` for the Projects directory preview card (`src/project-pages.mjs`).
+  - Leaves `/projects/rag/` detail page's wide horizontal `2480 × 960` architecture diagram (`src/public/project-homepage/project-rag.svg`) completely untouched, pinned to `diagramWidth: 2480, diagramHeight: 960` in `src/wave-two-content.mjs`.
+- **Disabled Click-to-Enlarge / Lightbox on All Detail-Page Diagrams, Flowcharts, and Images**:
+  - Because full-width diagrams, flowcharts, and captures are already rendered at full reading scale on every detail page, removes all `<button data-lightbox-src>` / `#logos-workflow-zoom` zoom triggers, `cursor: zoom-in` affordances, `<dialog>` lightbox elements, and modal JS across Nodus, Auvren, Logos, Student Archives, Viarc, iOS OTA, Cartofolio, SwiftUI iOS, Cards, Agentic Memory System, and generic detail templates. Horizontal panning/scrolling on wide diagrams (e.g., Logos `data-workflow-pan` and scrollable `.editorial-arch-stage`) remains intact.
 
 ## Golden Dusk Closing Painting, Slogan-Scale Index Links & JUNZE Split-Stencil (v3.34.0)
 

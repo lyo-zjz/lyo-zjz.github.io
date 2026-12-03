@@ -494,9 +494,9 @@ export function renderNodusDetail(project) {
       </div>
 
       <div class="nodus-arch-stage">
-        <button type="button" class="nodus-diagram-trigger nodus-arch-trigger" data-lightbox-src="${nodusSystemArchDiagram}" data-lightbox-title="Nodus System Architecture" aria-haspopup="dialog" aria-label="Open full-size Nodus System Architecture diagram">
+        <div class="nodus-diagram-canvas nodus-arch-trigger">
           <img src="${nodusSystemArchDiagram}" alt="Nodus System Architecture: Nodus mobile client authenticates and connects directly over a Private Network to Core on the user-assigned Distributed Compute host, routing commands through Command &amp; Guard (FIFO Priority Lanes and Writer Gate) into Native Harnesses (Codex, Claude Code, Antigravity) and back through Durability &amp; Sync (Durable WAL and Turn Sync &amp; Cache), alongside Files &amp; Archives and a Centralized Service Cloud Server via API Gateway for Device Management, Shared rules/skills/credentials, iOS OTA, Event Stream, Project Tracker, and Usage Ledger." width="2070" height="1000" decoding="async">
-        </button>
+        </div>
       </div>
 
       <div class="nodus-container">
@@ -559,9 +559,9 @@ export function renderNodusDetail(project) {
                 <!-- Slide 2: Full-Bleed Per-Turn Block Sync Horizontal Notion Mermaid SVG -->
                 <div class="nodus-sync-slide nodus-sync-slide-diagram">
                   <div class="nodus-arch-stage nodus-sync-diagram-stage">
-                    <button type="button" class="nodus-diagram-trigger nodus-arch-trigger" data-lightbox-src="/project-homepage/project-nodus-thread-sync.svg" data-lightbox-title="Nodus Thread Runtime Sync & Per-Turn Block Caching" aria-label="Open Thread Runtime Sync diagram at full size" aria-haspopup="dialog">
+                    <div class="nodus-diagram-canvas nodus-arch-trigger">
                       <img src="/project-homepage/project-nodus-thread-sync.svg" alt="Per-turn block sync architecture diagram showing Selected Live Lane timeline/v5, Priority Block Scheduler history-cache/v2, Core 4 FIFO lanes and Codex 1-item quantum, and RFC 8785 JCS SHA-256 SQLite v20 stop-and-wait commits" width="2280" height="760" loading="lazy" decoding="async">
-                    </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -790,16 +790,6 @@ export function renderNodusDetail(project) {
       'nodus-surface'
     )}
   </main>
-
-  <dialog class="nodus-lightbox" id="nodus-lightbox" aria-label="Architecture diagram full view">
-    <div class="nodus-lightbox-bar">
-      <span id="nodus-lightbox-title">Nodus Architecture Diagram</span>
-      <button type="button" class="diagram-close" id="nodus-lightbox-close" aria-label="Close diagram">Close</button>
-    </div>
-    <div class="nodus-lightbox-stage">
-      <img id="nodus-lightbox-img" src="/project-homepage/project-nodus-thread-sync.svg" alt="Nodus diagram full view" width="2280" height="760">
-    </div>
-  </dialog>
 
   <footer class="footer nodus-footer">
     <a class="brand" href="/">Homepage</a>

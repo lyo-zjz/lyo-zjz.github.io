@@ -36,6 +36,7 @@ const archiveGallery = ['microfiche.webp', 'templates.webp', 'study.webp', 'clas
 const blackHoleVideos = demoMedia('black-hole').filter(([path]) => path.endsWith('.mp4'));
 const homepageDemoMedia = ['student-archives', 'nodus', 'auvren', 'viarc', 'ios-ota'].flatMap(demoMedia);
 const ragDiagram = '/project-homepage/project-rag.svg';
+const ragPreviewDiagram = '/project-homepage/project-rag-preview.svg';
 const logosSystemMapPath = '/project-homepage/logos/system-architecture.html';
 const logosWorkflowDiagram = '/project-homepage/project-logos-workflow.svg';
 const logosCatalogMedia = [
@@ -86,7 +87,7 @@ const waveTwoAssets = ['cartofolio','swiftui-ios','cards'].flatMap(slug => [
 const directoryOnlyDemoMedia = [
   ...waveTwoAssets,
   ...demoMedia('cartofolio'), ...demoMedia('swiftui-ios'), ...demoMedia('cards'), ...demoMedia('roven'),
-  [ragDiagram, 'image/svg+xml'], [logosWorkflowDiagram, 'image/svg+xml'], ...logosCatalogMedia, ...nodusDetailMedia, ...auvrenDetailMedia, ...waveOneAssets,
+  [ragDiagram, 'image/svg+xml'], [ragPreviewDiagram, 'image/svg+xml'], [logosWorkflowDiagram, 'image/svg+xml'], ...logosCatalogMedia, ...nodusDetailMedia, ...auvrenDetailMedia, ...waveOneAssets,
 ];
 const projectDemoMedia = [...homepageDemoMedia, ...directoryOnlyDemoMedia];
 const mediaBytes = new Map(await Promise.all([...visionMedia, ...projectDemoMedia, ...blackHoleVideos, ...archiveGallery, [paperClassifierDiagram, 'image/svg+xml']].map(async ([path, type]) => [
@@ -239,20 +240,25 @@ test('project names are plain text and each demo has separate zoom and page cont
   assert.equal((await fetchPage('/project-homepage/project-viewer.mjs')).status, 200);
 });
 
-test('detail diagrams keep their full-size actions without boxed expand icons or close crosses', async () => {
-  for (const slug of ['nodus', 'auvren', 'logos', 'rag']) {
+test('detail pages render full-scale diagrams and images without click-to-enlarge lightboxes', async () => {
+  for (const [slug] of details) {
     const html = await (await fetchPage('/projects/' + slug + '/')).text();
-    assert.doesNotMatch(html, /class="diagram-expand"/);
-    assert.match(html, /aria-haspopup="dialog"/);
-    assert.match(html, /<button[^>]*aria-label="Close diagram"[^>]*>Close<\/button>/);
+    assert.doesNotMatch(html, /class="diagram-expand"|data-lightbox-src|aria-haspopup="dialog"|<dialog\b/, slug);
+  }
+  for (const cssFile of ['nodus-detail.css', 'auvren-detail.css', 'logos-detail.css', 'wave-one-detail.css']) {
+    const css = await (await fetchPage('/project-homepage/' + cssFile)).text();
+    assert.doesNotMatch(css, /cursor:\s*zoom-in/, cssFile);
   }
 });
 
-test('RAG serves the full horizontal diagram with the supplied Mermaid topology', async () => {
+test('RAG serves the untouched horizontal architecture on detail and restores the original 16:9 preview in the directory', async () => {
   const mermaid = await readFile(new URL('../docs/operations/rag-memory.mmd', import.meta.url), 'utf8');
   const svg = mediaBytes.get(ragDiagram).body.toString();
+  const previewSvg = mediaBytes.get(ragPreviewDiagram).body.toString();
   assert.match(svg, /viewBox="0 0 2480 960"/);
+  assert.match(previewSvg, /viewBox="0 0 1680 945"/);
   assert.match(svg, /dur="18s"/);
+  assert.match(previewSvg, /dur="18s"/);
   for (const [prefix, pattern] of [
     ['group', /^\s*subgraph (\w+)\["([^"]+)"\]/gm],
     ['node', /^\s*(\w+)\["([^"]+)"\]/gm],
@@ -270,11 +276,12 @@ test('RAG serves the full horizontal diagram with the supplied Mermaid topology'
     assert.ok(path.includes('marker-end'), path);
     assert.equal(path.includes('stroke-dasharray'), arrow === '-.->', path);
   }
-  const url = ragDiagram + '?v=' + mediaVersions.get(ragDiagram);
+  const detailUrl = ragDiagram + '?v=' + mediaVersions.get(ragDiagram);
+  const previewUrl = ragPreviewDiagram + '?v=' + mediaVersions.get(ragPreviewDiagram);
   const detail = await (await fetchPage('/projects/rag/')).text();
   const directory = await (await fetchPage('/projects/')).text();
-  assert.ok(detail.includes('data-lightbox-src="' + url + '"'));
-  assert.ok(directory.includes('class="project-preview-image" src="' + url + '"'));
+  assert.ok(detail.includes('src="' + detailUrl + '" width="2480" height="960"'));
+  assert.ok(directory.includes('class="project-preview-image" src="' + previewUrl + '"'));
   assert.equal((svg.match(/attributeName="stroke-dashoffset"/g) || []).length, connections.length);
 });
 
@@ -689,8 +696,7 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
     }
     assert.doesNotMatch(html, privateDeployment);
     assert.equal([...html.matchAll(/<script\b[^>]*\bsrc="\/project-homepage\/wave-one-detail\.mjs[^"]*"[^>]*><\/script>/g)].length, 1);
-    assert.doesNotMatch(html, /<script(?![^>]*\bsrc=)|\bautoplay\b|class="[^"]*diagram-expand/);
-    assert.match(html, /<button[^>]+class="diagram-close"[^>]*>Close<\/button>/);
+    assert.doesNotMatch(html, /<script(?![^>]*\bsrc=)|\bautoplay\b|class="[^"]*diagram-expand|data-lightbox-src|<dialog\b/);
     const sections = html.match(/<nav class="top-bar"[\s\S]*?<\/nav>/)[0];
     assert.deepEqual([...sections.matchAll(/<a href="([^"]+)"/g)].map(([, href]) => href),
       ['#overview', '#architecture', '#systems', '#philosophy', '/projects/']);
@@ -769,8 +775,9 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
       const micro = html.match(/<section[^>]*aria-labelledby="system-1"[\s\S]*?<\/section>/)[0];
       const paper = html.match(/<section[^>]*aria-labelledby="system-2"[\s\S]*?<\/section>/)[0];
       assert.deepEqual([...micro.matchAll(/<li><strong>([^<]+)<\/strong>/g)].map(m => m[1]), ['Detect.', 'Isolate.', 'Crop.']);
-      assert.deepEqual([...paper.matchAll(/data-lightbox-title="([^"]+)"/g)].map(m => m[1]), ['Templates', 'Study', 'Classify', 'Saved Paper Files classification algorithm']);
-      assert.match(micro, /Microfiche · Overlap/);
+      assert.deepEqual([...paper.matchAll(/<figcaption><strong>([^<]+)<\/strong>/g)].map(m => m[1]), ['Templates', 'Study', 'Classify']);
+      assert.match(micro, /student-archives\/microfiche\.webp/);
+      assert.match(paper, /project-paper-classifier-architecture\.svg/);
       assert.doesNotMatch(micro, /<video|delicate crop|film frame/i);
       assert.match(paper, /width="1486" height="1340" alt="[^"]*third row partially visible/);
       assert.doesNotMatch(paper, /18 learned layouts visible together/);

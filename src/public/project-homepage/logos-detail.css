@@ -596,16 +596,16 @@ html:has(.logos-page) {
   width: 100%; height: calc(max(24rem, 38.25vw) + 7.5rem); min-height: 0;
   container-type: size; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain;
 }
-.logos-workflow-trigger {
+.logos-workflow-canvas {
   display: block; width: auto; height: 100cqh; aspect-ratio: 2136 / 736; margin-inline: auto;
-  padding: 0; border: 0; background: #fff; cursor: grab;
+  padding: 0; background: #fff; cursor: grab;
 }
 .logos-workflow-svg { display: block; height: 100%; width: auto; max-width: none; }
 [data-workflow-pan] { scrollbar-width: none; }
 [data-workflow-pan]::-webkit-scrollbar { display: none; }
 [data-workflow-pan] img { user-select: none; -webkit-user-drag: none; }
-[data-workflow-pan][data-dragging], [data-workflow-pan][data-dragging] button { cursor: grabbing; }
-.logos-workflow-trigger:focus-visible { outline: 2px solid var(--ink); outline-offset: -3px; }
+[data-workflow-pan][data-dragging], [data-workflow-pan][data-dragging] .logos-workflow-canvas { cursor: grabbing; }
+.logos-workflow-frame:focus-visible { outline: 2px solid var(--ink); outline-offset: -3px; }
 /* Closing CTA band */
 .logos-cta { padding-block: clamp(3rem, 6vw, 4.5rem); }
 .logos-cta-inner {
@@ -622,17 +622,6 @@ html:has(.logos-page) {
   letter-spacing: -0.03em;
 }
 .logos-cta p { margin: 0.4rem 0 0; font-size: 1rem; color: var(--muted); }
-
-/* Lightbox dialog for workflow SVG */
-.logos-lightbox {
-  width: 100vw; max-width: none; height: 100dvh; max-height: none;
-  margin: 0; padding: 0; border: 0; background: #fff;
-}
-.logos-lightbox[open] { display: grid; grid-template-rows: auto minmax(0,1fr); }
-.logos-lightbox::backdrop { background: #fff; }
-.logos-lightbox-bar { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:1rem 1.25rem; font-weight:500; }
-.logos-lightbox-stage { min-height: 0; container-type: size; overflow: auto hidden; overscroll-behavior: contain; cursor: grab; }
-.logos-lightbox-stage img { display: block; height: 100cqh; width: auto; max-width: none; margin-inline: auto; }
 
 /* Footer */
 .logos-footer {

@@ -395,10 +395,10 @@ export function renderLogosDetail(project) {
           </div>
         </div>
       </div>
-      <div class="logos-workflow-frame" data-workflow-pan role="region" aria-label="Scrollable Logos workflow">
-        <button type="button" class="logos-workflow-trigger" id="logos-workflow-zoom" aria-label="Enlarge Logos workflow" aria-haspopup="dialog">
+      <div class="logos-workflow-frame" data-workflow-pan role="region" aria-label="Scrollable Logos workflow" tabindex="0">
+        <div class="logos-workflow-canvas">
           <img class="logos-workflow-svg" src="${logosWorkflowDiagram}" draggable="false" alt="The Logos workflow from ranked domains through source discovery, optical fitting, human review and publication, including revision loops and domain inheritance." width="2136" height="736" loading="lazy" decoding="async">
-        </button>
+        </div>
       </div>
     </section>
 
@@ -413,16 +413,6 @@ export function renderLogosDetail(project) {
     </section>
     ${projectPhilosophy('If I’m going to build it, I want to do it thoroughly. Every icon should be traceable to its source, and its fit should be reproducible.', 'logos-surface')}
   </main>
-
-  <dialog class="logos-lightbox" id="logos-lightbox" aria-label="Logos workflow diagram full view">
-    <div class="logos-lightbox-bar">
-      <span>Logos · From discovery to publication</span>
-      <button type="button" class="diagram-close" id="logos-lightbox-close" aria-label="Close diagram">Close</button>
-    </div>
-    <div class="logos-lightbox-stage" data-workflow-pan data-lenis-prevent tabindex="0">
-      <img src="${logosWorkflowDiagram}" draggable="false" alt="Logos workflow architecture full view" width="2136" height="736">
-    </div>
-  </dialog>
 
   <footer class="footer logos-footer">
     <a class="brand" href="/">Homepage</a>

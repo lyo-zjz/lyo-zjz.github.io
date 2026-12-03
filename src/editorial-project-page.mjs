@@ -13,11 +13,11 @@ export const editorialMediaPaths = Object.values(content)
 
 export function renderEditorialDetail(project, video) {
   const entry = content[project.slug];
-  const { width = 2120, height = 860 } = project.previewImage ?? {};
+  const width = entry.diagramWidth ?? 2120;
+  const height = entry.diagramHeight ?? 860;
   const figures = entry.diagrams ?? [{
     title: project.name + ' architecture', src: diagramPath(entry), width, height, alt: entry.diagramGuide,
   }];
-  const first = figures[0];
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -72,10 +72,9 @@ export function renderEditorialDetail(project, video) {
       </div>
       ${figures.map(figure => `${entry.diagrams ? `<div class="editorial-container editorial-figure-heading"><h3 class="editorial-section-title">${figure.title}</h3>${figure.note ? `<p class="editorial-section-desc">${figure.note}</p>` : ''}</div>` : ''}
       <div class="editorial-arch-stage" role="region" aria-label="Scrollable architecture diagram" data-lenis-prevent>
-        <button class="editorial-diagram-trigger editorial-arch-trigger" type="button" aria-haspopup="dialog"
-          aria-label="Open full-size ${figure.title}" data-lightbox-src="${figure.src}" data-lightbox-title="${figure.title}">
+        <div class="editorial-diagram-canvas editorial-arch-trigger">
           <img src="${figure.src}" width="${figure.width}" height="${figure.height}" alt="${figure.alt}" decoding="async">
-        </button>
+        </div>
       </div>`).join('')}
       ${entry.notes ? `<div class="editorial-container"><div class="editorial-arch-footnotes">
         ${entry.notes.map(([name, body]) => `<div><strong>${name}</strong><p>${body}</p></div>`).join('')}
@@ -111,15 +110,6 @@ export function renderEditorialDetail(project, video) {
     </div>
     ${projectPhilosophy(entry.closing, 'editorial-surface')}
   </main>
-  <dialog class="editorial-lightbox" id="editorial-lightbox" aria-label="${project.name} architecture">
-    <div class="editorial-lightbox-bar">
-      <span id="editorial-lightbox-title">${project.name} architecture</span>
-      <button type="button" class="diagram-close" id="editorial-lightbox-close" aria-label="Close diagram">Close</button>
-    </div>
-    <div class="editorial-lightbox-stage" data-lenis-prevent>
-      <img id="editorial-lightbox-img" src="${first.src}" alt="${first.alt}" width="${first.width}" height="${first.height}">
-    </div>
-  </dialog>
   <footer class="footer editorial-footer">
     <a class="brand" href="/">Homepage</a>
     <div class="editorial-footer-links"><a class="nav-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a></div>
