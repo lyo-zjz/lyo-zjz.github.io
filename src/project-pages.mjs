@@ -1,4 +1,4 @@
-import { renderWaveOneDetail, waveOneMediaPaths, waveOneSlugs } from './wave-one-page.mjs';
+import { renderEditorialDetail, editorialMediaPaths, editorialSlugs } from './editorial-project-page.mjs';
 import { auvrenMediaPaths, renderAuvrenDetail } from './auvren-page.mjs';
 import { logosCatalogMediaPaths, renderLogosDetail } from './logos-page.mjs';
 import { nodusMediaPaths, renderNodusDetail } from './nodus-page.mjs';
@@ -111,7 +111,7 @@ const projects = [
     previewImage: {
       src: "/project-homepage/project-rag.svg",
       alt: "Agentic Memory System architecture showing MCP multi-tenant gateway, OpenViking three-tier retrieval, memory/knowledge/skill separation, six-worker pipeline, and closed-loop governance",
-      width: 1680, height: 945,
+      width: 2120, height: 860,
     },
     subtitle: "Three-Tier Agent Retrieval Architecture · Archived",
     detail: "Extending OpenViking’s three-tier retrieval and multi-tenant core, this system separates memory, knowledge, and skill while eliminating write-blocking through an async writer. A six-worker pipeline handles promotion, invocation auditing, decay, and adaptive down-ranking, pushing Top-3 retrieval accuracy past 90%. Yet long-term production use exposed a deeper architectural truth: with Git and a clean modular codebase, modern models already orient themselves effortlessly. Cached engineering fixes quickly turn stale and constrain stronger foundation models, while personal-assistant memory is increasingly solved natively by frontier platforms\u00A0– leading to a deliberate decision to stop building and archive the experiment."
@@ -152,7 +152,7 @@ export const projectMediaPaths = [
   ...logosCatalogMediaPaths,
   ...nodusMediaPaths,
   ...auvrenMediaPaths,
-  ...waveOneMediaPaths,
+  ...editorialMediaPaths,
 ];
 
 function previewMedia(project, interactive = false) {
@@ -205,7 +205,7 @@ export function renderProjectDetail(html, slug) {
   if (slug === 'logos') return renderLogosDetail(project);
   if (slug === 'nodus') return renderNodusDetail(project);
   if (slug === 'auvren') return renderAuvrenDetail(project);
-  if (waveOneSlugs.includes(slug)) return renderWaveOneDetail(project, videoSources(project.previewVideo));
+  if (editorialSlugs.includes(slug)) return renderEditorialDetail(project, project.previewVideo && videoSources(project.previewVideo));
   const media = previewMedia(project, true);
   const demo = media ? `<section class="detail-demo" aria-label="${text(project.name)} demo"><div class="detail-demo-frame">${media}</div></section>` : '';
   return html

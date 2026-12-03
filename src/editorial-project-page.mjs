@@ -1,14 +1,16 @@
 import { topBarNav } from './editorial-navigation.mjs';
 import { waveOneContent } from './wave-one-content.mjs';
+import { waveTwoContent } from './wave-two-content.mjs';
 
-export const waveOneSlugs = Object.keys(waveOneContent);
+const content = { ...waveOneContent, ...waveTwoContent };
+export const editorialSlugs = Object.keys(content);
 
-const diagramPath = ({ media }) => `/project-homepage/project-${media}-architecture.svg`;
-export const waveOneMediaPaths = Object.values(waveOneContent)
+const diagramPath = ({ media, diagram }) => diagram ?? `/project-homepage/project-${media}-architecture.svg`;
+export const editorialMediaPaths = Object.values(content)
   .flatMap((entry) => [diagramPath(entry), ...(entry.icon ? [entry.icon] : [])]);
 
-export function renderWaveOneDetail(project, video) {
-  const entry = waveOneContent[project.slug];
+export function renderEditorialDetail(project, video) {
+  const entry = content[project.slug];
   const svg = diagramPath(entry);
   const description = entry.diagramGuide;
   return `<!doctype html>
@@ -79,13 +81,13 @@ export function renderWaveOneDetail(project, video) {
             <h2 class="editorial-section-title" id="system-${index}">${title}</h2>
           </div>
           <div class="editorial-editorial-body"><p class="editorial-section-desc">${copy}</p></div>
-          ${index === 0 ? `<div class="wave-one-demo">
+          ${index === 0 && video ? `<div class="wave-one-demo">
             <video data-src="${video.compact}" data-hd="${video.hd}" data-av1="${video.av1}"
               poster="${project.previewVideo.poster}" width="1280" height="720"
               muted loop playsinline preload="none" aria-label="${project.name} recorded demo"></video>
           </div>` : ''}
           ${index === 1 ? renderSpecs(entry) : ''}
-          ${index === 2 ? `<div class="editorial-highlights">${entry.highlights.map(([name, body]) =>
+          ${index === entry.systems.length - 1 ? `<div class="editorial-highlights">${entry.highlights.map(([name, body]) =>
             `<article><h3>${name}</h3><p>${body}</p></article>`).join('')}</div>` : ''}
         </div>
       </section>`).join('')}
@@ -100,7 +102,7 @@ export function renderWaveOneDetail(project, video) {
   <dialog class="editorial-lightbox" id="editorial-lightbox" aria-label="${project.name} architecture">
     <div class="editorial-lightbox-bar">
       <span id="editorial-lightbox-title">${project.name} architecture</span>
-      <button type="button" class="diagram-close" id="editorial-lightbox-close">Close</button>
+      <button type="button" class="diagram-close" id="editorial-lightbox-close" aria-label="Close diagram">Close</button>
     </div>
     <div class="editorial-lightbox-stage" data-lenis-prevent>
       <img id="editorial-lightbox-img" src="${svg}" alt="${description}" width="2120" height="860">

@@ -1,4 +1,4 @@
-import { waveOneSlugs } from './wave-one-page.mjs';
+import { editorialSlugs } from './editorial-project-page.mjs';
 import { isImmutableStatic, isMutableUI } from './ui-assets.mjs';
 import { auvrenSystemMap } from './auvren-page.mjs';
 import { nodusAppMap, nodusAppPreview, nodusSystemMap } from './nodus-page.mjs';
@@ -76,7 +76,7 @@ export function createHandler() {
       response.headers.set('cache-control', cacheControl);
       response.headers.set('x-content-type-options', 'nosniff');
       response.headers.set('referrer-policy', 'strict-origin-when-cross-origin');
-      const imageSource = ['/project-homepage/index.html', '/project-homepage/projects.html', '/project-homepage/detail-logos.html', '/project-homepage/detail-nodus.html', '/project-homepage/detail-auvren.html', '/project-homepage/project-viarc-architecture.svg', ...waveOneSlugs.map((slug) => `/project-homepage/detail-${slug}.html`)].includes(url.pathname)
+      const imageSource = ['/project-homepage/index.html', '/project-homepage/projects.html', '/project-homepage/detail-logos.html', '/project-homepage/detail-nodus.html', '/project-homepage/detail-auvren.html', '/project-homepage/project-viarc-architecture.svg', '/project-homepage/project-cartofolio-architecture.svg', '/project-homepage/project-swiftui-ios-architecture.svg', ...editorialSlugs.map((slug) => `/project-homepage/detail-${slug}.html`)].includes(url.pathname)
         ? "'self' data:"
         : "'self'";
       const fontSource = url.pathname === '/project-homepage/index.html'

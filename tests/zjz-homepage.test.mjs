@@ -69,7 +69,12 @@ const waveOneAssets = [
   ...waveOne.map(([, name]) => [`/project-homepage/project-${name}-architecture.svg`, 'image/svg+xml']),
   ['/project-homepage/viarc/app-icon.png', 'image/png'],
 ];
+const waveTwoAssets = ['cartofolio','swiftui-ios','cards'].flatMap(slug => [
+  [`/project-homepage/${slug}/app-icon.png`, 'image/png'],
+  [`/project-homepage/project-${slug}-architecture.svg`, 'image/svg+xml'],
+]);
 const directoryOnlyDemoMedia = [
+  ...waveTwoAssets,
   ...demoMedia('cartofolio'), ...demoMedia('swiftui-ios'), ...demoMedia('cards'), ...demoMedia('roven'),
   [ragDiagram, 'image/svg+xml'], [logosWorkflowDiagram, 'image/svg+xml'], ...logosCatalogMedia, ...nodusDetailMedia, ...auvrenDetailMedia, ...waveOneAssets,
 ];
@@ -228,19 +233,15 @@ test('detail diagrams keep their full-size actions without boxed expand icons or
   for (const slug of ['nodus', 'auvren', 'logos', 'rag']) {
     const html = await (await fetchPage('/projects/' + slug + '/')).text();
     assert.doesNotMatch(html, /class="diagram-expand"/);
-    if (slug === 'rag') {
-      assert.match(html, /<a class="detail-diagram"[^>]*><img[^>]*><\/a>/);
-    } else {
-      assert.match(html, /aria-haspopup="dialog"/);
-      assert.match(html, /<button[^>]*aria-label="Close diagram"[^>]*>Close<\/button>/);
-    }
+    assert.match(html, /aria-haspopup="dialog"/);
+    assert.match(html, /<button[^>]*aria-label="Close diagram"[^>]*>Close<\/button>/);
   }
 });
 
-test('RAG serves the full 16:9 diagram with the supplied Mermaid topology', async () => {
+test('RAG serves the full horizontal diagram with the supplied Mermaid topology', async () => {
   const mermaid = await readFile(new URL('../docs/operations/rag-memory.mmd', import.meta.url), 'utf8');
   const svg = mediaBytes.get(ragDiagram).body.toString();
-  assert.match(svg, /viewBox="0 0 1680 945"/);
+  assert.match(svg, /viewBox="0 0 2120 860"/);
   assert.match(svg, /dur="18s"/);
   for (const [prefix, pattern] of [
     ['group', /^\s*subgraph (\w+)\["([^"]+)"\]/gm],
@@ -262,8 +263,9 @@ test('RAG serves the full 16:9 diagram with the supplied Mermaid topology', asyn
   const url = ragDiagram + '?v=' + mediaVersions.get(ragDiagram);
   const detail = await (await fetchPage('/projects/rag/')).text();
   const directory = await (await fetchPage('/projects/')).text();
-  assert.ok(detail.includes('class="detail-diagram" href="' + url + '"'));
-  assert.ok([directory, detail].every(html => html.includes('class="project-preview-image" src="' + url + '"')));
+  assert.ok(detail.includes('data-lightbox-src="' + url + '"'));
+  assert.ok(directory.includes('class="project-preview-image" src="' + url + '"'));
+  assert.equal((svg.match(/attributeName="stroke-dashoffset"/g) || []).length, connections.length);
 });
 
 test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and Mermaid-matched animated workflow', async () => {
@@ -660,6 +662,39 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
       const png = Buffer.from(await icon.arrayBuffer());
       assert.equal(png.readUInt32BE(16), 512);
       assert.equal(png.readUInt32BE(20), 512);
+    }
+  });
+}
+
+for (const [slug, sectionCount] of [['cartofolio',3], ['swiftui-ios',3], ['cards',3], ['rag',5]]) {
+  test(`Wave 2 ${slug} serves the editorial architecture, scoped specifications and admitted assets`, async () => {
+    const response = await fetchPage('/projects/' + slug + '/');
+    const html = await response.text();
+    assert.equal(response.status, 200);
+    assert.match(response.headers.get('content-security-policy'), /img-src 'self' data:/);
+    assert.equal((html.match(/role="tab"/g) || []).length, sectionCount);
+    assert.equal((html.match(/role="tabpanel"/g) || []).length, sectionCount);
+    assert.equal((html.match(/<article>/g) || []).length, 4);
+    assert.match(html, /01 · Motivation[\s\S]*02 · System Architecture[\s\S]*Engineering Philosophy/);
+    const diagramPath = slug === 'rag' ? ragDiagram : `/project-homepage/project-${slug}-architecture.svg`;
+    assert.ok(html.includes(diagramPath + '?v=' + mediaVersions.get(diagramPath)));
+    const diagram = await fetchPage(diagramPath);
+    const svg = await diagram.text();
+    assert.equal(diagram.status, 200);
+    assert.match(svg, /viewBox="0 0 2120 860"/);
+    assert.doesNotMatch(svg, /<script|foreignObject|<filter|<pattern/i);
+    const publicText = html.replace(/<[^>]*>/g,'') + svg.replace(/<image[^>]*>/g,'');
+    assert.doesNotMatch(publicText, /lyo\.dev|zjz\.one|Oracle Chicago|MacBook Air|localhost|127\.0\.0\.1/i);
+    if (slug === 'rag') {
+      assert.doesNotMatch(html, /<video/);
+      assert.match(html, /Archived/);
+    } else {
+      const video = html.match(/<video\b[^>]*>/)[0];
+      assert.match(video, /muted loop playsinline preload="none"/);
+      assert.doesNotMatch(video, /\s(?:src|controls|autoplay)\b/);
+      const path = `/project-homepage/${slug}/app-icon.png`;
+      const png = Buffer.from(await (await fetchPage(path)).arrayBuffer());
+      assert.deepEqual([png.readUInt32BE(16),png.readUInt32BE(20)],[512,512]);
     }
   });
 }

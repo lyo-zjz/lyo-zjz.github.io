@@ -1,7 +1,35 @@
 # ZJZ Homepage
 
-Document version: 3.24.0
+Document version: 3.25.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
+
+## Wave 2 project details
+
+Cartofolio, SwiftUI iOS, Cards and Agentic Memory System share the editorial
+detail renderer, accessible specification tabs and diagram dialog with Wave 1.
+The first three reuse their directory video renditions. Agentic Memory System
+uses the same horizontal, animated SVG in its directory preview and detail
+page. The Mermaid file remains the authority for its nodes and edges.
+The archive conclusion and historical recall figure come from the project
+retrospective. The SwiftUI completion estimate is an author assessment.
+Cards distinguishes its QA release contract from delivered artwork.
+
+Evidence for this edition:
+- Cartofolio `32af2b0`: CoordinateTransforms.swift, the three category stores,
+  MapSearchCameraReducer.swift and docs/data-query-architecture.md.
+- Swift UI iOS 27 `8d36630`: Scripts/generate_sdk_catalog.py, the framework
+  catalog contract, GalleryCatalog.swift and the native gallery/search views.
+- Cards `7d01cfe`: docs/architecture/workflow.md and the component, size class
+  and per-face geometry tables in database/postgres/001_cards.sql. Firefly MCP
+  `3e39c39` documents optional production authoring. Auvren's CardEditor
+  and local repository tests establish the face-ID consumer.
+- Agentic Memory System: rag-memory.mmd fixes all five groups, 22 nodes and
+  41 edges. The portfolio retrospective records the historical Top-3 result
+  and archival decision; an independent benchmark is outside the available evidence.
+
+Each of the three video pages uses the 512 × 512 iOS Default icon exported
+from its project's Icon Composer document. The Cartofolio and SwiftUI iOS
+diagrams embed smaller renditions of those same source exports.
 
 ## Wave 1 project details
 
@@ -787,7 +815,7 @@ original tile. Restore keyboard focus to the opener after keyboard use.
 Touch follows the browser’s native focus behavior.
 Featured previews, footer thumbnails and directory rows share this behavior.
 The scrollable Nodus and Logos diagrams retain a plain Close text action.
-The RAG diagram links directly to its full-size SVG.
+The RAG detail diagram opens in the shared full-screen dialog.
 
 In each compact half, size the preview from the row’s
 inner height and derive its width at 16:9. Give the caption the remaining
@@ -877,20 +905,13 @@ five-layer systems architecture of `z-memory` from `docs/operations/rag-memory.m
 Multi-Tenant MCP Gateway, 02 OpenViking Three-Tier `L0 → L1 → L2` Retrieval & Tri-Domain
 `Memory / Knowledge / Skill` Separation, 03 Non-Blocking Capture & Multi-Device Archive,
 04 Autonomous Six-Worker Pipeline & `runtime-ops` Rail, and 05 Telemetry & Closed-Loop
-Adaptive Decay / Redecision Governance) as the full-bleed 16:9 artwork
-`src/public/project-homepage/project-rag.svg` in pure Notion monochrome styling: crisp `#FFFFFF`
-canvas, warm-paper `#F7F6F3` Notion callout zones, white `#FFFFFF` architectural cards with subtle
-`#ECEAE4` offset paper edges, bespoke 1.4 px monochrome Notion line icons, inline `#F1F1EF` mono
-code chips, smooth rounded monochrome routing with zero heavy dark bricks or table-wiring clutter,
-and a CSP-safe pure SVG SMIL 18.0-second closed-loop electrical current animation tracing the full
-lifecycle sequentially from online L0→L1→L2 retrieval and hydration through non-blocking capture,
-the six-worker pipeline, vector projection, audit/telemetry, and decay/redecision feedback.
-The SVG uses the Mermaid node and group IDs and an `edge-SOURCE-TARGET` ID for each connection.
-Keep the editable source and the artwork in sync. Preserve every node, storage group,
-and directed relationship. Fit the full diagram within
-the frame at every viewport width. On the detail page, the diagram links to its
-full-size SVG for reading small labels. Serve the diagram from the site so a
-visit requires no diagramming library.
+Adaptive Decay / Redecision Governance) in the 2120 × 860 black-and-white artwork
+`src/public/project-homepage/project-rag.svg`. The directory contains its full
+width inside the existing 16:9 preview. The detail page uses the editorial
+scrollable stage and native dialog. Each Mermaid group, node, directed edge
+and dashed relationship retains its ID. SVG animation traces the edges on an
+18-second cycle. Regenerate all four diagrams with
+`python3 docs/operations/render-wave-two-diagrams.py` on macOS.
 
 On `/projects/` and `/projects/logos/`, the **Logos** preview embeds the live VueLibre Logos showcase
 (`https://vuelibre.com/logos/?embed=showcase`) inside a lazy-loaded, non-interactive
