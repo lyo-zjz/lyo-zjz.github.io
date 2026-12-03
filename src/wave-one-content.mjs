@@ -25,8 +25,8 @@ export const waveOneContent = {
     lead: 'Turning four decades of student records into structured data for transcripts and an archive portal.',
     overview: 'Three formats across four decades',
     intro: 'I decoded Black Hole records directly and preprocessed the two scanned collections for OCR. Since the data platform and portal both ran on Power Platform, I used Power Automate to send classified scans to Document Intelligence and deliver the extracted records to the portal.',
-    philosophy: 'How I decide what to automate',
-    closing: 'Leadership chose the platform, and I delivered the tools my department asked for. Working with the records every day showed me where the workflow still slowed people down. When a school consistently entered birth dates in a different order, I wrote a rule for it. When I couldn’t reliably recover a grade, I left it for someone to check. That’s how I approach automation in production. I weigh what a change costs, how quickly staff can fill a request, and whether the student can trust every grade on the transcript.',
+    philosophy: 'My philosophy',
+    closing: 'Some decisions on this project rested with senior leadership, and I don’t think the overall workflow was ideal. I did my best to carry out the tasks they set for me, and I still see a lot of room to improve the process. One of my strengths is finding the most effective workflow in a real production environment. I write targeted fixes for specific cases so I can automate as much of the work as possible. My ultimate goal is to improve efficiency, and I’m always looking for the right balance between cost, speed, and quality.',
   },
   viarc: {
     media: 'viarc',
