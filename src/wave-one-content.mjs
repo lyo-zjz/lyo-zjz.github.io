@@ -24,11 +24,11 @@ export const waveOneContent = {
   viarc: {
     media: 'viarc',
     motives: [
-      "A running VPN can still have incomplete routes or DNS settings.",
-      "Remote access needs device ownership, a bounded session and desktop capture permission.",
-      "A portrait phone has little room for a full desktop. Changing host window placement also creates a restoration obligation."
+      "I could find an app for each of these jobs, but none that brought all four together. I reach for them in the same situations. On my phone, switching apps breaks my focus just when I need to pay attention to the work.",
+      "Nodus already lets me run tasks across my machines. Remote screen control is my backup. If a task gets stuck and I can’t fix it through Nodus, I can open a terminal on the remote machine from my iPhone and fix it by hand.",
+      "Few of the iOS remote-control apps I tried felt designed for a phone, and some required a paid plan. I wanted a free option I could host myself, with a desktop window I could comfortably read and control on a small screen."
     ],
-    thesis: "Give networking, remote display and location their own admission and recovery rules.",
+    thesis: "I also wanted to decide which devices could join. Viarc uses Headscale to coordinate connections between enrolled remote devices. The Tailnet tab gives me access to the official Tailscale network.",
     diagramGuide: "Start at the Viarc app and follow the three independent branches. The dashed window path identifies the demo revision. The location loop returns a device observation to the map.",
     notes: [
       [
@@ -109,7 +109,7 @@ export const waveOneContent = {
 
     icon: '/project-homepage/viarc/app-icon.png',
     lead: 'A native client for private networking, encrypted desktop streaming, and host-backed iPhone location control.',
-    overview: 'One app, independent network and remote sessions',
+    overview: 'One app for my private network, VPS proxy, remote control, and location',
     intro: 'The network extension carries the private mesh. The remote controller has its own identity and admission, and the location interface delegates system changes to a paired host.',
     architecture: 'Private networking, desktop streaming and location',
     systems: [

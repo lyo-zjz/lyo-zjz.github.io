@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.32.2
+Document version: 3.32.3
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -113,6 +113,13 @@ routed edges. Student Archives presents three separate full-width figures: Black
 Hole, Microfiche, and Saved Paper Files. Each opens in the shared dialog.
 Only the paper-flow heading has a short note explaining why pages are split. The Viarc map branches from a single app into three
 subsystems. The OTA map shares one daemon and phone across three protocols.
+
+Viarc’s Motivation introduces its four iPhone features: Tailnet, VPS proxy,
+remote control and location. Its three first-person bullets cover switching
+between separate apps, using screen control to recover a distributed task
+manually, and wanting a free, self-hosted remote client designed for a phone.
+The closing note distinguishes Headscale coordination for enrolled remote devices
+from the official Tailscale network in the Tailnet tab.
 
 Source references for editorial review:
 
