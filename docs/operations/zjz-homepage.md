@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.32.1
+Document version: 3.32.2
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -600,16 +600,16 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
      and inline TOTP capsules, and `/project-homepage/auvren/ui-chexy.webp` with
      artwork-matched vivid-diffusion native iOS 27 detail chrome), paired with
      calm native design principles ("it is just a credential manager").
-  4. **Expenditure Tracker (`#part-spending`)**. Show the Auvren sample report
-     directly in the page. The two amount charts span the section in desktop columns and stack at phone widths. They use the workbook’s
-     colors: an expenditure doughnut for the 12 categories, and a dining pie
-     for the original seven meal classes. Coffee and Beverage count toward
-     Food but not the dining pie. Below them a radial classification tree
-     connects all 12 categories to all 41 classes, including zero-spend
-     classes. Pressing a branch focuses the tree; Back returns to its overview. Both amount charts
-     keep their original scope, total and colors. Label the report “Sample amounts · $” and prefix the sample values with $.
-- **Closing Philosophy (`#philosophy`)**: Concise synthesis above the `Homepage` and
-  `All projects ↗` footer.
+  4. **Expenditure Tracker (`#part-spending`)**. Open with the complete radial
+     tree of 12 categories and 41 classes. Pressing a branch focuses it; Back
+     restores the overview. Below the tree, “Sample amounts · $” introduces the
+     expenditure doughnut and seven-class dining pie in workbook colors. The
+     two charts sit side by side on desktop and stack in that order on phones.
+     Coffee and Beverage contribute to Food only.
+- **My Philosophy (`#philosophy`)** closes the page with the author’s reasons for
+  building Auvren: everyday credential and expense management, automating manual
+  bookkeeping, access for authorized agents, and the value of a useful tool even
+  when its commercial prospects are modest.
 This presentation has no invented project descriptions.
 Unknown project paths stay 404. Do not change Workspace or VueLibre catalogue data,
 Selection, manufacture, publication, artwork, or running worker state.

@@ -380,7 +380,7 @@ export function renderAuvrenDetail(project) {
     </div>
 
     ${projectPhilosophy(
-      `Auvren treats personal identity and agent authorization as one coherent infrastructure problem. Keep the human interface quiet and strictly native to Apple platforms, unify every account, key, wallet, card, and bill into one encrypted graph, and isolate every credentialed AI request behind dual-worker Decrypt &amp; Inject boundaries—so autonomous agents can act on your behalf without ever seeing a secret.`,
+      `A lot of the software we use every day could work better. Managing personal credentials, bills, and everyday expenses matters, yet people still keep track of what they spend by hand. With Auvren, I want to automate as much of that work as possible and make it accessible to any agent a person chooses to authorize. I think credential and expense management get overlooked because they don’t look especially profitable. I’ve never chosen what to build based on what it might earn. I care about whether a tool can genuinely help people in their daily lives. That’s the kind of project I want to keep building.`,
       'auvren-surface auvren-band-tinted'
     )}
   </main>

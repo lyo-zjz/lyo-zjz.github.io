@@ -108,13 +108,14 @@ export function expenditureTracker() {
   return `<section class="auvren-section auvren-surface auvren-part" id="part-spending" aria-labelledby="part-4-title">
     <header class="auvren-container ex-heading"><p class="auvren-eyebrow">04 · Personal Expenditure</p>
       <h2 class="auvren-section-title" id="part-4-title">Expenditure Tracker</h2></header>
-    <div class="ex-report" id="ex-report"><p class="ex-sample">Sample amounts · ${report.currencySymbol}</p>
-      <div class="ex-charts">${amountChart('Expenditure',groups,true)}${amountChart('Dining',mealRows,false)}</div>
+    <div class="ex-report" id="ex-report">
       <section class="ex-taxonomy" aria-labelledby="ex-taxonomy-title">
         <div class="ex-tree-heading"><h3 id="ex-taxonomy-title">Category &amp; Class</h3>
           <button type="button" class="ex-back" hidden>Back</button></div>
         ${taxonomy()}${groups.map(taxonomy).join('')}
       </section>
+      <p class="ex-sample">Sample amounts · ${report.currencySymbol}</p>
+      <div class="ex-charts">${amountChart('Expenditure',groups,true)}${amountChart('Dining',mealRows,false)}</div>
     </div>
   </section>`;
 }

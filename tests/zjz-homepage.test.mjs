@@ -436,7 +436,8 @@ test('Auvren detail serves full-bleed Agent Access dual-worker architecture, 3 d
   assert.ok(html.includes('1,499'), 'documents 1,499 pre-configured providers');
   assert.ok(html.includes('Decrypt Worker') && html.includes('Inject Worker'), 'documents dual-worker Decrypt & Inject separation');
   assert.ok(html.includes('id="auvren-graph-explorer"'), 'includes interactive 5-entity credential graph explorer');
-  const report = html.match(/<div class="ex-report" id="ex-report">[\s\S]*?<\/section>\s*<\/div>\s*<\/section>/)[0];
+  const report = html.slice(html.indexOf('<div class="ex-report"'), html.indexOf('id="philosophy"'));
+  assert.match(report, /^<div class="ex-report" id="ex-report">\s*<section class="ex-taxonomy"[\s\S]*?data-ex-group="all"[\s\S]*?<\/section>\s*<p class="ex-sample">[\s\S]*?data-ex-chart="doughnut"[\s\S]*?data-ex-chart="pie"/);
   assert.doesNotMatch(html, /Open Expenditure Tracker|All categories|ex-sheet|ex-open|ex-category|\bCNY\b/);
   assert.doesNotMatch(report, /<table\b|<select\b/);
   assert.match(report, /data-ex-chart="doughnut"[\s\S]*?Expenditure<\/strong><span>\$3,454\.00/);
