@@ -582,15 +582,22 @@ html:has(.logos-page) {
 .logos-engine-item svg { display: block; width: 100%; height: auto; }
 .logos-engine-item .engine-guide { fill: none; stroke: #a4a4a0; stroke-width: 1.25; }
 .logos-engine-item svg text { text-anchor: middle; font: 14px "OpenAI Sans",sans-serif; fill: #363633; }
-/* Enlarge the workflow within the space below the section heading. */
-#workflow {
+#workflow { padding: 0; }
+#workflow::after {
+  content: "";
+  display: block;
+  height: var(--workflow-travel, 0px);
+}
+.logos-workflow-pin {
+  position: sticky;
+  top: var(--bar-clearance);
   display: flex;
   flex-direction: column;
   max-height: calc(100svh - var(--bar-clearance));
   box-sizing: border-box;
   padding-block: 1.8svh;
 }
-#workflow > .logos-container { flex: none; }
+.logos-workflow-pin > .logos-container { flex: none; }
 #workflow .logos-section-header { margin-bottom: clamp(1rem, 2.5svh, 2rem); }
 .logos-workflow-frame {
   width: 100%; height: calc(max(24rem, 38.25vw) + 7.5rem); min-height: 0;

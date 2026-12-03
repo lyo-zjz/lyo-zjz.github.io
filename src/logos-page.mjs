@@ -387,17 +387,19 @@ export function renderLogosDetail(project) {
     </section>
 
     <section class="logos-section logos-surface" id="workflow" aria-labelledby="workflow-title">
-      <div class="logos-container">
-        <div class="logos-section-header">
-          <div>
-            <p class="logos-eyebrow">04 · Workflow</p>
-            <h2 id="workflow-title" class="logos-section-title">From discovery to publication</h2>
+      <div class="logos-workflow-pin">
+        <div class="logos-container">
+          <div class="logos-section-header">
+            <div>
+              <p class="logos-eyebrow">04 · Workflow</p>
+              <h2 id="workflow-title" class="logos-section-title">From discovery to publication</h2>
+            </div>
           </div>
         </div>
-      </div>
-      <div class="logos-workflow-frame" data-workflow-pan role="region" aria-label="Scrollable Logos workflow" tabindex="0">
-        <div class="logos-workflow-canvas">
-          <img class="logos-workflow-svg" src="${logosWorkflowDiagram}" draggable="false" alt="The Logos workflow from ranked domains through source discovery, optical fitting, human review and publication, including revision loops and domain inheritance." width="2136" height="736" loading="lazy" decoding="async">
+        <div class="logos-workflow-frame" data-workflow-pan role="region" aria-label="Scrollable Logos workflow" tabindex="0">
+          <div class="logos-workflow-canvas">
+            <img class="logos-workflow-svg" src="${logosWorkflowDiagram}" draggable="false" alt="The Logos workflow from ranked domains through source discovery, optical fitting, human review and publication, including revision loops and domain inheritance." width="2136" height="736" loading="lazy" decoding="async">
+          </div>
         </div>
       </div>
     </section>

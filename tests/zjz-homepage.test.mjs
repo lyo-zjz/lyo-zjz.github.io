@@ -344,7 +344,7 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   assert.match(engine, /placement of asymmetric marks/);
   assert.match(engine, /M -18 -28 L 29 0 L -18 28 Z/);
   const workflow = html.match(/id="workflow"[\s\S]*?<\/section>/)[0];
-  assert.match(workflow, /class="logos-workflow-frame" data-workflow-pan/);
+  assert.match(workflow, /class="logos-workflow-pin">[\s\S]*id="workflow-title"[\s\S]*class="logos-workflow-frame" data-workflow-pan/);
   assert.match(svg, /Industry · Category · Brand name/);
   assert.match(svg, /Screen all catalog domains/);
   assert.match(html, /<figure class="logos-demo-shell">/);

@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.35.0
+Document version: 3.35.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -421,11 +421,13 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   catalog and bind only verified same-brand, same-artwork recipients.
   Target a diagram height of about 671px at 1440px wide and 504px on a portrait
   phone. Cap its height in shorter windows so the heading and complete drawing fit
-  below navigation. Preserve the SVG aspect ratio. Both the inline drawing and
-  the full-screen dialog support horizontal pan with hidden scrollbars. Readers
-  can drag, swipe, Shift-wheel or use the arrow keys. Vertical article scrolling
-  also works over the inline drawing. Clicking the diagram opens it at the same
-  relative horizontal position. This is the only map action in the section.
+  below navigation. Preserve the SVG aspect ratio. Use the homepage Story timeline’s
+  scroll interaction whenever the drawing overflows horizontally. The heading and
+  diagram pin below the navigation and ordinary vertical page scrolling moves the
+  diagram from left to right. Scrolling back retraces the same path. The length
+  of the pin equals the actual horizontal overflow; at either end the page
+  continues normally. A drawing that fits adds no scroll distance. Direct drag,
+  horizontal gestures, and arrow keys remain available with hidden scrollbars.
   Regenerate the source-inspection viewer from
   `docs/operations/logos-workflow.archify.json` with `archify finalize architecture`
   against the pinned Logos revision, export the light SVG and pass both exports to

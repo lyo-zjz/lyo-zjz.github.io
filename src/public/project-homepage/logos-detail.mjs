@@ -5,6 +5,9 @@ import { createBarBackdrop } from './bar-backdrop.mjs';
 
 const topBar = document.querySelector('.top-bar');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const workflow = document.getElementById('workflow');
+const workflowPin = workflow.querySelector('.logos-workflow-pin');
+const workflowFrame = workflow.querySelector('[data-workflow-pan]');
 
 let frame = 0;
 let wheelScroll;
@@ -78,9 +81,46 @@ function mountPureLiquidBar(bar, onChange, rimLight) {
 
 const updateTopBar = topBar ? mountPureLiquidBar(topBar, schedule, nativeRim) : () => {};
 
+let workflowTravel = 0;
+let workflowInset = 0;
+let previousProgress = -1;
+let renderedLeft = 0;
+
+function layoutWorkflow() {
+  workflowInset = parseFloat(getComputedStyle(workflowPin).top);
+  const overflow = workflowFrame.scrollWidth - workflowFrame.clientWidth;
+  if (overflow === workflowTravel) return;
+  workflowTravel = overflow;
+  workflow.style.setProperty('--workflow-travel', overflow + 'px');
+  previousProgress = -1;
+}
+
+function renderWorkflow() {
+  if (!workflowTravel) return;
+  const distance = workflowInset - workflow.getBoundingClientRect().top;
+  const progress = Math.max(0, Math.min(workflowTravel, distance));
+  if (progress === previousProgress) return;
+  previousProgress = progress;
+  workflowFrame.scrollLeft = progress;
+  renderedLeft = workflowFrame.scrollLeft;
+}
+
+// Keep direct horizontal input at the same point on the vertical scroll path.
+workflowFrame.addEventListener('scroll', () => {
+  const left = workflowFrame.scrollLeft;
+  if (!workflowTravel || Math.abs(left - renderedLeft) < 1) return;
+  renderedLeft = left;
+  const distance = workflowInset - workflow.getBoundingClientRect().top;
+  if (distance < -1 || distance > workflowTravel + 1) return;
+  const top = scrollY - distance + left;
+  if (wheelScroll) wheelScroll.scrollTo(top, { immediate: true });
+  else window.scrollTo({ top, behavior: 'instant' });
+}, { passive: true });
+
 function tick(time) {
   frame = 0;
   wheelScroll?.raf(time);
+  renderWorkflow();
   updateTopBar();
   if (wheelScroll?.isScrolling === 'smooth') schedule();
 }
@@ -132,11 +172,14 @@ addEventListener('pageshow', () => {
 });
 
 const pageSize = new ResizeObserver(() => {
+  layoutWorkflow();
   wheelScroll?.resize();
   schedule();
 });
 const main = document.querySelector('main');
 if (main) pageSize.observe(main);
+pageSize.observe(workflowFrame);
+layoutWorkflow();
 
 reducedMotion.addEventListener('change', configureScrolling);
 configureScrolling();
