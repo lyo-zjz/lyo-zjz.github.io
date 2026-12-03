@@ -7,12 +7,14 @@ import { prepareUIAssets } from '../src/ui-assets.mjs';
 import { staticAssetResponse } from '../src/static-asset.mjs';
 
 const uiFiles = [
-  'index.html', 'projects.html', 'directory.mjs', 'media-loader.mjs', 'project-viewer.mjs', 'signature-font.css', 'style.css',
+  'index.html', 'projects.html', 'directory.mjs', 'media-loader.mjs', 'project-viewer.mjs', 'style.css',
   'detail.css', 'logos-detail.css', 'logos-detail.mjs', 'nodus-detail.css', 'nodus-detail.mjs', 'auvren-detail.css', 'auvren-detail.mjs', 'wave-one-detail.css', 'wave-one-detail.mjs', 'editorial-detail.mjs', 'app.mjs', 'lenis.mjs', 'top-bar.mjs', 'bar-backdrop.mjs',
   'glasswork/material.css', 'glasswork/lens.mjs', 'glasswork/refract.mjs',
 ];
 const paintingPath = '/project-homepage/soft-horizon.webp';
 const painting = await readFile(new URL(`../src/public${paintingPath}`, import.meta.url));
+const closingPaintingPath = '/project-homepage/golden-dusk.webp';
+const closingPainting = await readFile(new URL(`../src/public${closingPaintingPath}`, import.meta.url));
 const visionMedia = [
   ['/project-homepage/vision-orchestration.webp', 'image/webp'],
   ['/project-homepage/vision-compute-stack.webp', 'image/webp'],
@@ -116,6 +118,7 @@ for (const path of [nodusSystemMapPath, auvrenSystemMapPath, logosSystemMapPath]
   source.set(path, { body: await readFile(new URL('../src/public' + path, import.meta.url)), type: 'text/html; charset=utf-8' });
 }
 source.set(paintingPath, { body: painting, type: 'image/webp' });
+source.set(closingPaintingPath, { body: closingPainting, type: 'image/webp' });
 source.set(faviconPath, { body: favicon, type: 'image/svg+xml' });
 for (const [path, asset] of mediaBytes) source.set(path, asset);
 for (const name of fontFiles) {
@@ -150,7 +153,7 @@ test('all Homepage paths serve the same document with synced project demos and s
     assert.equal(response.status, 200, path);
     assert.equal(response.headers.get('cache-control'), 'no-store');
     const csp = response.headers.get('content-security-policy');
-    assert.match(csp, /font-src 'self' https:\/\/cdn\.prod\.website-files\.com;/);
+    assert.match(csp, /font-src 'self';/);
     assert.match(csp, /img-src 'self' data:;/);
     assert.match(csp, /frame-src 'self' https:\/\/vuelibre\.com;/);
     assert.match(csp, /frame-ancestors 'none'/);
@@ -170,6 +173,9 @@ test('all Homepage paths serve the same document with synced project demos and s
     assert.ok(indexBlock, 'homepage renders #index link list');
     assert.equal([...indexBlock[1].matchAll(/<li>/g)].length, 4, '#index has 4 destination links');
     assert.ok(!indexBlock[1].includes('https://zjz.one/workspace/logos/'), '#index omits workspace link');
+    assert.ok(html.includes(`${closingPaintingPath}?v=${mediaVersions.get(closingPaintingPath)}`), 'homepage includes hashed golden-dusk closing painting');
+    assert.ok(html.includes('id="junze-letters"') && html.includes('>JUNZE</text>'), 'homepage closes with JUNZE split-stencil matching ABOUT');
+    assert.doesNotMatch(html, /JUNZE ZHOU|Bandit-Condensed|signature-font\.css/, 'obsolete full-name Bandit signature removed');
     assert.ok(html.includes('<p class="vision-caption"><span>human</span> <span>AI</span> <span>blueprint</span></p>'), 'Vision uses HUMAN AI BLUEPRINT caption');
     assert.ok(html.includes('inverted <strong>value capture</strong>&nbsp;– where means steadily replace ends.'), 'Vision highlights value capture');
     assert.ok(html.includes('eliminate all <strong>systemic and coordination friction</strong>, and free people from physical workplaces'), 'Vision highlights systemic and coordination friction and uses grounded wording');
@@ -274,7 +280,19 @@ test('RAG serves the full horizontal diagram with the supplied Mermaid topology'
 test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and Mermaid-matched animated workflow', async () => {
   const mermaid = await readFile(new URL('../docs/operations/logos-workflow.mmd', import.meta.url), 'utf8');
   const svg = mediaBytes.get(logosWorkflowDiagram).body.toString();
-  assert.match(svg, /viewBox="0 0 1306 612"/);
+  const [, width, height] = svg.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"/);
+  assert.ok(Number(width) > 2000 && Number(width) > Number(height) * 2);
+  const stages = {
+    CAT: ['SW','RID','QUE'],
+    DISC: ['KIT','HTM','ARC','IDX','XVAL','CAND','SORT'],
+    ENG: ['TREE','PHI','HULL','VCTR','PRF'],
+    HITL: ['PREV','PUB','REV','SPEC','META','SITES'],
+  };
+  for (const [group, expected] of Object.entries(stages)) {
+    const block = mermaid.split('subgraph '+group+'[')[1].split('    end')[0];
+    assert.deepEqual([...block.matchAll(/^\s*(\w+)\["/gm)].map(m => m[1]), expected);
+  }
+  for (const edge of ['QUE --> KIT','QUE -.-> HTM','QUE -.-> ARC','QUE -.-> IDX','PRF --> PREV','PREV --> PUB','REV -.-> QUE','SPEC -.-> TREE','SPEC -.-> VCTR','PUB --> META','META --> SITES']) assert.ok(mermaid.includes(edge), edge);
   assert.match(svg, /dur="18s"/);
   assert.match(svg, /#eeeeee/i, 'Logos workflow SVG uses Notion node fill');
   assert.match(svg, /#999999/i, 'Logos workflow SVG uses Notion node stroke');
@@ -313,8 +331,12 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   assert.deepEqual([...engine.matchAll(/<h3>([^<]+)<\/h3>/g)].map(m => m[1]), ['Choose the scale','Measure three spans','Find the visual center']);
   assert.doesNotMatch(engine, /Gradient-Aware Field Isolation/i);
   const workflow = html.match(/id="workflow"[\s\S]*?<\/section>/)[0];
-  assert.match(workflow, /Industry, its Category and the canonical Brand name/);
-  assert.match(workflow, /Screen the whole catalog[\s\S]*First-party evidence[\s\S]*hold unresolved sites/);
+  assert.match(workflow, /class="logos-workflow-frame" data-workflow-pan/);
+  assert.match(svg, /Industry · Category · Brand name/);
+  assert.match(svg, /Screen all catalog domains/);
+  assert.match(html, /<figure class="logos-demo-shell">/);
+  assert.match(html, /<iframe id="logos-live-catalog"[^>]+ inert><\/iframe>/);
+  assert.match(html, /aria-controls="logos-live-catalog"/);
   assert.ok(workflow.includes(logosSystemMapPath + '?theme=light&ui=' + revision));
   const spec = JSON.parse(await readFile(new URL('../docs/operations/logos-workflow.archify.json', import.meta.url), 'utf8'));
   assert.deepEqual(connections.map(([,a,,b]) => a+'-'+b).sort(), spec.connections.map(e => e.id).sort());

@@ -6,10 +6,11 @@ import './project-viewer.mjs';
 
 const opening = document.querySelector('.opening');
 const aboutLetters = document.querySelector('#about-letters');
+const indexPanel = document.querySelector('.index-panel');
+const junzeLetters = document.querySelector('#junze-letters');
 const visionIntro = document.querySelector('.vision-intro');
 const visionMasthead = visionIntro.querySelector('.vision-masthead');
 const visionParagraph = visionIntro.querySelector('.vision-macro');
-const signature = document.querySelector('.index-signature');
 const projectTrack = document.querySelector('.projects-featured');
 const projectList = projectTrack.querySelector('.project-list');
 const projectRows = [...projectList.children];
@@ -25,7 +26,6 @@ const storyHorizontal = matchMedia('(width >= 1024px) and (height >= 620px) and 
 const topBar = document.querySelector('.top-bar');
 const updateTopBar = mountTopBar(topBar, schedule, nativeRim);
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-const context = document.createElement('canvas').getContext('2d');
 
 let wheelScroll;
 let frame = 0;
@@ -42,6 +42,7 @@ let visionStart = 0;
 let visionTravel = 1;
 let visionExit = 0;
 let previousSplit;
+let previousJunzeSplit;
 let previousSlide;
 
 const projectEntrance = new IntersectionObserver(([entry]) => {
@@ -137,6 +138,17 @@ function renderHeadings() {
     previousSplit = split;
   }
 
+  if (junzeLetters && indexPanel) {
+    const rect = indexPanel.getBoundingClientRect();
+    const indexProgress = clamp((innerHeight - rect.top) / Math.max(1, rect.height));
+    const junzeSplit = .786 - (.786 - .52) * indexProgress;
+    // Seam sits at 62% of the 0.9936em stencil box (0.616em); cap height is 0.71em.
+    if (junzeSplit !== previousJunzeSplit) {
+      junzeLetters.setAttribute('y', (1.326 - .71 * junzeSplit).toFixed(4) + 'em');
+      previousJunzeSplit = junzeSplit;
+    }
+  }
+
   const travel = Math.min(visionTravel, Math.max(0, scrollY - visionStart));
   if (travel !== previousSlide) {
     // Counter the document’s upward travel while sliding past the left edge.
@@ -203,17 +215,18 @@ function layout() {
   aboutTravel = Math.max(1, opening.offsetHeight - barBottom);
   const inset = getComputedStyle(opening.querySelector('.opening-copy')).paddingLeft;
   aboutLetters.setAttribute('x', inset);
+  junzeLetters?.setAttribute('x', inset);
   visionStart = visionIntro.getBoundingClientRect().top + scrollY;
   visionTravel = Math.max(1, visionParagraph.offsetTop - parseFloat(getComputedStyle(visionIntro).paddingTop) - visionMasthead.offsetHeight);
   visionExit = visionIntro.getBoundingClientRect().left + visionMasthead.offsetLeft + visionMasthead.offsetWidth + 1;
   previousSlide = undefined;
   if (reducedMotion.matches) {
     previousSplit = undefined;
+    previousJunzeSplit = undefined;
     aboutLetters.setAttribute('y', '.86408em');
+    junzeLetters?.setAttribute('y', '.957em');
     visionMasthead.style.removeProperty('transform');
   }
-  context.font = '400 100px ' + getComputedStyle(signature).fontFamily;
-  signature.style.setProperty('--signature-advance', context.measureText(signature.textContent).width / 100);
   projectTop = parseFloat(getComputedStyle(projectStack).top);
   storyProgress = -1;
   if (storyHorizontal.matches) {

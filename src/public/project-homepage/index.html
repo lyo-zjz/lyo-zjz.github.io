@@ -8,8 +8,7 @@
   <title>ZJZ</title>
   <link rel="icon" href="/project-homepage/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/project-homepage/openai-sans-v2-semibold.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="https://cdn.prod.website-files.com/6a3117b2b26a63be2359adc4/6a3117b2b26a63be2359adf2_Bandit-Condensed.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/project-homepage/signature-font.css">
+  <link rel="preload" href="/project-homepage/openai-sans-v2-bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/project-homepage/style.css">
   <script type="module" src="/project-homepage/app.mjs"></script>
 </head>
@@ -232,15 +231,29 @@
       </div>
     </section>
     <section class="index-panel" id="index" aria-label="Index" tabindex="-1">
+      <img class="index-painting" src="/project-homepage/golden-dusk.webp"
+        width="3840" height="2160" loading="lazy" decoding="async"
+        alt="Golden Dusk, an oil painting of a pastel periwinkle and warm apricot sky over distant misty ridges">
       <ul class="index-links">
         <li><a href="https://zjz.one/projects/" target="_blank" rel="noopener"><span class="index-link-label">project deep dives&nbsp;<span aria-hidden="true">↗</span></span></a></li>
         <li><a href="https://lyo.dev/" target="_blank" rel="noopener"><span class="index-link-label">lyo – personal agentic infrastructure&nbsp;<span aria-hidden="true">↗</span></span></a></li>
         <li><a href="https://vuelibre.com/logos/" target="_blank" rel="noopener"><span class="index-link-label">vuelibre logos collection&nbsp;<span aria-hidden="true">↗</span></span></a></li>
         <li><a href="https://zjz.one/master-resume/" target="_blank" rel="noopener"><span class="index-link-label">master resume&nbsp;<span aria-hidden="true">↗</span></span></a></li>
       </ul>
-      <div class="index-signature-space">
-        <p class="index-signature">JUNZE ZHOU</p>
-      </div>
+      <h2 class="index-signature" aria-label="JUNZE">
+        <svg class="index-stencil" aria-hidden="true" focusable="false">
+          <defs>
+            <text id="junze-letters" x="15" y=".957em" letter-spacing="-.05em">JUNZE</text>
+            <clipPath id="junze-upper"><rect width="100%" height="62%"/></clipPath>
+            <mask id="junze-cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%" mask-type="luminance">
+              <rect width="100%" height="100%" fill="white"/>
+              <use href="#junze-letters" fill="black"/>
+            </mask>
+          </defs>
+          <g clip-path="url(#junze-upper)"><use href="#junze-letters" fill="currentColor"/></g>
+          <rect y="62%" width="100%" height="38%" fill="currentColor" mask="url(#junze-cutout)"/>
+        </svg>
+      </h2>
     </section>
   </main>
 </body>

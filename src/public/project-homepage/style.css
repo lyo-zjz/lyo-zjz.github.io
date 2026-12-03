@@ -70,11 +70,10 @@
   --letude-gray: #9597a7;
   --letude-beige: #f6e9d9;
   --scene-height: 100svh;
-  --display-face: "Bandit Condensed", sans-serif;
   --project-inset: 15px;
   color: var(--ink);
   background: var(--letude-gray);
-  font-family: var(--display-face);
+  font-family: "OpenAI Sans", sans-serif;
   font-synthesis: none;
   scrollbar-width: none;
   -webkit-font-smoothing: antialiased;
@@ -1098,16 +1097,21 @@ html:has(.project-demo-dialog[open]) { overflow: hidden; }
   :root { --opening-height: clamp(48svh, 34svh + 7.4vw, 70svh); }
 }
 .index-panel {
-  --index-type: clamp(1.5rem, 8vw, 1.75rem);
   --index-right: max(2ch, env(safe-area-inset-right));
   --index-slide: min(1.5rem, 6vw);
   --index-text-width: calc(100vw - var(--project-inset) - max(5vw, env(safe-area-inset-right)) - var(--index-slide));
   --index-height: 100dvh;
   --index-gap: min(var(--project-inset), .035 * var(--index-height));
-  --index-clearance: max(var(--index-gap), var(--bar-bottom) - (100dvh - var(--index-height)));
-  --index-room: calc(var(--index-height) - var(--index-clearance) - var(--index-gap));
-  /* Four lines at 1.05 leading with three half-line gaps use 5.775em. */
-  --links-fit-size: max(min(3.625svh, var(--index-room) / 12), (var(--index-room) - .25 * (100vw - 2 * var(--project-inset))) / 5.775);
+  --index-clearance: calc(var(--bar-bottom) + var(--opening-title-offset));
+  /* Bold JUNZE ink measures 2.922em wide and .72em tall; cap to match ABOUT scale. */
+  --junze-type: min((100vw - 2 * var(--project-inset)) / 2.922, var(--about-type));
+  --junze-ink: calc(.72 * var(--junze-type));
+  --junze-box: calc(1.38 * var(--junze-ink));
+  --index-room: max(6rem, calc(var(--index-height) - var(--index-clearance) - var(--junze-ink) - 2 * var(--index-gap)));
+  /* Four lines at 1.02 leading with three .16lh gaps use 4.56em. */
+  --links-fit-size: calc(var(--index-room) / 4.56);
+  position: relative;
+  isolation: isolate;
   height: var(--index-height);
   overflow: clip;
   display: grid;
@@ -1115,14 +1119,28 @@ html:has(.project-demo-dialog[open]) { overflow: hidden; }
   grid-template-rows: max-content minmax(0, 1fr);
   row-gap: var(--index-gap);
   padding-block-start: var(--index-clearance);
-  color: var(--letude-blue);
+  color: var(--letude-beige);
   background: var(--letude-gray);
   font-family: "OpenAI Sans", sans-serif;
-  font-size: min(var(--links-fit-size), var(--index-type), 7.25svh, var(--index-text-width) / 18, var(--index-text-width) / 20 + 0.175svh);
+  font-size: min(var(--opening-title-size), var(--links-fit-size), calc(var(--index-text-width) / 17));
   font-weight: 600;
 }
+.index-painting {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  user-select: none;
+}
 @media (width < 1024px) {
-  .index-panel { --index-height: var(--opening-height); }
+  .index-panel {
+    --index-height: var(--opening-height);
+    --index-clearance: clamp(2.25rem, 8vw, 3.25rem);
+  }
 }
 @media (width < 48rem) {
   :root {
@@ -1141,18 +1159,17 @@ html:has(.project-demo-dialog[open]) { overflow: hidden; }
     --index-text-width: calc(100vw - var(--project-inset) - var(--index-right) - var(--index-slide));
   }
 }
-@media (width >= 62rem) {
-  .index-panel { --index-type: clamp(1.75rem, 4vw, 3.5rem); }
-}
 .index-links {
+  position: relative;
+  z-index: 2;
   grid-column: 2;
   align-self: start;
   display: grid;
-  row-gap: 0.5lh;
+  row-gap: 0.16lh;
   margin: 0;
   padding: 0;
   list-style: none;
-  line-height: 1.05;
+  line-height: var(--opening-leading);
   letter-spacing: -0.025em;
   white-space: nowrap;
 }
@@ -1317,37 +1334,19 @@ html:has(.project-demo-dialog[open]) { overflow: hidden; }
 @media (width >= 992px) {
   #vision { --vision-intro-size: clamp(1.5rem, 2.75vw, 2rem); --vision-body-size: clamp(1.75rem, 4vw, 3.5rem); }
 }
-.index-signature-space {
-  grid-column: 1 / -1;
-  margin-inline: var(--project-inset);
-  container-type: size;
-  display: grid;
-  place-items: end center;
-}
 .index-signature {
+  position: absolute;
+  bottom: 0;
+  inset-inline: 0;
+  z-index: 2;
+  height: var(--junze-box);
   margin: 0;
-  font-family: var(--display-face);
-  font-weight: 400;
-  line-height: .74;
-  /* Bandit's natural advance is 2.854em, including .009em before J and .019em after U. */
-  --signature-ink-width: calc(var(--signature-advance, 2.854) - .028);
-  font-size: min(100cqw / var(--signature-ink-width), 100cqh / .705);
-  width: calc(1em * var(--signature-ink-width));
-  text-align: left;
-  text-indent: -.009em;
-  white-space: nowrap;
-  color: var(--accent-orange);
-  /* Clip the native font selection to the capitals, with equal space at J and U. */
-  clip-path: inset(-.005em -.007em 0);
-  text-box: trim-both cap alphabetic;
-  /* The rounded capitals of Bandit extend just below the baseline. */
-  padding-block-end: .005em;
+  color: var(--letude-beige);
+  font: 700 var(--junze-type)/1 "OpenAI Sans", sans-serif;
+  pointer-events: none;
+  user-select: none;
 }
-.index-signature::selection {
-  color: var(--ink);
-  /* Keep WebKit’s native selection wash off while painting the exact sRGB lime. */
-  background-color: color(from var(--lime) srgb r g b / .9999);
-}
+.index-stencil { display: block; width: 100%; height: 100%; }
 
 @media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
   .opening-painting {

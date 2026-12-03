@@ -6,7 +6,6 @@ import { detailSlugs, projectMediaPaths } from './project-pages.mjs';
 
 const files = new Set([
   '/project-homepage/favicon.svg',
-  '/project-homepage/signature-font.css',
   '/project-homepage/projects.html',
   '/project-homepage/directory.mjs',
   '/project-homepage/media-loader.mjs',
@@ -32,6 +31,7 @@ const files = new Set([
   '/project-homepage/glasswork/lens.mjs',
   '/project-homepage/glasswork/refract.mjs',
   '/project-homepage/soft-horizon.webp',
+  '/project-homepage/golden-dusk.webp',
   '/project-homepage/vision-orchestration.webp',
   '/project-homepage/vision-compute-stack.webp',
   '/project-homepage/vision-compute-stack.mp4',
@@ -79,9 +79,7 @@ export function createHandler() {
       const imageSource = ['/project-homepage/index.html', '/project-homepage/projects.html', '/project-homepage/detail-logos.html', '/project-homepage/detail-nodus.html', '/project-homepage/detail-auvren.html', '/project-homepage/project-viarc-architecture.svg', '/project-homepage/project-cartofolio-architecture.svg', '/project-homepage/project-swiftui-ios-architecture.svg', ...editorialSlugs.map((slug) => `/project-homepage/detail-${slug}.html`)].includes(url.pathname)
         ? "'self' data:"
         : "'self'";
-      const fontSource = url.pathname === '/project-homepage/index.html'
-        ? "'self' https://cdn.prod.website-files.com"
-        : "'self'";
+      const fontSource = "'self'";
       const frameSource =
         url.pathname === '/project-homepage/index.html' ||
         url.pathname === '/project-homepage/projects.html' ||

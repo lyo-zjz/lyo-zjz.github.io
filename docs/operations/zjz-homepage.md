@@ -1,9 +1,19 @@
 # ZJZ Homepage
 
-Document version: 3.33.0
+Document version: 3.34.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
+
+## Golden Dusk Closing Painting, Slogan-Scale Index Links & JUNZE Split-Stencil (v3.34.0)
+
+- **Closing Oil Painting (`src/public/project-homepage/golden-dusk.webp`, `3840 × 2160`)**:
+  - Replaces the flat `--letude-gray` background on `#index` (`.index-panel`) with the Golden Dusk (`01 · Periwinkle & Apricot`) oil painting companion to top hero `soft-horizon.webp`, creating a dawn-to-dusk narrative frame across `zjz.one` with subtly deepened upper-mid dusk sky contrast for beige typography legibility.
+  - Registered in `src/handler.mjs` and `bar-backdrop.mjs` so the Liquid Glass top bar samples and refracts the closing canvas seamlessly.
+- **Slogan-Scale Beige Index Links**:
+  - `#index` keeps the 4 clean destination links (no extra closing statement) rendered in `--letude-beige` (`#f6e9d9`) at the same display scale and tight 4-line cadence as the top `.opening-title` slogan, clamped to the viewport text measure so the longest link never wraps or overflows while preserving the `--accent-orange` hover/focus highlight.
+- **`JUNZE` Split-Stencil Signature (Matching Top `ABOUT`)**:
+  - Replaces full-name `JUNZE ZHOU` (and removes the external Webflow CDN `Bandit Condensed` / `signature-font.css` dependency, tightening homepage CSP `font-src` to `'self'`) with 5-letter **`JUNZE`** in bundled `OpenAI Sans 700` using the same SVG half-solid / half-knockout split-stencil architecture as top `ABOUT`: upper strokes in solid `--letude-beige` over the dusk hills, lower strokes knocked out of a closing `--letude-beige` paper edge revealing the painting beneath, with scroll-driven golden-ratio seam motion.
 
 ## Student Archives Systems gallery
 
@@ -49,7 +59,7 @@ stack on narrow screens. The homepage and directory retain the combined reel.
   - Redesigned as a spacious, left-to-right horizontal pure Notion monochrome SVG (`2280 × 760`, `#ffffff` canvas, `#eeeeee / #999999` `rx="0"` vertically centered nodes, `#fcfcfc / #888888` stage frames with bare top-centered titles, white-backed edge labels, and `dur="18s"` flow pulse) matching `docs/operations/nodus-thread-sync.mmd`.
   - Part 01 (`#part-sync`) removes the `.nodus-stage-controls` toggle capsule and transitions purely via natural scroll-driven horizontal glide from the containerless Slide 1 (`ui-thread.webp` + 5 concise bullets) directly into the full-bleed enlarged Slide 2 Mermaid diagram.
 - **Full-Bleed Unboxed `#systems` Demos Across All Project Detail Pages**:
-  - Nodus (`#part-sync`, `#part-ui`, `#part-events-project`, `#app-architecture`), Auvren (`#part-ui`), Logos (`.logos-demo`), and all Wave 1 / Wave 2 editorial detail pages (`.wave-one-demo`) remove outer demo card containers, borders, and rounded boxes so static screenshots, recorded videos, and diagrams span full viewport width (`100vw`) cleanly, consistent with `#architecture`.
+  - Nodus (`#part-sync`, `#part-ui`, `#part-events-project`, `#app-architecture`), Auvren (`#part-ui`), and all Wave 1 / Wave 2 editorial detail pages (`.wave-one-demo`) remove outer demo card containers, borders, and rounded boxes so static screenshots, recorded videos, and diagrams span full viewport width (`100vw`) cleanly, consistent with `#architecture`.
 - **Concise Section Headings**:
   - Remove redundant explanatory `.section-desc` paragraphs beneath section headings across Nodus, Auvren, Logos, and editorial project detail pages—keeping the eyebrow + display title directly paired with visual demos, diagrams, specs, and highlights.
 
@@ -362,14 +372,12 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   `Engine`, `Workflow`, `Live ↗` to `https://vuelibre.com/logos/`), paired with
   a minimal `Homepage / Projects / Logos` breadcrumb and primary `Visit
   vuelibre.com/logos/ ↗` CTA in the Hero.
-- **Interactive Live Showcase & Concise Narrative (`#overview`)**: Embed the
-  interactive `https://vuelibre.com/logos/` catalog directly inside `.logos-demo-frame`
-  on `/projects/logos/` (keeping `?embed=showcase` on `/` and `/projects/`
-  previews) so Chrome and Safari readers can scroll, select, and search brands
-  live in place. Override `corner-shape: round` on `.logos-demo-frame` to avoid
-  Chrome `corner-shape: squircle` corner notches, keep the frame free of floating
-  scroll-hint overlays, and pair it with the footer caption `Circle, Squircle,
-  and Brand SVGs.` and `Open Live ↗` action. The hero presents the catalog size, output roles,
+- **Live showcase and overview**. The detail page embeds the live catalog in an
+  inset 16:9 editorial container, capped relative to viewport height. Its caption
+  shares the same left and right edges. Wheel and touch over the preview initially
+  scroll the article. An explicit Interact control enables browsing in the frame;
+  Done returns input to the article. The surrounding gutters always belong to
+  the page. Open Live also opens the catalog directly. The hero presents catalog size, output roles,
   optical tiers and published coverage. Three motivation bullets give the
   rationale for Logos. The technical sections explain how it works.
 - **Branching Catalog & References Mind-Maps (`#taxonomy`)**: Present two clean
@@ -392,20 +400,25 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   optical size, measures the mark with three chords and refits it around its
   visual center. Use a wide desktop layout and stack the steps on mobile.
 - **04 · Workflow**. Render a source-backed Archify 3.3.4 map, in the same light
-  monochrome treatment as Nodus and Auvren. The full-width SVG preview opens
-  in a full-screen dialog. The interactive map supports zoom, pan and source
-  inspection. Regenerate from `docs/operations/logos-workflow.archify.json` with
-  `archify finalize architecture` against the pinned Logos revision, then export
-  its light SVG and pass the HTML and SVG to `python3 docs/operations/prepare-logos-workflow.py`.
-  To hydrate the viewer in a fresh checkout, download
-  `https://zjz.one/project-homepage/logos/system-architecture.html` to
+  monochrome treatment as Nodus and Auvren. Preserve the four original groups,
+  19 stages and their review loops: rank registry and dispatch; four discovery
+  sources, cross-validation and classification; class routing, optical sizing,
+  geometry, centering and replay; human preview, publication, revision and
+  specification feedback. Append two nodes after publication in the review group:
+  check Industry, Category and canonical Brand name, then screen the whole
+  catalog and bind only verified same-brand, same-artwork recipients.
+  From mobile through ultrawide desktop widths the drawing extends beyond the viewport
+  at reading size. The diagram alone pans with a horizontal gesture, Shift-wheel,
+  mouse drag or arrow keys. Vertical article scrolling also works over the drawing.
+  The same drawing opens in a full-screen dialog. The separate interactive map
+  supports source inspection. Regenerate the viewer from
+  `docs/operations/logos-workflow.archify.json` with `archify finalize architecture`
+  against the pinned Logos revision, export the light SVG and pass both exports to
+  `python3 docs/operations/prepare-logos-workflow.py`. For a fresh checkout,
+  download `https://zjz.one/project-homepage/logos/system-architecture.html` into
   `src/public/project-homepage/logos/` and verify `logos-system-architecture.sha256`
-  from that directory. Preserve horizontal scrolling on phones and the 18-second preview
-  pulse. The accompanying Mermaid graph tracks the same stages and branches.
-  Review the accepted revision after Submit: check Industry, its Category and
-  the canonical Brand name; screen all catalog domains for possible recipients;
-  reuse exact accepted artwork only with verified first-party identity and
-  matching artwork. Hold uncertain candidates and verify the published bindings.
+  there. The Mermaid and SVG share the interactive viewer's topology. Keep the
+  18-second preview pulse and respect reduced motion.
   This is an editorial review and release sequence. Submit alone does not establish
   ownership or authorize every candidate for inheritance.
 
@@ -997,7 +1010,7 @@ and dashed relationship retains its ID. SVG animation traces the edges on an
 18-second cycle. Regenerate all four diagrams with
 `python3 docs/operations/render-wave-two-diagrams.py` on macOS.
 
-On `/projects/` and `/projects/logos/`, the **Logos** preview embeds the live VueLibre Logos showcase
+On `/` and `/projects/`, the **Logos** preview embeds the live VueLibre Logos showcase
 (`https://vuelibre.com/logos/?embed=showcase`) inside a lazy-loaded, non-interactive
 `<iframe>` (`pointer-events: none`, `tabindex="-1"`, `aria-hidden="true"` on directory rows), while
 the preview surface enlarges the live demo and its top-right arrow navigates to
