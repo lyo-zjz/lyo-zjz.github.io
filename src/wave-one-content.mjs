@@ -1,12 +1,11 @@
 export const waveOneContent = {
   'manitoba-student-archives': {
     media: 'student-archives',
-    motives: [
-      "Column offsets change between record layouts. A course row only makes sense in the context of its student header.",
-      "Similar student names and repeated courses complicate consolidation across legacy exports.",
-      "Scanned forms can look almost identical. A close second match needs a place in the workflow."
+    background: [
+      ['Black Hole (1989–1994)', 'Most records were DAT files, and layouts varied by school. I identified the recurring field patterns and wrote decoders to extract the student and course data needed for transcripts.'],
+      ['Microfiche (1955–1969)', 'When the film was scanned again, some frames overlapped, obscuring grades and making OCR unreliable. I isolated the affected pages and cropped them before extraction.'],
+      ['Saved Paper Files (1969–1989)', 'Paper forms varied by school and district, and Document Intelligence struggled to read them consistently. I proposed using a local OCR model. When that proposal went no further, I built a rule-based classifier and identified more than 300 distinct layouts.'],
     ],
-    thesis: "Preserve the original evidence at each decision, from an unmatched line to the receipt for a moved PDF.",
     diagramGuide: "Read the upper branch from the legacy layout to its validated CSV batch. Below it, studied templates and prepared scans meet at a single classifier. Dashed arrows mark exceptions, review and the external automation handoff.",
     notes: [
       [
@@ -18,8 +17,8 @@ export const waveOneContent = {
         "The runner-up distance divided by the best distance must reach 1.15. A close match goes to review. A scan with no candidate goes to unknown."
       ],
       [
-        "External handoff",
-        "Cloud extraction and orchestration are deployment-specific stages beyond the verified native archive."
+        "Scans to portal",
+        "Power Automate sent classified scans to Document Intelligence for OCR and passed the extracted fields to the portal."
       ]
     ],
     specs: [
@@ -38,32 +37,14 @@ export const waveOneContent = {
         ]
       ],
       [
-        [
-          "Study",
-          "Append representative pages to a named, typed template."
-        ],
-        [
-          "Process",
-          "Compare prepared page features against the stored models."
-        ],
-        [
-          "Receipt",
-          "Synchronize a CSV row for each file with destination, candidate, margin and error."
-        ]
+        ["Detect", "Compare the page’s content width with the batch baseline to flag possible overlap."],
+        ["Isolate", "Save flagged pages separately and retain their source page numbers."],
+        ["Crop", "Trim the affected scan before OCR."]
       ],
       [
-        [
-          "Preparation",
-          "Rasterize or crop scanned pages before classification."
-        ],
-        [
-          "Receive",
-          "Choose the template and final filing root for reviewed documents."
-        ],
-        [
-          "External stages",
-          "Document Intelligence extraction and Power Platform orchestration belong to the deployment handoff."
-        ]
+        ["Study", "Append representative pages to a named template."],
+        ["Classify", "Compare page features with the template library. Route ambiguous matches to review."],
+        ["Extract", "Pass classified documents to Document Intelligence for OCR through Power Automate."]
       ]
     ],
     highlights: [
@@ -91,14 +72,14 @@ export const waveOneContent = {
       "Archival receipts"
     ],
 
-    lead: 'Digitize legacy student records with format-specific decoding, reviewable PDF classification, and explicit archival handoffs.',
-    overview: 'Three source families, one archival workflow',
-    intro: 'Legacy record files, scanned paper, and microfiche require different preparation. Black Hole recovers structured records from legacy layouts. Microfiche prepares scanned pages, and Saved Paper Files learns document layouts and routes PDFs for review and filing.',
+    lead: 'Turning four decades of student records into structured data for transcripts and an archive portal.',
+    overview: 'Three formats across four decades',
+    intro: 'I decoded Black Hole records directly and preprocessed the two scanned collections for OCR. Since the data platform and portal both ran on Power Platform, I used Power Automate to send classified scans to Document Intelligence and deliver the extracted records to the portal.',
     architecture: 'From fixed-width records and scanned pages to archival output',
     systems: [
-      ['Black Hole', 'Decode each source against its declared layout', 'The parser uses format-specific headers and column offsets to assemble students and courses. Within each parsed input, it merges repeated identities by surname, given name and date of birth and avoids duplicate courses when merging. Unparsed lines go to a sidecar. A separate integration step reads CSVs from multiple inputs and rejects rows with the wrong field count. The merge validates row shape across files. Identity reconciliation happens within each parsed input.'],
-      ['Saved Paper Files', 'Study templates, classify prepared PDFs, then file them', 'PDF tools rasterize pages and support crop and cleanup before classification. Study persists named templates and can append samples. Process compares page features against the studied library with a 1.15 minimum confidence margin. It moves files into template, low-confidence, or unknown folders and appends a receipt with the candidate, margin, or error. Receive files reviewed documents into the configured final archive by template.'],
-      ['Automation boundary', 'Keep external extraction and orchestration explicit', 'Document Intelligence and Power Platform belong at the downstream handoff for document extraction and workflow automation. The available repository verifies the local preprocessing, classification, receipts and filing. The deployed cloud triggers, extraction schema and flow configuration are outside that source.'],
+      ['Black Hole', 'Decode the fields behind a transcript', 'Each parser recognizes student headers and the course rows that follow. It reconciles repeated records within a file, saves unparsed lines for review, and exports DOCX or CSV. Batch integration checks that each CSV row has 11 fields.'],
+      ['Microfiche', 'Find the overlaps before OCR', 'A width check flags unusually wide scans for inspection. Each flagged page keeps its source reference so the operator can crop the correct frame and trace it back to the original.'],
+      ['Saved Paper Files', 'Match the layout before extracting the grades', 'The classifier compares a page with studied examples and records its decision. Close matches go to review and unrecognized forms are held separately. Power Automate sends the classified documents on for OCR and delivers the resulting records to the portal.'],
     ],
     philosophy: 'Keep the source recoverable and the decisions reviewable',
     closing: 'Retain unparsed input, make confidence visible, and separate automated routing from final filing.',

@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.26.1
+Document version: 3.26.2
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer.
@@ -55,7 +55,9 @@ Viarc location copy identifies the transport used by the current app.
 Viarc uses the official iOS Default Icon Composer export at 512 × 512.
 Wave 1 owns its editorial stylesheet and browser entry point, preloads medium
 and semibold OpenAI Sans, and registers its surfaces with the glass sampler.
-Each page has three motivations, a thesis, diagram notes, numbered systems,
+Student Archives opens with Background and three dated accounts in the order
+Black Hole (1989–1994), Microfiche (1955–1969), Saved Paper Files (1969–1989).
+The other Wave 1 pages open with three motivations and a thesis. Each has diagram notes, numbered systems,
 an accessible specification tablist, four engineering highlights and philosophy
 tags. Demo playback uses the viewport-aware media loader and a rounded frame.
 Regenerate the three 2120 × 860 diagrams with
@@ -70,8 +72,10 @@ Source references for editorial review:
   `Sources/RecordsCore/{PDFOperations,PaperLibrary}.swift`, and
   `Sources/ClassifierCore/ClassifierCore.swift`. Batch CSV integration validates
   row width. Native record reconciliation occurs inside each parsed input.
-  Document Intelligence and Power Platform are described as external deployment
-  stages because their flow definitions are absent from the checked-out source.
+  The project author supplies the historical periods, the discovery of more than
+  300 paper layouts, and the proposed local OCR alternative. For the two scanned
+  collections, Power Automate orchestrated Document Intelligence extraction and
+  delivery to the Power Platform portal. Black Hole decoded DAT records directly.
 - Viarc: `docs/architecture.md`, `docs/location.md` and
   `app/Sources/RemoteControl/RemoteController.swift`. The demo's single-window
   path is documented at revision `9df8b33` in `docs/remote-control.md` and

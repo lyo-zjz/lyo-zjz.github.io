@@ -633,7 +633,12 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
     assert.match(video, /\sdata-src=/);
     assert.doesNotMatch(video, /\ssrc=|\bcontrols\b|\bautoplay\b/);
     assert.doesNotMatch(html, /data-lazy-videos|auvren-/);
-    for (const label of ['01 · Motivation', '02 · System Architecture', 'Engineering Philosophy']) assert.ok(html.includes(label));
+    if (assetSlug === 'student-archives') {
+      const overview = html.match(/id="overview"[\s\S]*?<\/section>/)[0];
+      assert.match(overview, /01 · Background[\s\S]+Black Hole \(1989–1994\)[\s\S]+Microfiche \(1955–1969\)[\s\S]+Saved Paper Files \(1969–1989\)/);
+      assert.match(overview, /more than 300 distinct layouts/);
+    }
+    for (const label of [assetSlug === 'student-archives' ? '01 · Background' : '01 · Motivation', '02 · System Architecture', 'Engineering Philosophy']) assert.ok(html.includes(label));
     assert.equal((html.match(/role="tab"/g) || []).length, 3);
     assert.equal((html.match(/role="tabpanel"/g) || []).length, 3);
     assert.equal((html.match(/<article>/g) || []).length, 4);
