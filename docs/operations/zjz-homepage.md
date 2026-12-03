@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.21.0
+Document version: 3.22.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -383,6 +383,76 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   behind Nodus—full-lifecycle systems engineering, tokenized plugin-level
   decomposition, and desk-free mobile control forged across `$175,000+` in
   equivalent token consumption—above the `ZJZ` and `All projects ↗` footer.
+
+### Auvren project detail page
+
+The `/projects/auvren/` (and `/project/auvren/`) detail document renders through
+`src/auvren-page.mjs` (called by `src/project-pages.mjs` for `slug === "auvren"`)
+with the shared base stylesheet `/project-homepage/detail.css`, dedicated
+`/project-homepage/auvren-detail.css`, and client module
+`/project-homepage/auvren-detail.mjs`.
+
+- **Chrome, Scroll & Visual System**: Share the exact Nodus and Logos light
+  editorial design system (`#ffffff` / `#f7f7f5` alternating bands, `OpenAI Sans`,
+  pure full-width Liquid Glass floating `<nav class="top-bar">` with five links
+  `Overview`, `Architecture`, `Systems`, `Philosophy`, `Projects`, `ZJZ`
+  breadcrumb and footer, and `Lenis` smooth scrolling with `scroll-behavior:
+  auto`). Admit `/project-homepage/detail-auvren.html` to `img-src 'self' data:`
+  in `src/handler.mjs` and register `.auvren-surface` and `.auvren-arch-stage` in
+  `bar-backdrop.mjs`.
+- **Hero, App Icon & Motivation (`#overview`)**: Pair the `Auvren` title with
+  the `512×512` Apple Icon Composer PNG (`/project-homepage/auvren/app-icon.png`)
+  and two anchor CTAs (`Inspect architecture ↓`, `Explore systems ↓`). Present
+  three direct motivation points: enterprise IAM products (`Okta`, cloud IAM)
+  target To-B teams while personal credential managers lag behind; consumer
+  vaults neglect modern native UI and ship inconsistent, low-resolution favicons
+  (the direct motivation behind sibling project `/projects/logos/`); and no
+  existing consumer vault combines zero-plaintext agent access with a unified
+  relationship graph across accounts, keys, wallets, bank cards, and bills.
+- **Full-Bleed Horizontal Notion-Style Agent Access Architecture (`#architecture`)**:
+  Render the source-backed **Archify 3.3.4** Agent Access architecture
+  (`docs/operations/auvren-architecture.archify.json`, pinned to Auvren commit
+  `eba3784fcb6ca7a76d1d1479de2b26e7ea4d54b6` with 25 verified source ranges) in
+  the exact panoramic left-to-right **pure Notion Mermaid monochrome** style
+  (`viewBox="0 0 2092 774"`, `#ffffff` canvas, sharp `rx="0"` `#eeeeee / #999999`
+  vertically centered nodes, bare top-centered Worker titles, and authentic
+  Apple iOS superellipse squircle icon on `Auvren`). Present the dual-worker
+  privilege separation (`Worker 1 · Decrypt Worker` holding KEK/D1/R2 custody
+  with zero third-party API egress vs `Worker 2 · Inject Worker` reachable only
+  over private Service Binding RPC with zero public routes and zero vault
+  access, executing `1,499` pre-configured providers / `16,921` actions across
+  `1,518` fingerprinted lazy ES modules with `AsyncLocalStorage` isolation, DoH
+  public-IP SSRF checks, and double-boundary secret scrubbing). Expand the baked
+  SVG (`/project-homepage/project-auvren-arch.svg`) full-bleed across `100vw`
+  with zero outer container card (clickable for full-screen lightbox zoom with
+  `Close` button and no boxed expand icon), alongside the matching interactive
+  Archify HTML viewer at `/project-homepage/auvren/system-architecture.html`
+  (`?theme=light`, strict two-script SHA-256 CSP, hydrated via
+  `docs/operations/auvren-system-architecture.sha256`).
+- **Four Systems Walkthrough (`#systems`) Using the 3 Existing Demo Assets**:
+  1. **Part 01 — Agent Access Live Flow (`#part-access`)**: Split showcase pairing
+     the looping iPhone recording (`/project-homepage/auvren/demo-agent-access.mp4`
+     + `.webp`) of an agent request triggering an iOS confirmation sheet and
+     fresh Face ID approval alongside key Agent Access invariants (`4 MCP Tools`,
+     `15-min Non-Sliding Window`, `Per-Op Vault Gate`, `Idempotent opID`,
+     `2× Secret Scrubbing`).
+  2. **Part 02 — Unified Credential Graph (`#part-graph`)**: Interactive
+     5-entity graph explorer (`Logins`, `Keys`, `Wallet`, `Cards`, `Recurrings`)
+     documenting the real encrypted relationship edges (`linked_account`,
+     `connected_account` with Logos artwork inheritance and Agent Access email
+     binding, `connected_card`, and cycle-checked acyclic SSO auth chains).
+  3. **Part 03 — Native SwiftUI & Logos Visual Unity (`#part-ui`)**: Two-phone
+     gallery featuring the remaining two demo captures
+     (`/project-homepage/auvren/ui-logins.webp` with standardized Logos vectors
+     and inline TOTP capsules, and `/project-homepage/auvren/ui-chexy.webp` with
+     artwork-matched vivid-diffusion native iOS 27 detail chrome), paired with
+     calm native design principles ("it is just a credential manager").
+  4. **Part 04 — Personal Spending & Health Rating (`#part-spending`)**:
+     Interactive personal heuristic evaluation preview combining **Financial
+     Health** and **Body Health** lenses over linked cards and recurring bills,
+     explicitly framed as a personal, non-clinical self-reflection signal.
+- **Closing Philosophy (`#philosophy`)**: Concise synthesis above the `ZJZ` and
+  `All projects ↗` footer.
 This presentation has no invented project descriptions.
 Unknown project paths stay 404. Do not change Workspace or VueLibre catalogue data,
 Selection, manufacture, publication, artwork, or running worker state.

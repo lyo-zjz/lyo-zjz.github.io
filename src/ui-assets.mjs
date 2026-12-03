@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import { auvrenSystemMap } from './auvren-page.mjs';
 import { nodusAppMap, nodusSystemMap } from './nodus-page.mjs';
 import { detailSlugs, renderProjectDetail, renderProjectPage } from './project-pages.mjs';
 
@@ -56,7 +57,7 @@ export function prepareUIAssets(input) {
   }
   for (const [path, asset] of mutable) {
     // Archify ships standalone documents with hash-authorized inline scripts.
-    if (path === nodusAppMap || path === nodusSystemMap || path.endsWith('.svg')) {
+    if (path === nodusAppMap || path === nodusSystemMap || path === auvrenSystemMap || path.endsWith('.svg')) {
       assets.set(path, { ...asset, revision });
       continue;
     }

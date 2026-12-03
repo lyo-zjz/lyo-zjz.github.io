@@ -8,7 +8,7 @@ import { staticAssetResponse } from '../src/static-asset.mjs';
 
 const uiFiles = [
   'index.html', 'projects.html', 'directory.mjs', 'media-loader.mjs', 'project-viewer.mjs', 'signature-font.css', 'style.css',
-  'detail.css', 'logos-detail.css', 'logos-detail.mjs', 'nodus-detail.css', 'nodus-detail.mjs', 'app.mjs', 'lenis.mjs', 'top-bar.mjs', 'bar-backdrop.mjs',
+  'detail.css', 'logos-detail.css', 'logos-detail.mjs', 'nodus-detail.css', 'nodus-detail.mjs', 'auvren-detail.css', 'auvren-detail.mjs', 'app.mjs', 'lenis.mjs', 'top-bar.mjs', 'bar-backdrop.mjs',
   'glasswork/material.css', 'glasswork/lens.mjs', 'glasswork/refract.mjs',
 ];
 const paintingPath = '/project-homepage/soft-horizon.webp';
@@ -50,9 +50,19 @@ const nodusDetailMedia = [
   ...['demo-ui-motion', 'demo-events', 'demo-files', 'demo-usage']
     .map((name) => [`/project-homepage/nodus/${name}.mp4`, 'video/mp4']),
 ];
+const auvrenSystemArchDiagram = '/project-homepage/project-auvren-arch.svg';
+const auvrenSystemMapPath = '/project-homepage/auvren/system-architecture.html';
+const auvrenDetailMedia = [
+  [auvrenSystemArchDiagram, 'image/svg+xml'],
+  ['/project-homepage/auvren/app-icon.png', 'image/png'],
+  ['/project-homepage/auvren/demo-agent-access.mp4', 'video/mp4'],
+  ['/project-homepage/auvren/demo-agent-access.webp', 'image/webp'],
+  ['/project-homepage/auvren/ui-logins.webp', 'image/webp'],
+  ['/project-homepage/auvren/ui-chexy.webp', 'image/webp'],
+];
 const directoryOnlyDemoMedia = [
   ...demoMedia('cartofolio'), ...demoMedia('swiftui-ios'), ...demoMedia('cards'), ...demoMedia('roven'),
-  [ragDiagram, 'image/svg+xml'], [logosWorkflowDiagram, 'image/svg+xml'], ...logosCatalogMedia, ...nodusDetailMedia,
+  [ragDiagram, 'image/svg+xml'], [logosWorkflowDiagram, 'image/svg+xml'], ...logosCatalogMedia, ...nodusDetailMedia, ...auvrenDetailMedia,
 ];
 const projectDemoMedia = [...homepageDemoMedia, ...directoryOnlyDemoMedia];
 const mediaBytes = new Map(await Promise.all([...visionMedia, ...projectDemoMedia].map(async ([path, type]) => [
@@ -82,6 +92,10 @@ for (const [ext, type] of [['html', 'text/html; charset=utf-8'], ['svg', 'image/
 }
 source.set(nodusSystemMapPath, {
   body: await readFile(new URL('../src/public' + nodusSystemMapPath, import.meta.url)),
+  type: 'text/html; charset=utf-8',
+});
+source.set(auvrenSystemMapPath, {
+  body: await readFile(new URL('../src/public' + auvrenSystemMapPath, import.meta.url)),
   type: 'text/html; charset=utf-8',
 });
 source.set(paintingPath, { body: painting, type: 'image/webp' });
@@ -202,7 +216,7 @@ test('project names are plain text and each demo has separate zoom and page cont
 });
 
 test('detail diagrams keep their full-size actions without boxed expand icons or close crosses', async () => {
-  for (const slug of ['nodus', 'logos', 'rag']) {
+  for (const slug of ['nodus', 'auvren', 'logos', 'rag']) {
     const html = await (await fetchPage('/projects/' + slug + '/')).text();
     assert.doesNotMatch(html, /class="diagram-expand"/);
     if (slug === 'rag') {
@@ -386,6 +400,53 @@ test('Nodus detail serves scroll-zoom architecture, 5 parts, simulated 80%/83% P
   assert.equal((await fetchPage('/project-homepage/nodus-detail.mjs')).status, 200);
 });
 
+test('Auvren detail serves full-bleed Agent Access dual-worker architecture, 3 demo assets, credential graph, and personal health rating', async () => {
+  const response = await fetchPage('/projects/auvren/');
+  assert.equal(response.status, 200);
+  const csp = response.headers.get('content-security-policy');
+  assert.match(csp, /img-src 'self' data:;/);
+  const html = await response.text();
+  assert.match(html, new RegExp(`/project-homepage/auvren-detail\\.css\\?ui=${revision}`));
+  assert.match(html, new RegExp(`/project-homepage/auvren-detail\\.mjs\\?ui=${revision}`));
+  assert.match(html, /<nav class="top-bar" aria-label="Sections">/);
+  assert.ok(html.includes('class="auvren-hero-icon"'), 'hero includes Auvren app icon PNG');
+  assert.ok(html.includes('1,499'), 'documents 1,499 pre-configured providers');
+  assert.ok(html.includes('Decrypt Worker') && html.includes('Inject Worker'), 'documents dual-worker Decrypt & Inject separation');
+  assert.ok(html.includes('id="auvren-graph-explorer"'), 'includes interactive 5-entity credential graph explorer');
+  assert.ok(html.includes('id="auvren-health-rating"'), 'includes personal Financial Health and Body Health rating');
+  assert.ok(html.includes('Financial Health') && html.includes('Body Health'));
+  assert.doesNotMatch(html, /<video[^>]*\bautoplay\b/, 'all Auvren videos lazy-load');
+
+  const archSpec = JSON.parse(await readFile(new URL('../docs/operations/auvren-architecture.archify.json', import.meta.url), 'utf8'));
+  const archSvg = mediaBytes.get(auvrenSystemArchDiagram).body.toString();
+  assert.match(archSvg, /viewBox="0 0 2092 774"/);
+  assert.match(archSvg, /data-quality-profile="standard"/);
+  assert.doesNotMatch(archSvg, /<script\b/i, 'baked Archify Auvren SVG carries no scripts');
+  assert.ok(archSvg.includes('#eeeeee') && archSvg.includes('#999999') && archSvg.includes('rx="0"'), 'Auvren Archify SVG uses pure Notion monochrome styling');
+  assert.doesNotMatch(archSvg, /viarc\.lyo\.dev|Oracle Chicago|127\.0\.0\.1:8791|dev\.lyo\.pass/i, 'Auvren SVG uses universal engineering naming');
+  for (const component of archSpec.components) {
+    assert.ok(archSvg.includes(`data-node-id="${component.id}"`), `Auvren Archify SVG contains ${component.id}`);
+  }
+
+  assert.ok(html.includes(`${auvrenSystemMapPath}?theme=light&amp;ui=${revision}`) || html.includes(`${auvrenSystemMapPath}?theme=light&ui=${revision}`), 'architecture links to light interactive Archify map');
+  const systemViewer = await fetchPage(auvrenSystemMapPath);
+  assert.equal(systemViewer.status, 200);
+  const systemViewerHtml = await systemViewer.text();
+  assert.equal(systemViewerHtml, source.get(auvrenSystemMapPath).body.toString());
+  assert.match(systemViewerHtml, /data-theme="light"/, 'interactive Auvren architecture defaults to light theme');
+  const systemScriptHashes = [...systemViewerHtml.matchAll(/<script>([\s\S]*?)<\/script>/g)]
+    .map(([, body]) => "'sha256-" + createHash('sha256').update(body).digest('base64') + "'");
+  assert.equal(systemScriptHashes.length, 2);
+  assert.ok(systemViewer.headers.get('content-security-policy').includes('script-src ' + systemScriptHashes.join(' ') + ';'));
+
+  for (const [mediaPath] of auvrenDetailMedia) {
+    assert.ok(html.includes(`${mediaPath}?v=${mediaVersions.get(mediaPath)}`), `HTML includes hashed ${mediaPath}`);
+    assert.equal((await fetchPage(mediaPath)).status, 200, mediaPath);
+  }
+  assert.equal((await fetchPage('/project-homepage/auvren-detail.css')).status, 200);
+  assert.equal((await fetchPage('/project-homepage/auvren-detail.mjs')).status, 200);
+});
+
 test('the 1080p AV1 project demos fit within each existing 720p transfer budget', () => {
   for (const slug of ['student-archives', 'nodus', 'auvren', 'viarc', 'ios-ota', 'cartofolio', 'swiftui-ios', 'cards', 'roven']) {
     const stem = '/project-homepage/project-' + slug;
@@ -407,7 +468,7 @@ test('each project detail has both route prefixes, slash forms, and synced demo'
         assert.ok(expected.includes(path + '?v=' + mediaVersions.get(path)), 'Detail rendition ' + path);
       }
     }
-    if (['auvren', 'viarc', 'ios-ota', 'cartofolio', 'swiftui-ios', 'cards', 'roven'].includes(slug)) {
+    if (['viarc', 'ios-ota', 'cartofolio', 'swiftui-ios', 'cards', 'roven'].includes(slug)) {
       for (const [path] of demoMedia(slug)) {
         assert.ok(expected.includes(path + '?v=' + mediaVersions.get(path)), 'Detail rendition ' + path);
       }

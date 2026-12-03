@@ -1,4 +1,5 @@
 import { isImmutableStatic, isMutableUI } from './ui-assets.mjs';
+import { auvrenSystemMap } from './auvren-page.mjs';
 import { nodusAppMap, nodusAppPreview, nodusSystemMap } from './nodus-page.mjs';
 import { detailSlugs, projectMediaPaths } from './project-pages.mjs';
 
@@ -14,6 +15,8 @@ const files = new Set([
   '/project-homepage/logos-detail.mjs',
   '/project-homepage/nodus-detail.css',
   '/project-homepage/nodus-detail.mjs',
+  '/project-homepage/auvren-detail.css',
+  '/project-homepage/auvren-detail.mjs',
   ...detailSlugs.map((slug) => `/project-homepage/detail-${slug}.html`),
   '/project-homepage/index.html',
   '/project-homepage/style.css',
@@ -69,7 +72,7 @@ export function createHandler() {
       response.headers.set('cache-control', cacheControl);
       response.headers.set('x-content-type-options', 'nosniff');
       response.headers.set('referrer-policy', 'strict-origin-when-cross-origin');
-      const imageSource = ['/project-homepage/index.html', '/project-homepage/projects.html', '/project-homepage/detail-logos.html', '/project-homepage/detail-nodus.html'].includes(url.pathname)
+      const imageSource = ['/project-homepage/index.html', '/project-homepage/projects.html', '/project-homepage/detail-logos.html', '/project-homepage/detail-nodus.html', '/project-homepage/detail-auvren.html'].includes(url.pathname)
         ? "'self' data:"
         : "'self'";
       const fontSource = url.pathname === '/project-homepage/index.html'
@@ -85,9 +88,9 @@ export function createHandler() {
         'content-security-policy',
         `default-src 'self'; script-src 'self'; style-src 'self'; font-src ${fontSource}; img-src ${imageSource}; object-src 'none';${frameSource} base-uri 'self'; frame-ancestors 'none'`
       );
-      if (url.pathname === nodusAppMap || url.pathname === nodusSystemMap || url.pathname === nodusAppPreview) {
+      if (url.pathname === nodusAppMap || url.pathname === nodusSystemMap || url.pathname === nodusAppPreview || url.pathname === auvrenSystemMap) {
         // These are the two executable blocks in the reviewed Archify viewer.
-        const scripts = url.pathname === nodusAppMap || url.pathname === nodusSystemMap
+        const scripts = url.pathname === nodusAppMap || url.pathname === nodusSystemMap || url.pathname === auvrenSystemMap
           ? "'sha256-2bHRpy6NCJnBMLP1uWLpzCNclUMg79W5Fzj8fNLlOAI=' 'sha256-NiNb5McdHm9KBxit7j5gR2lVDAyO1JDfT3Uv5vwWggo='"
           : "'none'";
         response.headers.set('content-security-policy',
