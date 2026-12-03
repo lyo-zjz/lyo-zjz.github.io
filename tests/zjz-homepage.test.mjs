@@ -331,9 +331,11 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   const engine = html.match(/id="engine"[\s\S]*?<\/section>/)[0];
   assert.deepEqual([...engine.matchAll(/<h3>([^<]+)<\/h3>/g)].map(m => m[1]), ['Choose the scale','Read the silhouette','Find the visual center']);
   assert.doesNotMatch(engine, /Gradient-Aware Field Isolation|Measure three spans|>Longest<|>Horizontal<|>Vertical</i);
-  assert.match(engine, /74\.0%[\s\S]*83\.5%/);
+  assert.match(engine, /starting optical size[\s\S]*up or down a tier/);
+  assert.doesNotMatch(engine, /\d%|engine-open-gauge|open-ring gauge/i);
   assert.match(engine, /outer contour[\s\S]*convex hull/i);
-  assert.match(engine, /fits a circle to the surviving arc/);
+  assert.match(engine, /placement of asymmetric marks/);
+  assert.match(engine, /M -18 -28 L 29 0 L -18 28 Z/);
   const workflow = html.match(/id="workflow"[\s\S]*?<\/section>/)[0];
   assert.match(workflow, /class="logos-workflow-frame" data-workflow-pan/);
   assert.match(svg, /Industry · Category · Brand name/);
@@ -341,7 +343,8 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   assert.match(html, /<figure class="logos-demo-shell">/);
   assert.match(html, /<iframe id="logos-live-catalog"[^>]+ inert><\/iframe>/);
   assert.match(html, /aria-controls="logos-live-catalog"/);
-  assert.ok(workflow.includes(logosSystemMapPath + '?theme=light&ui=' + revision));
+  assert.ok(!workflow.includes(logosSystemMapPath));
+  assert.doesNotMatch(workflow, /Explore interactive map/);
   const spec = JSON.parse(await readFile(new URL('../docs/operations/logos-workflow.archify.json', import.meta.url), 'utf8'));
   assert.deepEqual(connections.map(([,a,,b]) => a+'-'+b).sort(), spec.connections.map(e => e.id).sort());
   assert.match(spec.meta.repository.revision, /^[a-f0-9]{40}$/);

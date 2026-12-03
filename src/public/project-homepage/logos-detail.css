@@ -581,19 +581,19 @@ html:has(.logos-page) {
 .logos-engine-item p { margin: .7em 0 0; font-size: clamp(1rem,1.2vw,1.15rem); line-height: 1.5; color: var(--muted); }
 .logos-engine-item svg { display: block; width: 100%; height: auto; }
 .logos-engine-item .engine-guide { fill: none; stroke: #a4a4a0; stroke-width: 1.25; }
-.logos-engine-item .engine-axis { fill: none; stroke: #888; stroke-width: 1.5; }
 .logos-engine-item svg text { text-anchor: middle; font: 14px "OpenAI Sans",sans-serif; fill: #363633; }
-/* Match the other architecture previews, and fit the full drawing below its heading. */
+/* Enlarge the workflow within the space below the section heading. */
 #workflow {
   display: flex;
   flex-direction: column;
   max-height: calc(100svh - var(--bar-clearance));
   box-sizing: border-box;
-  padding-block: 5svh;
+  padding-block: 1.8svh;
 }
 #workflow > .logos-container { flex: none; }
+#workflow .logos-section-header { margin-bottom: clamp(1rem, 2.5svh, 2rem); }
 .logos-workflow-frame {
-  width: 100%; height: max(24rem, 38.25vw); min-height: 0;
+  width: 100%; height: calc(max(24rem, 38.25vw) + 7.5rem); min-height: 0;
   container-type: size; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain;
 }
 .logos-workflow-trigger {
@@ -601,6 +601,8 @@ html:has(.logos-page) {
   padding: 0; border: 0; background: #fff; cursor: grab;
 }
 .logos-workflow-svg { display: block; height: 100%; width: auto; max-width: none; }
+[data-workflow-pan] { scrollbar-width: none; }
+[data-workflow-pan]::-webkit-scrollbar { display: none; }
 [data-workflow-pan] img { user-select: none; -webkit-user-drag: none; }
 [data-workflow-pan][data-dragging], [data-workflow-pan][data-dragging] button { cursor: grabbing; }
 .logos-workflow-trigger:focus-visible { outline: 2px solid var(--ink); outline-offset: -3px; }

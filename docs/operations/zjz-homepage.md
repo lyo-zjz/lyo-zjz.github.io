@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.34.5
+Document version: 3.34.6
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -398,10 +398,11 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   `Store App Icons`. Keep strict `img-src 'self' data:` CSP on
   `/project-homepage/detail-logos.html` so all bundled SVGs and the Liquid Glass
   displacement lens load with zero external image dependencies.
-- **03 · Optical engine**. Three illustrated steps explain class-based starting tiers and
-  shape-based adjustments (a round or sharp-square symbol on Circle), outer
-  contour, enclosed area and convex hull, then visual centering using a fitted
-  arc or the structural body of an asymmetric mark. Use a wide desktop layout and stack the steps on mobile.
+- **03 · Optical engine**. Show how logo type sets the starting optical size,
+  how shape and surface rules adjust the tier, and how the engine measures the
+  contour, enclosed area and convex hull. Explain visual centering for asymmetric
+  marks using the original Source → Refit triangle illustration. Keep the three
+  explanations general and stack them on mobile.
 - **04 · Workflow**. Render a source-backed Archify 3.3.4 map, in the same light
   monochrome treatment as Nodus and Auvren. Preserve the four original groups,
   19 stages and their review loops: rank registry and dispatch; four discovery
@@ -410,14 +411,14 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   specification feedback. Append two nodes after publication in the review group:
   check Industry, Category and canonical Brand name, then screen the whole
   catalog and bind only verified same-brand, same-artwork recipients.
-  Size the inline drawing like the Auvren architecture preview (about 550px tall
-  at 1440px wide and 384px on a portrait phone). Cap its height in shorter windows
-  so the section heading and complete drawing fit below navigation. Preserve
-  the SVG aspect ratio. The dialog uses the space below its Close bar and opens
-  at the same relative horizontal position. The diagram alone pans with a horizontal gesture, Shift-wheel,
-  mouse drag or arrow keys. Vertical article scrolling also works over the drawing.
-  The same drawing opens in a full-screen dialog. The separate interactive map
-  supports source inspection. Regenerate the viewer from
+  Target a diagram height of about 671px at 1440px wide and 504px on a portrait
+  phone. Cap its height in shorter windows so the heading and complete drawing fit
+  below navigation. Preserve the SVG aspect ratio. Both the inline drawing and
+  the full-screen dialog support horizontal pan with hidden scrollbars. Readers
+  can drag, swipe, Shift-wheel or use the arrow keys. Vertical article scrolling
+  also works over the inline drawing. Clicking the diagram opens it at the same
+  relative horizontal position. This is the only map action in the section.
+  Regenerate the source-inspection viewer from
   `docs/operations/logos-workflow.archify.json` with `archify finalize architecture`
   against the pinned Logos revision, export the light SVG and pass both exports to
   `python3 docs/operations/prepare-logos-workflow.py`. For a fresh checkout,
