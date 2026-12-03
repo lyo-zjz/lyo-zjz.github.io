@@ -1,3 +1,4 @@
+import { topBarNav } from './editorial-navigation.mjs';
 export const auvrenSystemMap = '/project-homepage/auvren/system-architecture.html';
 export const auvrenSystemArchDiagram = '/project-homepage/project-auvren-arch.svg';
 
@@ -114,23 +115,6 @@ function esc(value) {
     .replaceAll('>', '&gt;')
     .replaceAll('"', '&quot;')
     .replaceAll("'", '&#39;');
-}
-
-export function topBarNav() {
-  const link = (href, label) =>
-    `<a href="${href}"><span class="top-bar-label"><span>${esc(label)}</span><span aria-hidden="true">${esc(label)}</span></span></a>`;
-  return `<nav class="top-bar" aria-label="Sections">
-    <div class="top-bar-glass-mask" aria-hidden="true"><div class="top-bar-glass"></div></div>
-    <div class="top-bar-group">
-      ${link('#overview', 'Overview')}
-      ${link('#architecture', 'Architecture')}
-      ${link('#systems', 'Systems')}
-    </div>
-    <div class="top-bar-group">
-      ${link('#philosophy', 'Philosophy')}
-      ${link('/projects/', 'Projects')}
-    </div>
-  </nav>`;
 }
 
 function renderGraphExplorer() {
@@ -270,7 +254,7 @@ function renderHealthRatingWidget() {
 
 export function renderAuvrenDetail(project) {
   return `<!doctype html>
-<html lang="en" data-lazy-videos="manual">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">

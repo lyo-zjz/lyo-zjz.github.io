@@ -8,7 +8,7 @@ import { staticAssetResponse } from '../src/static-asset.mjs';
 
 const uiFiles = [
   'index.html', 'projects.html', 'directory.mjs', 'media-loader.mjs', 'project-viewer.mjs', 'signature-font.css', 'style.css',
-  'detail.css', 'logos-detail.css', 'logos-detail.mjs', 'nodus-detail.css', 'nodus-detail.mjs', 'auvren-detail.css', 'auvren-detail.mjs', 'app.mjs', 'lenis.mjs', 'top-bar.mjs', 'bar-backdrop.mjs',
+  'detail.css', 'logos-detail.css', 'logos-detail.mjs', 'nodus-detail.css', 'nodus-detail.mjs', 'auvren-detail.css', 'auvren-detail.mjs', 'wave-one-detail.css', 'wave-one-detail.mjs', 'editorial-detail.mjs', 'app.mjs', 'lenis.mjs', 'top-bar.mjs', 'bar-backdrop.mjs',
   'glasswork/material.css', 'glasswork/lens.mjs', 'glasswork/refract.mjs',
 ];
 const paintingPath = '/project-homepage/soft-horizon.webp';
@@ -61,9 +61,9 @@ const auvrenDetailMedia = [
   ['/project-homepage/auvren/ui-chexy.webp', 'image/webp'],
 ];
 const waveOne = [
-  ['manitoba-student-archives', 'student-archives', 632, /Black Hole[\s\S]*Saved Paper Files[\s\S]*Document Intelligence[\s\S]*Power Platform/],
-  ['viarc', 'viarc', 632, /Private mesh[\s\S]*Remote control[\s\S]*Phone window mode[\s\S]*Location control/],
-  ['ios-ota', 'ios-ota', 480, /Remote installation[\s\S]*Remote control[\s\S]*Live debugging/],
+  ['manitoba-student-archives', 'student-archives', 860, /Black Hole[\s\S]*Saved Paper Files[\s\S]*Document Intelligence[\s\S]*Power Platform/],
+  ['viarc', 'viarc', 860, /Private Mesh[\s\S]*Remote Control[\s\S]*Host-Backed Location/],
+  ['ios-ota', 'ios-ota', 860, /Remote Installation[\s\S]*Remote Control[\s\S]*Live Debugging/],
 ];
 const waveOneAssets = [
   ...waveOne.map(([, name]) => [`/project-homepage/project-${name}-architecture.svg`, 'image/svg+xml']),
@@ -599,25 +599,25 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
       }
     }
     assert.doesNotMatch(html, privateDeployment);
-    assert.equal([...html.matchAll(/<script\b[^>]*\bsrc="\/project-homepage\/auvren-detail\.mjs[^"]*"[^>]*><\/script>/g)].length, 1);
+    assert.equal([...html.matchAll(/<script\b[^>]*\bsrc="\/project-homepage\/wave-one-detail\.mjs[^"]*"[^>]*><\/script>/g)].length, 1);
     assert.doesNotMatch(html, /<script(?![^>]*\bsrc=)|\bautoplay\b|class="[^"]*diagram-expand/);
     assert.match(html, /<button[^>]+class="diagram-close"[^>]*>Close<\/button>/);
     const sections = html.match(/<nav class="top-bar"[\s\S]*?<\/nav>/)[0];
     assert.deepEqual([...sections.matchAll(/<a href="([^"]+)"/g)].map(([, href]) => href),
       ['#overview', '#architecture', '#systems', '#philosophy', '/projects/']);
     const architecture = html.match(/<section[^>]+id="architecture"[\s\S]*?<\/section>/)[0];
-    assert.match(architecture, /<\/div>\s*<div class="auvren-arch-stage"/);
+    assert.match(architecture, /<\/div>\s*<div class="editorial-arch-stage"/);
     const svgPath = `/project-homepage/project-${assetSlug}-architecture.svg`;
     assert.ok(architecture.includes(svgPath + '?v=' + mediaVersions.get(svgPath)));
     const diagram = await fetchPage(svgPath);
     assert.equal(diagram.status, 200);
     assert.equal(diagram.headers.get('content-type'), 'image/svg+xml');
     const svg = await diagram.text();
-    assert.match(svg, new RegExp(`viewBox="0 0 1600 ${height}"`));
+    assert.match(svg, new RegExp(`viewBox="0 0 2120 ${height}"`));
     assert.match(svg, expectedWorkflow);
     assert.doesNotMatch(svg, /<script\b|foreignObject|<filter\b|<pattern\b|\bon\w+=|drop-shadow/i);
     assert.doesNotMatch(svg, privateDeployment);
-    assert.match(svg, /<rect width="1600" height="\d+" fill="#ffffff"/);
+    assert.match(svg, /<rect width="2120" height="\d+" fill="#ffffff"/);
     assert.doesNotMatch(svg, /rx="[^0]/);
     assert.match(svg, /rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/);
     assert.match(svg, /rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/);
@@ -625,7 +625,25 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
     assert.match(svg, /text-anchor="middle"/);
     const video = html.match(/<video\b[^>]*>/)[0];
     assert.match(video, /\sdata-src=/);
-    assert.doesNotMatch(video, /\ssrc=/);
+    assert.doesNotMatch(video, /\ssrc=|\bcontrols\b|\bautoplay\b/);
+    assert.doesNotMatch(html, /data-lazy-videos|auvren-/);
+    for (const label of ['01 · Motivation', '02 · System Architecture', 'Engineering Philosophy']) assert.ok(html.includes(label));
+    assert.equal((html.match(/role="tab"/g) || []).length, 3);
+    assert.equal((html.match(/role="tabpanel"/g) || []).length, 3);
+    assert.equal((html.match(/<article>/g) || []).length, 4);
+    for (const weight of ['medium','semibold']) assert.ok(html.includes('rel="preload" href="/project-homepage/openai-sans-v2-' + weight));
+    const topology = {
+      'student-archives': [['parser','sidecar'],['library','classifier'],['classifier','matched'],['classifier','low'],['classifier','unknown'],['classifier','receipt'],['archive','external']],
+      viarc: [['viarc','packet'],['viarc','admit'],['viarc','map'],['host','keyframe'],['readback','map']],
+      'ios-ota': [['bundle','bridge'],['plan','bridge'],['request','bridge'],['bridge','validator'],['bridge','dispatch'],['bridge','instruments'],['phone','identity'],['phone','report'],['phone','stream']],
+    };
+    for (const [from,to] of topology[assetSlug]) assert.ok(svg.includes(`data-from="${from}" data-to="${to}"`));
+    const ids = [...svg.matchAll(/class="node" id="([^"]+)"/g)].map(match => match[1]);
+    assert.equal(ids.length, new Set(ids).size);
+    if (slug === 'viarc') {
+      assert.match(svg, /<image[^>]+href="data:image\/png;base64,/);
+      assert.match(diagram.headers.get('content-security-policy'), /img-src 'self' data:;/);
+    }
     for (const [path, type] of demoMedia(assetSlug)) {
       assert.ok(video.includes(path + '?v=' + mediaVersions.get(path)));
       const media = await fetchPage(path, 'HEAD');
@@ -635,7 +653,7 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
     }
     if (slug === 'viarc') {
       const iconPath = '/project-homepage/viarc/app-icon.png';
-      assert.match(html, /class="auvren-hero-icon"[^>]* width="512" height="512"/);
+      assert.match(html, /class="editorial-hero-icon"[^>]* width="512" height="512"/);
       const icon = await fetchPage(iconPath);
       assert.equal(icon.status, 200);
       assert.equal(icon.headers.get('content-type'), 'image/png');

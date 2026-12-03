@@ -1,158 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" role="img" aria-labelledby="title">
-  <title id="title">Three workflows through one verified device session</title>
-  <rect width="1600" height="480" fill="#ffffff"/>
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto">
-      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#444444"/>
-    </marker>
-  </defs>
-  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#222222">
-  <g class="lane">
-    <rect x="22" y="16" width="1556" height="134" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/>
-    <text x="800" y="41" dominant-baseline="central" font-size="18" font-weight="600">Remote installation</text>
-    <g class="node">
-      <rect x="46" y="65" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-      <text x="162" y="88" dominant-baseline="central" font-size="17" font-weight="600">Xcode output</text>
-      <text x="162" y="107" dominant-baseline="central" font-size="14">Signed app bundle</text>
-    </g>
-    <g class="node">
-      <rect x="365" y="65" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-      <text x="481" y="88" dominant-baseline="central" font-size="17" font-weight="600">Validate bundle</text>
-      <text x="481" y="107" dominant-baseline="central" font-size="14">Signature and identity</text>
-    </g>
-    <g class="node">
-      <rect x="684" y="65" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-      <text x="800" y="88" dominant-baseline="central" font-size="17" font-weight="600">Paired bridge</text>
-      <text x="800" y="107" dominant-baseline="central" font-size="14">Device service discovery</text>
-    </g>
-    <g class="node">
-      <rect x="1003" y="65" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-      <text x="1119" y="88" dominant-baseline="central" font-size="17" font-weight="600">Stage and install</text>
-      <text x="1119" y="107" dominant-baseline="central" font-size="14">AFC and InstallationProxy</text>
-    </g>
-    <g class="node">
-      <rect x="1322" y="65" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-      <text x="1438" y="88" dominant-baseline="central" font-size="17" font-weight="600">Read back identity</text>
-      <text x="1438" y="107" dominant-baseline="central" font-size="14">Bundle, version, build</text>
-    </g>
-    <g class="edge">
-      <path d="M 278 97 H 363" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
-      <rect x="286.5" y="77" width="68" height="15" fill="#ffffff"/>
-      <text x="320.5" y="84.5" dominant-baseline="central" font-size="12">build</text>
-    </g>
-    <g class="edge">
-      <path d="M 597 97 H 682" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
-      <rect x="605.5" y="77" width="68" height="15" fill="#ffffff"/>
-      <text x="639.5" y="84.5" dominant-baseline="central" font-size="12">submit</text>
-    </g>
-    <g class="edge">
-      <path d="M 916 97 H 1001" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
-      <rect x="924.5" y="77" width="68" height="15" fill="#ffffff"/>
-      <text x="958.5" y="84.5" dominant-baseline="central" font-size="12">stage</text>
-    </g>
-    <g class="edge">
-      <path d="M 1235 97 H 1320" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
-      <rect x="1243.5" y="77" width="68" height="15" fill="#ffffff"/>
-      <text x="1277.5" y="84.5" dominant-baseline="central" font-size="12">verify</text>
-    </g>
-  </g>
-  <g class="lane">
-    <rect x="22" y="168" width="1556" height="134" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/>
-    <text x="800" y="193" dominant-baseline="central" font-size="18" font-weight="600">Remote control</text>
-    <g class="node">
-      <rect x="46" y="217" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-      <text x="162" y="240" dominant-baseline="central" font-size="17" font-weight="600">Signed XCTest</text>
-      <text x="162" y="259" dominant-baseline="central" font-size="14">Methods or test plan</text>
-    </g>
-    <g class="node">
-      <rect x="365" y="217" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-      <text x="481" y="240" dominant-baseline="central" font-size="17" font-weight="600">Paired bridge</text>
-      <text x="481" y="259" dominant-baseline="central" font-size="14">Same device session</text>
-    </g>
-    <g class="node">
-      <rect x="684" y="217" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-      <text x="800" y="240" dominant-baseline="central" font-size="17" font-weight="600">Native XCTest runner</text>
-      <text x="800" y="259" dominant-baseline="central" font-size="14">Execute UI interactions</text>
-    </g>
-    <g class="node">
-      <rect x="1003" y="217" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-      <text x="1119" y="240" dominant-baseline="central" font-size="17" font-weight="600">Capture frames</text>
-      <text x="1119" y="259" dominant-baseline="central" font-size="14">PNG and attachments</text>
-    </g>
-    <g class="node">
-      <rect x="1322" y="217" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-      <text x="1438" y="240" dominant-baseline="central" font-size="17" font-weight="600">Collect outcomes</text>
-      <text x="1438" y="259" dominant-baseline="central" font-size="14">JSON and JUnit</text>
-    </g>
-    <g class="edge">
-      <path d="M 278 249 H 363" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
-      <rect x="286.5" y="229" width="68" height="15" fill="#ffffff"/>
-      <text x="320.5" y="236.5" dominant-baseline="central" font-size="12">select</text>
-    </g>
-    <g class="edge">
-      <path d="M 597 249 H 682" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
-      <rect x="605.5" y="229" width="68" height="15" fill="#ffffff"/>
-      <text x="639.5" y="236.5" dominant-baseline="central" font-size="12">dispatch</text>
-    </g>
-    <g class="edge">
-      <path d="M 916 249 H 1001" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
-      <rect x="924.5" y="229" width="68" height="15" fill="#ffffff"/>
-      <text x="958.5" y="236.5" dominant-baseline="central" font-size="12">exercise</text>
-    </g>
-    <g class="edge">
-      <path d="M 1235 249 H 1320" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
-      <rect x="1243.5" y="229" width="68" height="15" fill="#ffffff"/>
-      <text x="1277.5" y="236.5" dominant-baseline="central" font-size="12">report</text>
-    </g>
-  </g>
-  <g class="lane">
-    <rect x="22" y="320" width="1556" height="134" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/>
-    <text x="800" y="345" dominant-baseline="central" font-size="18" font-weight="600">Live debugging</text>
-    <g class="node">
-      <rect x="46" y="369" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-      <text x="162" y="392" dominant-baseline="central" font-size="17" font-weight="600">Diagnostic request</text>
-      <text x="162" y="411" dominant-baseline="central" font-size="14">App or device metric</text>
-    </g>
-    <g class="node">
-      <rect x="365" y="369" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-      <text x="481" y="392" dominant-baseline="central" font-size="17" font-weight="600">Paired bridge</text>
-      <text x="481" y="411" dominant-baseline="central" font-size="14">Inner service lifetime</text>
-    </g>
-    <g class="node">
-      <rect x="684" y="369" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-      <text x="800" y="392" dominant-baseline="central" font-size="17" font-weight="600">Instruments</text>
-      <text x="800" y="411" dominant-baseline="central" font-size="14">Resolve PID and sample</text>
-    </g>
-    <g class="node">
-      <rect x="1003" y="369" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-      <text x="1119" y="392" dominant-baseline="central" font-size="17" font-weight="600">Stream observations</text>
-      <text x="1119" y="411" dominant-baseline="central" font-size="14">Bounded JSON lines</text>
-    </g>
-    <g class="node">
-      <rect x="1322" y="369" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-      <text x="1438" y="392" dominant-baseline="central" font-size="17" font-weight="600">Coverage summary</text>
-      <text x="1438" y="411" dominant-baseline="central" font-size="14">Counts and drops</text>
-    </g>
-    <g class="edge">
-      <path d="M 278 401 H 363" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
-      <rect x="286.5" y="381" width="68" height="15" fill="#ffffff"/>
-      <text x="320.5" y="388.5" dominant-baseline="central" font-size="12">request</text>
-    </g>
-    <g class="edge">
-      <path d="M 597 401 H 682" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
-      <rect x="605.5" y="381" width="68" height="15" fill="#ffffff"/>
-      <text x="639.5" y="388.5" dominant-baseline="central" font-size="12">open</text>
-    </g>
-    <g class="edge">
-      <path d="M 916 401 H 1001" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
-      <rect x="924.5" y="381" width="68" height="15" fill="#ffffff"/>
-      <text x="958.5" y="388.5" dominant-baseline="central" font-size="12">emit</text>
-    </g>
-    <g class="edge">
-      <path d="M 1235 401 H 1320" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
-      <rect x="1243.5" y="381" width="68" height="15" fill="#ffffff"/>
-      <text x="1277.5" y="388.5" dominant-baseline="central" font-size="12">summarize</text>
-    </g>
-  </g>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="2120" height="860" viewBox="0 0 2120 860" role="img" aria-labelledby="title">
+<title id="title">iOS OTA · one paired bridge for install, control and debugging</title><rect width="2120" height="860" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#444444"/></marker></defs>
+<g font-family="Arial, sans-serif" text-anchor="middle" dominant-baseline="central" fill="#222222">
+<g class="region"><rect x="690" y="36" width="1084" height="200" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/><text x="1232" y="60" font-size="22" font-weight="600">Remote Installation</text></g>
+<g class="region"><rect x="690" y="310" width="1084" height="202" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/><text x="1232" y="334" font-size="22" font-weight="600">Remote Control</text></g>
+<g class="region"><rect x="690" y="577" width="1084" height="206" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/><text x="1232" y="601" font-size="22" font-weight="600">Live Debugging</text></g>
+<path class="edge" data-from="bundle" data-to="bridge" d="M 267 149 H 460 V 360" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="plan" data-to="bridge" d="M 267 429 H 303" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="request" data-to="bridge" d="M 267 704 H 460 V 498" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="bridge" data-to="validator" d="M 617 429 H 651 V 149 H 727.5" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="bridge" data-to="dispatch" d="M 617 429 H 727" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="bridge" data-to="instruments" d="M 617 429 H 651 V 704 H 707.5" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="validator" data-to="install" d="M 958.5 149 H 1046" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="dispatch" data-to="runner" d="M 959 429 H 1047" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="instruments" data-to="pid" d="M 926.5 704 H 966.5" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="pid" data-to="stream" d="M 1173.5 704 H 1214" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="stream" data-to="summary" d="M 1466 704 H 1503" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="install" data-to="phone" d="M 1175 113 V 93 H 2024 V 371" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="phone" data-to="identity" d="M 1960 371 V 149 H 1728.5" fill="none" stroke="#666666" stroke-width="1.4" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<path class="edge" data-from="runner" data-to="phone" d="M 1175 393 V 365 H 1880 V 371" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="phone" data-to="report" d="M 1807 429 H 1728.5" fill="none" stroke="#666666" stroke-width="1.4" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<path class="edge" data-from="pid" data-to="phone" d="M 1070 668 V 637 H 1888 V 487" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="phone" data-to="stream" d="M 2015 487 V 750 H 1340 V 740" fill="none" stroke="#666666" stroke-width="1.4" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<g class="node" id="bundle"><rect x="23" y="113" width="244" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="145" y="149" font-size="18" font-weight="600">Signed App Bundle</text>
+      </g>
+<g class="node" id="plan"><rect x="23" y="393" width="244" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="145" y="429" font-size="18" font-weight="600">Signed XCTest / Test Plan</text>
+      </g>
+<g class="node" id="request"><rect x="23" y="668" width="244" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="145" y="704" font-size="18" font-weight="600">Diagnostic Request</text>
+      </g>
+<g class="node" id="bridge"><rect x="303" y="360" width="314" height="138" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="460" y="397.5" font-size="18" font-weight="600">Paired macOS Bridge Daemon</text>
+      <text x="460" y="418.5" font-size="15">Owner-only Unix socket</text>
+<text x="460" y="439.5" font-size="15">Serialized queue</text>
+<text x="460" y="460.5" font-size="15">Persistent RemotePairing tunnel</text></g>
+<g class="node" id="validator"><rect x="727.5" y="113" width="231" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="843" y="149" font-size="18" font-weight="600">Bundle Validator</text>
+      </g>
+<g class="node" id="install"><rect x="1046" y="113" width="258" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1175" y="149" font-size="18" font-weight="600">AFC + InstallationProxy</text>
+      </g>
+<g class="node" id="identity"><rect x="1419.5" y="113" width="309" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1574" y="138.5" font-size="18" font-weight="600">Verified Identity Readback</text>
+      <text x="1574" y="159.5" font-size="15">Bundle identifier · version · build</text></g>
+<g class="node" id="dispatch"><rect x="727" y="393" width="232" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="843" y="429" font-size="18" font-weight="600">XCTest Dispatcher</text>
+      </g>
+<g class="node" id="runner"><rect x="1047" y="393" width="256" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1175" y="418.5" font-size="18" font-weight="600">Native XCTest Runner</text>
+      <text x="1175" y="439.5" font-size="15">Tap · swipe · scroll</text></g>
+<g class="node" id="report"><rect x="1419.5" y="393" width="309" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1574" y="429" font-size="18" font-weight="600">PNG Frames &amp; JUnit Report</text>
+      </g>
+<g class="node" id="instruments"><rect x="707.5" y="668" width="219" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="817" y="704" font-size="18" font-weight="600">Instruments Client</text>
+      </g>
+<g class="node" id="pid"><rect x="966.5" y="668" width="207" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1070" y="704" font-size="18" font-weight="600">PID Resolution</text>
+      </g>
+<g class="node" id="stream"><rect x="1214" y="668" width="252" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1340" y="693.5" font-size="18" font-weight="600">Bounded JSON Stream</text>
+      <text x="1340" y="714.5" font-size="15">CPU · RAM · FPS · network</text></g>
+<g class="node" id="summary"><rect x="1503" y="668" width="254" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1630" y="704" font-size="18" font-weight="600">Coverage &amp; Drop Summary</text>
+      </g>
+<g class="node" id="phone"><rect x="1807" y="371" width="266" height="116" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1940" y="418.5" font-size="18" font-weight="600">Paired iPhone</text>
+      <text x="1940" y="439.5" font-size="15">Verified device identity</text></g>
+<g class="edge-label"><rect x="1522" y="83" width="136" height="20" fill="#ffffff"/><text x="1590" y="93" font-size="14">install request</text></g>
+<g class="edge-label"><rect x="1778" y="139" width="80" height="20" fill="#ffffff"/><text x="1818" y="149" font-size="14">readback</text></g>
+<g class="edge-label"><rect x="1494" y="355" width="112" height="20" fill="#ffffff"/><text x="1550" y="365" font-size="14">execute test</text></g>
+<g class="edge-label"><rect x="1446" y="627" width="168" height="20" fill="#ffffff"/><text x="1530" y="637" font-size="14">subscribe to metric</text></g>
+<g class="edge-label"><rect x="1566" y="740" width="128" height="20" fill="#ffffff"/><text x="1630" y="750" font-size="14">device samples</text></g>
+</g></svg>

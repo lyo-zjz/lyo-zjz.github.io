@@ -889,36 +889,3 @@ html:has(.auvren-page) {
 @media (prefers-reduced-motion: reduce) {
   .auvren-btn { transition: none; }
 }
-
-.wave-one-page .auvren-arch-stage {
-  width: 100vw;
-  max-width: 100%;
-  overscroll-behavior-x: contain;
-}
-.wave-one-page .auvren-arch-trigger { padding: 0; }
-.wave-one-page .auvren-editorial-body > .auvren-section-desc { margin-top: 0; }
-.wave-one-demo { grid-column: 1 / -1; }
-.wave-one-demo video {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 16 / 9;
-  background: #eeeeee;
-}
-.wave-one-page .auvren-lightbox {
-  width: 100vw;
-  height: 100dvh;
-  max-width: none;
-  max-height: none;
-  margin: 0;
-  border: 0;
-  border-radius: 0;
-  box-shadow: none;
-}
-.wave-one-page .auvren-lightbox[open] {
-  display: grid;
-  grid-template-rows: auto minmax(0, 1fr);
-}
-.wave-one-page .auvren-lightbox-stage {
-  max-height: none;
-}

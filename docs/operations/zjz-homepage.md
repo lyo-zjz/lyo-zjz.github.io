@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.23.0
+Document version: 3.24.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Wave 1 project details
@@ -14,8 +14,16 @@ black-and-white SVGs show repository-backed workflows. The Student Archives
 copy distinguishes native file processing from external automation, and the
 Viarc location copy identifies the transport used by the current app.
 Viarc uses the official iOS Default Icon Composer export at 512 × 512.
-Regenerate the checked-in SVGs with `node docs/operations/render-wave-one-diagrams.mjs`.
-Student Archives and Viarc use a 1600 × 632 viewBox. iOS OTA uses 1600 × 480.
+Wave 1 owns its editorial stylesheet and browser entry point, preloads medium
+and semibold OpenAI Sans, and registers its surfaces with the glass sampler.
+Each page has three motivations, a thesis, diagram notes, numbered systems,
+an accessible specification tablist, four engineering highlights and philosophy
+tags. Demo playback uses the viewport-aware media loader and a rounded frame.
+Regenerate the three 2120 × 860 diagrams with
+`node docs/operations/render-wave-one-diagrams.mjs`. Each has independently
+routed edges. The archive map joins studied templates to classification and
+marks the external handoff. The Viarc map branches from a single app into three
+subsystems. The OTA map shares one daemon and phone across three protocols.
 
 Source references for editorial review:
 

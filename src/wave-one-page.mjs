@@ -1,4 +1,4 @@
-import { topBarNav } from './auvren-page.mjs';
+import { topBarNav } from './editorial-navigation.mjs';
 import { waveOneContent } from './wave-one-content.mjs';
 
 export const waveOneSlugs = Object.keys(waveOneContent);
@@ -10,12 +10,9 @@ export const waveOneMediaPaths = Object.values(waveOneContent)
 export function renderWaveOneDetail(project, video) {
   const entry = waveOneContent[project.slug];
   const svg = diagramPath(entry);
-  const height = 24 + 152 * entry.lanes.length;
-  const description = entry.lanes
-    .map(([label, ...steps]) => label + ' — ' + steps.map(([step]) => step).join(' → '))
-    .join('. ');
+  const description = entry.diagramGuide;
   return `<!doctype html>
-<html lang="en" data-lazy-videos="manual">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -24,86 +21,106 @@ export function renderWaveOneDetail(project, video) {
   <title>ZJZ - Projects - ${project.name}</title>
   <link rel="canonical" href="https://zjz.one/projects/${project.slug}/">
   <link rel="icon" href="/project-homepage/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/project-homepage/openai-sans-v2-medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/project-homepage/openai-sans-v2-semibold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/project-homepage/detail.css">
-  <link rel="stylesheet" href="/project-homepage/auvren-detail.css">
-  <script type="module" src="/project-homepage/auvren-detail.mjs"></script>
+  <link rel="stylesheet" href="/project-homepage/wave-one-detail.css">
+  <script type="module" src="/project-homepage/wave-one-detail.mjs"></script>
 </head>
-<body class="auvren-page wave-one-page">
+<body class="editorial-page wave-one-page">
   <a class="skip-link" href="#main">Skip to content</a>
   ${topBarNav()}
   <main id="main">
-    <section class="auvren-hero auvren-surface" aria-labelledby="project-name">
-      <div class="auvren-container">
-        <nav class="auvren-breadcrumb" aria-label="Breadcrumb">
+    <section class="editorial-hero editorial-surface" aria-labelledby="project-name">
+      <div class="editorial-container">
+        <nav class="editorial-breadcrumb" aria-label="Breadcrumb">
           <a href="/">ZJZ</a><span aria-hidden="true">/</span>
           <a href="/projects/">Projects</a><span aria-hidden="true">/</span>
           <span aria-current="page">${project.name}</span>
         </nav>
-        <div class="auvren-title-lockup">
-          ${entry.icon ? `<img class="auvren-hero-icon" src="${entry.icon}" alt="" width="512" height="512">` : ''}
+        <div class="editorial-title-lockup">
+          ${entry.icon ? `<img class="editorial-hero-icon" src="${entry.icon}" alt="" width="512" height="512">` : ''}
           <h1 id="project-name">${project.name}</h1>
         </div>
-        <p class="auvren-hero-lead">${entry.lead}</p>
-        <div class="auvren-hero-actions">
-          <a class="auvren-btn auvren-btn-primary" href="#architecture">Inspect architecture <span aria-hidden="true">↓</span></a>
-          <a class="auvren-btn auvren-btn-secondary" href="#systems">Explore systems <span aria-hidden="true">↓</span></a>
+        <p class="editorial-hero-lead">${entry.lead}</p>
+        <div class="editorial-hero-actions">
+          <a class="editorial-btn editorial-btn-primary" href="#architecture">Inspect architecture <span aria-hidden="true">↓</span></a>
+          <a class="editorial-btn editorial-btn-secondary" href="#systems">Explore systems <span aria-hidden="true">↓</span></a>
         </div>
       </div>
     </section>
-    <section class="auvren-section auvren-band-tinted auvren-surface" id="overview" aria-labelledby="overview-title">
-      <div class="auvren-container auvren-editorial-grid">
-        <div><h2 class="auvren-section-title" id="overview-title">${entry.overview}</h2></div>
-        <div class="auvren-editorial-body"><p class="auvren-section-desc">${entry.intro}</p></div>
+    <section class="editorial-section editorial-band-tinted editorial-surface" id="overview" aria-labelledby="overview-title">
+      <div class="editorial-container editorial-editorial-grid">
+        <div><p class="editorial-eyebrow">01 · Motivation</p><h2 class="editorial-section-title" id="overview-title">${entry.overview}</h2></div>
+        <div class="editorial-editorial-body"><ul class="editorial-bullets">${entry.motives.map(item => `<li>${item}</li>`).join('')}</ul>
+          <p class="editorial-thesis"><strong>${entry.thesis}</strong></p></div>
       </div>
     </section>
-    <section class="auvren-section auvren-surface" id="architecture" aria-labelledby="architecture-title">
-      <div class="auvren-container auvren-section-header">
-        <h2 class="auvren-section-title" id="architecture-title">${entry.architecture}</h2>
+    <section class="editorial-section editorial-surface" id="architecture" aria-labelledby="architecture-title">
+      <div class="editorial-container editorial-section-header">
+        <div><p class="editorial-eyebrow">02 · System Architecture</p><h2 class="editorial-section-title" id="architecture-title">${entry.architecture}</h2><p class="editorial-section-desc">${description}</p></div>
       </div>
-      <div class="auvren-arch-stage" role="region" aria-label="Scrollable architecture diagram" data-lenis-prevent>
-        <button class="auvren-diagram-trigger auvren-arch-trigger" type="button" aria-haspopup="dialog"
+      <div class="editorial-arch-stage" role="region" aria-label="Scrollable architecture diagram" data-lenis-prevent>
+        <button class="editorial-diagram-trigger editorial-arch-trigger" type="button" aria-haspopup="dialog"
           aria-label="Open full-size ${project.name} architecture" data-lightbox-src="${svg}" data-lightbox-title="${project.name} architecture">
-          <img src="${svg}" width="1600" height="${height}" alt="${description}" decoding="async">
+          <img src="${svg}" width="2120" height="860" alt="${description}" decoding="async">
         </button>
       </div>
+      <div class="editorial-container"><div class="editorial-arch-footnotes">
+        ${entry.notes.map(([name, body]) => `<div><strong>${name}</strong><p>${body}</p></div>`).join('')}
+      </div></div>
     </section>
-    <div id="systems" class="auvren-parts-root">
+    <div id="systems" class="editorial-parts-root">
       ${entry.systems.map(([label, title, copy], index) => `
-      <section class="auvren-section auvren-surface${index % 2 === 0 ? ' auvren-band-tinted' : ''}" aria-labelledby="system-${index}">
-        <div class="auvren-container auvren-editorial-grid">
+      <section class="editorial-section editorial-surface${index % 2 === 0 ? ' editorial-band-tinted' : ''}" aria-labelledby="system-${index}">
+        <div class="editorial-container editorial-editorial-grid">
           <div>
-            <p class="auvren-eyebrow">${label}</p>
-            <h2 class="auvren-section-title" id="system-${index}">${title}</h2>
+            <p class="editorial-eyebrow">${String(index+1).padStart(2, '0')} · ${label}</p>
+            <h2 class="editorial-section-title" id="system-${index}">${title}</h2>
           </div>
-          <div class="auvren-editorial-body"><p class="auvren-section-desc">${copy}</p></div>
+          <div class="editorial-editorial-body"><p class="editorial-section-desc">${copy}</p></div>
           ${index === 0 ? `<div class="wave-one-demo">
             <video data-src="${video.compact}" data-hd="${video.hd}" data-av1="${video.av1}"
               poster="${project.previewVideo.poster}" width="1280" height="720"
-              muted loop playsinline controls preload="none" aria-label="${project.name} recorded demo"></video>
+              muted loop playsinline preload="none" aria-label="${project.name} recorded demo"></video>
           </div>` : ''}
+          ${index === 1 ? renderSpecs(entry) : ''}
+          ${index === 2 ? `<div class="editorial-highlights">${entry.highlights.map(([name, body]) =>
+            `<article><h3>${name}</h3><p>${body}</p></article>`).join('')}</div>` : ''}
         </div>
       </section>`).join('')}
     </div>
-    <section class="auvren-section auvren-surface auvren-philosophy" id="philosophy" aria-labelledby="philosophy-title">
-      <div class="auvren-container auvren-philosophy-inner">
-        <h2 class="auvren-section-title" id="philosophy-title">${entry.philosophy}</h2>
-        <p class="auvren-philosophy-lead">${entry.closing}</p>
+    <section class="editorial-section editorial-surface editorial-philosophy" id="philosophy" aria-labelledby="philosophy-title">
+      <div class="editorial-container editorial-philosophy-inner">
+        <p class="editorial-eyebrow">Engineering Philosophy</p><h2 class="editorial-section-title" id="philosophy-title">${entry.philosophy}</h2>
+        <p class="editorial-philosophy-lead">${entry.closing}</p><div class="editorial-philosophy-tags">${entry.tags.map(tag => `<span>${tag}</span>`).join('')}</div>
       </div>
     </section>
   </main>
-  <dialog class="auvren-lightbox" id="auvren-lightbox" aria-label="${project.name} architecture">
-    <div class="auvren-lightbox-bar">
-      <span id="auvren-lightbox-title">${project.name} architecture</span>
-      <button type="button" class="diagram-close" id="auvren-lightbox-close">Close</button>
+  <dialog class="editorial-lightbox" id="editorial-lightbox" aria-label="${project.name} architecture">
+    <div class="editorial-lightbox-bar">
+      <span id="editorial-lightbox-title">${project.name} architecture</span>
+      <button type="button" class="diagram-close" id="editorial-lightbox-close">Close</button>
     </div>
-    <div class="auvren-lightbox-stage" data-lenis-prevent>
-      <img id="auvren-lightbox-img" src="${svg}" alt="${description}" width="1600" height="${height}">
+    <div class="editorial-lightbox-stage" data-lenis-prevent>
+      <img id="editorial-lightbox-img" src="${svg}" alt="${description}" width="2120" height="860">
     </div>
   </dialog>
-  <footer class="footer auvren-footer">
+  <footer class="footer editorial-footer">
     <a class="brand" href="/" aria-label="ZJZ home">ZJZ</a>
-    <div class="auvren-footer-links"><a class="nav-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a></div>
+    <div class="editorial-footer-links"><a class="nav-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a></div>
   </footer>
 </body>
 </html>`;
+}
+
+function renderSpecs(entry) {
+  return `<div class="editorial-specs">
+    <div role="tablist" aria-label="Technical specifications" class="editorial-tablist">
+      ${entry.systems.map(([name], i) => `<button role="tab" type="button" id="spec-tab-${i}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}" aria-controls="spec-panel-${i}">${name}</button>`).join('')}
+    </div>
+    ${entry.specs.map((rows, i) => `<div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-${i}" aria-labelledby="spec-tab-${i}" ${i ? 'hidden' : ''}>
+      <dl>${rows.map(([key, value]) => `<div><dt>${key}</dt><dd>${value}</dd></div>`).join('')}</dl>
+    </div>`).join('')}
+  </div>`;
 }
