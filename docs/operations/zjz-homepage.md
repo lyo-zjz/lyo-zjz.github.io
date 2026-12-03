@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.28.0
+Document version: 3.28.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer.
@@ -142,7 +142,13 @@ desktop Shanghai atlas showcase `/project-homepage/project-cartofolio.mp4` with
 poster `/project-homepage/project-cartofolio.webp`) render from one shared helper
 across the homepage `#projects` section, the `/projects/` directory, and each
 project's `/projects/{slug}/` detail page so demos stay synchronized
-everywhere. iOS OTA, Nodus, Viarc, and SwiftUI iOS use the 1920×1080 compositions with Apple’s photographic
+everywhere except the Black Hole section of the Student Archives detail page.
+That section uses a separate 17-second, 510-frame Black Hole master with its
+own compact H.264, HD H.264, and HD AV1 files (`project-black-hole*.mp4`).
+It shares the opening poster with the combined reel and plays once, holding
+the final Template 3 CSV frame even when the reader leaves and revisits the
+section. The homepage and directory keep the combined reel.
+iOS OTA, Nodus, Viarc, and SwiftUI iOS use the 1920×1080 compositions with Apple’s photographic
 iPhone 18 Pro Max Silver bezel (1470×3000, 1320×2868 screen aperture) with the Dynamic Island
 removed (and any baked recording/status-bar pill cleanly cleared) for an unobstructed full-bleed
 screen presentation matching Auvren.
@@ -180,7 +186,7 @@ the Safari window card in the Windows grid, a brief ~0.45 s connecting
 transition, and an enlarged close-up of per-window vertical remote control
 before returning smoothly to the opening two-phone frame.
 
-For a fresh checkout, restore the Auvren media before running the site or its
+For a fresh checkout, restore the Auvren and Black Hole media before running the site or its
 integration tests. From the repository root, use the published assets and the
 release digests in Git:
 
@@ -188,12 +194,13 @@ release digests in Git:
 (
   set -eu
   cd src/public/project-homepage
-  manifest=../../../docs/operations/auvren-demo.sha256
-  while read -r digest file; do
-    version=$(printf '%.12s' "$digest")
-    curl -fsSL "https://zjz.one/project-homepage/$file?v=$version" -o "$file"
-  done < "$manifest"
-  shasum -a 256 -c "$manifest"
+  for manifest in ../../../docs/operations/auvren-demo.sha256 ../../../docs/operations/black-hole-demo.sha256; do
+    while read -r digest file; do
+      version=$(printf '%.12s' "$digest")
+      curl -fsSL "https://zjz.one/project-homepage/$file?v=$version" -o "$file"
+    done < "$manifest"
+    shasum -a 256 -c "$manifest"
+  done
 )
 ```
 

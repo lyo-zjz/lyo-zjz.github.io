@@ -6,6 +6,11 @@ import { nodusMediaPaths, renderNodusDetail } from './nodus-page.mjs';
 const projects = [
   {
     name: "Student Archives", slug: "manitoba-student-archives", homepage: "featured",
+    systemsVideo: {
+      src: "/project-homepage/project-black-hole.mp4",
+      label: "Black Hole decodes student records and finishes on the Template 3 CSV table",
+      loop: false,
+    },
     previewVideo: {
       src: "/project-homepage/project-student-archives.mp4",
       poster: "/project-homepage/project-student-archives.webp",
@@ -148,6 +153,7 @@ export const projectMediaPaths = [
     if (previewVideo) return [previewVideo.poster, ...Object.values(videoSources(previewVideo))];
     return previewImage ? [previewImage.src] : [];
   }),
+  ...projects.flatMap(({ systemsVideo }) => systemsVideo ? Object.values(videoSources(systemsVideo)) : []),
   '/project-homepage/project-logos-workflow.svg',
   ...logosCatalogMediaPaths,
   ...nodusMediaPaths,
@@ -205,7 +211,10 @@ export function renderProjectDetail(html, slug) {
   if (slug === 'logos') return renderLogosDetail(project);
   if (slug === 'nodus') return renderNodusDetail(project);
   if (slug === 'auvren') return renderAuvrenDetail(project);
-  if (editorialSlugs.includes(slug)) return renderEditorialDetail(project, project.previewVideo && videoSources(project.previewVideo));
+  if (editorialSlugs.includes(slug)) {
+    const video = project.systemsVideo ?? project.previewVideo;
+    return renderEditorialDetail(project, video && videoSources(video));
+  }
   const media = previewMedia(project, true);
   const demo = media ? `<section class="detail-demo" aria-label="${text(project.name)} demo"><div class="detail-demo-frame">${media}</div></section>` : '';
   return html

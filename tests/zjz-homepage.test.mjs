@@ -28,6 +28,7 @@ function demoMedia(slug) {
     [stem + '-1080p.mp4', 'video/mp4'], [stem + '-1080p-av1.mp4', 'video/mp4'],
   ];
 }
+const blackHoleVideos = demoMedia('black-hole').filter(([path]) => path.endsWith('.mp4'));
 const homepageDemoMedia = ['student-archives', 'nodus', 'auvren', 'viarc', 'ios-ota'].flatMap(demoMedia);
 const ragDiagram = '/project-homepage/project-rag.svg';
 const logosWorkflowDiagram = '/project-homepage/project-logos-workflow.svg';
@@ -81,7 +82,7 @@ const directoryOnlyDemoMedia = [
   [ragDiagram, 'image/svg+xml'], [logosWorkflowDiagram, 'image/svg+xml'], ...logosCatalogMedia, ...nodusDetailMedia, ...auvrenDetailMedia, ...waveOneAssets,
 ];
 const projectDemoMedia = [...homepageDemoMedia, ...directoryOnlyDemoMedia];
-const mediaBytes = new Map(await Promise.all([...visionMedia, ...projectDemoMedia].map(async ([path, type]) => [
+const mediaBytes = new Map(await Promise.all([...visionMedia, ...projectDemoMedia, ...blackHoleVideos].map(async ([path, type]) => [
   path, { body: await readFile(new URL(`../src/public${path}`, import.meta.url)), type },
 ])));
 const fontFiles = ['regular', 'medium', 'semibold', 'bold'].map((w) => `openai-sans-v2-${w}.woff2`);
@@ -486,7 +487,8 @@ test('each project detail has both route prefixes, slash forms, and synced demo'
     assert.doesNotMatch(expected, /\/logos\/fonts\//);
     if (slug === 'logos') assert.ok(expected.includes('src="https://vuelibre.com/logos/"'));
     if (slug === 'manitoba-student-archives') {
-      for (const [path] of demoMedia('student-archives')) {
+      assert.ok(!expected.includes('/project-homepage/project-student-archives.mp4'));
+      for (const [path] of blackHoleVideos) {
         assert.ok(expected.includes(path + '?v=' + mediaVersions.get(path)), 'Detail rendition ' + path);
       }
     }
@@ -680,7 +682,14 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
       assert.match(svg, /<image[^>]+href="data:image\/png;base64,/);
       assert.match(diagram.headers.get('content-security-policy'), /img-src 'self' data:;/);
     }
-    for (const [path, type] of demoMedia(assetSlug)) {
+    const expectedMedia = assetSlug === 'student-archives'
+      ? [...blackHoleVideos, ['/project-homepage/project-student-archives.webp', 'image/webp']]
+      : demoMedia(assetSlug);
+    if (assetSlug === 'student-archives') {
+      assert.doesNotMatch(video, /\bloop\b|project-student-archives[^"]*\.mp4/);
+      assert.match(video, /Template 3 CSV/);
+    }
+    for (const [path, type] of expectedMedia) {
       assert.ok(video.includes(path + '?v=' + mediaVersions.get(path)));
       const media = await fetchPage(path, 'HEAD');
       assert.equal(media.status, 200);

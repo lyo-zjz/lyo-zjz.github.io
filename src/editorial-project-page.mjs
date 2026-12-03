@@ -102,7 +102,7 @@ export function renderEditorialDetail(project, video) {
         ${hasDemo ? `<div class="wave-one-demo">
           <video data-src="${video.compact}" data-hd="${video.hd}" data-av1="${video.av1}"
             poster="${project.previewVideo.poster}" width="1280" height="720"
-            muted loop playsinline preload="none" aria-label="${project.name} recorded demo"></video>
+            muted${project.systemsVideo?.loop === false ? '' : ' loop'} playsinline preload="none" aria-label="${project.systemsVideo?.label ?? project.name + ' recorded demo'}"></video>
         </div>` : ''}
       </section>`;
       }).join('')}

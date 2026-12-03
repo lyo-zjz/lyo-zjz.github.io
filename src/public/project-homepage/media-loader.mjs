@@ -28,6 +28,7 @@ export function mountLazyVideos(root = document) {
   }
 
   async function sync(video) {
+    if (video.ended && !video.loop) return;
     if (!visible.has(video) || reduced.matches) {
       video.pause();
       if (reduced.matches && video.readyState >= 1) video.currentTime = 0;
@@ -39,7 +40,7 @@ export function mountLazyVideos(root = document) {
     let source = video.getAttribute('src');
     if (hd && (!source || source === compact) && needsHD(video)) {
       const useAV1 = await smoothAV1();
-      if (!visible.has(video) || reduced.matches) return;
+      if (!visible.has(video) || reduced.matches || (video.ended && !video.loop)) return;
       source = needsHD(video) ? (useAV1 ? av1 : hd) : video.getAttribute('src');
     }
     source ||= compact;
