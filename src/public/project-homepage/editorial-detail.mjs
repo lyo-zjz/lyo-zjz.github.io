@@ -88,10 +88,15 @@ for (const trigger of document.querySelectorAll('[data-lightbox-src]')) {
     if (!lightbox || !lightboxImg) return;
     const imgInside = trigger.querySelector('img');
     lightboxImg.src = imgInside?.currentSrc || imgInside?.getAttribute('src') || trigger.dataset.lightboxSrc;
-    lightboxImg.alt = trigger.dataset.lightboxTitle || 'Project diagram full view';
+    lightboxImg.alt = imgInside?.alt || trigger.dataset.lightboxTitle || 'Project diagram full view';
+    if (imgInside?.hasAttribute('width') && imgInside.hasAttribute('height')) {
+      lightboxImg.setAttribute('width', imgInside.getAttribute('width'));
+      lightboxImg.setAttribute('height', imgInside.getAttribute('height'));
+    }
     if (lightboxTitle) lightboxTitle.textContent = trigger.dataset.lightboxTitle || 'Project architecture';
     wheelScroll?.stop();
     lightbox.showModal();
+    lightboxImg.parentElement.scrollTo(0, 0);
   });
 }
 closeZoom?.addEventListener('click', () => lightbox?.close());

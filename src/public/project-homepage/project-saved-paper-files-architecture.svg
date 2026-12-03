@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2120" height="750" viewBox="0 0 2120 750" role="img" aria-labelledby="title">
+<title id="title">Saved Paper Files</title><rect width="2120" height="750" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#444444"/></marker></defs>
+<g font-family="Arial, sans-serif" text-anchor="middle" dominant-baseline="central" fill="#222222">
+<g class="region"><rect x="20" y="20" width="2080" height="214" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/><text x="1060" y="44" font-size="22" font-weight="600">Template study</text></g>
+<g class="region"><rect x="20" y="262" width="2080" height="290" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/><text x="1060" y="286" font-size="22" font-weight="600">Page classification</text></g>
+<g class="region"><rect x="20" y="580" width="2080" height="144" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/><text x="1060" y="604" font-size="22" font-weight="600">Review and rescan</text></g>
+<path class="edge" data-from="seed" data-to="library" d="M 342 140 H 670" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="discover" data-to="review" d="M 1592.5 140 H 1427" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="review" data-to="library" d="M 1093 140 H 980" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="batch" data-to="split" d="M 261 408 H 328" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="split" data-to="source" d="M 572 408 H 707.5" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="source" data-to="classify" d="M 942.5 408 H 1015" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="library" data-to="classify" d="M 825 176 V 337 H 1150 V 372" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="classify" data-to="discover" d="M 1225 372 V 310 H 1775 V 176" fill="none" stroke="#666666" stroke-width="1.4" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<path class="edge" data-from="classify" data-to="matched" d="M 1285 408 H 1350 V 350 H 1406" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="matched" data-to="archive" d="M 1654 350 H 1747.5" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="classify" data-to="unknown" d="M 1285 408 H 1350 V 480 H 1406" fill="none" stroke="#666666" stroke-width="1.4" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<path class="edge" data-from="classify" data-to="low" d="M 1205 444 V 662 H 1360" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="low" data-to="return" d="M 1360 676 H 1005" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="return" data-to="source" d="M 835 626 V 444" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<g class="node" id="seed"><rect x="58" y="104" width="284" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="200" y="129.5" font-size="18" font-weight="600">Seed common layouts</text>
+      <text x="200" y="150.5" font-size="15">Choose examples by hand</text></g>
+<g class="node" id="library"><rect x="670" y="104" width="310" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="825" y="129.5" font-size="18" font-weight="600">Template library</text>
+      <text x="825" y="150.5" font-size="15">Add or extend a layout</text></g>
+<g class="node" id="review"><rect x="1093" y="104" width="334" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1260" y="129.5" font-size="18" font-weight="600">Review samples</text>
+      <text x="1260" y="150.5" font-size="15">Study or dismiss</text></g>
+<g class="node" id="discover"><rect x="1592.5" y="104" width="365" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1775" y="129.5" font-size="18" font-weight="600">Candidate for study</text>
+      <text x="1775" y="150.5" font-size="15">5 similar unfamiliar pages</text></g>
+<g class="node" id="batch"><rect x="39" y="372" width="222" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="150" y="408" font-size="18" font-weight="600">School files</text>
+      </g>
+<g class="node" id="split"><rect x="328" y="372" width="244" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="450" y="397.5" font-size="18" font-weight="600">Split PDF</text>
+      <text x="450" y="418.5" font-size="15">One file per page</text></g>
+<g class="node" id="source"><rect x="707.5" y="372" width="235" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="825" y="408" font-size="18" font-weight="600">Source pages</text>
+      </g>
+<g class="node" id="classify"><rect x="1015" y="372" width="270" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1150" y="397.5" font-size="18" font-weight="600">Compare layouts</text>
+      <text x="1150" y="418.5" font-size="15">Match margin ≥ 1.15</text></g>
+<g class="node" id="matched"><rect x="1406" y="314" width="248" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1530" y="350" font-size="18" font-weight="600">Matched template</text>
+      </g>
+<g class="node" id="unknown"><rect x="1406" y="444" width="248" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1530" y="469.5" font-size="18" font-weight="600">Unknown hold</text>
+      <text x="1530" y="490.5" font-size="15">No usable match</text></g>
+<g class="node" id="archive"><rect x="1747.5" y="314" width="305" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1900" y="339.5" font-size="18" font-weight="600">Receive and file</text>
+      <text x="1900" y="360.5" font-size="15">Document Intelligence OCR</text></g>
+<g class="node" id="low"><rect x="1360" y="626" width="300" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1510" y="662" font-size="18" font-weight="600">Low-confidence pages</text>
+      </g>
+<g class="node" id="return"><rect x="665" y="626" width="340" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="835" y="651.5" font-size="18" font-weight="600">Return to source</text>
+      <text x="835" y="672.5" font-size="15">Reclassify after study</text></g>
+<g class="edge-label"><rect x="1010" y="108" width="56" height="20" fill="#ffffff"/><text x="1038" y="118" font-size="14">study</text></g>
+<g class="edge-label"><rect x="1378" y="284" width="184" height="20" fill="#ffffff"/><text x="1470" y="294" font-size="14">group similar rejects</text></g>
+</g></svg>

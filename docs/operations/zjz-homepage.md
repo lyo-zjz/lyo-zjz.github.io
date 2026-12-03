@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.26.2
+Document version: 3.27.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer.
@@ -60,14 +60,24 @@ Black Hole (1989–1994), Microfiche (1955–1969), Saved Paper Files (1969–19
 The other Wave 1 pages open with three motivations and a thesis. Each has diagram notes, numbered systems,
 an accessible specification tablist, four engineering highlights and philosophy
 tags. Demo playback uses the viewport-aware media loader and a rounded frame.
-Regenerate the three 2120 × 860 diagrams with
+Regenerate the Wave 1 diagrams with
 `node docs/operations/render-wave-one-diagrams.mjs`. Each has independently
-routed edges. The archive map joins studied templates to classification and
-marks the external handoff. The Viarc map branches from a single app into three
+routed edges. Student Archives presents three separate full-width figures: Black
+Hole, Microfiche, and Saved Paper Files. Each opens in the shared dialog.
+Only the paper-flow heading has a short note explaining why pages are split. The Viarc map branches from a single app into three
 subsystems. The OTA map shares one daemon and phone across three protocols.
 
 Source references for editorial review:
 
+- The original Microfiche processor samples even-numbered pages per PDF, measures
+  body width, rejects width outliers and averages the lower 85% for its baseline.
+  The default overlap multiplier is 1.03. Standard crop uses a 2.242 width/height
+  ratio; dark-edge checks inform trimming. Playboard supports visual inspection.
+- Saved Paper Files' original page splitter (src/main.js) prepares single-page
+  inputs. The Electron classifier queues distant rejected pages during processing.
+  At five similar pages the renderer promotes a group to a Study candidate.
+  The operator decides whether to study. Return Low Confidence moves that
+  folder back to Source. The unknown folder is separate.
 - School Records: `Sources/BlackHoleCore/{Parser,Models,Workflow}.swift`,
   `Sources/RecordsCore/{PDFOperations,PaperLibrary}.swift`, and
   `Sources/ClassifierCore/ClassifierCore.swift`. Batch CSV integration validates

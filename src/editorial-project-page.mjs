@@ -7,13 +7,15 @@ export const editorialSlugs = Object.keys(content);
 
 const diagramPath = ({ media, diagram }) => diagram ?? `/project-homepage/project-${media}-architecture.svg`;
 export const editorialMediaPaths = Object.values(content)
-  .flatMap((entry) => [diagramPath(entry), ...(entry.icon ? [entry.icon] : [])]);
+  .flatMap(entry => [...(entry.diagrams?.map(figure => figure.src) ?? [diagramPath(entry)]), ...(entry.icon ? [entry.icon] : [])]);
 
 export function renderEditorialDetail(project, video) {
   const entry = content[project.slug];
-  const svg = diagramPath(entry);
-  const description = entry.diagramGuide;
   const { width = 2120, height = 860 } = project.previewImage ?? {};
+  const figures = entry.diagrams ?? [{
+    title: project.name + ' architecture', src: diagramPath(entry), width, height, alt: entry.diagramGuide,
+  }];
+  const first = figures[0];
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -64,17 +66,18 @@ export function renderEditorialDetail(project, video) {
     </section>
     <section class="editorial-section editorial-surface" id="architecture" aria-labelledby="architecture-title">
       <div class="editorial-container editorial-section-header">
-        <div><p class="editorial-eyebrow">02 · System Architecture</p><h2 class="editorial-section-title" id="architecture-title">${entry.architecture}</h2><p class="editorial-section-desc">${description}</p></div>
+        ${entry.diagrams ? '<h2 class="editorial-eyebrow" id="architecture-title">02 · System Architecture</h2>' : `<div><p class="editorial-eyebrow">02 · System Architecture</p><h2 class="editorial-section-title" id="architecture-title">${entry.architecture}</h2><p class="editorial-section-desc">${entry.diagramGuide}</p></div>`}
       </div>
+      ${figures.map(figure => `${entry.diagrams ? `<div class="editorial-container editorial-figure-heading"><h3 class="editorial-section-title">${figure.title}</h3>${figure.note ? `<p class="editorial-section-desc">${figure.note}</p>` : ''}</div>` : ''}
       <div class="editorial-arch-stage" role="region" aria-label="Scrollable architecture diagram" data-lenis-prevent>
         <button class="editorial-diagram-trigger editorial-arch-trigger" type="button" aria-haspopup="dialog"
-          aria-label="Open full-size ${project.name} architecture" data-lightbox-src="${svg}" data-lightbox-title="${project.name} architecture">
-          <img src="${svg}" width="${width}" height="${height}" alt="${description}" decoding="async">
+          aria-label="Open full-size ${figure.title}" data-lightbox-src="${figure.src}" data-lightbox-title="${figure.title}">
+          <img src="${figure.src}" width="${figure.width}" height="${figure.height}" alt="${figure.alt}" decoding="async">
         </button>
-      </div>
-      <div class="editorial-container"><div class="editorial-arch-footnotes">
+      </div>`).join('')}
+      ${entry.notes ? `<div class="editorial-container"><div class="editorial-arch-footnotes">
         ${entry.notes.map(([name, body]) => `<div><strong>${name}</strong><p>${body}</p></div>`).join('')}
-      </div></div>
+      </div></div>` : ''}
     </section>
     <div id="systems" class="editorial-parts-root">
       ${entry.systems.map(([label, title, copy], index) => `
@@ -109,7 +112,7 @@ export function renderEditorialDetail(project, video) {
       <button type="button" class="diagram-close" id="editorial-lightbox-close" aria-label="Close diagram">Close</button>
     </div>
     <div class="editorial-lightbox-stage" data-lenis-prevent>
-      <img id="editorial-lightbox-img" src="${svg}" alt="${description}" width="${width}" height="${height}">
+      <img id="editorial-lightbox-img" src="${first.src}" alt="${first.alt}" width="${first.width}" height="${first.height}">
     </div>
   </dialog>
   <footer class="footer editorial-footer">

@@ -514,3 +514,6 @@ html:has(.editorial-page) {
 .wave-one-page .editorial-lightbox-stage img {
   min-width: min(90rem, max(100%, 72rem));
 }
+
+.editorial-figure-heading { margin-bottom: 1rem; }
+.editorial-arch-stage + .editorial-figure-heading { margin-top: clamp(2rem, 5vw, 4rem); }

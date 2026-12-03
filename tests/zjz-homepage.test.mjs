@@ -61,11 +61,13 @@ const auvrenDetailMedia = [
   ['/project-homepage/auvren/ui-chexy.webp', 'image/webp'],
 ];
 const waveOne = [
-  ['manitoba-student-archives', 'student-archives', 860, /Black Hole[\s\S]*Saved Paper Files[\s\S]*Document Intelligence[\s\S]*Power Platform/],
+  ['manitoba-student-archives', 'student-archives', 440, /Read school layout[\s\S]*Merge repeated students[\s\S]*Integrated CSV/],
   ['viarc', 'viarc', 860, /Private Mesh[\s\S]*Remote Control[\s\S]*Host-Backed Location/],
   ['ios-ota', 'ios-ota', 860, /Remote Installation[\s\S]*Remote Control[\s\S]*Live Debugging/],
 ];
 const waveOneAssets = [
+  ['/project-homepage/project-microfiche-architecture.svg', 'image/svg+xml'],
+  ['/project-homepage/project-saved-paper-files-architecture.svg', 'image/svg+xml'],
   ...waveOne.map(([, name]) => [`/project-homepage/project-${name}-architecture.svg`, 'image/svg+xml']),
   ['/project-homepage/viarc/app-icon.png', 'image/png'],
 ];
@@ -643,8 +645,26 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
     assert.equal((html.match(/role="tabpanel"/g) || []).length, 3);
     assert.equal((html.match(/<article>/g) || []).length, 4);
     for (const weight of ['medium','semibold']) assert.ok(html.includes('rel="preload" href="/project-homepage/openai-sans-v2-' + weight));
+    if (assetSlug === 'student-archives') {
+      assert.deepEqual([...architecture.matchAll(/<h3[^>]*>([^<]+)<\/h3>/g)].map(m => m[1]), ['Black Hole','Microfiche','Saved Paper Files']);
+      assert.doesNotMatch(architecture, /editorial-arch-footnotes/);
+      const flows = [
+        ['microfiche', ['1.03', '2.242', 'Review page previews'], [['baseline','detect'],['preview','crop'],['ready','ocr']]],
+        ['saved-paper-files', ['Split PDF', '5 similar unfamiliar pages', 'Study or dismiss', 'Unknown hold'], [['classify','discover'],['review','library'],['low','return'],['return','source']]],
+      ];
+      for (const [name, labels, edges] of flows) {
+        const path = '/project-homepage/project-' + name + '-architecture.svg';
+        assert.ok(architecture.includes(path + '?v=' + mediaVersions.get(path)));
+        const image = await fetchPage(path);
+        assert.equal(image.status, 200);
+        const body = await image.text();
+        for (const label of labels) assert.ok(body.includes(label), label);
+        for (const [from,to] of edges) assert.ok(body.includes(`data-from="${from}" data-to="${to}"`));
+        if (name === 'saved-paper-files') assert.doesNotMatch(body, /microfiche|overlap/i);
+      }
+    }
     const topology = {
-      'student-archives': [['parser','sidecar'],['library','classifier'],['classifier','matched'],['classifier','low'],['classifier','unknown'],['classifier','receipt'],['archive','external']],
+      'student-archives': [['source','clean'],['parser','exceptions'],['rules','merge'],['merge','docx'],['docx','csv']],
       viarc: [['viarc','packet'],['viarc','admit'],['viarc','map'],['host','keyframe'],['readback','map']],
       'ios-ota': [['bundle','bridge'],['plan','bridge'],['request','bridge'],['bridge','validator'],['bridge','dispatch'],['bridge','instruments'],['phone','identity'],['phone','report'],['phone','stream']],
     };

@@ -5,7 +5,7 @@ const publicRoot = new URL('../../src/public/project-homepage/', import.meta.url
 const escape = s => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 const icon = (await readFile(new URL('viarc/app-icon.png', publicRoot))).toString('base64');
 
-function drawing(title) {
+function drawing(title, height = 860) {
   const regions = [], shapes = [], paths = [], captions = [];
   const nodes = new Map();
   function region(x, y, w, h, label) {
@@ -40,8 +40,8 @@ function drawing(title) {
     }
   }
   async function save(name) {
-    const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="2120" height="860" viewBox="0 0 2120 860" role="img" aria-labelledby="title">
-<title id="title">${escape(title)}</title><rect width="2120" height="860" fill="#ffffff"/>
+    const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="2120" height="${height}" viewBox="0 0 2120 ${height}" role="img" aria-labelledby="title">
+<title id="title">${escape(title)}</title><rect width="2120" height="${height}" fill="#ffffff"/>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#444444"/></marker></defs>
 <g font-family="Arial, sans-serif" text-anchor="middle" dominant-baseline="central" fill="#222222">
 ${[...regions,...paths,...shapes,...captions].join('\n')}
@@ -51,41 +51,77 @@ ${[...regions,...paths,...shapes,...captions].join('\n')}
   return {region,node,edge,save};
 }
 
-async function archives() {
-  const {region,node,edge,save}=drawing('Student Archives · decoding, classification and archival handoff');
-  region(22,20,2076,263,'Black Hole · Fixed-Width Decoder');
-  region(22,306,2076,530,'Saved Paper Files · Template Classification');
-  node('dat',180,146,262,'Legacy DAT / Tabular Inputs');
-  node('parser',555,146,284,'Format-Specific Layout Parser',['Student headers · course rows']);
-  node('identity',941,146,264,'Identity Reconciliation',['Surname + given name + DOB']);
-  node('sidecar',941,235,264,'Unparsed Line Sidecar');
-  node('export',1344,146,250,'Structured Export',['DOCX · CSV']);
-  node('batch',1800,146,348,'Multi-File CSV Batch Integration',['Validate field count across inputs']);
-  edge('dat','parser'); edge('parser','identity'); edge('identity','export'); edge('export','batch',{label:[1563,146,'CSV files']});
-  edge('parser','sidecar',{start:'b',via:[[555,235]],dashed:true,label:[705,235,'unparsed']});
-  node('samples',155,425,216,'Representative PDFs');
-  node('study',446,425,220,'Template Study',['Create or append samples']);
-  node('features',728,425,214,'Feature Extraction',['Page layout signals']);
-  node('library',1033,425,284,'Named Typed Template Library');
-  node('scans',155,604,236,'Paper & Microfiche Scans');
-  node('prep',446,604,220,'PDF Preparation',['Rasterize · crop · clean']);
-  node('classifier',1033,604,268,'Template Classifier',['Acceptance margin ≥ 1.15']);
-  node('matched',1390,510,232,'Matched Template');
-  node('low',1390,604,232,'Low-Confidence Review');
-  node('unknown',1390,700,232,'Unknown Hold');
-  node('receipt',1033,768,268,'Classification Receipt',['Folder · candidate · margin · error']);
-  node('archive',1830,510,322,'Receive & Final Archive',['Reviewed files · selected template']);
-  node('external',1830,735,322,'External Automation Handoff',['Document Intelligence → Power Platform']);
-  edge('samples','study');edge('study','features');edge('features','library');
-  edge('library','classifier',{start:'b',end:'t',label:[1033,505,'studied models']});
-  edge('scans','prep');edge('prep','classifier',{label:[727,604,'prepared PDF']});
-  edge('classifier','matched',{via:[[1220,604],[1220,510]]});
-  edge('classifier','low');edge('classifier','unknown',{via:[[1220,604],[1220,700]]});
-  edge('classifier','receipt',{start:'b',end:'t',label:[1033,687,'log each result']});
-  edge('matched','archive');edge('low','archive',{via:[[1595,604],[1595,510]],dashed:true,label:[1595,585,'after review']});
-  edge('unknown','archive',{via:[[1640,700],[1640,510]],dashed:true,label:[1600,700,'manual filing']});
-  edge('archive','external',{start:'b',end:'t',dashed:true,label:[1830,630,'external handoff']});
+async function blackHole() {
+  const {region,node,edge,save}=drawing('Black Hole',440);
+  region(20,18,1050,400,'Decode school records');
+  region(1090,18,1010,400,'Check and export');
+  node('source',160,150,230,'Source records',['DAT · CSV · spreadsheet']);
+  node('clean',490,150,300,'Clean DAT',['Blank rows · row prefixes','Birth dates → DDMMYY'],{height:92});
+  node('parser',870,150,300,'Read school layout',['Student headers · course rows']);
+  node('rules',870,305,320,'Normalize fields',['Spacing · course codes','Letter and numeric grades'],{height:92});
+  node('merge',1300,305,310,'Merge repeated students',['Surname + given name + DOB','Within one input'],{height:92});
+  node('exceptions',1300,150,310,'Review unparsed lines',['Original text retained']);
+  node('docx',1620,305,236,'Transcript DOCX');
+  node('individual',1935,150,258,'Per-student transcripts');
+  node('csv',1935,305,258,'Integrated CSV',['Check 11 fields per row']);
+  edge('source','clean'); edge('clean','parser');
+  edge('source','parser',{start:'t',end:'t',via:[[160,78],[870,78]],label:[680,96,'tabular inputs']});
+  edge('parser','exceptions',{dashed:true});
+  edge('parser','rules',{start:'b',end:'t'});edge('rules','merge');edge('merge','docx');edge('docx','csv');
+  edge('docx','individual',{start:'t',via:[[1620,150]]});
   await save('student-archives');
+}
+
+async function microfiche() {
+  const {region,node,edge,save}=drawing('Microfiche',500);
+  region(20,18,955,458,'Detect overlap');
+  region(995,18,1105,458,'Crop and review');
+  node('pdf',155,230,220,'Scanned PDF');
+  node('sample',485,125,300,'Sample alternate pages',['Even-numbered pages']);
+  node('baseline',795,125,282,'Estimate normal width',['Trim outliers · lower 85%']);
+  node('body',485,325,300,'Measure each page',['Exclude dark scan margins']);
+  node('detect',795,325,282,'Compare body width',['Overlap if > baseline × 1.03']);
+  node('crop',1200,325,310,'Crop flagged pages',['Trim edges ≥ 85% dark','Ratio 2.242 or fine inset'],{height:92});
+  node('preview',1585,325,310,'Review page previews',['Check for clipped content']);
+  node('ready',1585,125,310,'Approved batch');
+  node('ocr',1925,125,270,'Document Intelligence',['OCR → structured fields']);
+  edge('pdf','sample',{start:'t',via:[[155,125]]});edge('pdf','body',{start:'b',via:[[155,325]]});
+  edge('sample','baseline');edge('body','detect');edge('baseline','detect',{start:'b',end:'t'});
+  edge('detect','crop');edge('crop','preview');edge('preview','ready',{start:'t',end:'b'});
+  edge('preview','crop',{start:'b',end:'b',via:[[1585,421],[1200,421]],dashed:true,label:[1395,402,'adjust crop']});
+  edge('detect','ready',{start:'r',startOffset:-17,end:'l',via:[[967,308],[967,215],[1375,215],[1375,125]],label:[1180,196,'clean pages']});
+  edge('ready','ocr');
+  await save('microfiche');
+}
+
+async function savedPaperFiles() {
+  const {region,node,edge,save}=drawing('Saved Paper Files',750);
+  region(20,20,2080,214,'Template study');
+  region(20,262,2080,290,'Page classification');
+  region(20,580,2080,144,'Review and rescan');
+  node('seed',200,140,284,'Seed common layouts',['Choose examples by hand']);
+  node('library',825,140,310,'Template library',['Add or extend a layout']);
+  node('review',1260,140,334,'Review samples',['Study or dismiss']);
+  node('discover',1775,140,365,'Candidate for study',['5 similar unfamiliar pages']);
+  node('batch',150,408,222,'School files');
+  node('split',450,408,244,'Split PDF',['One file per page']);
+  node('source',825,408,235,'Source pages');
+  node('classify',1150,408,270,'Compare layouts',['Match margin ≥ 1.15']);
+  node('matched',1530,350,248,'Matched template');
+  node('unknown',1530,480,248,'Unknown hold',['No usable match']);
+  node('archive',1900,350,305,'Receive and file',['Document Intelligence OCR']);
+  node('low',1510,662,300,'Low-confidence pages');
+  node('return',835,662,340,'Return to source',['Reclassify after study']);
+  edge('seed','library');edge('discover','review',{start:'l',end:'r'});edge('review','library',{start:'l',end:'r',label:[1038,118,'study']});
+  edge('batch','split');edge('split','source');edge('source','classify');
+  edge('library','classify',{start:'b',end:'t',via:[[825,337],[1150,337]]});
+  edge('classify','discover',{start:'t',startOffset:75,end:'b',via:[[1225,310],[1775,310]],dashed:true,label:[1470,294,'group similar rejects']});
+  edge('classify','matched',{via:[[1350,408],[1350,350]]});edge('matched','archive');
+  edge('classify','unknown',{via:[[1350,408],[1350,480]],dashed:true});
+  edge('classify','low',{start:'b',startOffset:55,end:'l',via:[[1205,662]]});
+  edge('low','return',{start:'l',end:'r',startOffset:14,endOffset:14});
+  edge('return','source',{start:'t',end:'b',endOffset:10});
+  await save('saved-paper-files');
 }
 
 async function viarc() {
@@ -156,6 +192,8 @@ async function ota() {
   await save('ios-ota');
 }
 
-await archives();
+await blackHole();
+await microfiche();
+await savedPaperFiles();
 await viarc();
 await ota();

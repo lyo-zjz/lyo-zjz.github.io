@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2120" height="500" viewBox="0 0 2120 500" role="img" aria-labelledby="title">
+<title id="title">Microfiche</title><rect width="2120" height="500" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#444444"/></marker></defs>
+<g font-family="Arial, sans-serif" text-anchor="middle" dominant-baseline="central" fill="#222222">
+<g class="region"><rect x="20" y="18" width="955" height="458" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/><text x="497.5" y="42" font-size="22" font-weight="600">Detect overlap</text></g>
+<g class="region"><rect x="995" y="18" width="1105" height="458" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/><text x="1547.5" y="42" font-size="22" font-weight="600">Crop and review</text></g>
+<path class="edge" data-from="pdf" data-to="sample" d="M 155 194 V 125 H 335" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="pdf" data-to="body" d="M 155 266 V 325 H 335" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="sample" data-to="baseline" d="M 635 125 H 654" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="body" data-to="detect" d="M 635 325 H 654" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="baseline" data-to="detect" d="M 795 161 V 289" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="detect" data-to="crop" d="M 936 325 H 1045" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="crop" data-to="preview" d="M 1355 325 H 1430" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="preview" data-to="ready" d="M 1585 289 V 161" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="preview" data-to="crop" d="M 1585 361 V 421 H 1200 V 371" fill="none" stroke="#666666" stroke-width="1.4" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<path class="edge" data-from="detect" data-to="ready" d="M 936 308 H 967 V 215 H 1375 V 125 H 1430" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="ready" data-to="ocr" d="M 1740 125 H 1790" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<g class="node" id="pdf"><rect x="45" y="194" width="220" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="155" y="230" font-size="18" font-weight="600">Scanned PDF</text>
+      </g>
+<g class="node" id="sample"><rect x="335" y="89" width="300" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="485" y="114.5" font-size="18" font-weight="600">Sample alternate pages</text>
+      <text x="485" y="135.5" font-size="15">Even-numbered pages</text></g>
+<g class="node" id="baseline"><rect x="654" y="89" width="282" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="795" y="114.5" font-size="18" font-weight="600">Estimate normal width</text>
+      <text x="795" y="135.5" font-size="15">Trim outliers · lower 85%</text></g>
+<g class="node" id="body"><rect x="335" y="289" width="300" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="485" y="314.5" font-size="18" font-weight="600">Measure each page</text>
+      <text x="485" y="335.5" font-size="15">Exclude dark scan margins</text></g>
+<g class="node" id="detect"><rect x="654" y="289" width="282" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="795" y="314.5" font-size="18" font-weight="600">Compare body width</text>
+      <text x="795" y="335.5" font-size="15">Overlap if &gt; baseline × 1.03</text></g>
+<g class="node" id="crop"><rect x="1045" y="279" width="310" height="92" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1200" y="304" font-size="18" font-weight="600">Crop flagged pages</text>
+      <text x="1200" y="325" font-size="15">Trim edges ≥ 85% dark</text>
+<text x="1200" y="346" font-size="15">Ratio 2.242 or fine inset</text></g>
+<g class="node" id="preview"><rect x="1430" y="289" width="310" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1585" y="314.5" font-size="18" font-weight="600">Review page previews</text>
+      <text x="1585" y="335.5" font-size="15">Check for clipped content</text></g>
+<g class="node" id="ready"><rect x="1430" y="89" width="310" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1585" y="125" font-size="18" font-weight="600">Approved batch</text>
+      </g>
+<g class="node" id="ocr"><rect x="1790" y="89" width="270" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1925" y="114.5" font-size="18" font-weight="600">Document Intelligence</text>
+      <text x="1925" y="135.5" font-size="15">OCR → structured fields</text></g>
+<g class="edge-label"><rect x="1343" y="392" width="104" height="20" fill="#ffffff"/><text x="1395" y="402" font-size="14">adjust crop</text></g>
+<g class="edge-label"><rect x="1128" y="186" width="104" height="20" fill="#ffffff"/><text x="1180" y="196" font-size="14">clean pages</text></g>
+</g></svg>

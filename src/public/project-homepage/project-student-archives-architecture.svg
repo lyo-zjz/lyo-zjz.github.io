@@ -1,110 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2120" height="860" viewBox="0 0 2120 860" role="img" aria-labelledby="title">
-<title id="title">Student Archives · decoding, classification and archival handoff</title><rect width="2120" height="860" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="2120" height="440" viewBox="0 0 2120 440" role="img" aria-labelledby="title">
+<title id="title">Black Hole</title><rect width="2120" height="440" fill="#ffffff"/>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#444444"/></marker></defs>
 <g font-family="Arial, sans-serif" text-anchor="middle" dominant-baseline="central" fill="#222222">
-<g class="region"><rect x="22" y="20" width="2076" height="263" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/><text x="1060" y="44" font-size="22" font-weight="600">Black Hole · Fixed-Width Decoder</text></g>
-<g class="region"><rect x="22" y="306" width="2076" height="530" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/><text x="1060" y="330" font-size="22" font-weight="600">Saved Paper Files · Template Classification</text></g>
-<path class="edge" data-from="dat" data-to="parser" d="M 311 146 H 413" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
-<path class="edge" data-from="parser" data-to="identity" d="M 697 146 H 809" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
-<path class="edge" data-from="identity" data-to="export" d="M 1073 146 H 1219" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
-<path class="edge" data-from="export" data-to="batch" d="M 1469 146 H 1626" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
-<path class="edge" data-from="parser" data-to="sidecar" d="M 555 182 V 235 H 809" fill="none" stroke="#666666" stroke-width="1.4" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
-<path class="edge" data-from="samples" data-to="study" d="M 263 425 H 336" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
-<path class="edge" data-from="study" data-to="features" d="M 556 425 H 621" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
-<path class="edge" data-from="features" data-to="library" d="M 835 425 H 891" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
-<path class="edge" data-from="library" data-to="classifier" d="M 1033 461 V 568" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
-<path class="edge" data-from="scans" data-to="prep" d="M 273 604 H 336" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
-<path class="edge" data-from="prep" data-to="classifier" d="M 556 604 H 899" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
-<path class="edge" data-from="classifier" data-to="matched" d="M 1167 604 H 1220 V 510 H 1274" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
-<path class="edge" data-from="classifier" data-to="low" d="M 1167 604 H 1274" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
-<path class="edge" data-from="classifier" data-to="unknown" d="M 1167 604 H 1220 V 700 H 1274" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
-<path class="edge" data-from="classifier" data-to="receipt" d="M 1033 640 V 732" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
-<path class="edge" data-from="matched" data-to="archive" d="M 1506 510 H 1669" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
-<path class="edge" data-from="low" data-to="archive" d="M 1506 604 H 1595 V 510 H 1669" fill="none" stroke="#666666" stroke-width="1.4" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
-<path class="edge" data-from="unknown" data-to="archive" d="M 1506 700 H 1640 V 510 H 1669" fill="none" stroke="#666666" stroke-width="1.4" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
-<path class="edge" data-from="archive" data-to="external" d="M 1830 546 V 699" fill="none" stroke="#666666" stroke-width="1.4" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
-<g class="node" id="dat"><rect x="49" y="110" width="262" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+<g class="region"><rect x="20" y="18" width="1050" height="400" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/><text x="545" y="42" font-size="22" font-weight="600">Decode school records</text></g>
+<g class="region"><rect x="1090" y="18" width="1010" height="400" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/><text x="1595" y="42" font-size="22" font-weight="600">Check and export</text></g>
+<path class="edge" data-from="source" data-to="clean" d="M 275 150 H 340" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="clean" data-to="parser" d="M 640 150 H 720" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="source" data-to="parser" d="M 160 114 V 78 H 870 V 114" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="parser" data-to="exceptions" d="M 1020 150 H 1145" fill="none" stroke="#666666" stroke-width="1.4" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<path class="edge" data-from="parser" data-to="rules" d="M 870 186 V 259" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="rules" data-to="merge" d="M 1030 305 H 1145" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="merge" data-to="docx" d="M 1455 305 H 1502" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="docx" data-to="csv" d="M 1738 305 H 1806" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<path class="edge" data-from="docx" data-to="individual" d="M 1620 269 V 150 H 1806" fill="none" stroke="#666666" stroke-width="1.4"  marker-end="url(#arrow)"/>
+<g class="node" id="source"><rect x="45" y="114" width="230" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
 
-      <text x="180" y="146" font-size="18" font-weight="600">Legacy DAT / Tabular Inputs</text>
+      <text x="160" y="139.5" font-size="18" font-weight="600">Source records</text>
+      <text x="160" y="160.5" font-size="15">DAT · CSV · spreadsheet</text></g>
+<g class="node" id="clean"><rect x="340" y="104" width="300" height="92" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="490" y="129" font-size="18" font-weight="600">Clean DAT</text>
+      <text x="490" y="150" font-size="15">Blank rows · row prefixes</text>
+<text x="490" y="171" font-size="15">Birth dates → DDMMYY</text></g>
+<g class="node" id="parser"><rect x="720" y="114" width="300" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="870" y="139.5" font-size="18" font-weight="600">Read school layout</text>
+      <text x="870" y="160.5" font-size="15">Student headers · course rows</text></g>
+<g class="node" id="rules"><rect x="710" y="259" width="320" height="92" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="870" y="284" font-size="18" font-weight="600">Normalize fields</text>
+      <text x="870" y="305" font-size="15">Spacing · course codes</text>
+<text x="870" y="326" font-size="15">Letter and numeric grades</text></g>
+<g class="node" id="merge"><rect x="1145" y="259" width="310" height="92" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1300" y="284" font-size="18" font-weight="600">Merge repeated students</text>
+      <text x="1300" y="305" font-size="15">Surname + given name + DOB</text>
+<text x="1300" y="326" font-size="15">Within one input</text></g>
+<g class="node" id="exceptions"><rect x="1145" y="114" width="310" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1300" y="139.5" font-size="18" font-weight="600">Review unparsed lines</text>
+      <text x="1300" y="160.5" font-size="15">Original text retained</text></g>
+<g class="node" id="docx"><rect x="1502" y="269" width="236" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+
+      <text x="1620" y="305" font-size="18" font-weight="600">Transcript DOCX</text>
       </g>
-<g class="node" id="parser"><rect x="413" y="110" width="284" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+<g class="node" id="individual"><rect x="1806" y="114" width="258" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
 
-      <text x="555" y="135.5" font-size="18" font-weight="600">Format-Specific Layout Parser</text>
-      <text x="555" y="156.5" font-size="15">Student headers · course rows</text></g>
-<g class="node" id="identity"><rect x="809" y="110" width="264" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-
-      <text x="941" y="135.5" font-size="18" font-weight="600">Identity Reconciliation</text>
-      <text x="941" y="156.5" font-size="15">Surname + given name + DOB</text></g>
-<g class="node" id="sidecar"><rect x="809" y="199" width="264" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-
-      <text x="941" y="235" font-size="18" font-weight="600">Unparsed Line Sidecar</text>
+      <text x="1935" y="150" font-size="18" font-weight="600">Per-student transcripts</text>
       </g>
-<g class="node" id="export"><rect x="1219" y="110" width="250" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+<g class="node" id="csv"><rect x="1806" y="269" width="258" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
 
-      <text x="1344" y="135.5" font-size="18" font-weight="600">Structured Export</text>
-      <text x="1344" y="156.5" font-size="15">DOCX · CSV</text></g>
-<g class="node" id="batch"><rect x="1626" y="110" width="348" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-
-      <text x="1800" y="135.5" font-size="18" font-weight="600">Multi-File CSV Batch Integration</text>
-      <text x="1800" y="156.5" font-size="15">Validate field count across inputs</text></g>
-<g class="node" id="samples"><rect x="47" y="389" width="216" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-
-      <text x="155" y="425" font-size="18" font-weight="600">Representative PDFs</text>
-      </g>
-<g class="node" id="study"><rect x="336" y="389" width="220" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-
-      <text x="446" y="414.5" font-size="18" font-weight="600">Template Study</text>
-      <text x="446" y="435.5" font-size="15">Create or append samples</text></g>
-<g class="node" id="features"><rect x="621" y="389" width="214" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-
-      <text x="728" y="414.5" font-size="18" font-weight="600">Feature Extraction</text>
-      <text x="728" y="435.5" font-size="15">Page layout signals</text></g>
-<g class="node" id="library"><rect x="891" y="389" width="284" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-
-      <text x="1033" y="425" font-size="18" font-weight="600">Named Typed Template Library</text>
-      </g>
-<g class="node" id="scans"><rect x="37" y="568" width="236" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-
-      <text x="155" y="604" font-size="18" font-weight="600">Paper &amp; Microfiche Scans</text>
-      </g>
-<g class="node" id="prep"><rect x="336" y="568" width="220" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-
-      <text x="446" y="593.5" font-size="18" font-weight="600">PDF Preparation</text>
-      <text x="446" y="614.5" font-size="15">Rasterize · crop · clean</text></g>
-<g class="node" id="classifier"><rect x="899" y="568" width="268" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-
-      <text x="1033" y="593.5" font-size="18" font-weight="600">Template Classifier</text>
-      <text x="1033" y="614.5" font-size="15">Acceptance margin ≥ 1.15</text></g>
-<g class="node" id="matched"><rect x="1274" y="474" width="232" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-
-      <text x="1390" y="510" font-size="18" font-weight="600">Matched Template</text>
-      </g>
-<g class="node" id="low"><rect x="1274" y="568" width="232" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-
-      <text x="1390" y="604" font-size="18" font-weight="600">Low-Confidence Review</text>
-      </g>
-<g class="node" id="unknown"><rect x="1274" y="664" width="232" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-
-      <text x="1390" y="700" font-size="18" font-weight="600">Unknown Hold</text>
-      </g>
-<g class="node" id="receipt"><rect x="899" y="732" width="268" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-
-      <text x="1033" y="757.5" font-size="18" font-weight="600">Classification Receipt</text>
-      <text x="1033" y="778.5" font-size="15">Folder · candidate · margin · error</text></g>
-<g class="node" id="archive"><rect x="1669" y="474" width="322" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-
-      <text x="1830" y="499.5" font-size="18" font-weight="600">Receive &amp; Final Archive</text>
-      <text x="1830" y="520.5" font-size="15">Reviewed files · selected template</text></g>
-<g class="node" id="external"><rect x="1669" y="699" width="322" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
-
-      <text x="1830" y="724.5" font-size="18" font-weight="600">External Automation Handoff</text>
-      <text x="1830" y="745.5" font-size="15">Document Intelligence → Power Platform</text></g>
-<g class="edge-label"><rect x="1519" y="136" width="88" height="20" fill="#ffffff"/><text x="1563" y="146" font-size="14">CSV files</text></g>
-<g class="edge-label"><rect x="665" y="225" width="80" height="20" fill="#ffffff"/><text x="705" y="235" font-size="14">unparsed</text></g>
-<g class="edge-label"><rect x="969" y="495" width="128" height="20" fill="#ffffff"/><text x="1033" y="505" font-size="14">studied models</text></g>
-<g class="edge-label"><rect x="671" y="594" width="112" height="20" fill="#ffffff"/><text x="727" y="604" font-size="14">prepared PDF</text></g>
-<g class="edge-label"><rect x="965" y="677" width="136" height="20" fill="#ffffff"/><text x="1033" y="687" font-size="14">log each result</text></g>
-<g class="edge-label"><rect x="1539" y="575" width="112" height="20" fill="#ffffff"/><text x="1595" y="585" font-size="14">after review</text></g>
-<g class="edge-label"><rect x="1540" y="690" width="120" height="20" fill="#ffffff"/><text x="1600" y="700" font-size="14">manual filing</text></g>
-<g class="edge-label"><rect x="1758" y="620" width="144" height="20" fill="#ffffff"/><text x="1830" y="630" font-size="14">external handoff</text></g>
+      <text x="1935" y="294.5" font-size="18" font-weight="600">Integrated CSV</text>
+      <text x="1935" y="315.5" font-size="15">Check 11 fields per row</text></g>
+<g class="edge-label"><rect x="616" y="86" width="128" height="20" fill="#ffffff"/><text x="680" y="96" font-size="14">tabular inputs</text></g>
 </g></svg>

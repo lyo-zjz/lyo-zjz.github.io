@@ -6,20 +6,14 @@ export const waveOneContent = {
       ['Microfiche (1955–1969)', 'When the film was scanned again, some frames overlapped, obscuring grades and making OCR unreliable. I isolated the affected pages and cropped them before extraction.'],
       ['Saved Paper Files (1969–1989)', 'Paper forms varied by school and district, and Document Intelligence struggled to read them consistently. I proposed using a local OCR model. When that proposal went no further, I built a rule-based classifier and identified more than 300 distinct layouts.'],
     ],
-    diagramGuide: "Read the upper branch from the legacy layout to its validated CSV batch. Below it, studied templates and prepared scans meet at a single classifier. Dashed arrows mark exceptions, review and the external automation handoff.",
-    notes: [
-      [
-        "Record identity",
-        "Surname, given name and date of birth form the reconciliation key within each parsed input."
-      ],
-      [
-        "Decision margin",
-        "The runner-up distance divided by the best distance must reach 1.15. A close match goes to review. A scan with no candidate goes to unknown."
-      ],
-      [
-        "Scans to portal",
-        "Power Automate sent classified scans to Document Intelligence for OCR and passed the extracted fields to the portal."
-      ]
+    diagrams: [
+      { title: 'Black Hole', src: '/project-homepage/project-student-archives-architecture.svg', width: 2120, height: 440,
+        alt: 'Decode school-specific records, normalize fields, group by name and birth date, review unparsed lines, and export transcripts or validated CSV.' },
+      { title: 'Microfiche', src: '/project-homepage/project-microfiche-architecture.svg', width: 2120, height: 500,
+        alt: 'Sample page widths, exclude scan margins, flag pages above 1.03 times baseline, crop, review and send the batch to OCR.' },
+      { title: 'Saved Paper Files', src: '/project-homepage/project-saved-paper-files-architecture.svg', width: 2120, height: 750,
+        note: 'Layouts varied even within one school, so each page was classified separately.',
+        alt: 'Split files into pages and seed common templates. Review clusters of five unfamiliar pages for study. Return low-confidence pages to source for rescanning, file matches and hold unknown pages.' },
     ],
     specs: [
       [
@@ -75,7 +69,6 @@ export const waveOneContent = {
     lead: 'Turning four decades of student records into structured data for transcripts and an archive portal.',
     overview: 'Three formats across four decades',
     intro: 'I decoded Black Hole records directly and preprocessed the two scanned collections for OCR. Since the data platform and portal both ran on Power Platform, I used Power Automate to send classified scans to Document Intelligence and deliver the extracted records to the portal.',
-    architecture: 'From fixed-width records and scanned pages to archival output',
     systems: [
       ['Black Hole', 'Decode the fields behind a transcript', 'Each parser recognizes student headers and the course rows that follow. It reconciles repeated records within a file, saves unparsed lines for review, and exports DOCX or CSV. Batch integration checks that each CSV row has 11 fields.'],
       ['Microfiche', 'Find the overlaps before OCR', 'A width check flags unusually wide scans for inspection. Each flagged page keeps its source reference so the operator can crop the correct frame and trace it back to the original.'],
