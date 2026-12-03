@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.28.1
+Document version: 3.28.2
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer.
@@ -143,6 +143,11 @@ poster `/project-homepage/project-cartofolio.webp`) render from one shared helpe
 across the homepage `#projects` section, the `/projects/` directory, and each
 project's `/projects/{slug}/` detail page so demos stay synchronized
 everywhere except the Black Hole section of the Student Archives detail page.
+Above the Black Hole video, three bullets pair historical input problems with
+their decoding rules: birth-date order, spacing and zeros, and four-digit course
+codes with manual review. The author's note explains the requested Word
+transcripts, the additional per-school CSVs and their later use by the Power
+Platform team without reprocessing.
 That section uses a separate 17-second, 510-frame Black Hole master with its
 own compact H.264, HD H.264, and HD AV1 files (`project-black-hole*.mp4`).
 It shares the opening poster with the combined reel and plays once, holding

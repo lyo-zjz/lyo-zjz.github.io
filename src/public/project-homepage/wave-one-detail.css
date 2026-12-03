@@ -521,3 +521,5 @@ html:has(.editorial-page) {
 
 .editorial-figure-heading { margin-bottom: 1rem; }
 .editorial-arch-stage + .editorial-figure-heading { margin-top: clamp(2rem, 5vw, 4rem); }
+
+.editorial-editorial-grid:has(+ .wave-one-demo) { margin-bottom: clamp(2rem, 4vw, 3rem); }

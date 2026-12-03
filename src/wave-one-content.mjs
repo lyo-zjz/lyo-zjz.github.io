@@ -70,7 +70,14 @@ export const waveOneContent = {
     overview: 'Three formats across four decades',
     intro: 'I decoded Black Hole records directly and preprocessed the two scanned collections for OCR. Since the data platform and portal both ran on Power Platform, I used Power Automate to send classified scans to Document Intelligence and deliver the extracted records to the portal.',
     systems: [
-      ['Black Hole', 'Decode the fields behind a transcript', 'Each parser recognizes student headers and the course rows that follow. It reconciles repeated records within a file, saves unparsed lines for review, and exports DOCX or CSV. Batch integration checks that each CSV row has 11 fields.'],
+      ['Black Hole', 'Decoding challenges', {
+        issues: [
+          ['Birth dates', 'The order of day, month and year varied. I used each school’s layout to read the date and store it as DDMMYY.'],
+          ['Spaces and zeros', 'Extra spaces shifted fields, and stray zeros obscured grades. I added rules to recover field boundaries and normalize the marks.'],
+          ['Course codes', 'Four-digit codes did not always appear where expected. I handled known patterns separately and flagged unresolved lines for manual review.'],
+        ],
+        reflection: 'Student Records needed Word transcripts they could issue on request. I delivered them, grouped the records by school and added a CSV for each school. The Power Platform team later imported those CSVs without reprocessing the records.',
+      }],
       ['Microfiche', 'Find the overlaps before OCR', 'A width check flags unusually wide scans for inspection. Each flagged page keeps its source reference so the operator can crop the correct frame and trace it back to the original.'],
       ['Saved Paper Files', 'Match the layout before extracting the grades', 'The classifier compares a page with studied examples and records its decision. Close matches go to review and unrecognized forms are held separately. Power Automate sends the classified documents on for OCR and delivers the resulting records to the portal.'],
     ],

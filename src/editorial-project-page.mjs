@@ -87,14 +87,17 @@ export function renderEditorialDetail(project, video) {
         const hasWidget = hasDemo || hasSpecs || hasHighlights;
         return `
       <section class="editorial-section editorial-surface${index % 2 === 0 ? ' editorial-band-tinted' : ''}" aria-labelledby="system-${index}">
-        <div class="editorial-container${hasWidget ? '' : ' editorial-editorial-grid'}">
+        <div class="editorial-container${hasWidget && !copy.issues ? '' : ' editorial-editorial-grid'}">
           <div class="${hasWidget ? 'editorial-section-header' : ''}">
             <div>
               <p class="editorial-eyebrow">${String(index+1).padStart(2, '0')} · ${label}</p>
               <h2 class="editorial-section-title" id="system-${index}">${title}</h2>
             </div>
           </div>
-          ${hasWidget ? '' : `<div class="editorial-editorial-body"><p class="editorial-section-desc">${copy}</p></div>`}
+          ${copy.issues ? `<div class="editorial-editorial-body">
+            <ul class="editorial-bullets">${copy.issues.map(([issue, solution]) => `<li><strong>${issue}.</strong> ${solution}</li>`).join('')}</ul>
+            <p class="editorial-thesis"><strong>Why I added CSV.</strong> ${copy.reflection}</p>
+          </div>` : hasWidget ? '' : `<div class="editorial-editorial-body"><p class="editorial-section-desc">${copy}</p></div>`}
           ${hasSpecs ? renderSpecs(entry) : ''}
           ${hasHighlights ? `<div class="editorial-highlights">${entry.highlights.map(([name, body]) =>
             `<article><h3>${name}</h3><p>${body}</p></article>`).join('')}</div>` : ''}
