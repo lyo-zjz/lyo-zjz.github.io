@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.35.7
+Document version: 3.35.8
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -409,7 +409,9 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   only in the hero’s Golden-Ratio Ladder. The scale illustration and taxonomy
   rows carry no numeric tier captions. The other two illustrations cover the
   silhouette and the visual center of asymmetric marks. My Philosophy describes
-  the author's preference for order and consistency in favicon presentation.
+  the author's preference for order and consistency in favicon presentation. Its
+  paragraph is two modular type steps (1.125²) above the standard responsive
+  project philosophy body size.
 - **04 · Workflow**. Render a source-backed Archify 3.3.4 map, in the same light
   monochrome treatment as Nodus and Auvren. Preserve the four original groups,
   19 stages and their review loops: rank registry and dispatch; four discovery

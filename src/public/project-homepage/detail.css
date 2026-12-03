@@ -65,7 +65,7 @@ html { scroll-behavior: smooth; }
 }
 .project-philosophy p {
   margin: 1.25rem 0 0;
-  font-size: clamp(1.06rem, 1.4vw, 1.24rem);
+  font-size: calc(clamp(1.06rem, 1.4vw, 1.24rem) * var(--philosophy-body-scale, 1));
   line-height: 1.62;
   color: #2b2b29;
 }

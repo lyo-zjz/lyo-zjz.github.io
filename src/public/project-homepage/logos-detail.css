@@ -609,6 +609,8 @@ html:has(.logos-page) {
 }
 .logos-cta p { margin: 0.4rem 0 0; font-size: 1rem; color: var(--muted); }
 
+.logos-page .project-philosophy { --philosophy-body-scale: calc(var(--type-step) * var(--type-step)); }
+
 /* Footer */
 .logos-footer {
   width: min(100%, 74rem);
