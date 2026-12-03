@@ -187,15 +187,6 @@ await document.fonts.ready;
 wheelScroll?.resize();
 schedule();
 
-const catalog = document.getElementById('logos-live-catalog');
-const interact = document.getElementById('logos-demo-interact');
-interact.hidden = false;
-interact.addEventListener('click', () => {
-  catalog.inert = !catalog.inert;
-  interact.textContent = catalog.inert ? 'Interact' : 'Done';
-  if (!catalog.inert) catalog.focus({ preventScroll: true });
-});
-
 for (const stage of document.querySelectorAll('[data-workflow-pan]')) {
   let drag;
   let dragged = false;

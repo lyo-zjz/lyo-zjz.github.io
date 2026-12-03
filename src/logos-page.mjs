@@ -9,6 +9,9 @@ const CATALOG_ASSETS = {
   linkedinContained: '/project-homepage/logos-catalog/linkedin-contained-lettermark.svg',
   imdbContained: '/project-homepage/logos-catalog/imdb-contained-wordmark.svg',
   harvardEmblem: '/project-homepage/logos-catalog/harvard-emblem.svg',
+  siteFavicon: '/project-homepage/logos-catalog/wikipedia-favicon.png',
+  appleTouchIcon: '/project-homepage/logos-catalog/wikipedia-touch.png',
+  storeAppIcon: '/project-homepage/logos-catalog/wikipedia-store.png',
 };
 
 export const logosWorkflowDiagram = '/project-homepage/project-logos-workflow.svg';
@@ -23,14 +26,13 @@ const TAXONOMY_TREE = [
       {
         id: 'lockup-horizontal',
         label: 'Horizontal Lockup',
-        tier: 'Brand rectangle',
-        example: { name: 'TikTok', src: CATALOG_ASSETS.tiktokHorizontal, shape: 'wide' },
+        example: { name: 'TikTok', src: CATALOG_ASSETS.tiktokHorizontal, shape: 'wide', crop: { viewBox: '137 137 1138 305', width: 1412.12, height: 578.874 } },
       },
       {
         id: 'lockup-vertical',
         label: 'Vertical Lockup',
         tier: 'φ 0.786 / 0.740',
-        example: { name: 'TikTok', src: CATALOG_ASSETS.tiktokVertical, shape: 'square' },
+        example: { name: 'TikTok', src: CATALOG_ASSETS.tiktokVertical, shape: 'square', crop: { viewBox: '133 133 610 507', width: 876.452, height: 770.853 } },
       },
     ],
   },
@@ -38,7 +40,7 @@ const TAXONOMY_TREE = [
     id: 'pictorial',
     label: 'Pictorial',
     tier: 'φ 0.786 · ↓0.740',
-    example: { name: 'YouTube', src: CATALOG_ASSETS.youtubePictorial, shape: 'mark' },
+    example: { name: 'YouTube', src: CATALOG_ASSETS.youtubePictorial, shape: 'mark', crop: { viewBox: '102 119 397 278', width: 602.187, height: 515.868 } },
   },
   {
     id: 'lettermark',
@@ -96,17 +98,17 @@ const REFERENCE_TREE = [
   {
     id: 'site-favicon',
     label: 'Site Favicon',
-    detail: '/favicon.ico & declared HTML <link rel="icon">',
+    example: { name: 'Wikipedia', src: CATALOG_ASSETS.siteFavicon, shape: 'badge' },
   },
   {
     id: 'apple-touch-icon',
     label: 'Apple Touch Icon',
-    detail: 'First-party web clip verifying current mark & palette',
+    example: { name: 'Wikipedia', src: CATALOG_ASSETS.appleTouchIcon, shape: 'badge' },
   },
   {
     id: 'store-app-icons',
     label: 'Store App Icons',
-    detail: 'Official App Store & Google Play square artwork',
+    example: { name: 'Wikipedia', src: CATALOG_ASSETS.storeAppIcon, shape: 'badge' },
   },
 ];
 
@@ -138,13 +140,13 @@ function topBarNav() {
   </nav>`;
 }
 
-function renderRawCandidate(example) {
-  return `<div class="mm-raw">
-      <span class="mm-raw-art mm-raw-${example.shape}">
-        <img src="${example.src}" alt="${esc(example.name)} original SVG candidate" loading="lazy" decoding="async">
-      </span>
-      <span class="mm-example-name">${esc(example.name)}</span>
-    </div>`;
+function renderExample({ name, src, shape, crop }) {
+  if (crop) {
+    return `<svg class="mm-art mm-art-${shape}" viewBox="${crop.viewBox}" preserveAspectRatio="xMinYMid meet" role="img" aria-label="${esc(name)}">
+      <image href="${src}" width="${crop.width}" height="${crop.height}"/>
+    </svg>`;
+  }
+  return `<img class="mm-art mm-art-${shape}" src="${src}" alt="${esc(name)}" loading="lazy" decoding="async">`;
 }
 
 function renderLeaf(node) {
@@ -154,7 +156,7 @@ function renderLeaf(node) {
                   <span class="mm-node-title">${esc(node.label)}</span>
                   ${node.tier ? `<span class="mm-tier">${esc(node.tier)}</span>` : ''}
                 </div>
-                ${renderRawCandidate(node.example)}
+                ${renderExample(node.example)}
               </div>`;
   }
   return `<div class="mm-leaf mm-leaf-note">
@@ -188,7 +190,7 @@ function renderReferenceBranches() {
   return REFERENCE_TREE.map((ref) => `<li class="mm-item" data-reference="${ref.id}">
           <div class="mm-ref-leaf">
             <span class="mm-node-title">${esc(ref.label)}</span>
-            <span class="mm-ref-detail">${esc(ref.detail)}</span>
+            ${renderExample(ref.example)}
           </div>
         </li>`).join('\n        ');
 }
@@ -260,20 +262,15 @@ export function renderLogosDetail(project) {
     </section>
 
     <section class="logos-demo logos-surface" aria-label="Logos live showcase">
-      <div class="logos-container">
-        <figure class="logos-demo-shell">
-          <div class="detail-demo-frame logos-demo-frame">
-            <iframe id="logos-live-catalog" class="project-preview-embed" src="https://vuelibre.com/logos/" title="Logos live catalog" loading="lazy" inert></iframe>
-          </div>
-          <figcaption class="logos-demo-caption">
-            <span>Circle, Squircle, and Brand SVGs.</span>
-            <span class="logos-demo-actions">
-              <button type="button" id="logos-demo-interact" aria-controls="logos-live-catalog" hidden>Interact</button>
-              <a href="https://vuelibre.com/logos/" target="_blank" rel="noopener noreferrer">Open Live <span aria-hidden="true">↗</span></a>
-            </span>
-          </figcaption>
-        </figure>
-      </div>
+      <figure class="logos-demo-shell">
+        <div class="detail-demo-frame logos-demo-frame">
+          <iframe id="logos-live-catalog" class="project-preview-embed" src="https://vuelibre.com/logos/" title="Logos live catalog" loading="lazy"></iframe>
+        </div>
+        <figcaption class="logos-demo-caption">
+          <span>Circle, Squircle, and Brand SVGs.</span>
+          <a href="https://vuelibre.com/logos/" target="_blank" rel="noopener noreferrer">Open Live <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
     </section>
 
     <section class="logos-section logos-band-tinted logos-surface" id="overview" aria-labelledby="overview-title">

@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.35.1
+Document version: 3.35.2
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -380,16 +380,13 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   `Engine`, `Workflow`, `Live ↗` to `https://vuelibre.com/logos/`), paired with
   a minimal `Homepage / Projects / Logos` breadcrumb and primary `Visit
   vuelibre.com/logos/ ↗` CTA in the Hero.
-- **Live showcase and overview**. The detail page embeds the live catalog in an
-  inset 16:9 editorial container, capped relative to viewport height. Its caption
-  shares the same left and right edges. Wheel and touch over the preview initially
-  scroll the article. An explicit Interact control enables browsing in the frame;
-  Done returns input to the article. The surrounding gutters always belong to
-  the page. In frames narrower than 42rem, render the catalog at double the layout
-  dimensions and scale it back into the same 16:9 space so its artwork retains
-  visible height. Open Live also opens the catalog directly. The hero presents catalog size, output roles,
-  optical tiers and published coverage. Three motivation bullets give the
-  rationale for Logos. The technical sections explain how it works.
+- **Live showcase and overview**. The live VueLibre catalog accepts wheel,
+  touch and keyboard input as soon as it loads. Keep the desktop frame in a
+  wide 16:9 container with page gutters on both sides. Use a taller frame (up to 80svh or 34rem)
+  on portrait phones so the catalog can render at its native interactive scale.
+  The caption and Open Live link share the frame edges. The outer gutters
+  scroll the article. The hero presents catalog size, output roles, optical
+  tiers and published coverage, followed by three motivation bullets.
 - **Branching Catalog & References Mind-Maps (`#taxonomy`)**: Present two clean
   light-surface horizontal branching mind-maps with non-black white root nodes,
   preserving the `φ` golden-ratio tier indicators while omitting internal
@@ -403,7 +400,20 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   official transparent pictorial, Netflix lettermark, Sony wordmark, Instagram /
   LinkedIn / IMDb contained marks, and Harvard emblem), and (2) a compact
   `References` tree branching into `Site Favicon`, `Apple Touch Icon`, and
-  `Store App Icons`. Keep strict `img-src 'self' data:` CSP on
+  `Store App Icons`. Place each classification label first and its sample artwork to the right.
+  Align the artwork to one common left edge, with a 0.625rem gap after the label column. Frame padded source vectors to their painted
+  bounds in the example viewport, preserving the source paths. Use brand names
+  as accessible image names only. The
+  reference leaves each show an actual Wikipedia icon from its corresponding
+  source. Use the portal’s declared favicon and Apple Touch Icon and the
+  iOS App Store listing (ID 324715238). The local PNG release images are
+  `wikipedia-favicon.png`, `wikipedia-touch.png` and `wikipedia-store.png`
+  under `/project-homepage/logos-catalog/`. Hydrate these release assets from
+  the same path on `https://zjz.one` and verify the tracked
+  `docs/operations/logos-reference-icons.sha256` from the catalog directory.
+  The [portal](https://www.wikipedia.org/) declares both original web icons.
+  The [App Store listing](https://apps.apple.com/us/app/wikipedia/id324715238)
+  supplies the store artwork. Keep strict `img-src 'self' data:` CSP on
   `/project-homepage/detail-logos.html` so all bundled SVGs and the Liquid Glass
   displacement lens load with zero external image dependencies.
 - **03 · Optical engine**. Show how logo type sets the starting optical size,

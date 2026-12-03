@@ -42,7 +42,9 @@ const logosWorkflowDiagram = '/project-homepage/project-logos-workflow.svg';
 const logosCatalogMedia = [
   'tiktok-horizontal', 'tiktok-vertical', 'youtube-pictorial', 'netflix-lettermark', 'sony-wordmark',
   'instagram-contained-symbol', 'linkedin-contained-lettermark', 'imdb-contained-wordmark', 'harvard-emblem',
-].map((name) => [`/project-homepage/logos-catalog/${name}.svg`, 'image/svg+xml']);
+].map((name) => [`/project-homepage/logos-catalog/${name}.svg`, 'image/svg+xml']).concat(
+  ['favicon', 'touch', 'store'].map(kind => [`/project-homepage/logos-catalog/wikipedia-${kind}.png`, 'image/png'])
+);
 const nodusSystemArchDiagram = '/project-homepage/project-nodus-arch.svg';
 const nodusSystemMapPath = '/project-homepage/nodus/system-architecture.html';
 const nodusDiagrams = [
@@ -348,8 +350,15 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   assert.match(svg, /Industry · Category · Brand name/);
   assert.match(svg, /Screen all catalog domains/);
   assert.match(html, /<figure class="logos-demo-shell">/);
-  assert.match(html, /<iframe id="logos-live-catalog"[^>]+ inert><\/iframe>/);
-  assert.match(html, /aria-controls="logos-live-catalog"/);
+  const liveCatalog = html.match(/<iframe id="logos-live-catalog"[^>]*>/)[0];
+  assert.match(liveCatalog, /src="https:\/\/vuelibre\.com\/logos\/"/);
+  assert.doesNotMatch(liveCatalog, /\binert\b|tabindex="-1"|embed=showcase/);
+  assert.doesNotMatch(html, /logos-demo-interact|mm-example-name/);
+  const taxonomy = html.match(/id="taxonomy"[\s\S]*?<\/section>/)[0];
+  const examples = [...taxonomy.matchAll(/<div class="(?:mm-leaf|mm-ref-leaf)">([\s\S]*?)<\/li>/g)];
+  assert.equal(examples.length, 12);
+  for (const [, row] of examples) assert.match(row, /class="mm-node-title"[\s\S]*?<(?:img|svg) class="mm-art /);
+  assert.doesNotMatch(taxonomy.replace(/<[^>]*>/g, ''), /TikTok|YouTube|Netflix|Sony|Wikipedia|Harvard|Instagram|LinkedIn|IMDb/);
   assert.ok(!workflow.includes(logosSystemMapPath));
   assert.doesNotMatch(workflow, /Explore interactive map/);
   const spec = JSON.parse(await readFile(new URL('../docs/operations/logos-workflow.archify.json', import.meta.url), 'utf8'));
