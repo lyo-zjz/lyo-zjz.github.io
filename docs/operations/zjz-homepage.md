@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.34.2
+Document version: 3.34.4
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -11,7 +11,7 @@ All project detail pages label the link to `/` as `Homepage` in the opening navi
   - Replaces the flat `--letude-gray` background on `#index` (`.index-panel`) with the Golden Dusk (`01 · Periwinkle & Apricot`) oil painting companion to top hero `soft-horizon.webp`, creating a dawn-to-dusk narrative frame across `zjz.one` with subtly deepened upper-mid dusk sky contrast for beige typography legibility.
   - Registered in `src/handler.mjs` and `bar-backdrop.mjs` so the Liquid Glass top bar samples and refracts the closing canvas seamlessly.
 - **Slogan-Scale Beige Index Links**:
-  - `#index` keeps the 4 clean destination links (no extra closing statement) rendered in `--letude-beige` (`#f6e9d9`) at the same display scale and tight 4-line cadence as the top `.opening-title` slogan, clamped to the viewport text measure so the longest link never wraps or overflows while preserving the `--accent-orange` hover/focus highlight.
+  - `#index` keeps the 4 clean destination links (no extra closing statement) rendered in `--letude-beige` (`#f6e9d9`) at the same display scale and tight 4-line cadence as the top `.opening-title` slogan, clamped to the viewport text measure so the longest link never wraps or overflows, using clean horizontal slide on hover/focus with no background fill block.
 - **`JUNZE` Split-Stencil Signature (Matching Top `ABOUT`)**:
   - Replaces full-name `JUNZE ZHOU` (and removes the external Webflow CDN `Bandit Condensed` / `signature-font.css` dependency, tightening homepage CSP `font-src` to `'self'`) with 5-letter **`JUNZE`** in bundled `OpenAI Sans 700` using the same SVG half-solid / half-knockout split-stencil architecture as top `ABOUT`: upper strokes in solid `--letude-beige` over the dusk hills, lower strokes knocked out of a closing `--letude-beige` paper edge revealing the painting beneath, with scroll-driven golden-ratio seam motion.
 
@@ -398,9 +398,10 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   `Store App Icons`. Keep strict `img-src 'self' data:` CSP on
   `/project-homepage/detail-logos.html` so all bundled SVGs and the Liquid Glass
   displacement lens load with zero external image dependencies.
-- **03 · Optical engine**. Three illustrated steps explain how Logos selects an
-  optical size, measures the mark with three chords and refits it around its
-  visual center. Use a wide desktop layout and stack the steps on mobile.
+- **03 · Optical engine**. Three illustrated steps explain class-based starting tiers and
+  shape-based adjustments (a round or sharp-square symbol on Circle), outer
+  contour, enclosed area and convex hull, then visual centering using a fitted
+  arc or the structural body of an asymmetric mark. Use a wide desktop layout and stack the steps on mobile.
 - **04 · Workflow**. Render a source-backed Archify 3.3.4 map, in the same light
   monochrome treatment as Nodus and Auvren. Preserve the four original groups,
   19 stages and their review loops: rank registry and dispatch; four discovery
@@ -409,8 +410,11 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   specification feedback. Append two nodes after publication in the review group:
   check Industry, Category and canonical Brand name, then screen the whole
   catalog and bind only verified same-brand, same-artwork recipients.
-  From mobile through ultrawide desktop widths the drawing extends beyond the viewport
-  at reading size (a 204rem minimum, or 125vw on wider displays). The diagram alone pans with a horizontal gesture, Shift-wheel,
+  Size the inline drawing like the Auvren architecture preview (about 550px tall
+  at 1440px wide and 385px on a portrait phone). Cap its height in shorter windows
+  so the section heading and complete drawing fit below navigation. Preserve
+  the SVG aspect ratio. The dialog uses the space below its Close bar and opens
+  at the same relative horizontal position. The diagram alone pans with a horizontal gesture, Shift-wheel,
   mouse drag or arrow keys. Vertical article scrolling also works over the drawing.
   The same drawing opens in a full-screen dialog. The separate interactive map
   supports source inspection. Regenerate the viewer from

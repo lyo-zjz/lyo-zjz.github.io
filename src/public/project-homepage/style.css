@@ -1191,10 +1191,6 @@ html:has(.project-demo-dialog[open]) { overflow: hidden; }
     --link-duration: 400ms;
     padding-inline: var(--index-slide) 0;
   }
-  .index-links a:is(:focus-visible, :hover) .index-link-label {
-    color: var(--letude-beige);
-    background: var(--accent-orange);
-  }
 }
 .index-links a:focus-visible {
   outline: 2px solid currentColor;

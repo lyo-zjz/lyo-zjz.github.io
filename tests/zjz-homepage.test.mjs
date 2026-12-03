@@ -187,6 +187,7 @@ test('all Homepage paths serve the same document with synced project demos and s
     assert.ok(html.includes('eliminate unnecessary friction and I get to contribute to that movement, I’d already be more than content :) )'), 'Vision includes closing parenthetical note');
     const css = await (await fetchPage('/project-homepage/style.css')).text();
     assert.match(css, /#vision strong\s*\{[^}]*font-weight:\s*inherit;[^}]*color:\s*var\(--letude-beige\);/, 'Vision emphasis phrases inherit weight and use About beige');
+    assert.doesNotMatch(css, /\.index-link-label\s*\{[^}]*background:/, 'Index links omit orange hover background block');
     const head = await fetchPage(path, 'HEAD');
     assert.equal(head.status, 200);
     assert.equal(await head.text(), '');
@@ -328,8 +329,11 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   const diagramResponse = await fetchPage(logosWorkflowDiagram);
   assert.match(diagramResponse.headers.get('content-security-policy'), /script-src 'none'; style-src 'unsafe-inline';/);
   const engine = html.match(/id="engine"[\s\S]*?<\/section>/)[0];
-  assert.deepEqual([...engine.matchAll(/<h3>([^<]+)<\/h3>/g)].map(m => m[1]), ['Choose the scale','Measure three spans','Find the visual center']);
-  assert.doesNotMatch(engine, /Gradient-Aware Field Isolation/i);
+  assert.deepEqual([...engine.matchAll(/<h3>([^<]+)<\/h3>/g)].map(m => m[1]), ['Choose the scale','Read the silhouette','Find the visual center']);
+  assert.doesNotMatch(engine, /Gradient-Aware Field Isolation|Measure three spans|>Longest<|>Horizontal<|>Vertical</i);
+  assert.match(engine, /74\.0%[\s\S]*83\.5%/);
+  assert.match(engine, /outer contour[\s\S]*convex hull/i);
+  assert.match(engine, /fits a circle to the surviving arc/);
   const workflow = html.match(/id="workflow"[\s\S]*?<\/section>/)[0];
   assert.match(workflow, /class="logos-workflow-frame" data-workflow-pan/);
   assert.match(svg, /Industry · Category · Brand name/);
