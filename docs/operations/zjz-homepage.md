@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.35.5
+Document version: 3.35.6
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -38,7 +38,8 @@ part of the next row, and more populated rows below. Study pairs learned
 templates with script-discovered candidates. Classify uses actual receipts.
 Keep every window edge visible in the gallery and full-size viewer. The
 looping recording follows the stills. Immediately after the recording a
-diagram traces the original Windows Classify implementation. Its three
+diagram traces the original Windows Classify implementation. The page fingerprint
+starts with a title-only “One PDF page” node. Its three
 expandable notes explain the 4,230-dimensional fingerprint, nearest-example
 ranking, relative margins (1.15 and 1.30), routing and CSV receipts, and
 discovery (distance from library ≥ 0.06, distance to another group member
