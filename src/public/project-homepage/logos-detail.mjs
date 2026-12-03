@@ -157,7 +157,7 @@ for (const stage of document.querySelectorAll('[data-workflow-pan]')) {
   let drag;
   let dragged = false;
   stage.addEventListener('pointerdown', event => {
-    if (event.pointerType !== 'mouse' || event.button !== 0) return;
+    if (event.pointerType !== 'mouse' || event.button !== 0 || stage.scrollWidth <= stage.clientWidth) return;
     drag = { x: event.clientX, left: stage.scrollLeft };
     dragged = false;
   });
@@ -208,7 +208,9 @@ if (lightbox && openZoom) {
     const stage = lightbox.querySelector('.logos-lightbox-stage');
     const inline = openZoom.parentElement;
     lightbox.showModal();
-    stage.scrollLeft = inline.scrollLeft;
+    const inlineTravel = inline.scrollWidth - inline.clientWidth;
+    const progress = inlineTravel > 0 ? inline.scrollLeft / inlineTravel : 0;
+    stage.scrollLeft = progress * (stage.scrollWidth - stage.clientWidth);
   });
   closeZoom?.addEventListener('click', () => lightbox.close());
   lightbox.addEventListener('close', () => {

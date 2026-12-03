@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.34.4
+Document version: 3.34.5
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -411,7 +411,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   check Industry, Category and canonical Brand name, then screen the whole
   catalog and bind only verified same-brand, same-artwork recipients.
   Size the inline drawing like the Auvren architecture preview (about 550px tall
-  at 1440px wide and 385px on a portrait phone). Cap its height in shorter windows
+  at 1440px wide and 384px on a portrait phone). Cap its height in shorter windows
   so the section heading and complete drawing fit below navigation. Preserve
   the SVG aspect ratio. The dialog uses the space below its Close bar and opens
   at the same relative horizontal position. The diagram alone pans with a horizontal gesture, Shift-wheel,

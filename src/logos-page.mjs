@@ -341,34 +341,58 @@ export function renderLogosDetail(project) {
 
         <div class="logos-engine-grid">
           <article class="logos-engine-item">
-            <div><h3>Choose the scale</h3><p>The mark’s shape selects one of five optical sizes. The middle tier fills 78.6% of the target span.</p></div>
-            <svg viewBox="0 0 500 114" aria-hidden="true">
-              ${[.697,.740,.786,.835,.887].map((ratio,i) => {
-                const x = 50 + 100*i;
-                return `<rect x="${x-36}" y="6" width="72" height="72" fill="none" stroke="#bdbdb8"/>
-                  <circle cx="${x}" cy="42" r="${36*ratio}" fill="${i===2?'#161616':'#a4a4a0'}"/>
-                  <text x="${x}" y="105">${ratio.toFixed(3)}</text>`;
-              }).join('')}
+            <div><h3>Choose the scale</h3><p>Short lettermarks start at 78.6% and longer wordmarks at 88.7%. For an unframed symbol on a circular icon, a round outline lowers the 78.6% starting tier to 74.0%. A sharp square raises it to 83.5%.</p></div>
+            <svg viewBox="0 0 500 110" aria-hidden="true">
+              <g class="engine-guide">
+                <circle cx="85" cy="39" r="34"/><circle cx="250" cy="39" r="34"/><circle cx="415" cy="39" r="34"/>
+              </g>
+              <circle cx="85" cy="39" r="25.16" fill="currentColor"/>
+              <path d="M226 47 Q224 33 239 27 Q249 23 257 16 Q260 26 257 32 Q270 29 275 33 Q270 54 250 59 Q236 62 226 47Z" fill="currentColor"/>
+              <rect x="395" y="19" width="40" height="40" fill="currentColor"/>
+              <text x="85" y="97">Round · 74.0%</text><text x="250" y="97">Base · 78.6%</text><text x="415" y="97">Square · 83.5%</text>
             </svg>
           </article>
           <article class="logos-engine-item">
-            <div><h3>Measure three spans</h3><p>Measure the longest chord through the artwork and its widest horizontal and vertical spans. Those measurements set the fit.</p></div>
-            <svg viewBox="0 0 500 114" aria-hidden="true">
-              ${[['Longest','M -32 34 L 31 -34'],['Horizontal','M -37 9 H 37'],['Vertical','M 17 -36 V 35']].map(([name,line],i) =>
-                `<g transform="translate(${86+164*i} 42)"><path d="M -30 -32 L 31 -34 L 40 23 L 13 36 L -32 34 L -40 3 Z" fill="#ededeb" stroke="#aaa"/>
-                  <path d="${line}" fill="none" stroke="#161616" stroke-width="2.5"/><text y="63">${name}</text></g>`).join('')}
+            <div><h3>Read the silhouette</h3><p>Logos traces the outer contour and measures the area it encloses. Enclosed holes count toward that area, while open notches stay empty. The convex hull and the painted edges help distinguish a round outline from a square built out of separate tiles.</p></div>
+            <svg viewBox="0 0 500 110" aria-hidden="true">
+              <defs>
+                <path id="engine-notched-outline" d="M-31 -26H31V-6H9V26H-31Z"/>
+              </defs>
+              <g transform="translate(85 39)">
+                <use href="#engine-notched-outline" fill="none" stroke="currentColor" stroke-width="2"/>
+                <circle cx="-12" cy="-6" r="8" class="engine-guide"/>
+              </g>
+              <use href="#engine-notched-outline" transform="translate(250 39)" fill="currentColor"/>
+              <g transform="translate(415 39)">
+                <use href="#engine-notched-outline" fill="#dededb"/>
+                <circle cx="-12" cy="-6" r="8" fill="var(--surface-tint)"/>
+                <path d="M-31 -26H31V-6L9 26H-31Z" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 3"/>
+              </g>
+              <text x="85" y="97">Outer contour</text><text x="250" y="97">Enclosed area</text><text x="415" y="97">Convex hull</text>
             </svg>
           </article>
           <article class="logos-engine-item">
-            <div><h3>Find the visual center</h3><p>The main shape carries full weight and an accessory carries a quarter. Logos shifts the original paths, then measures the fit again.</p></div>
-            <svg viewBox="0 0 500 114" aria-hidden="true">
-              ${[0,1].map(i => `<g transform="translate(${145+210*i} 42)">
-                <rect x="-42" y="-36" width="84" height="72" fill="none" stroke="#bdbdb8"/>
-                <g transform="translate(${i ? -9 : 0} 0)"><path d="M -18 -28 L 29 0 L -18 28 Z" fill="#454542"/>
-                  <circle cx="34" cy="-23" r="5" fill="#aaa"/></g>
-                <path d="M -7 0 H 7 M 0 -7 V 7" stroke="#888" fill="none"/>
-                <text y="63">${i?'Refit':'Source'}</text></g>`).join('')}
-              <path d="M 214 42 H 273 L 266 36 M 273 42 L 266 48" fill="none" stroke="#777" stroke-width="2"/>
+            <div><h3>Find the visual center</h3><p>For an open-ring gauge, Logos fits a circle to the surviving arc. It aligns that center with the icon and moves the needle with the ring. For asymmetric pictorial marks, the main body carries more weight than small, detached accents.</p></div>
+            <svg viewBox="0 0 500 110" aria-hidden="true">
+              <defs>
+                <g id="engine-open-gauge" fill="none" stroke="currentColor" stroke-linecap="round">
+                  <path d="M13 -22.52A26 26 0 1 0 13 22.52" stroke-width="5"/>
+                  <path d="M-4 4L10 -10" stroke-width="3"/>
+                </g>
+              </defs>
+              <g transform="translate(140 39)">
+                <rect x="-38" y="-33" width="76" height="66" class="engine-guide"/>
+                <use href="#engine-open-gauge" x="6.5"/>
+                <path d="M-4 0H4M0 -4V4" class="engine-axis"/>
+              </g>
+              <path d="M221 39H277M271 33L277 39L271 45" class="engine-guide"/>
+              <g transform="translate(360 39)">
+                <rect x="-38" y="-33" width="76" height="66" class="engine-guide"/>
+                <circle r="26" stroke-dasharray="3 3" class="engine-guide"/>
+                <use href="#engine-open-gauge"/>
+                <path d="M-4 0H4M0 -4V4" class="engine-axis"/>
+              </g>
+              <text x="140" y="97">Bounds center</text><text x="360" y="97">Fitted circle center</text>
             </svg>
           </article>
         </div>
