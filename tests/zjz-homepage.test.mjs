@@ -706,7 +706,7 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
       assert.doesNotMatch(paper, /18 learned layouts visible together/);
       assert.match(paper, /<video[^>]+saved-paper-files\.mp4[^>]+muted loop playsinline preload="none"[^>]*>[\s\S]*How the classifier recognizes a form[\s\S]*<details>[\s\S]*Personal insight[\s\S]*Hugging Face/);
       assert.match(paper, /4,230 values[\s\S]*1\.30[\s\S]*1\.15[\s\S]*0\.06[\s\S]*medoids/);
-      assert.match(html.match(/id="philosophy"[\s\S]*?<\/section>/)[0], /What 300 layouts taught me[\s\S]*I kept pushing[\s\S]*where the project got stuck/);
+      assert.match(html.match(/id="philosophy"[\s\S]*?<\/section>/)[0], /How I decide what to automate[\s\S]*Leadership chose the platform[\s\S]*automation in production[\s\S]*what a change costs[\s\S]*trust every grade/);
       const classifier = await fetchPage(paperClassifierDiagram);
       assert.equal(classifier.status, 200);
       const algorithm = await classifier.text();

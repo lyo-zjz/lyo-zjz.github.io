@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.29.1
+Document version: 3.29.2
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer.
@@ -32,8 +32,10 @@ grouping) and the rule-based implementation that shipped. The original
 Windows classifier renders a page at 192 × 272, extracts ink/edge features
 and compares normalized sample vectors by cosine distance. More learned
 samples increase the resident feature set. Nearly identical layouts can leave
-too little separation between the top two matches. Philosophy retains the
-author's earlier reflection on the decision and the archive's scale.
+too little separation between the top two matches. The closing Engineering Philosophy reflects on delivering within the
+department’s platform decision, finding opportunities in production, and
+balancing cost, speed and transcript quality. The author grounds that
+judgment in school-specific date rules and manual review of ambiguous marks.
 Use isolated demonstration data for Saved Paper Files. The split layouts
 stack on narrow screens. The homepage and directory retain the combined reel.
 

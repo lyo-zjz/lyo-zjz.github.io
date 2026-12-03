@@ -25,8 +25,8 @@ export const waveOneContent = {
     lead: 'Turning four decades of student records into structured data for transcripts and an archive portal.',
     overview: 'Three formats across four decades',
     intro: 'I decoded Black Hole records directly and preprocessed the two scanned collections for OCR. Since the data platform and portal both ran on Power Platform, I used Power Automate to send classified scans to Document Intelligence and deliver the extracted records to the portal.',
-    philosophy: 'What 300 layouts taught me',
-    closing: 'I kept pushing for a local OCR model from Hugging Face. I wanted to run it on our own machines, keep student records in-house and see how well it handled forms it had never seen. The decision wasn’t mine, and we stayed with Document Intelligence. That’s where the project got stuck. With more than 300 layouts to maintain and a charge for every page, I still think local OCR was worth pursuing.',
+    philosophy: 'How I decide what to automate',
+    closing: 'Leadership chose the platform, and I delivered the tools my department asked for. Working with the records every day showed me where the workflow still slowed people down. When a school consistently entered birth dates in a different order, I wrote a rule for it. When I couldn’t reliably recover a grade, I left it for someone to check. That’s how I approach automation in production. I weigh what a change costs, how quickly staff can fill a request, and whether the student can trust every grade on the transcript.',
   },
   viarc: {
     media: 'viarc',
