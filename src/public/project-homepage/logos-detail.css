@@ -268,8 +268,13 @@ html:has(.logos-page) {
 
 /* Keep the live browsing surface inside the article. */
 .logos-demo { padding-bottom: clamp(4rem, 7vw, 6.5rem); }
-.logos-demo-shell { width: min(100%, 116svh); margin: 0 auto; }
+.logos-demo-shell { width: min(100%, 116svh); margin: 0 auto; container-type: inline-size; }
 .logos-demo-frame { width: 100%; border: 1px solid var(--hairline); border-radius: .75rem; corner-shape: round; }
+@container (max-width: 42rem) {
+  .logos-demo-frame .project-preview-embed {
+    width: 200%; height: 200%; transform: scale(.5); transform-origin: top left;
+  }
+}
 /* Keep wheel hit-testing in the parent document above the embedded browsing context. */
 .logos-demo-frame:has(iframe[inert])::after { content: ""; position: absolute; inset: 0; z-index: 1; transform: translateZ(0); }
 .logos-demo-actions { display: inline-flex; align-items: baseline; gap: 1.1rem; }

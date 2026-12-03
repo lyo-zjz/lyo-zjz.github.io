@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.34.1
+Document version: 3.34.2
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -377,7 +377,9 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   shares the same left and right edges. Wheel and touch over the preview initially
   scroll the article. An explicit Interact control enables browsing in the frame;
   Done returns input to the article. The surrounding gutters always belong to
-  the page. Open Live also opens the catalog directly. The hero presents catalog size, output roles,
+  the page. In frames narrower than 42rem, render the catalog at double the layout
+  dimensions and scale it back into the same 16:9 space so its artwork retains
+  visible height. Open Live also opens the catalog directly. The hero presents catalog size, output roles,
   optical tiers and published coverage. Three motivation bullets give the
   rationale for Logos. The technical sections explain how it works.
 - **Branching Catalog & References Mind-Maps (`#taxonomy`)**: Present two clean
