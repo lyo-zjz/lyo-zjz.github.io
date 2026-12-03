@@ -96,7 +96,7 @@ export function renderEditorialDetail(project, video) {
           </div>
           ${copy.issues ? `<div class="editorial-editorial-body">
             <ul class="editorial-bullets">${copy.issues.map(([issue, solution]) => `<li><strong>${issue}.</strong> ${solution}</li>`).join('')}</ul>
-            <p class="editorial-thesis"><strong>Why I added CSV.</strong> ${copy.reflection}</p>
+            <p class="editorial-thesis editorial-insight"><strong><span>Personal insight</span> ${copy.reflection}</strong></p>
           </div>` : hasWidget ? '' : `<div class="editorial-editorial-body"><p class="editorial-section-desc">${copy}</p></div>`}
           ${hasSpecs ? renderSpecs(entry) : ''}
           ${hasHighlights ? `<div class="editorial-highlights">${entry.highlights.map(([name, body]) =>

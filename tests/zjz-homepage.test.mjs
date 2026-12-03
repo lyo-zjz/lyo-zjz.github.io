@@ -690,6 +690,7 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
       assert.match(video, /Template 3 CSV/);
       const blackHole = html.match(/<section[^>]*aria-labelledby="system-0"[\s\S]*?<\/section>/)[0];
       assert.deepEqual([...blackHole.matchAll(/<li><strong>([^<]+)<\/strong>/g)].map(match => match[1]), ['Birth dates.', 'Spaces and zeros.', 'Course codes.']);
+      assert.match(blackHole, /<strong><span>Personal insight<\/span> My department[^<]+without reprocessing the records\.<\/strong>/);
       assert.match(blackHole, /manual review[\s\S]*Word transcripts[\s\S]*CSV for each school[\s\S]*Power Platform[\s\S]*without reprocessing[\s\S]*<video/);
     }
     for (const [path, type] of expectedMedia) {

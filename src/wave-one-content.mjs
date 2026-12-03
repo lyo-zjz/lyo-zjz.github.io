@@ -76,7 +76,7 @@ export const waveOneContent = {
           ['Spaces and zeros', 'Extra spaces shifted fields, and stray zeros obscured grades. I added rules to recover field boundaries and normalize the marks.'],
           ['Course codes', 'Four-digit codes did not always appear where expected. I handled known patterns separately and flagged unresolved lines for manual review.'],
         ],
-        reflection: 'Student Records needed Word transcripts they could issue on request. I delivered them, grouped the records by school and added a CSV for each school. The Power Platform team later imported those CSVs without reprocessing the records.',
+        reflection: 'My department originally needed only Word transcripts for student records requests. I also created a CSV for each school so other teams could reuse the data. The Power Platform team later imported those files without reprocessing the records.',
       }],
       ['Microfiche', 'Find the overlaps before OCR', 'A width check flags unusually wide scans for inspection. Each flagged page keeps its source reference so the operator can crop the correct frame and trace it back to the original.'],
       ['Saved Paper Files', 'Match the layout before extracting the grades', 'The classifier compares a page with studied examples and records its decision. Close matches go to review and unrecognized forms are held separately. Power Automate sends the classified documents on for OCR and delivers the resulting records to the portal.'],

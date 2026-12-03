@@ -1,3 +1,10 @@
+@font-face {
+  font-family: "OpenAI Sans";
+  src: url("/project-homepage/openai-sans-v2-bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
 :root {
   --ink: #161616;
   --muted: #666661;
@@ -523,3 +530,6 @@ html:has(.editorial-page) {
 .editorial-arch-stage + .editorial-figure-heading { margin-top: clamp(2rem, 5vw, 4rem); }
 
 .editorial-editorial-grid:has(+ .wave-one-demo) { margin-bottom: clamp(2rem, 4vw, 3rem); }
+
+.editorial-insight strong { font-weight: 700; }
+.editorial-insight strong > span { display: block; margin-bottom: 0.35em; }
