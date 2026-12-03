@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="632" viewBox="0 0 1600 632" role="img" aria-labelledby="title">
+  <title id="title">Private networking, desktop streaming and location</title>
+  <rect width="1600" height="632" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#444444"/>
+    </marker>
+  </defs>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#222222">
+  <g class="lane">
+    <rect x="22" y="16" width="1556" height="134" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/>
+    <text x="800" y="41" dominant-baseline="central" font-size="18" font-weight="600">Private mesh</text>
+    <g class="node">
+      <rect x="46" y="65" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="162" y="88" dominant-baseline="central" font-size="17" font-weight="600">Network UI</text>
+      <text x="162" y="107" dominant-baseline="central" font-size="14">Account and preferences</text>
+    </g>
+    <g class="node">
+      <rect x="365" y="65" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="481" y="88" dominant-baseline="central" font-size="17" font-weight="600">Packet Tunnel</text>
+      <text x="481" y="107" dominant-baseline="central" font-size="14">IPv4 and IPv6</text>
+    </g>
+    <g class="node">
+      <rect x="684" y="65" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="800" y="88" dominant-baseline="central" font-size="17" font-weight="600">Tailscale engine</text>
+      <text x="800" y="107" dominant-baseline="central" font-size="14">Routes and split DNS</text>
+    </g>
+    <g class="node">
+      <rect x="1003" y="65" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1119" y="88" dominant-baseline="central" font-size="17" font-weight="600">Encrypted mesh</text>
+      <text x="1119" y="107" dominant-baseline="central" font-size="14">Direct or relay path</text>
+    </g>
+    <g class="node">
+      <rect x="1322" y="65" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1438" y="88" dominant-baseline="central" font-size="17" font-weight="600">Admitted peers</text>
+      <text x="1438" y="107" dominant-baseline="central" font-size="14">Private destinations</text>
+    </g>
+    <g class="edge">
+      <path d="M 278 97 H 363" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="286.5" y="77" width="68" height="15" fill="#ffffff"/>
+      <text x="320.5" y="84.5" dominant-baseline="central" font-size="12">configure</text>
+    </g>
+    <g class="edge">
+      <path d="M 597 97 H 682" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="605.5" y="77" width="68" height="15" fill="#ffffff"/>
+      <text x="639.5" y="84.5" dominant-baseline="central" font-size="12">packets</text>
+    </g>
+    <g class="edge">
+      <path d="M 916 97 H 1001" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="924.5" y="77" width="68" height="15" fill="#ffffff"/>
+      <text x="958.5" y="84.5" dominant-baseline="central" font-size="12">route</text>
+    </g>
+    <g class="edge">
+      <path d="M 1235 97 H 1320" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="1243.5" y="77" width="68" height="15" fill="#ffffff"/>
+      <text x="1277.5" y="84.5" dominant-baseline="central" font-size="12">deliver</text>
+    </g>
+  </g>
+  <g class="lane">
+    <rect x="22" y="168" width="1556" height="134" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/>
+    <text x="800" y="193" dominant-baseline="central" font-size="18" font-weight="600">Remote control</text>
+    <g class="node">
+      <rect x="46" y="217" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="162" y="240" dominant-baseline="central" font-size="17" font-weight="600">Mobile controller</text>
+      <text x="162" y="259" dominant-baseline="central" font-size="14">Display and input</text>
+    </g>
+    <g class="node">
+      <rect x="365" y="217" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="481" y="240" dominant-baseline="central" font-size="17" font-weight="600">Remote admission</text>
+      <text x="481" y="259" dominant-baseline="central" font-size="14">Owner-scoped lease</text>
+    </g>
+    <g class="node">
+      <rect x="684" y="217" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="800" y="240" dominant-baseline="central" font-size="17" font-weight="600">Private Remote Link</text>
+      <text x="800" y="259" dominant-baseline="central" font-size="14">App-contained transport</text>
+    </g>
+    <g class="node">
+      <rect x="1003" y="217" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1119" y="240" dominant-baseline="central" font-size="17" font-weight="600">Moonlight / Sunshine</text>
+      <text x="1119" y="259" dominant-baseline="central" font-size="14">Video, audio and input</text>
+    </g>
+    <g class="node">
+      <rect x="1322" y="217" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1438" y="240" dominant-baseline="central" font-size="17" font-weight="600">Desktop host</text>
+      <text x="1438" y="259" dominant-baseline="central" font-size="14">Capture and encode</text>
+    </g>
+    <g class="edge">
+      <path d="M 278 249 H 363" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="286.5" y="229" width="68" height="15" fill="#ffffff"/>
+      <text x="320.5" y="236.5" dominant-baseline="central" font-size="12">sign in</text>
+    </g>
+    <g class="edge">
+      <path d="M 597 249 H 682" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="605.5" y="229" width="68" height="15" fill="#ffffff"/>
+      <text x="639.5" y="236.5" dominant-baseline="central" font-size="12">admit</text>
+    </g>
+    <g class="edge">
+      <path d="M 916 249 H 1001" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="924.5" y="229" width="68" height="15" fill="#ffffff"/>
+      <text x="958.5" y="236.5" dominant-baseline="central" font-size="12">connect</text>
+    </g>
+    <g class="edge">
+      <path d="M 1235 249 H 1320" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="1243.5" y="229" width="68" height="15" fill="#ffffff"/>
+      <text x="1277.5" y="236.5" dominant-baseline="central" font-size="12">stream</text>
+    </g>
+  </g>
+  <g class="lane">
+    <rect x="22" y="320" width="1556" height="134" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/>
+    <text x="800" y="345" dominant-baseline="central" font-size="18" font-weight="600">Phone window mode (demo revision)</text>
+    <g class="node">
+      <rect x="46" y="369" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="162" y="392" dominant-baseline="central" font-size="17" font-weight="600">Window picker</text>
+      <text x="162" y="411" dominant-baseline="central" font-size="14">Choose a Mac window</text>
+    </g>
+    <g class="node">
+      <rect x="365" y="369" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="481" y="392" dominant-baseline="central" font-size="17" font-weight="600">Workspace broker</text>
+      <text x="481" y="411" dominant-baseline="central" font-size="14">Admit phone session</text>
+    </g>
+    <g class="node">
+      <rect x="684" y="369" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="800" y="392" dominant-baseline="central" font-size="17" font-weight="600">Portrait display</text>
+      <text x="800" y="411" dominant-baseline="central" font-size="14">Fit selected window</text>
+    </g>
+    <g class="node">
+      <rect x="1003" y="369" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1119" y="392" dominant-baseline="central" font-size="17" font-weight="600">Sunshine capture</text>
+      <text x="1119" y="411" dominant-baseline="central" font-size="14">Switch at keyframe</text>
+    </g>
+    <g class="node">
+      <rect x="1322" y="369" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1438" y="392" dominant-baseline="central" font-size="17" font-weight="600">Restore placement</text>
+      <text x="1438" y="411" dominant-baseline="central" font-size="14">On session exit</text>
+    </g>
+    <g class="edge">
+      <path d="M 278 401 H 363" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="286.5" y="381" width="68" height="15" fill="#ffffff"/>
+      <text x="320.5" y="388.5" dominant-baseline="central" font-size="12">select</text>
+    </g>
+    <g class="edge">
+      <path d="M 597 401 H 682" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="605.5" y="381" width="68" height="15" fill="#ffffff"/>
+      <text x="639.5" y="388.5" dominant-baseline="central" font-size="12">fit</text>
+    </g>
+    <g class="edge">
+      <path d="M 916 401 H 1001" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="924.5" y="381" width="68" height="15" fill="#ffffff"/>
+      <text x="958.5" y="388.5" dominant-baseline="central" font-size="12">switch</text>
+    </g>
+    <g class="edge">
+      <path d="M 1235 401 H 1320" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="1243.5" y="381" width="68" height="15" fill="#ffffff"/>
+      <text x="1277.5" y="388.5" dominant-baseline="central" font-size="12">close</text>
+    </g>
+  </g>
+  <g class="lane">
+    <rect x="22" y="472" width="1556" height="134" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/>
+    <text x="800" y="497" dominant-baseline="central" font-size="18" font-weight="600">Location control</text>
+    <g class="node">
+      <rect x="46" y="521" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="162" y="544" dominant-baseline="central" font-size="17" font-weight="600">MapKit selection</text>
+      <text x="162" y="563" dominant-baseline="central" font-size="14">Set or Restore</text>
+    </g>
+    <g class="node">
+      <rect x="365" y="521" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="481" y="544" dominant-baseline="central" font-size="17" font-weight="600">Pinned HTTPS</text>
+      <text x="481" y="563" dominant-baseline="central" font-size="14">Device-scoped access</text>
+    </g>
+    <g class="node">
+      <rect x="684" y="521" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="800" y="544" dominant-baseline="central" font-size="17" font-weight="600">Paired iOS OTA host</text>
+      <text x="800" y="563" dominant-baseline="central" font-size="14">Retains location intent</text>
+    </g>
+    <g class="node">
+      <rect x="1003" y="521" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1119" y="544" dominant-baseline="central" font-size="17" font-weight="600">Developer service</text>
+      <text x="1119" y="563" dominant-baseline="central" font-size="14">Apply or restore</text>
+    </g>
+    <g class="node">
+      <rect x="1322" y="521" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1438" y="544" dominant-baseline="central" font-size="17" font-weight="600">iPhone location</text>
+      <text x="1438" y="563" dominant-baseline="central" font-size="14">System readback</text>
+    </g>
+    <g class="edge">
+      <path d="M 278 553 H 363" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="286.5" y="533" width="68" height="15" fill="#ffffff"/>
+      <text x="320.5" y="540.5" dominant-baseline="central" font-size="12">request</text>
+    </g>
+    <g class="edge">
+      <path d="M 597 553 H 682" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="605.5" y="533" width="68" height="15" fill="#ffffff"/>
+      <text x="639.5" y="540.5" dominant-baseline="central" font-size="12">verify</text>
+    </g>
+    <g class="edge">
+      <path d="M 916 553 H 1001" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="924.5" y="533" width="68" height="15" fill="#ffffff"/>
+      <text x="958.5" y="540.5" dominant-baseline="central" font-size="12">apply</text>
+    </g>
+    <g class="edge">
+      <path d="M 1235 553 H 1320" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="1243.5" y="533" width="68" height="15" fill="#ffffff"/>
+      <text x="1277.5" y="540.5" dominant-baseline="central" font-size="12">observe</text>
+    </g>
+  </g>
+  </g>
+</svg>

@@ -1,3 +1,4 @@
+import { renderWaveOneDetail, waveOneMediaPaths, waveOneSlugs } from './wave-one-page.mjs';
 import { auvrenMediaPaths, renderAuvrenDetail } from './auvren-page.mjs';
 import { logosCatalogMediaPaths, renderLogosDetail } from './logos-page.mjs';
 import { nodusMediaPaths, renderNodusDetail } from './nodus-page.mjs';
@@ -151,6 +152,7 @@ export const projectMediaPaths = [
   ...logosCatalogMediaPaths,
   ...nodusMediaPaths,
   ...auvrenMediaPaths,
+  ...waveOneMediaPaths,
 ];
 
 function previewMedia(project, interactive = false) {
@@ -203,6 +205,7 @@ export function renderProjectDetail(html, slug) {
   if (slug === 'logos') return renderLogosDetail(project);
   if (slug === 'nodus') return renderNodusDetail(project);
   if (slug === 'auvren') return renderAuvrenDetail(project);
+  if (waveOneSlugs.includes(slug)) return renderWaveOneDetail(project, videoSources(project.previewVideo));
   const media = previewMedia(project, true);
   const demo = media ? `<section class="detail-demo" aria-label="${text(project.name)} demo"><div class="detail-demo-frame">${media}</div></section>` : '';
   return html

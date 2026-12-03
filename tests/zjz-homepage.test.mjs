@@ -60,9 +60,18 @@ const auvrenDetailMedia = [
   ['/project-homepage/auvren/ui-logins.webp', 'image/webp'],
   ['/project-homepage/auvren/ui-chexy.webp', 'image/webp'],
 ];
+const waveOne = [
+  ['manitoba-student-archives', 'student-archives', 632, /Black Hole[\s\S]*Saved Paper Files[\s\S]*Document Intelligence[\s\S]*Power Platform/],
+  ['viarc', 'viarc', 632, /Private mesh[\s\S]*Remote control[\s\S]*Phone window mode[\s\S]*Location control/],
+  ['ios-ota', 'ios-ota', 480, /Remote installation[\s\S]*Remote control[\s\S]*Live debugging/],
+];
+const waveOneAssets = [
+  ...waveOne.map(([, name]) => [`/project-homepage/project-${name}-architecture.svg`, 'image/svg+xml']),
+  ['/project-homepage/viarc/app-icon.png', 'image/png'],
+];
 const directoryOnlyDemoMedia = [
   ...demoMedia('cartofolio'), ...demoMedia('swiftui-ios'), ...demoMedia('cards'), ...demoMedia('roven'),
-  [ragDiagram, 'image/svg+xml'], [logosWorkflowDiagram, 'image/svg+xml'], ...logosCatalogMedia, ...nodusDetailMedia, ...auvrenDetailMedia,
+  [ragDiagram, 'image/svg+xml'], [logosWorkflowDiagram, 'image/svg+xml'], ...logosCatalogMedia, ...nodusDetailMedia, ...auvrenDetailMedia, ...waveOneAssets,
 ];
 const projectDemoMedia = [...homepageDemoMedia, ...directoryOnlyDemoMedia];
 const mediaBytes = new Map(await Promise.all([...visionMedia, ...projectDemoMedia].map(async ([path, type]) => [
@@ -574,3 +583,65 @@ test('the last Nodus section opens the reviewed Archify document and loads its v
   assert.match(preview.headers.get('content-security-policy'), /script-src 'none'/);
   assert.match(await preview.text(), /data-quality-profile="showcase"/);
 });
+
+for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
+  test(`Wave 1 ${slug} serves a private-deployment-free detail page and complete media`, async () => {
+    const primary = await fetchPage(`/projects/${slug}/`);
+    assert.equal(primary.status, 200);
+    const html = await primary.text();
+    const privateDeployment = /lyo\.dev|zjz\.world|\b(?:Oracle Chicago|MacBook Air|Mac mini|localhost)\b|\b(?:127\.0\.0\.1|10\.\d+\.\d+\.\d+|192\.168\.\d+\.\d+|100\.\d+\.\d+\.\d+)\b|https?:\/\/(?!zjz\.one\/|www\.w3\.org\/)/i;
+    for (const prefix of ['projects', 'project']) {
+      for (const suffix of ['', '/']) {
+        const alias = await fetchPage(`/${prefix}/${slug}${suffix}`);
+        assert.equal(alias.status, 200);
+        assert.equal(await alias.text(), html);
+        assert.match(alias.headers.get('content-security-policy'), /img-src 'self' data:;/);
+      }
+    }
+    assert.doesNotMatch(html, privateDeployment);
+    assert.equal([...html.matchAll(/<script\b[^>]*\bsrc="\/project-homepage\/auvren-detail\.mjs[^"]*"[^>]*><\/script>/g)].length, 1);
+    assert.doesNotMatch(html, /<script(?![^>]*\bsrc=)|\bautoplay\b|class="[^"]*diagram-expand/);
+    assert.match(html, /<button[^>]+class="diagram-close"[^>]*>Close<\/button>/);
+    const sections = html.match(/<nav class="top-bar"[\s\S]*?<\/nav>/)[0];
+    assert.deepEqual([...sections.matchAll(/<a href="([^"]+)"/g)].map(([, href]) => href),
+      ['#overview', '#architecture', '#systems', '#philosophy', '/projects/']);
+    const architecture = html.match(/<section[^>]+id="architecture"[\s\S]*?<\/section>/)[0];
+    assert.match(architecture, /<\/div>\s*<div class="auvren-arch-stage"/);
+    const svgPath = `/project-homepage/project-${assetSlug}-architecture.svg`;
+    assert.ok(architecture.includes(svgPath + '?v=' + mediaVersions.get(svgPath)));
+    const diagram = await fetchPage(svgPath);
+    assert.equal(diagram.status, 200);
+    assert.equal(diagram.headers.get('content-type'), 'image/svg+xml');
+    const svg = await diagram.text();
+    assert.match(svg, new RegExp(`viewBox="0 0 1600 ${height}"`));
+    assert.match(svg, expectedWorkflow);
+    assert.doesNotMatch(svg, /<script\b|foreignObject|<filter\b|<pattern\b|\bon\w+=|drop-shadow/i);
+    assert.doesNotMatch(svg, privateDeployment);
+    assert.match(svg, /<rect width="1600" height="\d+" fill="#ffffff"/);
+    assert.doesNotMatch(svg, /rx="[^0]/);
+    assert.match(svg, /rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/);
+    assert.match(svg, /rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/);
+    assert.match(svg, /M \d+ \d+ H \d+" fill="none" stroke="#666666"/);
+    assert.match(svg, /text-anchor="middle"/);
+    const video = html.match(/<video\b[^>]*>/)[0];
+    assert.match(video, /\sdata-src=/);
+    assert.doesNotMatch(video, /\ssrc=/);
+    for (const [path, type] of demoMedia(assetSlug)) {
+      assert.ok(video.includes(path + '?v=' + mediaVersions.get(path)));
+      const media = await fetchPage(path, 'HEAD');
+      assert.equal(media.status, 200);
+      assert.equal(media.headers.get('content-type'), type);
+      assert.ok(Number(media.headers.get('content-length')) > 0);
+    }
+    if (slug === 'viarc') {
+      const iconPath = '/project-homepage/viarc/app-icon.png';
+      assert.match(html, /class="auvren-hero-icon"[^>]* width="512" height="512"/);
+      const icon = await fetchPage(iconPath);
+      assert.equal(icon.status, 200);
+      assert.equal(icon.headers.get('content-type'), 'image/png');
+      const png = Buffer.from(await icon.arrayBuffer());
+      assert.equal(png.readUInt32BE(16), 512);
+      assert.equal(png.readUInt32BE(20), 512);
+    }
+  });
+}

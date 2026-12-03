@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" role="img" aria-labelledby="title">
+  <title id="title">Three workflows through one verified device session</title>
+  <rect width="1600" height="480" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#444444"/>
+    </marker>
+  </defs>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#222222">
+  <g class="lane">
+    <rect x="22" y="16" width="1556" height="134" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/>
+    <text x="800" y="41" dominant-baseline="central" font-size="18" font-weight="600">Remote installation</text>
+    <g class="node">
+      <rect x="46" y="65" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="162" y="88" dominant-baseline="central" font-size="17" font-weight="600">Xcode output</text>
+      <text x="162" y="107" dominant-baseline="central" font-size="14">Signed app bundle</text>
+    </g>
+    <g class="node">
+      <rect x="365" y="65" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="481" y="88" dominant-baseline="central" font-size="17" font-weight="600">Validate bundle</text>
+      <text x="481" y="107" dominant-baseline="central" font-size="14">Signature and identity</text>
+    </g>
+    <g class="node">
+      <rect x="684" y="65" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="800" y="88" dominant-baseline="central" font-size="17" font-weight="600">Paired bridge</text>
+      <text x="800" y="107" dominant-baseline="central" font-size="14">Device service discovery</text>
+    </g>
+    <g class="node">
+      <rect x="1003" y="65" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1119" y="88" dominant-baseline="central" font-size="17" font-weight="600">Stage and install</text>
+      <text x="1119" y="107" dominant-baseline="central" font-size="14">AFC and InstallationProxy</text>
+    </g>
+    <g class="node">
+      <rect x="1322" y="65" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1438" y="88" dominant-baseline="central" font-size="17" font-weight="600">Read back identity</text>
+      <text x="1438" y="107" dominant-baseline="central" font-size="14">Bundle, version, build</text>
+    </g>
+    <g class="edge">
+      <path d="M 278 97 H 363" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="286.5" y="77" width="68" height="15" fill="#ffffff"/>
+      <text x="320.5" y="84.5" dominant-baseline="central" font-size="12">build</text>
+    </g>
+    <g class="edge">
+      <path d="M 597 97 H 682" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="605.5" y="77" width="68" height="15" fill="#ffffff"/>
+      <text x="639.5" y="84.5" dominant-baseline="central" font-size="12">submit</text>
+    </g>
+    <g class="edge">
+      <path d="M 916 97 H 1001" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="924.5" y="77" width="68" height="15" fill="#ffffff"/>
+      <text x="958.5" y="84.5" dominant-baseline="central" font-size="12">stage</text>
+    </g>
+    <g class="edge">
+      <path d="M 1235 97 H 1320" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="1243.5" y="77" width="68" height="15" fill="#ffffff"/>
+      <text x="1277.5" y="84.5" dominant-baseline="central" font-size="12">verify</text>
+    </g>
+  </g>
+  <g class="lane">
+    <rect x="22" y="168" width="1556" height="134" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/>
+    <text x="800" y="193" dominant-baseline="central" font-size="18" font-weight="600">Remote control</text>
+    <g class="node">
+      <rect x="46" y="217" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="162" y="240" dominant-baseline="central" font-size="17" font-weight="600">Signed XCTest</text>
+      <text x="162" y="259" dominant-baseline="central" font-size="14">Methods or test plan</text>
+    </g>
+    <g class="node">
+      <rect x="365" y="217" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="481" y="240" dominant-baseline="central" font-size="17" font-weight="600">Paired bridge</text>
+      <text x="481" y="259" dominant-baseline="central" font-size="14">Same device session</text>
+    </g>
+    <g class="node">
+      <rect x="684" y="217" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="800" y="240" dominant-baseline="central" font-size="17" font-weight="600">Native XCTest runner</text>
+      <text x="800" y="259" dominant-baseline="central" font-size="14">Execute UI interactions</text>
+    </g>
+    <g class="node">
+      <rect x="1003" y="217" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1119" y="240" dominant-baseline="central" font-size="17" font-weight="600">Capture frames</text>
+      <text x="1119" y="259" dominant-baseline="central" font-size="14">PNG and attachments</text>
+    </g>
+    <g class="node">
+      <rect x="1322" y="217" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1438" y="240" dominant-baseline="central" font-size="17" font-weight="600">Collect outcomes</text>
+      <text x="1438" y="259" dominant-baseline="central" font-size="14">JSON and JUnit</text>
+    </g>
+    <g class="edge">
+      <path d="M 278 249 H 363" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="286.5" y="229" width="68" height="15" fill="#ffffff"/>
+      <text x="320.5" y="236.5" dominant-baseline="central" font-size="12">select</text>
+    </g>
+    <g class="edge">
+      <path d="M 597 249 H 682" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="605.5" y="229" width="68" height="15" fill="#ffffff"/>
+      <text x="639.5" y="236.5" dominant-baseline="central" font-size="12">dispatch</text>
+    </g>
+    <g class="edge">
+      <path d="M 916 249 H 1001" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="924.5" y="229" width="68" height="15" fill="#ffffff"/>
+      <text x="958.5" y="236.5" dominant-baseline="central" font-size="12">exercise</text>
+    </g>
+    <g class="edge">
+      <path d="M 1235 249 H 1320" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="1243.5" y="229" width="68" height="15" fill="#ffffff"/>
+      <text x="1277.5" y="236.5" dominant-baseline="central" font-size="12">report</text>
+    </g>
+  </g>
+  <g class="lane">
+    <rect x="22" y="320" width="1556" height="134" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/>
+    <text x="800" y="345" dominant-baseline="central" font-size="18" font-weight="600">Live debugging</text>
+    <g class="node">
+      <rect x="46" y="369" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="162" y="392" dominant-baseline="central" font-size="17" font-weight="600">Diagnostic request</text>
+      <text x="162" y="411" dominant-baseline="central" font-size="14">App or device metric</text>
+    </g>
+    <g class="node">
+      <rect x="365" y="369" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="481" y="392" dominant-baseline="central" font-size="17" font-weight="600">Paired bridge</text>
+      <text x="481" y="411" dominant-baseline="central" font-size="14">Inner service lifetime</text>
+    </g>
+    <g class="node">
+      <rect x="684" y="369" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="800" y="392" dominant-baseline="central" font-size="17" font-weight="600">Instruments</text>
+      <text x="800" y="411" dominant-baseline="central" font-size="14">Resolve PID and sample</text>
+    </g>
+    <g class="node">
+      <rect x="1003" y="369" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1119" y="392" dominant-baseline="central" font-size="17" font-weight="600">Stream observations</text>
+      <text x="1119" y="411" dominant-baseline="central" font-size="14">Bounded JSON lines</text>
+    </g>
+    <g class="node">
+      <rect x="1322" y="369" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1438" y="392" dominant-baseline="central" font-size="17" font-weight="600">Coverage summary</text>
+      <text x="1438" y="411" dominant-baseline="central" font-size="14">Counts and drops</text>
+    </g>
+    <g class="edge">
+      <path d="M 278 401 H 363" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="286.5" y="381" width="68" height="15" fill="#ffffff"/>
+      <text x="320.5" y="388.5" dominant-baseline="central" font-size="12">request</text>
+    </g>
+    <g class="edge">
+      <path d="M 597 401 H 682" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="605.5" y="381" width="68" height="15" fill="#ffffff"/>
+      <text x="639.5" y="388.5" dominant-baseline="central" font-size="12">open</text>
+    </g>
+    <g class="edge">
+      <path d="M 916 401 H 1001" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="924.5" y="381" width="68" height="15" fill="#ffffff"/>
+      <text x="958.5" y="388.5" dominant-baseline="central" font-size="12">emit</text>
+    </g>
+    <g class="edge">
+      <path d="M 1235 401 H 1320" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="1243.5" y="381" width="68" height="15" fill="#ffffff"/>
+      <text x="1277.5" y="388.5" dominant-baseline="central" font-size="12">summarize</text>
+    </g>
+  </g>
+  </g>
+</svg>

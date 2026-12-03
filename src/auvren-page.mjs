@@ -116,7 +116,7 @@ function esc(value) {
     .replaceAll("'", '&#39;');
 }
 
-function topBarNav() {
+export function topBarNav() {
   const link = (href, label) =>
     `<a href="${href}"><span class="top-bar-label"><span>${esc(label)}</span><span aria-hidden="true">${esc(label)}</span></span></a>`;
   return `<nav class="top-bar" aria-label="Sections">
@@ -270,7 +270,7 @@ function renderHealthRatingWidget() {
 
 export function renderAuvrenDetail(project) {
   return `<!doctype html>
-<html lang="en">
+<html lang="en" data-lazy-videos="manual">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">

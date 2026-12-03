@@ -1,7 +1,39 @@
 # ZJZ Homepage
 
-Document version: 3.22.0
+Document version: 3.23.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
+
+## Wave 1 project details
+
+Student Archives, Viarc and iOS OTA use a shared editorial detail template
+with the same Liquid Glass navigation, OpenAI Sans, Lenis and video loader as
+the Auvren detail page. The homepage and directory use their existing media
+and rendering paths. The architecture stage is full viewport width, scrolls
+horizontally on narrow screens, and opens a native dialog. Its script-free
+black-and-white SVGs show repository-backed workflows. The Student Archives
+copy distinguishes native file processing from external automation, and the
+Viarc location copy identifies the transport used by the current app.
+Viarc uses the official iOS Default Icon Composer export at 512 × 512.
+Regenerate the checked-in SVGs with `node docs/operations/render-wave-one-diagrams.mjs`.
+Student Archives and Viarc use a 1600 × 632 viewBox. iOS OTA uses 1600 × 480.
+
+Source references for editorial review:
+
+- School Records: `Sources/BlackHoleCore/{Parser,Models,Workflow}.swift`,
+  `Sources/RecordsCore/{PDFOperations,PaperLibrary}.swift`, and
+  `Sources/ClassifierCore/ClassifierCore.swift`. Batch CSV integration validates
+  row width. Native record reconciliation occurs inside each parsed input.
+  Document Intelligence and Power Platform are described as external deployment
+  stages because their flow definitions are absent from the checked-out source.
+- Viarc: `docs/architecture.md`, `docs/location.md` and
+  `app/Sources/RemoteControl/RemoteController.swift`. The demo's single-window
+  path is documented at revision `9df8b33` in `docs/remote-control.md` and
+  `mac/phone-workspace`. The current location controller uses the paired bridge.
+- Lyo Nodus iOS OTA: `internal/linkcore/{app,session,xctest,screenshot,sample}.go`
+  and `docs/remote-capture.md`. Remote interaction is scoped to signed XCTest
+  runs. Instruments metrics and screenshots are separate developer services.
+
+Wave 1 is subject to local browser acceptance before any remote publication.
 
 ## Source and delivery ownership
 

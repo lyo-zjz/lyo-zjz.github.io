@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="632" viewBox="0 0 1600 632" role="img" aria-labelledby="title">
+  <title id="title">From fixed-width records and scanned pages to archival output</title>
+  <rect width="1600" height="632" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#444444"/>
+    </marker>
+  </defs>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#222222">
+  <g class="lane">
+    <rect x="22" y="16" width="1556" height="134" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/>
+    <text x="800" y="41" dominant-baseline="central" font-size="18" font-weight="600">Black Hole</text>
+    <g class="node">
+      <rect x="46" y="65" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="162" y="88" dominant-baseline="central" font-size="17" font-weight="600">Legacy files</text>
+      <text x="162" y="107" dominant-baseline="central" font-size="14">DAT and tabular inputs</text>
+    </g>
+    <g class="node">
+      <rect x="365" y="65" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="481" y="88" dominant-baseline="central" font-size="17" font-weight="600">Format decoder</text>
+      <text x="481" y="107" dominant-baseline="central" font-size="14">Header and course rows</text>
+    </g>
+    <g class="node">
+      <rect x="684" y="65" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="800" y="88" dominant-baseline="central" font-size="17" font-weight="600">Identity and review</text>
+      <text x="800" y="107" dominant-baseline="central" font-size="14">Match repeated records</text>
+    </g>
+    <g class="node">
+      <rect x="1003" y="65" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1119" y="88" dominant-baseline="central" font-size="17" font-weight="600">Structured export</text>
+      <text x="1119" y="107" dominant-baseline="central" font-size="14">DOCX and CSV</text>
+    </g>
+    <g class="node">
+      <rect x="1322" y="65" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1438" y="88" dominant-baseline="central" font-size="17" font-weight="600">Batch integration</text>
+      <text x="1438" y="107" dominant-baseline="central" font-size="14">Validate CSV rows</text>
+    </g>
+    <g class="edge">
+      <path d="M 278 97 H 363" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="286.5" y="77" width="68" height="15" fill="#ffffff"/>
+      <text x="320.5" y="84.5" dominant-baseline="central" font-size="12">read</text>
+    </g>
+    <g class="edge">
+      <path d="M 597 97 H 682" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="605.5" y="77" width="68" height="15" fill="#ffffff"/>
+      <text x="639.5" y="84.5" dominant-baseline="central" font-size="12">parse</text>
+    </g>
+    <g class="edge">
+      <path d="M 916 97 H 1001" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="924.5" y="77" width="68" height="15" fill="#ffffff"/>
+      <text x="958.5" y="84.5" dominant-baseline="central" font-size="12">export</text>
+    </g>
+    <g class="edge">
+      <path d="M 1235 97 H 1320" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="1243.5" y="77" width="68" height="15" fill="#ffffff"/>
+      <text x="1277.5" y="84.5" dominant-baseline="central" font-size="12">merge</text>
+    </g>
+  </g>
+  <g class="lane">
+    <rect x="22" y="168" width="1556" height="134" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/>
+    <text x="800" y="193" dominant-baseline="central" font-size="18" font-weight="600">Saved Paper Files</text>
+    <g class="node">
+      <rect x="46" y="217" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="162" y="240" dominant-baseline="central" font-size="17" font-weight="600">Paper and microfiche</text>
+      <text x="162" y="259" dominant-baseline="central" font-size="14">Original scans</text>
+    </g>
+    <g class="node">
+      <rect x="365" y="217" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="481" y="240" dominant-baseline="central" font-size="17" font-weight="600">PDF preparation</text>
+      <text x="481" y="259" dominant-baseline="central" font-size="14">Crop and clean</text>
+    </g>
+    <g class="node">
+      <rect x="684" y="217" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="800" y="240" dominant-baseline="central" font-size="17" font-weight="600">Template matcher</text>
+      <text x="800" y="259" dominant-baseline="central" font-size="14">Compare page features</text>
+    </g>
+    <g class="node">
+      <rect x="1003" y="217" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1119" y="240" dominant-baseline="central" font-size="17" font-weight="600">Classification receipt</text>
+      <text x="1119" y="259" dominant-baseline="central" font-size="14">Routed or held</text>
+    </g>
+    <g class="node">
+      <rect x="1322" y="217" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1438" y="240" dominant-baseline="central" font-size="17" font-weight="600">Receive and file</text>
+      <text x="1438" y="259" dominant-baseline="central" font-size="14">Final archive</text>
+    </g>
+    <g class="edge">
+      <path d="M 278 249 H 363" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="286.5" y="229" width="68" height="15" fill="#ffffff"/>
+      <text x="320.5" y="236.5" dominant-baseline="central" font-size="12">prepare</text>
+    </g>
+    <g class="edge">
+      <path d="M 597 249 H 682" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="605.5" y="229" width="68" height="15" fill="#ffffff"/>
+      <text x="639.5" y="236.5" dominant-baseline="central" font-size="12">extract</text>
+    </g>
+    <g class="edge">
+      <path d="M 916 249 H 1001" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="924.5" y="229" width="68" height="15" fill="#ffffff"/>
+      <text x="958.5" y="236.5" dominant-baseline="central" font-size="12">route</text>
+    </g>
+    <g class="edge">
+      <path d="M 1235 249 H 1320" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="1243.5" y="229" width="68" height="15" fill="#ffffff"/>
+      <text x="1277.5" y="236.5" dominant-baseline="central" font-size="12">review</text>
+    </g>
+  </g>
+  <g class="lane">
+    <rect x="22" y="320" width="1556" height="134" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/>
+    <text x="800" y="345" dominant-baseline="central" font-size="18" font-weight="600">Saved Paper Files template study</text>
+    <g class="node">
+      <rect x="46" y="369" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="162" y="392" dominant-baseline="central" font-size="17" font-weight="600">Representative PDFs</text>
+      <text x="162" y="411" dominant-baseline="central" font-size="14">Sample documents</text>
+    </g>
+    <g class="node">
+      <rect x="365" y="369" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="481" y="392" dominant-baseline="central" font-size="17" font-weight="600">Study</text>
+      <text x="481" y="411" dominant-baseline="central" font-size="14">Create or append</text>
+    </g>
+    <g class="node">
+      <rect x="684" y="369" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="800" y="392" dominant-baseline="central" font-size="17" font-weight="600">Feature extraction</text>
+      <text x="800" y="411" dominant-baseline="central" font-size="14">Page layout signals</text>
+    </g>
+    <g class="node">
+      <rect x="1003" y="369" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1119" y="392" dominant-baseline="central" font-size="17" font-weight="600">Template library</text>
+      <text x="1119" y="411" dominant-baseline="central" font-size="14">Named, typed models</text>
+    </g>
+    <g class="node">
+      <rect x="1322" y="369" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1438" y="392" dominant-baseline="central" font-size="17" font-weight="600">Process inputs</text>
+      <text x="1438" y="411" dominant-baseline="central" font-size="14">Library for matching</text>
+    </g>
+    <g class="edge">
+      <path d="M 278 401 H 363" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="286.5" y="381" width="68" height="15" fill="#ffffff"/>
+      <text x="320.5" y="388.5" dominant-baseline="central" font-size="12">sample</text>
+    </g>
+    <g class="edge">
+      <path d="M 597 401 H 682" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="605.5" y="381" width="68" height="15" fill="#ffffff"/>
+      <text x="639.5" y="388.5" dominant-baseline="central" font-size="12">measure</text>
+    </g>
+    <g class="edge">
+      <path d="M 916 401 H 1001" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="924.5" y="381" width="68" height="15" fill="#ffffff"/>
+      <text x="958.5" y="388.5" dominant-baseline="central" font-size="12">save</text>
+    </g>
+    <g class="edge">
+      <path d="M 1235 401 H 1320" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="1243.5" y="381" width="68" height="15" fill="#ffffff"/>
+      <text x="1277.5" y="388.5" dominant-baseline="central" font-size="12">load</text>
+    </g>
+  </g>
+  <g class="lane">
+    <rect x="22" y="472" width="1556" height="134" rx="0" fill="#fcfcfc" stroke="#888888" stroke-width="1"/>
+    <text x="800" y="497" dominant-baseline="central" font-size="18" font-weight="600">External automation handoff (deployment-specific)</text>
+    <g class="node">
+      <rect x="46" y="521" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="162" y="544" dominant-baseline="central" font-size="17" font-weight="600">Prepared documents</text>
+      <text x="162" y="563" dominant-baseline="central" font-size="14">Reviewed inputs</text>
+    </g>
+    <g class="node">
+      <rect x="365" y="521" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="481" y="544" dominant-baseline="central" font-size="17" font-weight="600">Handoff boundary</text>
+      <text x="481" y="563" dominant-baseline="central" font-size="14">External workflow</text>
+    </g>
+    <g class="node">
+      <rect x="684" y="521" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="800" y="544" dominant-baseline="central" font-size="17" font-weight="600">Document Intelligence</text>
+      <text x="800" y="563" dominant-baseline="central" font-size="14">Extraction stage</text>
+    </g>
+    <g class="node">
+      <rect x="1003" y="521" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1119" y="544" dominant-baseline="central" font-size="17" font-weight="600">Power Platform</text>
+      <text x="1119" y="563" dominant-baseline="central" font-size="14">Workflow stage</text>
+    </g>
+    <g class="node">
+      <rect x="1322" y="521" width="232" height="64" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
+      <text x="1438" y="544" dominant-baseline="central" font-size="17" font-weight="600">Downstream filing</text>
+      <text x="1438" y="563" dominant-baseline="central" font-size="14">Deployment-specific</text>
+    </g>
+    <g class="edge">
+      <path d="M 278 553 H 363" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="286.5" y="533" width="68" height="15" fill="#ffffff"/>
+      <text x="320.5" y="540.5" dominant-baseline="central" font-size="12">prepare</text>
+    </g>
+    <g class="edge">
+      <path d="M 597 553 H 682" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="605.5" y="533" width="68" height="15" fill="#ffffff"/>
+      <text x="639.5" y="540.5" dominant-baseline="central" font-size="12">transfer</text>
+    </g>
+    <g class="edge">
+      <path d="M 916 553 H 1001" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="924.5" y="533" width="68" height="15" fill="#ffffff"/>
+      <text x="958.5" y="540.5" dominant-baseline="central" font-size="12">extract</text>
+    </g>
+    <g class="edge">
+      <path d="M 1235 553 H 1320" fill="none" stroke="#666666" stroke-width="1" marker-end="url(#arrow)"/>
+      <rect x="1243.5" y="533" width="68" height="15" fill="#ffffff"/>
+      <text x="1277.5" y="540.5" dominant-baseline="central" font-size="12">route</text>
+    </g>
+  </g>
+  </g>
+</svg>
