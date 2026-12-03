@@ -251,7 +251,6 @@ export function renderAuvrenDetail(project) {
             <p class="auvren-eyebrow">02 · Agent Access Architecture</p>
             <h2 id="arch-title" class="auvren-section-title">Dual-worker Decrypt &amp; Inject isolation across 1,499 pre-configured API providers</h2>
           </div>
-          <a class="auvren-btn auvren-btn-secondary" href="${auvrenSystemMap}?theme=light">Explore interactive map <span aria-hidden="true">↗</span></a>
         </div>
       </div>
 

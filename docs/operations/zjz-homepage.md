@@ -1,9 +1,16 @@
 # ZJZ Homepage
 
-Document version: 3.36.1
+Document version: 3.37.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
+
+All project flowcharts embed subsets of the site's OpenAI Sans fonts. SVG images
+load independently of page fonts. Keep labels at natural width and size their
+connector masks to the type. This applies to the 15 detail diagrams, the
+separate RAG directory preview, and the charts in the four standalone Archify
+documents. After regenerating diagrams, run
+`uv run docs/operations/style-project-diagrams.py` before checking geometry.
 
 ## Reading project flowcharts
 
@@ -492,7 +499,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
 - **Nodus app architecture**. The section immediately before My Philosophy on
   `/projects/nodus/` is anchored at
   `#app-architecture`. It presents the native app's runtime architecture as a
-  responsive vector overview with a link to the full interactive Archify map.
+  responsive vector overview with natural-width OpenAI Sans labels.
   The map identifies the iPhone, the selected execution host, and account
   services. Edit `docs/operations/nodus-app.architecture.json`. It records the
   exact Nodus source revision and the source ranges for each component.
@@ -505,31 +512,19 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   the manifest in that directory. When the Archify runtime changes, update
   its two script hashes in `src/handler.mjs`. The diagram opens
   without third-party assets. The page loads its vector preview lazily.
-- **Full-Bleed Horizontal Notion-Style System Architecture (`#architecture`)**:
-  Render the source-backed **Archify 3.3.4** system architecture
-  (`docs/operations/nodus-architecture.archify.json`, pinned to Nodus commit
-  `5abe9da9ed9e97e93290c120014cc6cb1801145f` with 34 verified source ranges) in
-  a spacious, panoramic left-to-right **pure Notion Mermaid monochrome** style
-  (`#ffffff` canvas, sharp `rx="0"` `#eeeeee / #999999` vertically centered
-  nodes, bare top-centered frame titles on `#fcfcfc / #888888` regions,
-  `#666666` orthogonal protocol-labeled connectors, and authentic Apple iOS
-  superellipse squircle icons on `Nodus` and `Private Network`). Use universal
-  engineering naming throughout (`Authentication`, `Nodus`, `Private Network`,
-  `API Gateway`, `Distributed Compute · User-Assigned Host`, `Core`, `Files &
-  Archives`, `Command & Guard` [`FIFO Priority Lanes` → `Writer Gate`], `Native
-  Harnesses` [`Codex`, `Claude Code`, `Antigravity`], `Durability & Sync`
-  [`Durable WAL` → `Turn Sync & Cache`], and `Centralized Service: Cloud Server`
-  [`Device Management`, `Shared`, `iOS OTA`, `Event Stream`, `Project Tracker`,
-  `Usage Ledger`]). Expand the baked SVG
-  (`/project-homepage/project-nodus-arch.svg`) edge-to-edge across the full
-  viewport width (`100vw`) with no outer bordered container card (clickable for
-  full-screen lightbox zoom without a boxed expand icon), alongside the matching
-  interactive Archify HTML viewer at
-  `/project-homepage/nodus/system-architecture.html` (`Explore interactive map
-  ↗` with `?theme=light`, strict two-script SHA-256 CSP, hydrated via
-  `docs/operations/nodus-system-architecture.sha256`). Three concise universal
-  footnotes below summarize Direct Private Control, Dual-Channel Execution Loop,
-  and Centralized Cloud Services.
+- **Nodus system architecture**. The full-width diagram preserves the direct
+  device control and cloud service paths. Core provides Nodus Files access to
+  local volumes, admitted S3-compatible sources and Google Drive. A separate
+  Nodus Archives mover transfers archived provider sessions and sealed runtime
+  WAL segments to verified NAS storage. File browsing has its own authorization
+  and never implies access to private platform buckets.
+  All three inline Nodus diagrams use embedded OpenAI Sans and natural glyph
+  widths. Connector labels have space for their text. Project detail sections
+  present diagrams inline, without interactive-map buttons. The standalone
+  Archify documents retain their direct URLs. To rebuild the system map, render
+  the source spec with Archify against its pinned Nodus checkout, run
+  `uv run docs/operations/render-nodus-system.py <rendered-html>`, then apply
+  the shared diagram typography pass described above.
 - **Five Vertical Systems with Horizontal Multi-Demo Stages (`#systems`)**: Stack
   five vertical core system walkthroughs where multi-demo sections glide horizontally:
   1. **Part 01 — Thread Runtime Sync & Per-Turn Block Caching**: A pinned, scroll-driven horizontal glide with direct horizontal swipe starting on the live Thread operations UI capture

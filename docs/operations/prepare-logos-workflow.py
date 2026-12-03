@@ -19,7 +19,7 @@ ET.SubElement(svg, 'desc', id='description').text = (
     'human review. Publication leads to metadata and inheritance checks. Revision and '
     'specification changes feed back into acquisition and rendering.')
 ET.SubElement(svg, 'style').text = (
-    'text{font-family:Arial,sans-serif;text-anchor:middle;dominant-baseline:middle;fill:#191919}'
+    'text{font-family:"OpenAI Sans",sans-serif;text-anchor:middle;dominant-baseline:middle;fill:#191919}'
     '@media(prefers-reduced-motion:reduce){.pulse{display:none}}')
 defs = ET.SubElement(svg, 'defs')
 arrow = ET.SubElement(defs, 'marker', id='arrow', viewBox='0 0 10 10', refX='10',

@@ -43,7 +43,7 @@ function drawing(title, height = 860) {
     const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="2120" height="${height}" viewBox="0 0 2120 ${height}" role="img" aria-labelledby="title">
 <title id="title">${escape(title)}</title><rect width="2120" height="${height}" fill="#ffffff"/>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#444444"/></marker></defs>
-<g font-family="Arial, sans-serif" text-anchor="middle" dominant-baseline="central" fill="#222222">
+<g font-family="OpenAI Sans" text-anchor="middle" dominant-baseline="central" fill="#222222">
 ${[...regions,...paths,...shapes,...captions].join('\n')}
 </g></svg>\n`;
     await writeFile(new URL('project-'+name+'-architecture.svg',publicRoot),svg.replace(/^[ \t]+$/gm, ''));

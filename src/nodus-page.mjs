@@ -490,13 +490,12 @@ export function renderNodusDetail(project) {
             <p class="nodus-eyebrow">02 · System Architecture</p>
             <h2 id="arch-title" class="nodus-section-title">Direct mobile control over native harnesses and independent authorities</h2>
           </div>
-          <a class="nodus-btn nodus-btn-secondary" href="${nodusSystemMap}?theme=light">Explore interactive map <span aria-hidden="true">↗</span></a>
         </div>
       </div>
 
       ${projectFlowchart({
-        title: 'Nodus system architecture', src: nodusSystemArchDiagram, width: 2070, height: 1000,
-        alt: 'Nodus System Architecture: Nodus mobile client authenticates and connects directly over a Private Network to Core on the user-assigned Distributed Compute host, routing commands through Command &amp; Guard (FIFO Priority Lanes and Writer Gate) into Native Harnesses (Codex, Claude Code, Antigravity) and back through Durability &amp; Sync (Durable WAL and Turn Sync &amp; Cache), alongside Files &amp; Archives and a Centralized Service Cloud Server via API Gateway for Device Management, Shared rules/skills/credentials, iOS OTA, Event Stream, Project Tracker, and Usage Ledger.',
+        title: 'Nodus system architecture', src: nodusSystemArchDiagram, width: 2275, height: 1320,
+        alt: 'Nodus connects to Core over a private network. Core routes commands to agent runtimes and returns verified turn blocks. Nodus Files opens local volumes, S3 object storage and Google Drive. Nodus Archives separately transfers archived sessions and sealed runtime logs to verified NAS storage. An API gateway connects clients and hosts to shared cloud services.',
       })}
 
       <div class="nodus-container">
@@ -726,8 +725,9 @@ export function renderNodusDetail(project) {
           <div class="nodus-split-demo">
             <div class="nodus-split-copy">
               <p class="nodus-eyebrow">04 · Remote Filesystem</p>
-              <h2 id="part-4-title" class="nodus-section-title">Every machine and cloud bucket in golden-ratio Miller columns</h2>
+              <h2 id="part-4-title" class="nodus-section-title">Browse device files, S3 buckets and Google Drive</h2>
               <dl class="nodus-spec-list">
+                <div><dt>File Sources</dt><dd>Core opens local volumes, configured S3-compatible buckets and authorized Google Drive accounts through one file browser.</dd></div>
                 <div><dt>61.8% Miller Columns</dt><dd>Keeps the parent column visible on the left; the Liquid Glass path pill switches siblings in one tap</dd></div>
                 <div><dt>On-Demand Thumbnails</dt><dd>128 px / 48 KiB server previews (Quick Look, Windows Shell, PDF, FFmpeg) cached by file revision</dd></div>
                 <div><dt>Native Readers</dt><dd>Quick Look, syntax-highlighted code, MarkdownUI, CSV tables, AVPlayer range streaming, ZIP, and Readium EPUB</dd></div>
@@ -773,7 +773,6 @@ export function renderNodusDetail(project) {
           <div>
             <h2 class="nodus-section-title" id="app-architecture-title">Inside the Nodus app</h2>
           </div>
-          <a class="nodus-btn nodus-btn-secondary" href="${nodusAppMap}">Explore the map <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       ${projectFlowchart({

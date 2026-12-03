@@ -501,7 +501,7 @@ test('Nodus detail serves scroll-zoom architecture, 5 parts, simulated 80%/83% P
   for (const component of archSpec.components) {
     assert.ok(archSvg.includes(`data-node-id="${component.id}"`), `Archify SVG contains ${component.id}`);
   }
-  assert.ok(html.includes(`${nodusSystemMapPath}?theme=light&amp;ui=${revision}`) || html.includes(`${nodusSystemMapPath}?theme=light&ui=${revision}`), 'architecture links to custom light interactive Archify map');
+  assert.ok(!html.includes(nodusSystemMapPath), 'project section presents the diagram inline');
   const systemViewer = await fetchPage(nodusSystemMapPath);
   assert.equal(systemViewer.status, 200);
   const systemViewerHtml = await systemViewer.text();
@@ -580,7 +580,7 @@ test('Auvren detail serves full-bleed Agent Access dual-worker architecture, 3 d
     assert.ok(archSvg.includes(`data-node-id="${component.id}"`), `Auvren Archify SVG contains ${component.id}`);
   }
 
-  assert.ok(html.includes(`${auvrenSystemMapPath}?theme=light&amp;ui=${revision}`) || html.includes(`${auvrenSystemMapPath}?theme=light&ui=${revision}`), 'architecture links to light interactive Archify map');
+  assert.ok(!html.includes(auvrenSystemMapPath), 'project section presents the diagram inline');
   const systemViewer = await fetchPage(auvrenSystemMapPath);
   assert.equal(systemViewer.status, 200);
   const systemViewerHtml = await systemViewer.text();
@@ -712,13 +712,30 @@ test('allowlist, host boundary, bundled fonts, glasswork, favicon, and MP4 byte-
   }
 });
 
-test('the Nodus app architecture section opens the reviewed Archify document and loads its vector overview lazily', async () => {
+test('project diagrams ship OpenAI Sans and natural-width labels', async () => {
+  const diagrams = [...source.keys()].filter(path => path === mapRoot + '.svg' || /\/project-[^/]+\.svg$/.test(path));
+  assert.equal(diagrams.length, 16);
+  for (const path of diagrams) {
+    const response = await fetchPage(path);
+    const svg = await response.text();
+    assert.match(response.headers.get('content-security-policy'), /script-src 'none'; style-src 'unsafe-inline'; font-src data:/);
+    assert.match(svg, /@font-face\{font-family:"OpenAI Sans";[^}]*data:font\/woff2;base64,/);
+    assert.doesNotMatch(svg, /\b(?:textLength|lengthAdjust)=/);
+  }
+  const spec = JSON.parse(await readFile(new URL('../docs/operations/nodus-architecture.archify.json', import.meta.url)));
+  const edges = new Set(spec.connections.map(edge => edge.from + '>' + edge.to));
+  for (const edge of ['nodus_core>files', 'files>volumes', 'files>s3', 'files>drive', 'durable_wal>sealed_wal',
+    'sealed_wal>archives', 'archived_sessions>archives', 'archives>nas']) assert.ok(edges.has(edge), edge);
+  assert.ok(!edges.has('files>archives'));
+});
+
+test('the Nodus app architecture section loads its inline overview and retains a standalone direct route', async () => {
   for (const alias of ['/projects/nodus/', '/project/nodus']) {
     const html = await (await fetchPage(alias)).text();
     const archSection = html.match(/id="app-architecture"([\s\S]*?)<\/section>/)?.[1];
     assert.ok(archSection);
     assert.doesNotMatch(archSection, /<section\b/);
-    assert.ok(archSection.includes(mapRoot + '.html?ui=' + revision));
+    assert.ok(!archSection.includes(mapRoot + '.html'));
     assert.ok(archSection.includes(mapRoot + '.svg?v=' + mediaVersions.get(mapRoot + '.svg')));
     assert.match(archSection, /loading="lazy"/);
   }

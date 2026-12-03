@@ -14,7 +14,7 @@
       "url": "https://github.com/lyo-zjz/Nodus.git",
       "provider": "github",
       "link_mode": "local-only",
-      "revision": "5abe9da9ed9e97e93290c120014cc6cb1801145f"
+      "revision": "d762c05447a7bfcea09bfa7835f25dff2c74ff19"
     }
   },
   "components": [
@@ -64,7 +64,7 @@
       "label": "API Gateway",
       "sublabel": "Authenticated HTTPS",
       "icon": "none",
-      "pos": [324, 690],
+      "pos": [324, 1010],
       "size": [232, 128],
       "sources": [
         { "path": "docs/architecture/oracle-data-services.md", "line": 17, "end_line": 18 },
@@ -83,19 +83,6 @@
       "sources": [
         { "path": "docs/architecture/18-noduscope-core.md", "line": 1, "end_line": 45 },
         { "path": "modules/lyo-nodus-core/src/lyo_nodus_core/viarc_connection.py", "line": 1, "end_line": 40 }
-      ]
-    },
-    {
-      "id": "local_files",
-      "type": "database",
-      "label": "Files & Archives",
-      "sublabel": "Local FS · Zstd cold storage",
-      "icon": "none",
-      "pos": [708, 420],
-      "size": [216, 72],
-      "sources": [
-        { "path": "modules/app/Packages/LyoNodusClientCore/Sources/LyoNodusFilesFeature" },
-        { "path": "docs/modules/sessions-backup.md", "line": 1, "end_line": 40 }
       ]
     },
     {
@@ -193,7 +180,7 @@
       "label": "Device Management",
       "sublabel": "Device directory · Manifests",
       "icon": "none",
-      "pos": [708, 636],
+      "pos": [708, 956],
       "size": [244, 76],
       "sources": [
         { "path": "docs/architecture/oracle-data-services.md", "line": 16, "end_line": 18 }
@@ -206,7 +193,7 @@
       "sublabel": "Agents.md · Skills · Credentials",
       "tag": "Auto sync & update",
       "icon": "none",
-      "pos": [1100, 636],
+      "pos": [1100, 956],
       "size": [264, 76],
       "sources": [
         { "path": "docs/modules/shared-rules.md", "line": 1, "end_line": 40 },
@@ -219,7 +206,7 @@
       "label": "iOS OTA",
       "sublabel": "Remote Install · Test · Control",
       "icon": "none",
-      "pos": [1512, 636],
+      "pos": [1512, 956],
       "size": [264, 76],
       "sources": [
         { "path": "docs/modules/nodus-notifications.md", "line": 1, "end_line": 40 },
@@ -232,7 +219,7 @@
       "label": "Event Stream",
       "sublabel": "Action Normalization · Live Feed",
       "icon": "none",
-      "pos": [724, 840],
+      "pos": [724, 1160],
       "size": [272, 72],
       "sources": [
         { "path": "docs/modules/event-hub.md", "line": 1, "end_line": 40 }
@@ -244,7 +231,7 @@
       "label": "Project Tracker",
       "sublabel": "GitHub Repo Decompose · Audit",
       "icon": "none",
-      "pos": [1120, 840],
+      "pos": [1120, 1160],
       "size": [280, 72],
       "sources": [
         { "path": "docs/modules/orvia.md", "line": 1, "end_line": 40 },
@@ -257,11 +244,107 @@
       "label": "Usage Ledger",
       "sublabel": "Token & USD financial ledger",
       "icon": "none",
-      "pos": [1544, 840],
+      "pos": [1544, 1160],
       "size": [244, 72],
       "sources": [
         { "path": "docs/modules/token-usage.md", "line": 1, "end_line": 40 },
         { "path": "modules/token-usage" }
+      ]
+    },
+    {
+      "id": "files",
+      "type": "backend",
+      "label": "Nodus Files",
+      "sublabel": "Browse · Preview · Edit",
+      "icon": "none",
+      "pos": [708, 666],
+      "size": [216, 64],
+      "sources": [
+        { "path": "modules/lyo-nodus-core/src/lyo_nodus_core/space/service.py" }
+      ]
+    },
+    {
+      "id": "volumes",
+      "type": "database",
+      "label": "Local Volumes",
+      "sublabel": "Device file systems",
+      "icon": "none",
+      "pos": [1040, 570],
+      "size": [215, 64],
+      "sources": [
+        { "path": "modules/lyo-nodus-core/src/lyo_nodus_core/space/local.py" }
+      ]
+    },
+    {
+      "id": "s3",
+      "type": "database",
+      "label": "S3 Object Storage",
+      "sublabel": "Configured buckets",
+      "icon": "none",
+      "pos": [1040, 666],
+      "size": [215, 64],
+      "sources": [
+        { "path": "modules/lyo-nodus-core/src/lyo_nodus_core/space/s3.py" }
+      ]
+    },
+    {
+      "id": "drive",
+      "type": "external",
+      "label": "Google Drive",
+      "sublabel": "Authorized account",
+      "icon": "none",
+      "pos": [1040, 762],
+      "size": [215, 64],
+      "sources": [
+        { "path": "modules/lyo-nodus-core/src/lyo_nodus_core/space/google_drive.py" }
+      ]
+    },
+    {
+      "id": "sealed_wal",
+      "type": "messagebus",
+      "label": "Sealed Runtime WAL",
+      "sublabel": "Closed log segments",
+      "icon": "none",
+      "pos": [1390, 592],
+      "size": [215, 64],
+      "sources": [
+        { "path": "modules/sessions-backup/src/codex_sessions_backup/runtime_spool.py" }
+      ]
+    },
+    {
+      "id": "archived_sessions",
+      "type": "backend",
+      "label": "Archived Sessions",
+      "sublabel": "Provider-native history",
+      "icon": "none",
+      "pos": [1390, 755],
+      "size": [215, 64],
+      "sources": [
+        { "path": "docs/modules/sessions-backup.md" }
+      ]
+    },
+    {
+      "id": "archives",
+      "type": "backend",
+      "label": "Nodus Archives",
+      "sublabel": "Transfer · Verify",
+      "icon": "none",
+      "pos": [1715, 666],
+      "size": [200, 64],
+      "sources": [
+        { "path": "modules/sessions-backup/src/codex_sessions_backup/mover.py" }
+      ]
+    },
+    {
+      "id": "nas",
+      "type": "database",
+      "label": "Verified NAS Archive",
+      "sublabel": "Cold storage",
+      "icon": "none",
+      "pos": [2005, 666],
+      "size": [210, 64],
+      "sources": [
+        { "path": "modules/sessions-backup/src/codex_sessions_backup/storage.py" }
       ]
     }
   ],
@@ -269,7 +352,7 @@
     {
       "kind": "region",
       "label": "Distributed Compute · User-Assigned Host (Mac · Windows · Linux)",
-      "wraps": ["nodus_core", "local_files", "fifo_lanes", "writer_gate", "codex_gw", "claude_rt", "ag_acp", "turn_sync", "durable_wal"],
+      "wraps": ["nodus_core", "fifo_lanes", "writer_gate", "codex_gw", "claude_rt", "ag_acp", "turn_sync", "durable_wal"],
       "pad": 34
     },
     {
@@ -295,13 +378,24 @@
       "label": "Centralized Service: Cloud Server",
       "wraps": ["viarc_fleet", "shared_svc", "apn_ota", "event_auth", "orvia_hub", "usage_ledger"],
       "pad": 34
+    },
+    {
+      "kind": "region",
+      "label": "File Access",
+      "wraps": ["files", "volumes", "s3", "drive"],
+      "pad": 20
+    },
+    {
+      "kind": "region",
+      "label": "Session Archival",
+      "wraps": ["sealed_wal", "archived_sessions", "archives", "nas"],
+      "pad": 20
     }
   ],
   "connections": [
     { "id": "app-sso", "from": "ios_app", "to": "lyo_sso", "label": "Auth", "variant": "security", "fromSide": "top", "toSide": "bottom" },
     { "id": "app-lyonet", "from": "ios_app", "to": "viarc_net", "label": "WSS", "variant": "emphasis", "route": "straight" },
     { "id": "lyonet-core", "from": "viarc_net", "to": "nodus_core", "label": "TLS", "variant": "emphasis", "route": "straight" },
-    { "id": "core-files", "from": "nodus_core", "to": "local_files", "label": "FS & Zstd", "variant": "default", "route": "straight" },
     { "id": "core-fifo", "from": "nodus_core", "to": "fifo_lanes", "label": "admit", "variant": "emphasis", "fromSide": "right", "toSide": "left" },
     { "id": "fifo-gate", "from": "fifo_lanes", "to": "writer_gate", "label": "serialize", "variant": "emphasis", "route": "straight" },
     { "id": "gate-codex", "from": "writer_gate", "to": "codex_gw", "label": "dispatch", "variant": "emphasis", "fromSide": "right", "toSide": "left", "labelDy": -14 },
@@ -311,14 +405,22 @@
     { "id": "claude-wal", "from": "claude_rt", "to": "durable_wal", "variant": "dashed", "route": "straight" },
     { "id": "ag-wal", "from": "ag_acp", "to": "durable_wal", "variant": "dashed", "fromSide": "right", "toSide": "left" },
     { "id": "wal-sync", "from": "durable_wal", "to": "turn_sync", "label": "commit", "variant": "emphasis", "route": "straight" },
-    { "id": "sync-core", "from": "turn_sync", "to": "nodus_core", "label": "turn blocks", "variant": "emphasis", "fromSide": "top", "toSide": "top" },
+    { "id": "sync-core", "from": "turn_sync", "to": "nodus_core", "label": "turn blocks", "variant": "emphasis", "fromSide": "right", "toSide": "top", "via": [[2052, 210], [2052, 128], [816, 128]], "labelAt": [1350, 119] },
     { "id": "app-ingress", "from": "ios_app", "to": "cf_ingress", "label": "HTTPS", "variant": "default", "fromSide": "bottom", "toSide": "left" },
-    { "id": "core-ingress", "from": "nodus_core", "to": "cf_ingress", "label": "Telemetry & Rules", "variant": "dashed", "fromSide": "bottom", "toSide": "top" },
-    { "id": "ingress-fleet", "from": "cf_ingress", "to": "viarc_fleet", "label": "manifests", "variant": "security", "fromSide": "right", "toSide": "bottom", "labelAt": [830, 732] },
-    { "id": "ingress-shared", "from": "cf_ingress", "to": "shared_svc", "label": "rules / OAuth", "variant": "security", "fromSide": "right", "toSide": "bottom", "labelAt": [1232, 736] },
+    { "id": "core-ingress", "from": "nodus_core", "to": "cf_ingress", "label": "Telemetry & Rules", "variant": "dashed", "fromSide": "bottom", "toSide": "top", "via": [[816, 363], [642, 363], [642, 954], [440, 954]], "labelAt": [642, 465] },
+    { "id": "ingress-fleet", "from": "cf_ingress", "to": "viarc_fleet", "label": "manifests", "variant": "security", "fromSide": "right", "toSide": "bottom", "labelAt": [830, 1052] },
+    { "id": "ingress-shared", "from": "cf_ingress", "to": "shared_svc", "label": "rules / OAuth", "variant": "security", "fromSide": "right", "toSide": "bottom", "labelAt": [1232, 1056] },
     { "id": "ingress-apn", "from": "cf_ingress", "to": "apn_ota", "label": "OTA", "variant": "dashed", "fromSide": "right", "toSide": "bottom" },
-    { "id": "ingress-event", "from": "cf_ingress", "to": "event_auth", "label": "Event feed", "variant": "default", "fromSide": "right", "toSide": "top" },
+    { "id": "ingress-event", "from": "cf_ingress", "to": "event_auth", "label": "Event feed", "variant": "default", "fromSide": "right", "toSide": "top", "labelAt": [860, 1141] },
     { "id": "ingress-orvia", "from": "cf_ingress", "to": "orvia_hub", "label": "Projects", "variant": "default", "fromSide": "right", "toSide": "top" },
-    { "id": "ingress-usage", "from": "cf_ingress", "to": "usage_ledger", "label": "USD ledger", "variant": "default", "fromSide": "right", "toSide": "top" }
+    { "id": "ingress-usage", "from": "cf_ingress", "to": "usage_ledger", "label": "USD ledger", "variant": "default", "fromSide": "right", "toSide": "top" },
+    { "id": "nodus_core-files", "from": "nodus_core", "to": "files", "fromSide": "bottom", "toSide": "top", "route": "straight" },
+    { "id": "files-volumes", "from": "files", "to": "volumes", "fromSide": "right", "toSide": "left" },
+    { "id": "files-s3", "from": "files", "to": "s3", "fromSide": "right", "toSide": "left" },
+    { "id": "files-drive", "from": "files", "to": "drive", "fromSide": "right", "toSide": "left" },
+    { "id": "durable_wal-sealed_wal", "from": "durable_wal", "to": "sealed_wal", "fromSide": "bottom", "toSide": "top", "via": [[1874, 534], [1497.5, 534]], "variant": "dashed" },
+    { "id": "sealed_wal-archives", "from": "sealed_wal", "to": "archives", "fromSide": "right", "toSide": "left" },
+    { "id": "archived_sessions-archives", "from": "archived_sessions", "to": "archives", "fromSide": "right", "toSide": "left" },
+    { "id": "archives-nas", "from": "archives", "to": "nas", "route": "straight" }
   ]
 }

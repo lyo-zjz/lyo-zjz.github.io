@@ -277,7 +277,7 @@ html:has(.nodus-page) {
 }
 .nodus-section code,
 .project-philosophy code {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-family: inherit;
   font-size: 0.86em;
   padding: 0.08rem 0.35rem;
   border-radius: 0.3rem;
@@ -345,7 +345,7 @@ html:has(.nodus-page) {
 .nodus-sys-index {
   display: inline-block;
   margin-bottom: 0.45rem;
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-family: inherit;
   font-size: 0.76rem;
   font-weight: 600;
   letter-spacing: 0.02em;
@@ -498,7 +498,7 @@ html:has(.nodus-page) {
 .nodus-tile-meta { display: flex; flex-direction: column; gap: 0.35rem; }
 .nodus-tile-badge {
   align-self: flex-start;
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-family: inherit;
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.02em;
@@ -537,7 +537,7 @@ html:has(.nodus-page) {
   background: #ffffff;
   border: 1px solid rgba(22, 22, 22, 0.12);
   box-shadow: 0 18px 42px rgba(0, 0, 0, 0.08), 0 2px 6px rgba(0, 0, 0, 0.04);
-  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "OpenAI Sans", sans-serif;
+  font-family: inherit;
   display: flex;
 }
 .sim-screen {
@@ -583,7 +583,7 @@ html:has(.nodus-page) {
 }
 .sim-project-name { font-size: 0.92rem; font-weight: 600; letter-spacing: -0.02em; }
 .sim-git-sha {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-family: inherit;
   font-size: 0.74rem;
   color: #86868b;
 }
@@ -789,7 +789,7 @@ html:has(.nodus-page) {
 }
 .tok-eyebrow {
   display: block;
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-family: inherit;
   font-size: 0.74rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -838,7 +838,7 @@ html:has(.nodus-page) {
 .tok-dot-mod { background: var(--mod-indigo); }
 .tok-dot-data { background: var(--comp-purple); }
 .tok-tab-pct {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-family: inherit;
   font-size: 0.74rem;
   opacity: 0.75;
 }
@@ -853,14 +853,14 @@ html:has(.nodus-page) {
   border-bottom: 1px solid var(--hairline);
 }
 .tok-mod-kind {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-family: inherit;
   font-size: 0.73rem;
   color: var(--mod-indigo);
   font-weight: 600;
 }
 .tok-mod-head h4 { margin: 0.15rem 0 0; font-size: 1.1rem; font-weight: 600; letter-spacing: -0.02em; }
 .tok-mod-pct {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-family: inherit;
   font-size: 1.15rem;
   font-weight: 600;
   color: var(--ink);
@@ -881,7 +881,7 @@ html:has(.nodus-page) {
   margin-bottom: 0.65rem;
 }
 .tok-comp-tag {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-family: inherit;
   font-size: 0.68rem;
   font-weight: 600;
   color: var(--comp-purple);
@@ -892,7 +892,7 @@ html:has(.nodus-page) {
 .tok-comp-head strong { font-size: 0.9rem; font-weight: 600; }
 .tok-comp-pct {
   margin-left: auto;
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-family: inherit;
   font-size: 0.78rem;
   color: var(--muted);
 }
@@ -916,7 +916,7 @@ html:has(.nodus-page) {
 .tok-atom-title { font-size: 0.83rem; line-height: 1.38; color: var(--ink); }
 .tok-atom-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; font-size: 0.72rem; }
 .tok-badge {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-family: inherit;
   padding: 0.08rem 0.38rem;
   border-radius: 0.3rem;
 }
@@ -938,7 +938,7 @@ html:has(.nodus-page) {
 .tok-gate-label { font-weight: 500; color: var(--ink); }
 .tok-gate-status {
   margin-left: auto;
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-family: inherit;
   font-weight: 600;
   color: #168754;
 }
@@ -982,3 +982,5 @@ html:has(.nodus-page) {
   .nodus-hub-card-phone { flex: 0 0 18.5rem; }
   .nodus-hub-card-wide { flex: 0 0 88vw; }
 }
+
+.nodus-page :is(code, pre, kbd, samp, button) { font-family: inherit; }
