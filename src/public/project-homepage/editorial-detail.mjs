@@ -93,6 +93,8 @@ for (const trigger of document.querySelectorAll('[data-lightbox-src]')) {
       lightboxImg.setAttribute('width', imgInside.getAttribute('width'));
       lightboxImg.setAttribute('height', imgInside.getAttribute('height'));
     }
+    lightbox.setAttribute('aria-label', trigger.dataset.lightboxTitle || 'Project architecture');
+    closeZoom?.setAttribute('aria-label', 'Close ' + lightbox.getAttribute('aria-label'));
     if (lightboxTitle) lightboxTitle.textContent = trigger.dataset.lightboxTitle || 'Project architecture';
     wheelScroll?.stop();
     lightbox.showModal();

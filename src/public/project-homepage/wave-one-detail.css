@@ -533,3 +533,64 @@ html:has(.editorial-page) {
 
 .editorial-insight strong { font-weight: 700; }
 .editorial-insight strong > span { display: block; margin-bottom: 0.35em; }
+
+.archives-spread {
+  --spread-gap: clamp(1.5rem, 3vw, 3.5rem);
+  width: min(100%, 110rem);
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 3.5vw, 4rem);
+}
+.archives-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  grid-template-areas: "copy media";
+  gap: var(--spread-gap);
+  align-items: center;
+}
+.archives-reverse {
+  grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+  grid-template-areas: "media copy";
+}
+.archives-copy { grid-area: copy; }
+.archives-split > :last-child { grid-area: media; }
+.archives-copy .editorial-bullets, .archives-copy .editorial-insight { margin-top: 1.5rem; }
+.archives-copy li, .archives-copy .editorial-insight { font-size: 1rem; line-height: 1.5; }
+.archives-shot {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+.archives-shot img { display: block; max-width: 100%; width: 100%; height: auto; }
+.archives-paper {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) repeat(2, minmax(0, 1fr));
+  gap: var(--spread-gap);
+  align-items: start;
+}
+.archives-paper header { grid-area: 1 / 2 / 2 / 4; align-self: end; }
+.archives-gallery { display: contents; }
+.archives-gallery figure { margin: 0; grid-row: 2; }
+.archives-gallery figure:first-child { grid-area: 1 / 1 / 3 / 2; align-self: center; }
+.archives-gallery figure:first-child img { max-height: calc(100svh - var(--bar-clearance) - 4rem); object-fit: contain; }
+.archives-gallery figcaption { margin-top: 0.8rem; color: var(--muted); line-height: 1.45; }
+.archives-gallery figcaption strong { display: block; color: var(--ink); }
+.archives-paper > .wave-one-demo, .archives-paper > .editorial-insight { grid-column: 1 / -1; }
+.archives-paper > .editorial-insight { max-width: 52rem; }
+.wave-one-page .editorial-lightbox-stage:has(img[src*="/student-archives/"]) img {
+  width: 100%;
+  min-width: 0;
+  height: calc(100dvh - 4.5rem);
+  object-fit: contain;
+}
+@media (max-width: 54rem) {
+  .archives-split { grid-template-columns: 1fr; grid-template-areas: "copy" "media"; }
+  .archives-paper { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .archives-paper header, .archives-gallery figure:first-child { grid-area: auto / 1 / auto / -1; }
+  .archives-gallery figure { grid-row: auto; }
+}
+@media (max-width: 36rem) {
+  .archives-paper { grid-template-columns: 1fr; }
+}

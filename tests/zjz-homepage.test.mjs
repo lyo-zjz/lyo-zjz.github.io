@@ -28,6 +28,9 @@ function demoMedia(slug) {
     [stem + '-1080p.mp4', 'video/mp4'], [stem + '-1080p-av1.mp4', 'video/mp4'],
   ];
 }
+const archiveGallery = ['microfiche.webp', 'templates.webp', 'study.webp', 'classify.webp', 'recording.webp',
+  'saved-paper-files.mp4', 'saved-paper-files-1080p.mp4', 'saved-paper-files-1080p-av1.mp4']
+  .map(name => ['/project-homepage/student-archives/' + name, name.endsWith('.mp4') ? 'video/mp4' : 'image/webp']);
 const blackHoleVideos = demoMedia('black-hole').filter(([path]) => path.endsWith('.mp4'));
 const homepageDemoMedia = ['student-archives', 'nodus', 'auvren', 'viarc', 'ios-ota'].flatMap(demoMedia);
 const ragDiagram = '/project-homepage/project-rag.svg';
@@ -82,7 +85,7 @@ const directoryOnlyDemoMedia = [
   [ragDiagram, 'image/svg+xml'], [logosWorkflowDiagram, 'image/svg+xml'], ...logosCatalogMedia, ...nodusDetailMedia, ...auvrenDetailMedia, ...waveOneAssets,
 ];
 const projectDemoMedia = [...homepageDemoMedia, ...directoryOnlyDemoMedia];
-const mediaBytes = new Map(await Promise.all([...visionMedia, ...projectDemoMedia, ...blackHoleVideos].map(async ([path, type]) => [
+const mediaBytes = new Map(await Promise.all([...visionMedia, ...projectDemoMedia, ...blackHoleVideos, ...archiveGallery].map(async ([path, type]) => [
   path, { body: await readFile(new URL(`../src/public${path}`, import.meta.url)), type },
 ])));
 const fontFiles = ['regular', 'medium', 'semibold', 'bold'].map((w) => `openai-sans-v2-${w}.woff2`);
@@ -648,9 +651,9 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
       assert.match(overview, /more than 300 distinct layouts/);
     }
     for (const label of [assetSlug === 'student-archives' ? '01 · Background' : '01 · Motivation', '02 · System Architecture', 'Engineering Philosophy']) assert.ok(html.includes(label));
-    assert.equal((html.match(/role="tab"/g) || []).length, 3);
-    assert.equal((html.match(/role="tabpanel"/g) || []).length, 3);
-    assert.equal((html.match(/<article>/g) || []).length, 4);
+    assert.equal((html.match(/role="tab"/g) || []).length, assetSlug === 'student-archives' ? 0 : 3);
+    assert.equal((html.match(/role="tabpanel"/g) || []).length, assetSlug === 'student-archives' ? 0 : 3);
+    assert.equal((html.match(/<article>/g) || []).length, assetSlug === 'student-archives' ? 0 : 4);
     for (const weight of ['medium','semibold']) assert.ok(html.includes('rel="preload" href="/project-homepage/openai-sans-v2-' + weight));
     if (assetSlug === 'student-archives') {
       assert.deepEqual([...architecture.matchAll(/<h3[^>]*>([^<]+)<\/h3>/g)].map(m => m[1]), ['Black Hole','Microfiche','Saved Paper Files']);
@@ -690,8 +693,22 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
       assert.match(video, /Template 3 CSV/);
       const blackHole = html.match(/<section[^>]*aria-labelledby="system-0"[\s\S]*?<\/section>/)[0];
       assert.deepEqual([...blackHole.matchAll(/<li><strong>([^<]+)<\/strong>/g)].map(match => match[1]), ['Birth dates.', 'Spaces and zeros.', 'Course codes.']);
-      assert.match(blackHole, /<strong><span>Personal insight<\/span> My department[^<]+without reprocessing the records\.<\/strong>/);
+      assert.match(blackHole, /<strong><span>Personal insight<\/span> My department[^<]+The Power Platform Integration lately imported those files without reprocessing\.<\/strong>/);
       assert.match(blackHole, /manual review[\s\S]*Word transcripts[\s\S]*CSV for each school[\s\S]*Power Platform[\s\S]*without reprocessing[\s\S]*<video/);
+      const micro = html.match(/<section[^>]*aria-labelledby="system-1"[\s\S]*?<\/section>/)[0];
+      const paper = html.match(/<section[^>]*aria-labelledby="system-2"[\s\S]*?<\/section>/)[0];
+      assert.deepEqual([...micro.matchAll(/<li><strong>([^<]+)<\/strong>/g)].map(m => m[1]), ['Detect.', 'Isolate.', 'Crop.']);
+      assert.deepEqual([...paper.matchAll(/data-lightbox-title="([^"]+)"/g)].map(m => m[1]), ['Templates', 'Study', 'Classify']);
+      assert.match(paper, /width="1080" height="1980" alt="[^"]*18 learned layouts/);
+      assert.match(paper, /five unlearned candidates/);
+      assert.match(paper, /<video[^>]+saved-paper-files\.mp4[^>]+muted loop playsinline preload="none"[^>]*>[\s\S]*Personal insight[\s\S]*Hugging Face/);
+      assert.doesNotMatch(paper, /Unparsed-line sidecar|Schema-checked|\bcontrols\b/);
+      for (const [path, type] of archiveGallery) {
+        assert.ok(html.includes(path + '?v=' + mediaVersions.get(path)), path);
+        const response = await fetchPage(path, 'HEAD');
+        assert.equal(response.status, 200);
+        assert.equal(response.headers.get('content-type'), type);
+      }
     }
     for (const [path, type] of expectedMedia) {
       assert.ok(video.includes(path + '?v=' + mediaVersions.get(path)));

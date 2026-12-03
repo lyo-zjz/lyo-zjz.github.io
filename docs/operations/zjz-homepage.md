@@ -1,9 +1,20 @@
 # ZJZ Homepage
 
-Document version: 3.28.3
+Document version: 3.29.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer.
+
+## Student Archives Systems gallery
+
+On desktop, Black Hole pairs the issues and personal insight (25%) with its
+one-shot CSV demo (75%). Microfiche reverses this order with a Windows app
+capture on the left and Detect, Isolate and Crop on the right. Saved Paper
+Files presents genuine Windows Templates, Study and Classify captures, then
+the looping Saved Paper Files recording and the author's local OCR reflection.
+Use isolated demonstration data and derive Study candidates through the actual
+classifier. The Templates capture shows 18 learned layouts at 1080 × 1980 in a single viewport. Study shows five unlearned candidate groups. Stack the split layouts on narrow screens. Preserve the combined
+overview reel on the homepage and in the directory.
 
 ## Unboxed Full-Bleed Systems, Concise Section Headers & Nodus Architecture Updates (v3.28.0)
 
@@ -142,8 +153,8 @@ desktop Shanghai atlas showcase `/project-homepage/project-cartofolio.mp4` with
 poster `/project-homepage/project-cartofolio.webp`) render from one shared helper
 across the homepage `#projects` section, the `/projects/` directory, and each
 project's `/projects/{slug}/` detail page so demos stay synchronized
-everywhere except the Black Hole section of the Student Archives detail page.
-Above the Black Hole video, three bullets pair historical input problems with
+except on the Student Archives detail page, which has two workflow-specific recordings.
+Beside the Black Hole video, three bullets pair historical input problems with
 their decoding rules: birth-date order, spacing and zeros, and four-digit course
 codes with manual review. The bold first-person note, headed “Personal insight”, explains the requested Word
 transcripts, the additional per-school CSVs and their later use by the Power
@@ -152,7 +163,7 @@ That section uses a separate 17-second, 510-frame Black Hole master with its
 own compact H.264, HD H.264, and HD AV1 files (`project-black-hole*.mp4`).
 It shares the opening poster with the combined reel and plays once, holding
 the final Template 3 CSV frame even when the reader leaves and revisits the
-section. The homepage and directory keep the combined reel.
+section. The 332-frame Saved Paper Files recording loops separately after the three Windows captures. The homepage and directory keep the combined reel.
 iOS OTA, Nodus, Viarc, and SwiftUI iOS use the 1920×1080 compositions with Apple’s photographic
 iPhone 18 Pro Max Silver bezel (1470×3000, 1320×2868 screen aperture) with the Dynamic Island
 removed (and any baked recording/status-bar pill cleanly cleared) for an unobstructed full-bleed
@@ -191,7 +202,7 @@ the Safari window card in the Windows grid, a brief ~0.45 s connecting
 transition, and an enlarged close-up of per-window vertical remote control
 before returning smoothly to the opening two-phone frame.
 
-For a fresh checkout, restore the Auvren and Black Hole media before running the site or its
+For a fresh checkout, restore the Auvren and Student Archives media before running the site or its
 integration tests. From the repository root, use the published assets and the
 release digests in Git:
 
@@ -199,7 +210,8 @@ release digests in Git:
 (
   set -eu
   cd src/public/project-homepage
-  for manifest in ../../../docs/operations/auvren-demo.sha256 ../../../docs/operations/black-hole-demo.sha256; do
+  mkdir -p student-archives
+  for manifest in ../../../docs/operations/auvren-demo.sha256 ../../../docs/operations/black-hole-demo.sha256 ../../../docs/operations/student-archives-systems.sha256; do
     while read -r digest file; do
       version=$(printf '%.12s' "$digest")
       curl -fsSL "https://zjz.one/project-homepage/$file?v=$version" -o "$file"

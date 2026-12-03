@@ -15,50 +15,6 @@ export const waveOneContent = {
         note: 'Layouts varied even within one school, so each page was classified separately.',
         alt: 'Split files into pages and seed common templates. Review clusters of five unfamiliar pages for study. Return low-confidence pages to source for rescanning, file matches and hold unknown pages.' },
     ],
-    specs: [
-      [
-        [
-          "Input dispatch",
-          "The selected format determines the fixed-width, CSV or spreadsheet reader."
-        ],
-        [
-          "Reconciliation",
-          "Repeated student keys merge distinct courses within one parsed input."
-        ],
-        [
-          "Batch gate",
-          "Integration requires exactly 11 fields per CSV data row."
-        ]
-      ],
-      [
-        ["Detect", "Compare the page’s content width with the batch baseline to flag possible overlap."],
-        ["Isolate", "Save flagged pages separately and retain their source page numbers."],
-        ["Crop", "Trim the affected scan before OCR."]
-      ],
-      [
-        ["Study", "Append representative pages to a named template."],
-        ["Classify", "Compare page features with the template library. Route ambiguous matches to review."],
-        ["Extract", "Pass classified documents to Document Intelligence for OCR through Power Automate."]
-      ]
-    ],
-    highlights: [
-      [
-        "Unparsed-line sidecar",
-        "Inspect source lines that failed the selected parser."
-      ],
-      [
-        "Schema-checked integration",
-        "A malformed row stops the merged CSV export."
-      ],
-      [
-        "Appendable template library",
-        "New examples extend the stored training set."
-      ],
-      [
-        "Traceable routing",
-        "The classification log records failures alongside accepted moves."
-      ]
-    ],
     tags: [
       "Fixed-width decoding",
       "Template study",
@@ -69,18 +25,6 @@ export const waveOneContent = {
     lead: 'Turning four decades of student records into structured data for transcripts and an archive portal.',
     overview: 'Three formats across four decades',
     intro: 'I decoded Black Hole records directly and preprocessed the two scanned collections for OCR. Since the data platform and portal both ran on Power Platform, I used Power Automate to send classified scans to Document Intelligence and deliver the extracted records to the portal.',
-    systems: [
-      ['Black Hole', 'Decoding challenges', {
-        issues: [
-          ['Birth dates', 'The order of day, month and year varied. I used each school’s layout to read the date and store it as DDMMYY.'],
-          ['Spaces and zeros', 'Extra spaces shifted fields, and stray zeros obscured grades. I added rules to recover field boundaries and normalize the marks.'],
-          ['Course codes', 'Four-digit codes did not always appear where expected. I handled known patterns separately and flagged unresolved lines for manual review.'],
-        ],
-        reflection: 'My department originally needed only Word transcripts for student records requests. I also created a CSV for each school so other teams could reuse the data. The Power Platform team later imported those files without reprocessing the records.',
-      }],
-      ['Microfiche', 'Find the overlaps before OCR', 'A width check flags unusually wide scans for inspection. Each flagged page keeps its source reference so the operator can crop the correct frame and trace it back to the original.'],
-      ['Saved Paper Files', 'Match the layout before extracting the grades', 'The classifier compares a page with studied examples and records its decision. Close matches go to review and unrecognized forms are held separately. Power Automate sends the classified documents on for OCR and delivers the resulting records to the portal.'],
-    ],
     philosophy: 'Keep the source recoverable and the decisions reviewable',
     closing: 'Retain unparsed input, make confidence visible, and separate automated routing from final filing.',
   },

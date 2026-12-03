@@ -1,4 +1,5 @@
 import { topBarNav } from './editorial-navigation.mjs';
+import { renderStudentArchiveSystems, studentArchiveMediaPaths } from './student-archives-systems.mjs';
 import { waveOneContent } from './wave-one-content.mjs';
 import { waveTwoContent } from './wave-two-content.mjs';
 
@@ -7,7 +8,7 @@ export const editorialSlugs = Object.keys(content);
 
 const diagramPath = ({ media, diagram }) => diagram ?? `/project-homepage/project-${media}-architecture.svg`;
 export const editorialMediaPaths = Object.values(content)
-  .flatMap(entry => [...(entry.diagrams?.map(figure => figure.src) ?? [diagramPath(entry)]), ...(entry.icon ? [entry.icon] : [])]);
+  .flatMap(entry => [...(entry.diagrams?.map(figure => figure.src) ?? [diagramPath(entry)]), ...(entry.icon ? [entry.icon] : [])]).concat(studentArchiveMediaPaths);
 
 export function renderEditorialDetail(project, video) {
   const entry = content[project.slug];
@@ -80,24 +81,21 @@ export function renderEditorialDetail(project, video) {
       </div></div>` : ''}
     </section>
     <div id="systems" class="editorial-parts-root">
-      ${entry.systems.map(([label, title, copy], index) => {
+      ${project.slug === 'manitoba-student-archives' ? renderStudentArchiveSystems(project, video) : entry.systems.map(([label, title, copy], index) => {
         const hasDemo = index === 0 && Boolean(video);
         const hasSpecs = index === 1;
         const hasHighlights = index === entry.systems.length - 1;
         const hasWidget = hasDemo || hasSpecs || hasHighlights;
         return `
       <section class="editorial-section editorial-surface${index % 2 === 0 ? ' editorial-band-tinted' : ''}" aria-labelledby="system-${index}">
-        <div class="editorial-container${hasWidget && !copy.issues ? '' : ' editorial-editorial-grid'}">
+        <div class="editorial-container${hasWidget ? '' : ' editorial-editorial-grid'}">
           <div class="${hasWidget ? 'editorial-section-header' : ''}">
             <div>
               <p class="editorial-eyebrow">${String(index+1).padStart(2, '0')} · ${label}</p>
               <h2 class="editorial-section-title" id="system-${index}">${title}</h2>
             </div>
           </div>
-          ${copy.issues ? `<div class="editorial-editorial-body">
-            <ul class="editorial-bullets">${copy.issues.map(([issue, solution]) => `<li><strong>${issue}.</strong> ${solution}</li>`).join('')}</ul>
-            <p class="editorial-thesis editorial-insight"><strong><span>Personal insight</span> ${copy.reflection}</strong></p>
-          </div>` : hasWidget ? '' : `<div class="editorial-editorial-body"><p class="editorial-section-desc">${copy}</p></div>`}
+          ${hasWidget ? '' : `<div class="editorial-editorial-body"><p class="editorial-section-desc">${copy}</p></div>`}
           ${hasSpecs ? renderSpecs(entry) : ''}
           ${hasHighlights ? `<div class="editorial-highlights">${entry.highlights.map(([name, body]) =>
             `<article><h3>${name}</h3><p>${body}</p></article>`).join('')}</div>` : ''}
