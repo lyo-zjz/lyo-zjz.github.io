@@ -1,7 +1,10 @@
 import { createHash } from 'node:crypto';
+import { logosSystemMap } from './logos-page.mjs';
 import { auvrenSystemMap } from './auvren-page.mjs';
 import { nodusAppMap, nodusSystemMap } from './nodus-page.mjs';
 import { detailSlugs, renderProjectDetail, renderProjectPage } from './project-pages.mjs';
+
+export const archifyViewers = new Set([nodusAppMap, nodusSystemMap, auvrenSystemMap, logosSystemMap]);
 
 export function isMutableUI(path) {
   return path === '/project-homepage/favicon.svg'
@@ -57,7 +60,7 @@ export function prepareUIAssets(input) {
   }
   for (const [path, asset] of mutable) {
     // Archify ships standalone documents with hash-authorized inline scripts.
-    if (path === nodusAppMap || path === nodusSystemMap || path === auvrenSystemMap || path.endsWith('.svg')) {
+    if (archifyViewers.has(path) || path.endsWith('.svg')) {
       assets.set(path, { ...asset, revision });
       continue;
     }

@@ -1,7 +1,7 @@
 import { editorialSlugs } from './editorial-project-page.mjs';
-import { isImmutableStatic, isMutableUI } from './ui-assets.mjs';
-import { auvrenSystemMap } from './auvren-page.mjs';
-import { nodusAppMap, nodusAppPreview, nodusSystemMap } from './nodus-page.mjs';
+import { archifyViewers, isImmutableStatic, isMutableUI } from './ui-assets.mjs';
+import { logosWorkflowDiagram } from './logos-page.mjs';
+import { nodusAppPreview } from './nodus-page.mjs';
 import { detailSlugs, projectMediaPaths } from './project-pages.mjs';
 
 const files = new Set([
@@ -92,9 +92,9 @@ export function createHandler() {
         'content-security-policy',
         `default-src 'self'; script-src 'self'; style-src 'self'; font-src ${fontSource}; img-src ${imageSource}; object-src 'none';${frameSource} base-uri 'self'; frame-ancestors 'none'`
       );
-      if (url.pathname === nodusAppMap || url.pathname === nodusSystemMap || url.pathname === nodusAppPreview || url.pathname === auvrenSystemMap) {
+      if (archifyViewers.has(url.pathname) || url.pathname === nodusAppPreview || url.pathname === logosWorkflowDiagram) {
         // These are the two executable blocks in the reviewed Archify viewer.
-        const scripts = url.pathname === nodusAppMap || url.pathname === nodusSystemMap || url.pathname === auvrenSystemMap
+        const scripts = archifyViewers.has(url.pathname)
           ? "'sha256-2bHRpy6NCJnBMLP1uWLpzCNclUMg79W5Fzj8fNLlOAI=' 'sha256-NiNb5McdHm9KBxit7j5gR2lVDAyO1JDfT3Uv5vwWggo='"
           : "'none'";
         response.headers.set('content-security-policy',

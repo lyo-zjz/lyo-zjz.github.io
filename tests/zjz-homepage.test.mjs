@@ -34,6 +34,7 @@ const archiveGallery = ['microfiche.webp', 'templates.webp', 'study.webp', 'clas
 const blackHoleVideos = demoMedia('black-hole').filter(([path]) => path.endsWith('.mp4'));
 const homepageDemoMedia = ['student-archives', 'nodus', 'auvren', 'viarc', 'ios-ota'].flatMap(demoMedia);
 const ragDiagram = '/project-homepage/project-rag.svg';
+const logosSystemMapPath = '/project-homepage/logos/system-architecture.html';
 const logosWorkflowDiagram = '/project-homepage/project-logos-workflow.svg';
 const logosCatalogMedia = [
   'tiktok-horizontal', 'tiktok-vertical', 'youtube-pictorial', 'netflix-lettermark', 'sony-wordmark',
@@ -111,14 +112,9 @@ for (const [ext, type] of [['html', 'text/html; charset=utf-8'], ['svg', 'image/
   const path = mapRoot + '.' + ext;
   source.set(path, { body: await readFile(new URL('../src/public' + path, import.meta.url)), type });
 }
-source.set(nodusSystemMapPath, {
-  body: await readFile(new URL('../src/public' + nodusSystemMapPath, import.meta.url)),
-  type: 'text/html; charset=utf-8',
-});
-source.set(auvrenSystemMapPath, {
-  body: await readFile(new URL('../src/public' + auvrenSystemMapPath, import.meta.url)),
-  type: 'text/html; charset=utf-8',
-});
+for (const path of [nodusSystemMapPath, auvrenSystemMapPath, logosSystemMapPath]) {
+  source.set(path, { body: await readFile(new URL('../src/public' + path, import.meta.url)), type: 'text/html; charset=utf-8' });
+}
 source.set(paintingPath, { body: painting, type: 'image/webp' });
 source.set(faviconPath, { body: favicon, type: 'image/svg+xml' });
 for (const [path, asset] of mediaBytes) source.set(path, asset);
@@ -278,7 +274,7 @@ test('RAG serves the full horizontal diagram with the supplied Mermaid topology'
 test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and Mermaid-matched animated workflow', async () => {
   const mermaid = await readFile(new URL('../docs/operations/logos-workflow.mmd', import.meta.url), 'utf8');
   const svg = mediaBytes.get(logosWorkflowDiagram).body.toString();
-  assert.match(svg, /viewBox="0 0 2280 840"/);
+  assert.match(svg, /viewBox="0 0 1306 612"/);
   assert.match(svg, /dur="18s"/);
   assert.match(svg, /#eeeeee/i, 'Logos workflow SVG uses Notion node fill');
   assert.match(svg, /#999999/i, 'Logos workflow SVG uses Notion node stroke');
@@ -311,6 +307,26 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   assert.match(html, new RegExp(`/project-homepage/logos-detail\\.mjs\\?ui=${revision}`));
   const workflowUrl = logosWorkflowDiagram + '?v=' + mediaVersions.get(logosWorkflowDiagram);
   assert.ok(html.includes(workflowUrl), 'Logos page embeds hashed workflow SVG');
+  const diagramResponse = await fetchPage(logosWorkflowDiagram);
+  assert.match(diagramResponse.headers.get('content-security-policy'), /script-src 'none'; style-src 'unsafe-inline';/);
+  const engine = html.match(/id="engine"[\s\S]*?<\/section>/)[0];
+  assert.deepEqual([...engine.matchAll(/<h3>([^<]+)<\/h3>/g)].map(m => m[1]), ['Choose the scale','Measure three spans','Find the visual center']);
+  assert.doesNotMatch(engine, /Gradient-Aware Field Isolation/i);
+  const workflow = html.match(/id="workflow"[\s\S]*?<\/section>/)[0];
+  assert.match(workflow, /Industry, its Category and the canonical Brand name/);
+  assert.match(workflow, /Screen the whole catalog[\s\S]*First-party evidence[\s\S]*hold unresolved sites/);
+  assert.ok(workflow.includes(logosSystemMapPath + '?theme=light&ui=' + revision));
+  const spec = JSON.parse(await readFile(new URL('../docs/operations/logos-workflow.archify.json', import.meta.url), 'utf8'));
+  assert.deepEqual(connections.map(([,a,,b]) => a+'-'+b).sort(), spec.connections.map(e => e.id).sort());
+  assert.match(spec.meta.repository.revision, /^[a-f0-9]{40}$/);
+  for (const node of spec.components) assert.ok(node.sources.length > 0);
+  const viewer = await fetchPage(logosSystemMapPath);
+  assert.equal(viewer.status,200);
+  const viewerHTML = await viewer.text();
+  assert.equal(viewerHTML, source.get(logosSystemMapPath).body.toString());
+  const scripts = [...viewerHTML.matchAll(/<script>([\s\S]*?)<\/script>/g)];
+  assert.equal(scripts.length,2);
+  for (const [,script] of scripts) assert.ok(viewer.headers.get('content-security-policy').includes('sha256-'+createHash('sha256').update(script).digest('base64')));
   for (const [catalogPath] of logosCatalogMedia) {
     assert.ok(html.includes(`${catalogPath}?v=${mediaVersions.get(catalogPath)}`), catalogPath);
     assert.equal((await fetchPage(catalogPath)).status, 200, catalogPath);

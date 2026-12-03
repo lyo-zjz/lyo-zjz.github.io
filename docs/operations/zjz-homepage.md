@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.32.4
+Document version: 3.33.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -369,17 +369,9 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   live in place. Override `corner-shape: round` on `.logos-demo-frame` to avoid
   Chrome `corner-shape: squircle` corner notches, keep the frame free of floating
   scroll-hint overlays, and pair it with the footer caption `Circle, Squircle,
-  and Brand SVGs.` and `Open Live ↗` action. Accompany the Hero with four
-  metrics: `1.3M+` (`Immutable Rank · Sustainable Maintenance`), `4 Stages`
-  (`Agentic Workflow`), `5 Tiers` (`Golden-Ratio Ladder`), and `10,000+`
-  (`Published Live`). Use `Homepage` in both the Hero breadcrumb and footer brand
-  link, keep the closing CTA headline as `Browse all verified brands live`, and
-  avoid `Atlas` terminology across Logos copy and workflow nodes. Keep
-  Motivation concise: three sharp bullets (outdated third-party archives,
-  fragmented favicons, and Auvren’s direct need for unified brand icons), a
-  concise thesis statement, and three pillars (`Full-Stack Autonomous Pipeline`,
-  `Deterministic Optical Engine`, `Self-Evolving Manufacture Rules`) with all
-  references framed as a consolidated `1.3M+` global web index.
+  and Brand SVGs.` and `Open Live ↗` action. The hero presents the catalog size, output roles,
+  optical tiers and published coverage. Three motivation bullets give the
+  rationale for Logos. The technical sections explain how it works.
 - **Branching Catalog & References Mind-Maps (`#taxonomy`)**: Present two clean
   light-surface horizontal branching mind-maps with non-black white root nodes,
   preserving the `φ` golden-ratio tier indicators while omitting internal
@@ -396,32 +388,26 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   `Store App Icons`. Keep strict `img-src 'self' data:` CSP on
   `/project-homepage/detail-logos.html` so all bundled SVGs and the Liquid Glass
   displacement lens load with zero external image dependencies.
-- **Deterministic Rendering & Optical Engine (`#engine`)**: Present four core
-  algorithmic pillars in a clean 2×2 diagram layout covering the full
-  manufacturing loop: (1) **Golden-Ratio `φ^(1/8)` 5-Tier Ladder & Morphology
-  Decision Tree** (class tiers + outer-contour area occupancy `>50%`,
-  concentric roundness `≥0.855`, and exact rational convex-hull solidity
-  `A/H < 9535/10000`), (2) **3-Witness Same-Line Chord Envelope** (all-direction
-  longest visual line + horizontal row chord + vertical column chord converging
-  within `±0.002` without bounding-box compromise), (3) **Structural-Consensus
-  Visual Centre & Iterative Refit Loop** (`body 1.0×`, open `accessory 0.25×`,
-  `<5% detail`, three-scale contours + fourth-power span weighting, up to 6
-  source refits holding chord drift `≤ 0.0015`), and (4) **Gradient-Aware Field
-  Isolation & Independent 3-Witness Proof** (inward low-gradient walk + convex
-  hull span reconstruction to decouple fields from internal marks, independent
-  full-bleed field expansion with hole closing, and post-render 3-witness Proof).
-- **Full-Bleed Horizontal Notion-Style Workflow Diagram (`#workflow`)**: Author
-  `docs/operations/logos-workflow.mmd` and its panoramic left-to-right pure
-  Notion-monochrome SVG `/project-homepage/project-logos-workflow.svg`
-  (`viewBox="0 0 2280 840"`, sharp `rx="0"` `#eeeeee / #999999` vertically
-  centered nodes, bare centered stage titles on `#fcfcfc / #888888` frames,
-  `dur="18s"` flow pulse, topology-verified in `tests/zjz-homepage.test.mjs`).
-  Render `#workflow` edge-to-edge across the full viewport width (`100vw`) with
-  no outer bordered container card, matching the homepage timeline cadence,
-  spanning all four stages left to right: `01 / Monthly 1.3M+ Global Catalog`,
-  `02 / Confidence-Ranked Discovery + Cross-Validation`, `03 / Deterministic
-  Render + Optical Calibration Engine`, and `04 / Human-in-the-Loop Preview +
-  Markdown Evolution`.
+- **03 · Optical engine**. Three illustrated steps explain how Logos selects an
+  optical size, measures the mark with three chords and refits it around its
+  visual center. Use a wide desktop layout and stack the steps on mobile.
+- **04 · Workflow**. Render a source-backed Archify 3.3.4 map, in the same light
+  monochrome treatment as Nodus and Auvren. The full-width SVG preview opens
+  in a full-screen dialog. The interactive map supports zoom, pan and source
+  inspection. Regenerate from `docs/operations/logos-workflow.archify.json` with
+  `archify finalize architecture` against the pinned Logos revision, then export
+  its light SVG and pass the HTML and SVG to `python3 docs/operations/prepare-logos-workflow.py`.
+  To hydrate the viewer in a fresh checkout, download
+  `https://zjz.one/project-homepage/logos/system-architecture.html` to
+  `src/public/project-homepage/logos/` and verify `logos-system-architecture.sha256`
+  from that directory. Preserve horizontal scrolling on phones and the 18-second preview
+  pulse. The accompanying Mermaid graph tracks the same stages and branches.
+  Review the accepted revision after Submit: check Industry, its Category and
+  the canonical Brand name; screen all catalog domains for possible recipients;
+  reuse exact accepted artwork only with verified first-party identity and
+  matching artwork. Hold uncertain candidates and verify the published bindings.
+  This is an editorial review and release sequence. Submit alone does not establish
+  ownership or authorize every candidate for inheritance.
 
 ### Nodus project detail page
 

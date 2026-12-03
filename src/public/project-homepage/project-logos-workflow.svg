@@ -1,168 +1,137 @@
-<!-- Full-bleed pure Notion monochrome horizontal workflow diagram of docs/operations/logos-workflow.mmd. -->
-<svg xmlns="http://www.w3.org/2000/svg" width="2280" height="840" viewBox="0 0 2280 840" role="img" aria-labelledby="title desc" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI Variable Display', 'Segoe UI', Helvetica, Arial, sans-serif" fill="#000000">
-  <title id="title">Logos End-to-End Agentic &amp; Deterministic Workflow</title>
-  <desc id="desc">Four-stage horizontal Logos architecture: monthly 1.3M+ consolidated global web catalog with immutable rank_id, confidence-ranked multi-source discovery and cross-validation, deterministic golden-ratio optical rendering engine, and human-in-the-loop Workspace Preview with Markdown specification evolution and VueLibre publication.</desc>
+<svg aria-labelledby="title description" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1306 612" role="img">
+  <title id="title">Logos · From source to verified domains</title>
+  <desc id="description">After Submit, review Industry, Category and Brand name. Screen the catalog, check first-party identity and reuse the accepted SVGs for verified recipients.</desc>
+  <style>text{font-family:Arial,sans-serif;text-anchor:middle;dominant-baseline:middle;fill:#191919}@media(prefers-reduced-motion:reduce){.pulse{display:none}}</style>
   <defs>
-    <marker id="arr-solid" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 1 1.5 L 9 5 L 1 8.5 Z" fill="#444444"/></marker>
-    <marker id="arr-dash" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M 1 1.5 L 9 5 L 1 8.5 Z" fill="#666666"/></marker>
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#555555" />
+    </marker>
   </defs>
-  <rect width="2280" height="840" fill="#FFFFFF"/>
-  <g id="group-CAT">
-    <rect x="32" y="36" width="312" height="644" rx="0" ry="0" fill="#FCFCFC" stroke="#888888" stroke-width="1"/>
-    <text x="188" y="60" text-anchor="middle" font-size="13" font-weight="600" fill="#333333">01 / Monthly 1.3M+ Global Catalog</text>
-    <g id="node-SW">
-      <rect x="62" y="126" width="252" height="72" rx="0" ry="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-      <text x="188" y="158.0" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Consolidated Global Web Index</text>
-      <text x="188" y="176.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#444444">1.3M+ domains · monthly sync</text>
-    </g>
-    <g id="node-RID">
-      <rect x="62" y="286" width="252" height="72" rx="0" ry="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-      <text x="188" y="318.0" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Immutable Rank Registry</text>
-      <text x="188" y="336.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#444444">PostgreSQL rank_id · permanent</text>
-    </g>
-    <g id="node-QUE">
-      <rect x="62" y="446" width="252" height="72" rx="0" ry="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-      <text x="188" y="478.0" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Acquisition Dispatch Queue</text>
-      <text x="188" y="496.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#444444">New &amp; stale discovery batches</text>
-    </g>
+  <rect width="100%" height="100%" fill="#ffffff" />
+  <g id="group-SOURCE">
+    <rect x="8" y="72" width="286" height="300" rx="0" fill="#fcfcfc" stroke="#888888" />
+    <text font-size="17" font-weight="600" x="151.0" y="88.0">Source selection</text>
   </g>
-  <g id="group-DISC">
-    <rect x="416" y="36" width="696" height="644" rx="0" ry="0" fill="#FCFCFC" stroke="#888888" stroke-width="1"/>
-    <text x="764" y="60" text-anchor="middle" font-size="13" font-weight="600" fill="#333333">02 / Confidence-Ranked Discovery + Cross-Validation</text>
-    <g id="node-KIT">
-      <rect x="448" y="104" width="274" height="70" rx="0" ry="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-      <text x="585" y="135.0" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Official Brand Kits</text>
-      <text x="585" y="153.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#444444">Tier 1 · Press ZIP, PDF, AI, EPS</text>
-    </g>
-    <g id="node-HTM">
-      <rect x="448" y="222" width="274" height="70" rx="0" ry="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-      <text x="585" y="253.0" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Official Site HTML Vectors</text>
-      <text x="585" y="271.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#444444">Tier 2 · Inline SVG &amp; header marks</text>
-    </g>
-    <g id="node-ARC">
-      <rect x="448" y="340" width="274" height="70" rx="0" ry="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-      <text x="585" y="371.0" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Logopedia + Wikimedia</text>
-      <text x="585" y="389.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#444444">Tier 3 · Community vector archives</text>
-    </g>
-    <g id="node-IDX">
-      <rect x="448" y="458" width="274" height="70" rx="0" ry="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-      <text x="585" y="489.0" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Third-Party Indexes</text>
-      <text x="585" y="507.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#444444">Tier 4 · Fallback index discovery</text>
-    </g>
-    <g id="node-XVAL">
-      <rect x="806" y="158" width="274" height="74" rx="0" ry="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-      <text x="943" y="191.0" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Multi-Surface Cross-Validator</text>
-      <text x="943" y="209.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#444444">Favicons · Touch Icons · App Stores</text>
-    </g>
-    <g id="node-CAND">
-      <rect x="806" y="312" width="274" height="74" rx="0" ry="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-      <text x="943" y="345.0" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Verified Source Bundle</text>
-      <text x="943" y="363.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#444444">Matched mark + canonical palette</text>
-    </g>
-    <g id="node-SORT">
-      <rect x="806" y="466" width="274" height="74" rx="0" ry="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-      <text x="943" y="499.0" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Agentic Taxonomy Classifier</text>
-      <text x="943" y="517.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#444444">Canonical catalog branch routing</text>
-    </g>
+  <g id="group-OPTICAL">
+    <rect x="332" y="72" width="286" height="300" rx="0" fill="#fcfcfc" stroke="#888888" />
+    <text font-size="17" font-weight="600" x="475.0" y="88.0">Optical production</text>
   </g>
-  <g id="group-ENG">
-    <rect x="1184" y="36" width="380" height="644" rx="0" ry="0" fill="#FCFCFC" stroke="#888888" stroke-width="1"/>
-    <text x="1374" y="60" text-anchor="middle" font-size="13" font-weight="600" fill="#333333">03 / Deterministic Render + Optical Calibration Engine</text>
-    <g id="node-TREE">
-      <rect x="1222" y="100" width="304" height="68" rx="0" ry="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-      <text x="1374" y="130.0" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Class Decision Tree</text>
-      <text x="1374" y="148.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#444444">Lockup · Pictorial · Wordmark · Emblem</text>
-    </g>
-    <g id="node-PHI">
-      <rect x="1222" y="206" width="304" height="68" rx="0" ry="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-      <text x="1374" y="236.0" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Golden-Ratio Tier Engine</text>
-      <text x="1374" y="254.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#444444">φ 0.740 · 0.786 · 0.835 · 0.887</text>
-    </g>
-    <g id="node-HULL">
-      <rect x="1222" y="312" width="304" height="68" rx="0" ry="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-      <text x="1374" y="342.0" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Chord + Hull Geometry</text>
-      <text x="1374" y="360.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#444444">Convex-hull spans &amp; field isolation</text>
-    </g>
-    <g id="node-VCTR">
-      <rect x="1222" y="418" width="304" height="68" rx="0" ry="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-      <text x="1374" y="448.0" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Structural Consensus Visual Centre</text>
-      <text x="1374" y="466.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#444444">Balanced optical centroid alignment</text>
-    </g>
-    <g id="node-PRF">
-      <rect x="1222" y="524" width="304" height="68" rx="0" ry="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-      <text x="1374" y="554.0" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Exact-Source Replay + Proof</text>
-      <text x="1374" y="572.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#444444">Independent 3-witness SVG check</text>
-    </g>
+  <g id="group-POST_SUBMIT">
+    <rect x="656" y="72" width="610" height="472" rx="0" fill="#fcfcfc" stroke="#888888" />
+    <text font-size="17" font-weight="600" x="961.0" y="88.0">Post-submit verification</text>
   </g>
-  <g id="group-HITL">
-    <rect x="1636" y="36" width="612" height="644" rx="0" ry="0" fill="#FCFCFC" stroke="#888888" stroke-width="1"/>
-    <text x="1942" y="60" text-anchor="middle" font-size="13" font-weight="600" fill="#333333">04 / Human-in-the-Loop Preview + Markdown Evolution</text>
-    <g id="node-PREV">
-      <rect x="1668" y="210" width="244" height="76" rx="0" ry="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-      <text x="1790" y="244.0" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Workspace Preview</text>
-      <text x="1790" y="262.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#444444">Human optical &amp; brand QA</text>
-    </g>
-    <g id="node-PUB">
-      <rect x="1974" y="210" width="244" height="76" rx="0" ry="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-      <text x="2096" y="244.0" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">VueLibre Live Catalog</text>
-      <text x="2096" y="262.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#444444">Atomic publish · Circle / Squircle / Brand</text>
-    </g>
-    <g id="node-REV">
-      <rect x="1668" y="422" width="244" height="76" rx="0" ry="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-      <text x="1790" y="456.0" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Agent Revision Trigger</text>
-      <text x="1790" y="474.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#444444">Review comments → targeted fix</text>
-    </g>
-    <g id="node-SPEC">
-      <rect x="1974" y="422" width="244" height="76" rx="0" ry="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-      <text x="2096" y="456.0" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Normative Markdown Specs</text>
-      <text x="2096" y="474.0" text-anchor="middle" font-size="11.5" font-weight="400" fill="#444444">Generalized rules folded back</text>
-    </g>
-  </g>
-  <g id="edges">
-    <path id="edge-SW-RID" d="M 188 198 L 188 286" fill="none" stroke="#444444" stroke-width="1.2" marker-end="url(#arr-solid)"/>
-    <path id="edge-RID-QUE" d="M 188 358 L 188 446" fill="none" stroke="#444444" stroke-width="1.2" marker-end="url(#arr-solid)"/>
-    <path id="edge-QUE-KIT" d="M 314 470 L 368.0 470.0 Q 374 470 374.0 464.0 L 374.0 145.0 Q 374 139 380.0 139.0 L 448 139" fill="none" stroke="#444444" stroke-width="1.2" marker-end="url(#arr-solid)"/>
-    <rect x="354.0" y="119.0" width="52" height="18" fill="#FFFFFF"/>
-    <text x="380" y="132" text-anchor="middle" font-size="11" font-weight="400" fill="#333333">tier 1</text>
-    <path id="edge-QUE-HTM" d="M 314 478 L 376.0 478.0 Q 382 478 382.0 472.0 L 382.0 263.0 Q 382 257 388.0 257.0 L 448 257" fill="none" stroke="#666666" stroke-width="1" stroke-dasharray="5 4" marker-end="url(#arr-dash)"/>
-    <path id="edge-QUE-ARC" d="M 314 486 L 384.0 486.0 Q 390 486 390.0 480.0 L 390.0 381.0 Q 390 375 396.0 375.0 L 448 375" fill="none" stroke="#666666" stroke-width="1" stroke-dasharray="5 4" marker-end="url(#arr-dash)"/>
-    <path id="edge-QUE-IDX" d="M 314 494 L 397.5 494.0 Q 398 494 398.0 493.5 L 398.0 493.5 Q 398 493 398.5 493.0 L 448 493" fill="none" stroke="#666666" stroke-width="1" stroke-dasharray="5 4" marker-end="url(#arr-dash)"/>
-    <path id="edge-KIT-XVAL" d="M 722 139 L 752.0 139.0 Q 758 139 758.0 145.0 L 758.0 177.0 Q 758 183 764.0 183.0 L 806 183" fill="none" stroke="#444444" stroke-width="1.2" marker-end="url(#arr-solid)"/>
-    <path id="edge-HTM-XVAL" d="M 722 257 L 760.0 257.0 Q 766 257 766.0 251.0 L 766.0 197.0 Q 766 191 772.0 191.0 L 806 191" fill="none" stroke="#444444" stroke-width="1.2" marker-end="url(#arr-solid)"/>
-    <path id="edge-ARC-XVAL" d="M 722 375 L 768.0 375.0 Q 774 375 774.0 369.0 L 774.0 205.0 Q 774 199 780.0 199.0 L 806 199" fill="none" stroke="#666666" stroke-width="1" stroke-dasharray="5 4" marker-end="url(#arr-dash)"/>
-    <path id="edge-IDX-XVAL" d="M 722 493 L 776.0 493.0 Q 782 493 782.0 487.0 L 782.0 213.0 Q 782 207 788.0 207.0 L 806 207" fill="none" stroke="#666666" stroke-width="1" stroke-dasharray="5 4" marker-end="url(#arr-dash)"/>
-    <path id="edge-XVAL-CAND" d="M 943 232 L 943 312" fill="none" stroke="#444444" stroke-width="1.2" marker-end="url(#arr-solid)"/>
-    <path id="edge-CAND-SORT" d="M 943 386 L 943 466" fill="none" stroke="#444444" stroke-width="1.2" marker-end="url(#arr-solid)"/>
-    <path id="edge-SORT-TREE" d="M 1080 503 L 1132.0 503.0 Q 1138 503 1138.0 497.0 L 1138.0 140.0 Q 1138 134 1144.0 134.0 L 1222 134" fill="none" stroke="#444444" stroke-width="1.2" marker-end="url(#arr-solid)"/>
-    <rect x="1099.0" y="301.0" width="78" height="18" fill="#FFFFFF"/>
-    <text x="1138" y="314" text-anchor="middle" font-size="11" font-weight="400" fill="#333333">classified</text>
-    <path id="edge-TREE-PHI" d="M 1374 168 L 1374 206" fill="none" stroke="#444444" stroke-width="1.2" marker-end="url(#arr-solid)"/>
-    <path id="edge-PHI-HULL" d="M 1374 274 L 1374 312" fill="none" stroke="#444444" stroke-width="1.2" marker-end="url(#arr-solid)"/>
-    <path id="edge-HULL-VCTR" d="M 1374 380 L 1374 418" fill="none" stroke="#444444" stroke-width="1.2" marker-end="url(#arr-solid)"/>
-    <path id="edge-VCTR-PRF" d="M 1374 486 L 1374 524" fill="none" stroke="#444444" stroke-width="1.2" marker-end="url(#arr-solid)"/>
-    <path id="edge-PRF-PREV" d="M 1526 558 L 1604.0 558.0 Q 1610 558 1610.0 552.0 L 1610.0 254.0 Q 1610 248 1616.0 248.0 L 1668 248" fill="none" stroke="#444444" stroke-width="1.2" marker-end="url(#arr-solid)"/>
-    <rect x="1564.5" y="387.0" width="91" height="18" fill="#FFFFFF"/>
-    <text x="1610" y="400" text-anchor="middle" font-size="11" font-weight="400" fill="#333333">verified SVG</text>
-    <path id="edge-PREV-PUB" d="M 1912 248 L 1974 248" fill="none" stroke="#444444" stroke-width="1.2" marker-end="url(#arr-solid)"/>
-    <rect x="1917.0" y="229.0" width="52" height="18" fill="#FFFFFF"/>
-    <text x="1943" y="242" text-anchor="middle" font-size="11" font-weight="400" fill="#333333">Submit</text>
-    <path id="edge-PREV-REV" d="M 1790 286 L 1790 422" fill="none" stroke="#666666" stroke-width="1" stroke-dasharray="5 4" marker-end="url(#arr-dash)"/>
-    <rect x="1757.5" y="345.0" width="65" height="18" fill="#FFFFFF"/>
-    <text x="1790" y="358" text-anchor="middle" font-size="11" font-weight="400" fill="#333333">Comments</text>
-    <path id="edge-REV-SPEC" d="M 1912 460 L 1974 460" fill="none" stroke="#444444" stroke-width="1.2" marker-end="url(#arr-solid)"/>
-    <rect x="1904.0" y="441.0" width="78" height="18" fill="#FFFFFF"/>
-    <text x="1943" y="454" text-anchor="middle" font-size="11" font-weight="400" fill="#333333">fold rules</text>
-    <path id="edge-SPEC-VCTR" d="M 2072 498 L 2072.0 720.0 Q 2072 726 2066.0 726.0 L 1588.0 726.0 Q 1582 726 1582.0 720.0 L 1582.0 458.0 Q 1582 452 1576.0 452.0 L 1526 452" fill="none" stroke="#666666" stroke-width="1" stroke-dasharray="5 4" marker-end="url(#arr-dash)"/>
-    <rect x="1862.0" y="717.0" width="136" height="18" fill="#FFFFFF"/>
-    <text x="1930" y="730" text-anchor="middle" font-size="11" font-weight="400" fill="#333333">optical spec update</text>
-    <path id="edge-SPEC-TREE" d="M 2120 498 L 2120.0 758.0 Q 2120 764 2114.0 764.0 L 1172.0 764.0 Q 1166 764 1166.0 758.0 L 1166.0 154.0 Q 1166 148 1172.0 148.0 L 1222 148" fill="none" stroke="#666666" stroke-width="1" stroke-dasharray="5 4" marker-end="url(#arr-dash)"/>
-    <rect x="1442.5" y="755.0" width="155" height="18" fill="#FFFFFF"/>
-    <text x="1520" y="768" text-anchor="middle" font-size="11" font-weight="400" fill="#333333">taxonomy &amp; class rules</text>
-    <path id="edge-REV-QUE" d="M 1790 498 L 1790.0 796.0 Q 1790 802 1784.0 802.0 L 194.0 802.0 Q 188 802 188.0 796.0 L 188 518" fill="none" stroke="#666666" stroke-width="1" stroke-dasharray="5 4" marker-end="url(#arr-dash)"/>
-    <rect x="879.5" y="793.0" width="161" height="18" fill="#FFFFFF"/>
-    <text x="960" y="806" text-anchor="middle" font-size="11" font-weight="400" fill="#333333">re-acquire &amp; regenerate</text>
-  </g>
-  <circle r="3.5" fill="#161616" opacity="0.55">
-    <animateMotion dur="18s" repeatCount="indefinite" path="M 188 198 L 188 482 L 374 482 L 374 139 L 722 139 L 758 139 L 758 195 L 943 195 L 943 503 L 1148 503 L 1148 134 L 1374 134 L 1374 558 L 1600 558 L 1600 248 L 1974 248"/>
+  <path id="edge-catalog-source" d="M 151 180 L 151 276" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-source-fit" d="M 262 314 L 364 314" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-fit-preview" d="M 475 276 L 475 180" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-preview-fit" d="M 586 142 L 620 142 Q 628 142 628 150 L 628 306 Q 628 314 620 314 L 586 314" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" stroke-dasharray="6 5" />
+  <path id="edge-preview-metadata" d="M 586 142 L 688 142" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-metadata-domains" d="M 910 142 L 1012 142" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-domains-identity" d="M 1123 180 L 1123 276" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-identity-hold" d="M 1012 314 L 910 314" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" stroke-dasharray="6 5" />
+  <path id="edge-identity-reuse" d="M 1123 352 L 1123 448" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-reuse-readback" d="M 1012 486 L 910 486" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <circle class="pulse" r="3" fill="#555555" opacity="0">
+    <animateMotion path="M 151 180 L 151 276" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="0s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="0s" repeatCount="indefinite" keyTimes="0;0.125;1" />
   </circle>
+  <circle class="pulse" r="3" fill="#555555" opacity="0">
+    <animateMotion path="M 262 314 L 364 314" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="2.25s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="2.25s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+  </circle>
+  <circle class="pulse" r="3" fill="#555555" opacity="0">
+    <animateMotion path="M 475 276 L 475 180" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="4.5s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="4.5s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+  </circle>
+  <circle class="pulse" r="3" fill="#555555" opacity="0">
+    <animateMotion path="M 586 142 L 688 142" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="6.75s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="6.75s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+  </circle>
+  <circle class="pulse" r="3" fill="#555555" opacity="0">
+    <animateMotion path="M 910 142 L 1012 142" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="9s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="9s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+  </circle>
+  <circle class="pulse" r="3" fill="#555555" opacity="0">
+    <animateMotion path="M 1123 180 L 1123 276" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="11.25s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="11.25s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+  </circle>
+  <circle class="pulse" r="3" fill="#555555" opacity="0">
+    <animateMotion path="M 1123 352 L 1123 448" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="13.5s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="13.5s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+  </circle>
+  <circle class="pulse" r="3" fill="#555555" opacity="0">
+    <animateMotion path="M 1012 486 L 910 486" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="15.75s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="15.75s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+  </circle>
+  <g id="node-catalog">
+    <rect x="40" y="104" width="222" height="76" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="19" font-weight="600" x="151.0" y="123.0">Ranked catalog</text>
+    <text font-size="15" font-weight="400" x="151.0" y="145.0">1.3M+ domains</text>
+    <text font-size="12.5" font-weight="400" x="151.0" y="165.0">Stable rank IDs</text>
+  </g>
+  <g id="node-source">
+    <rect x="40" y="276" width="222" height="76" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="19" font-weight="600" x="151.0" y="295.0">Find the source</text>
+    <text font-size="15" font-weight="400" x="151.0" y="317.0">Official kits and site SVGs</text>
+    <text font-size="12.5" font-weight="400" x="151.0" y="337.0">Check favicon and app icon</text>
+  </g>
+  <g id="node-fit">
+    <rect x="364" y="276" width="222" height="76" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="19" font-weight="600" x="475.0" y="295.0">Fit the mark</text>
+    <text font-size="15" font-weight="400" x="475.0" y="317.0">Scale, measure, center</text>
+    <text font-size="12.5" font-weight="400" x="475.0" y="337.0">Circle · Squircle · Brand</text>
+  </g>
+  <g id="node-preview">
+    <rect x="364" y="104" width="222" height="76" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="19" font-weight="600" x="475.0" y="123.0">Workspace review</text>
+    <text font-size="15" font-weight="400" x="475.0" y="145.0">Inspect all three outputs</text>
+    <text font-size="12.5" font-weight="400" x="475.0" y="165.0">Approve or request a revision</text>
+  </g>
+  <g id="node-metadata">
+    <rect x="688" y="104" width="222" height="76" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="19" font-weight="600" x="799.0" y="123.0">Recheck metadata</text>
+    <text font-size="15" font-weight="400" x="799.0" y="145.0">Industry and Category</text>
+    <text font-size="12.5" font-weight="400" x="799.0" y="165.0">Confirm the canonical Brand name</text>
+  </g>
+  <g id="node-domains">
+    <rect x="1012" y="104" width="222" height="76" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="19" font-weight="600" x="1123.0" y="123.0">Screen every domain</text>
+    <text font-size="15" font-weight="400" x="1123.0" y="145.0">Names, aliases and redirects</text>
+    <text font-size="12.5" font-weight="400" x="1123.0" y="165.0">Compare links and source hashes</text>
+  </g>
+  <g id="node-identity">
+    <rect x="1012" y="276" width="222" height="76" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="19" font-weight="600" x="1123.0" y="295.0">Verify identity</text>
+    <text font-size="15" font-weight="400" x="1123.0" y="317.0">Same brand and artwork?</text>
+    <text font-size="12.5" font-weight="400" x="1123.0" y="337.0">Require first-party evidence</text>
+  </g>
+  <g id="node-hold">
+    <rect x="688" y="276" width="222" height="76" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="19" font-weight="600" x="799.0" y="295.0">Hold for review</text>
+    <text font-size="15" font-weight="400" x="799.0" y="317.0">Different or uncertain identity</text>
+    <text font-size="12.5" font-weight="400" x="799.0" y="337.0">Keep separate records</text>
+  </g>
+  <g id="node-reuse">
+    <rect x="1012" y="448" width="222" height="76" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="19" font-weight="600" x="1123.0" y="467.0">Inherit accepted SVGs</text>
+    <text font-size="15" font-weight="400" x="1123.0" y="489.0">Bind the approved outputs</text>
+    <text font-size="12.5" font-weight="400" x="1123.0" y="509.0">Reuse exact source and run</text>
+  </g>
+  <g id="node-readback">
+    <rect x="688" y="448" width="222" height="76" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="19" font-weight="600" x="799.0" y="467.0">Verify publication</text>
+    <text font-size="15" font-weight="400" x="799.0" y="489.0">Read back recipient bindings</text>
+    <text font-size="12.5" font-weight="400" x="799.0" y="509.0">Check the accepted revision</text>
+  </g>
+  <rect x="263.0" y="296.0" width="100.0" height="16" fill="#ffffff" />
+  <text font-size="12" font-weight="400" x="313.0" y="304.0">Verified SVG</text>
+  <rect x="596.75" y="219.0" width="62.5" height="16" fill="#ffffff" />
+  <text font-size="12" font-weight="400" x="628.0" y="227.0">Comment</text>
+  <rect x="609.5" y="124.0" width="55.0" height="16" fill="#ffffff" />
+  <text font-size="12" font-weight="400" x="637.0" y="132.0">Submit</text>
+  <rect x="914.75" y="296.0" width="92.5" height="16" fill="#ffffff" />
+  <text font-size="12" font-weight="400" x="961.0" y="304.0">Unconfirmed</text>
+  <rect x="1111.6499999999999" y="395.0" width="77.5" height="16" fill="#ffffff" />
+  <text font-size="12" font-weight="400" x="1150.3999999999999" y="403.0">Confirmed</text>
+  <rect x="922.25" y="468.0" width="77.5" height="16" fill="#ffffff" />
+  <text font-size="12" font-weight="400" x="961.0" y="476.0">Read back</text>
 </svg>

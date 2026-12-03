@@ -372,50 +372,10 @@ html:has(.logos-page) {
   border-radius: 50%;
   background: var(--ink);
 }
-.logos-bullets strong,
-.logos-thesis strong {
+.logos-bullets strong {
   font-weight: 600;
   color: var(--ink);
 }
-.logos-thesis {
-  margin: 0;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--hairline);
-  font-size: clamp(1.05rem, 1.3vw, 1.1875rem);
-  line-height: 1.55;
-  letter-spacing: -0.012em;
-  color: #2b2b29;
-}
-.logos-pillars {
-  margin-top: clamp(3rem, 6vw, 4.25rem);
-  padding-top: clamp(2.25rem, 4vw, 2.75rem);
-  border-top: 1px solid var(--hairline);
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 2rem 2.5rem;
-}
-.logos-pillar-index {
-  display: inline-block;
-  margin-bottom: 0.65rem;
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.8125rem;
-  color: var(--subtle);
-}
-.logos-pillar h3 {
-  margin: 0 0 0.55rem;
-  font-size: 1.1rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  color: var(--ink);
-}
-.logos-pillar p {
-  margin: 0;
-  font-size: 0.9375rem;
-  line-height: 1.55;
-  color: var(--muted);
-}
-
-/* Branching Mind-Map Tree (Taxonomy + 3 References) */
 .mm-stack {
   display: flex;
   flex-direction: column;
@@ -569,7 +529,7 @@ html:has(.logos-page) {
   justify-content: center;
 }
 .mm-raw-art img {
-  max-height: 2.15rem;
+  max-height: 3.25rem;
   max-width: 6.2rem;
   width: auto;
   height: auto;
@@ -577,10 +537,10 @@ html:has(.logos-page) {
   object-fit: contain;
 }
 .mm-raw-wide { min-width: 5.8rem; }
-.mm-raw-wide img { max-height: 1.75rem; max-width: 6.4rem; }
-.mm-raw-square img { max-height: 2.35rem; max-width: 2.8rem; }
-.mm-raw-mark img { max-height: 2.1rem; max-width: 2.6rem; }
-.mm-raw-badge img { max-height: 2.15rem; max-width: 2.15rem; }
+.mm-raw-wide img { max-height: 2.6rem; max-width: 8.5rem; }
+.mm-raw-square img { max-height: 3.25rem; max-width: 3.5rem; }
+.mm-raw-mark img { max-height: 3.1rem; max-width: 3.4rem; }
+.mm-raw-badge img { max-height: 3.25rem; max-width: 2.15rem; }
 .mm-example-name {
   font-size: 0.8rem;
   font-weight: 500;
@@ -606,100 +566,31 @@ html:has(.logos-page) {
 }
 
 /* Deterministic Engine 2x2 */
-.logos-engine-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2.5rem 2.25rem;
-}
+#taxonomy > .logos-container, #engine > .logos-container { width: min(100%,94rem); }
+.logos-engine-grid { display: grid; }
 .logos-engine-item {
-  display: flex;
-  flex-direction: column;
-  gap: 0.8rem;
+  display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.7fr);
+  gap: clamp(2rem,5vw,6rem); align-items: center;
+  padding-block: clamp(1.5rem,3.8vw,3.5rem); border-top: 1px solid var(--hairline);
 }
-.logos-engine-visual {
-  width: 100%;
-  border-radius: 0.875rem;
-  overflow: hidden;
+.logos-engine-item h3, .logos-stage-list h3 {
+  margin: 0; font-size: clamp(1.35rem,2.15vw,2.2rem);
+  font-weight: 500; letter-spacing: -.025em; line-height: 1.12;
 }
-.logos-engine-visual svg { display: block; width: 100%; height: auto; }
-.logos-engine-item h3 {
-  margin: 0.2rem 0 0;
-  font-size: 1.2rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  color: var(--ink);
-}
-.logos-engine-item p {
-  margin: 0;
-  font-size: 0.9375rem;
-  line-height: 1.58;
-  color: var(--muted);
-}
-.logos-engine-item code,
-.logos-stage-item code {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.86em;
-  padding: 0.08rem 0.35rem;
-  border-radius: 0.3rem;
-  background: rgba(22, 22, 22, 0.055);
-  color: var(--ink);
-}
-
-/* Workflow diagram & 4-stage strip */
-.logos-workflow-frame {
-  position: relative;
-  width: 100%;
-  background: #ffffff;
-  overflow-x: auto;
-  overflow-y: hidden;
-  scrollbar-width: none;
-}
-.logos-workflow-frame::-webkit-scrollbar { display: none; }
+.logos-engine-item p, .logos-stage-list p { margin: .7em 0 0; font-size: clamp(1rem,1.2vw,1.15rem); line-height: 1.5; color: var(--muted); }
+.logos-engine-item svg { display: block; width: 100%; height: auto; }
+.logos-engine-item svg text { text-anchor: middle; font: 14px "OpenAI Sans",sans-serif; fill: #363633; }
+.logos-workflow-frame { width: 100%; overflow: auto hidden; scrollbar-width: none; overscroll-behavior-x: contain; }
 .logos-workflow-trigger {
-  position: relative;
-  display: block;
-  width: max(100%, 68rem);
-  box-sizing: border-box;
-  padding: clamp(0.5rem, 1.4vw, 1.25rem) clamp(0.75rem, 2vw, 2rem);
-  border: 0;
-  background: #ffffff;
-  cursor: zoom-in;
+  display: block; width: max(100%,82rem); padding: 0; border: 0; background: #fff; cursor: zoom-in;
 }
 .logos-workflow-svg { display: block; width: 100%; height: auto; }
 .logos-workflow-trigger:focus-visible { outline: 2px solid var(--ink); outline-offset: -3px; }
-
 .logos-stage-list {
-  list-style: none;
-  margin: clamp(2.5rem, 5vw, 3.5rem) 0 0;
-  padding: 2rem 0 0;
-  border-top: 1px solid var(--hairline);
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 2rem 1.75rem;
+  list-style: none; margin: clamp(1.75rem,4vw,3.5rem) 0 0; padding: 0;
+  display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 2rem;
 }
-.logos-stage-num {
-  display: inline-block;
-  margin-bottom: 0.6rem;
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.8125rem;
-  font-weight: 600;
-  color: var(--subtle);
-}
-.logos-stage-item h3 {
-  margin: 0 0 0.5rem;
-  font-size: 1.05rem;
-  font-weight: 600;
-  letter-spacing: -0.018em;
-  color: var(--ink);
-}
-.logos-stage-item p {
-  margin: 0;
-  font-size: 0.9rem;
-  line-height: 1.55;
-  color: var(--muted);
-}
-.logos-stage-item strong { color: var(--ink); font-weight: 600; }
-
+.logos-stage-list h3 { font-size: clamp(1.2rem,1.6vw,1.65rem); }
 /* Closing CTA band */
 .logos-cta { padding-block: clamp(3rem, 6vw, 4.5rem); }
 .logos-cta-inner {
@@ -719,38 +610,14 @@ html:has(.logos-page) {
 
 /* Lightbox dialog for workflow SVG */
 .logos-lightbox {
-  width: min(96vw, 108rem);
-  max-width: 96vw;
-  max-height: 92vh;
-  padding: 0;
-  border: 1px solid var(--hairline-strong);
-  border-radius: 1rem;
-  background: #ffffff;
-  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.25);
-  overflow: hidden;
+  width: 100vw; max-width: none; height: 100dvh; max-height: none;
+  margin: 0; padding: 0; border: 0; background: #fff;
 }
-.logos-lightbox::backdrop {
-  background: rgba(16, 16, 16, 0.55);
-  backdrop-filter: blur(6px);
-}
-.logos-lightbox-bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0.85rem 1.25rem;
-  border-bottom: 1px solid var(--hairline);
-  font-size: 0.9rem;
-  font-weight: 500;
-  color: var(--ink);
-}
-.logos-lightbox-stage {
-  padding: 1rem;
-  overflow: auto;
-  max-height: calc(92vh - 3.6rem);
-  background: #ffffff;
-}
-.logos-lightbox-stage img { display: block; width: 100%; min-width: 56rem; height: auto; }
+.logos-lightbox[open] { display: grid; grid-template-rows: auto minmax(0,1fr); }
+.logos-lightbox::backdrop { background: #fff; }
+.logos-lightbox-bar { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:1rem 1.25rem; font-weight:500; }
+.logos-lightbox-stage { overflow:auto; display:grid; align-content:safe center; overscroll-behavior:contain; }
+.logos-lightbox-stage img { display:block; width:100%; min-width:82rem; height:auto; }
 
 /* Footer */
 .logos-footer {
@@ -762,8 +629,6 @@ html:has(.logos-page) {
 /* Responsive */
 @media (max-width: 1024px) {
   .logos-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .logos-stage-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .logos-pillars { grid-template-columns: 1fr; }
 }
 @media (max-width: 820px) {
   .mm-tree { flex-direction: column; align-items: stretch; }
@@ -781,11 +646,11 @@ html:has(.logos-page) {
 }
 @media (max-width: 768px) {
   .logos-editorial-grid { grid-template-columns: 1fr; gap: 1.75rem; }
-  .logos-engine-grid { grid-template-columns: 1fr; }
+  .logos-engine-item { grid-template-columns: 1fr; gap: 1.5rem; }
+  .logos-stage-list { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
   .logos-metrics { grid-template-columns: 1fr 1fr; gap: 1.25rem; }
-  .logos-stage-list { grid-template-columns: 1fr; }
   .logos-footer-links { gap: 1rem; }
 }
 @media (prefers-reduced-motion: reduce) {

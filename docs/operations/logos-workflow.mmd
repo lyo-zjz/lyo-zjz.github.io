@@ -1,56 +1,30 @@
-flowchart TD
-    subgraph CAT["01 / Monthly 1.3M+ Global Catalog"]
-        SW["Consolidated Global Web Index"]
-        RID["Immutable Rank Registry"]
-        QUE["Acquisition Dispatch Queue"]
+flowchart LR
+    subgraph SOURCE["Source selection"]
+        catalog["Ranked catalog"]
+        source["Find the source"]
     end
 
-    subgraph DISC["02 / Confidence-Ranked Discovery + Cross-Validation"]
-        KIT["Official Brand Kits"]
-        HTM["Official Site HTML Vectors"]
-        ARC["Logopedia + Wikimedia"]
-        IDX["Third-Party Indexes"]
-        XVAL["Multi-Surface Cross-Validator"]
-        CAND["Verified Source Bundle"]
-        SORT["Agentic Taxonomy Classifier"]
+    subgraph OPTICAL["Optical production"]
+        fit["Fit the mark"]
+        preview["Workspace review"]
     end
 
-    subgraph ENG["03 / Deterministic Render + Optical Calibration Engine"]
-        TREE["Class Decision Tree"]
-        PHI["Golden-Ratio Tier Engine"]
-        HULL["Chord + Hull Geometry"]
-        VCTR["Structural Consensus Visual Centre"]
-        PRF["Exact-Source Replay + Proof"]
+    subgraph POST_SUBMIT["Post-submit verification"]
+        metadata["Recheck metadata"]
+        domains["Screen every domain"]
+        identity["Verify identity"]
+        hold["Hold for review"]
+        reuse["Inherit accepted SVGs"]
+        readback["Verify publication"]
     end
 
-    subgraph HITL["04 / Human-in-the-Loop Preview + Markdown Evolution"]
-        PREV["Workspace Preview"]
-        PUB["VueLibre Live Catalog"]
-        REV["Agent Revision Trigger"]
-        SPEC["Normative Markdown Specs"]
-    end
-
-    SW --> RID
-    RID --> QUE
-    QUE --> KIT
-    QUE -.-> HTM
-    QUE -.-> ARC
-    QUE -.-> IDX
-    KIT --> XVAL
-    HTM --> XVAL
-    ARC -.-> XVAL
-    IDX -.-> XVAL
-    XVAL --> CAND
-    CAND --> SORT
-    SORT --> TREE
-    TREE --> PHI
-    PHI --> HULL
-    HULL --> VCTR
-    VCTR --> PRF
-    PRF --> PREV
-    PREV --> PUB
-    PREV -.-> REV
-    REV -.-> QUE
-    REV --> SPEC
-    SPEC -.-> TREE
-    SPEC -.-> VCTR
+    catalog --> source
+    source --> fit
+    fit --> preview
+    preview -.-> fit
+    preview --> metadata
+    metadata --> domains
+    domains --> identity
+    identity -.-> hold
+    identity --> reuse
+    reuse --> readback

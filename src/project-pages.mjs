@@ -1,7 +1,7 @@
 import { projectPhilosophy } from './project-philosophy.mjs';
 import { renderEditorialDetail, editorialMediaPaths, editorialSlugs } from './editorial-project-page.mjs';
 import { auvrenMediaPaths, renderAuvrenDetail } from './auvren-page.mjs';
-import { logosCatalogMediaPaths, renderLogosDetail } from './logos-page.mjs';
+import { logosCatalogMediaPaths, logosSystemMap, logosWorkflowDiagram, renderLogosDetail } from './logos-page.mjs';
 import { nodusMediaPaths, renderNodusDetail } from './nodus-page.mjs';
 
 const projects = [
@@ -156,8 +156,9 @@ export const projectMediaPaths = [
     return previewImage ? [previewImage.src] : [];
   }),
   ...projects.flatMap(({ systemsVideo }) => systemsVideo ? Object.values(videoSources(systemsVideo)) : []),
-  '/project-homepage/project-logos-workflow.svg',
+  logosWorkflowDiagram,
   ...logosCatalogMediaPaths,
+  logosSystemMap,
   ...nodusMediaPaths,
   ...auvrenMediaPaths,
   ...editorialMediaPaths,

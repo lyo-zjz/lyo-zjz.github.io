@@ -1,0 +1,428 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Logos · From source to verified domains",
+    "output": "system-architecture.html",
+    "quality_profile": "standard",
+    "locale": "en",
+    "feedback_links": false,
+    "legend": {
+      "mode": "hidden"
+    },
+    "repository": {
+      "url": "https://github.com/lyo-zjz/Logos.git",
+      "provider": "github",
+      "link_mode": "local-only",
+      "revision": "5d9452e758e2d09cdb032b290fbe64971a66e2ad"
+    }
+  },
+  "components": [
+    {
+      "id": "catalog",
+      "type": "database",
+      "label": "Ranked catalog",
+      "sublabel": "1.3M+ domains",
+      "tag": "Stable rank IDs",
+      "icon": "none",
+      "pos": [
+        40,
+        104
+      ],
+      "size": [
+        222,
+        76
+      ],
+      "sources": [
+        {
+          "path": "modules/acquisition/web-rank-workflow.mjs",
+          "line": 381,
+          "end_line": 404
+        }
+      ]
+    },
+    {
+      "id": "source",
+      "type": "backend",
+      "label": "Find the source",
+      "sublabel": "Official kits and site SVGs",
+      "tag": "Check favicon and app icon",
+      "icon": "none",
+      "pos": [
+        40,
+        276
+      ],
+      "size": [
+        222,
+        76
+      ],
+      "sources": [
+        {
+          "path": "modules/acquisition/web-rank-workflow.mjs",
+          "line": 1392,
+          "end_line": 1445
+        },
+        {
+          "path": "docs/workflow/website-logo-workflow.md",
+          "line": 230,
+          "end_line": 264
+        }
+      ]
+    },
+    {
+      "id": "fit",
+      "type": "backend",
+      "label": "Fit the mark",
+      "sublabel": "Scale, measure, center",
+      "tag": "Circle · Squircle · Brand",
+      "icon": "none",
+      "pos": [
+        364,
+        276
+      ],
+      "size": [
+        222,
+        76
+      ],
+      "sources": [
+        {
+          "path": "modules/asset-pipeline/src/source-renderer.mjs",
+          "line": 1,
+          "end_line": 24
+        },
+        {
+          "path": "modules/asset-pipeline/src/optical-anchor.mjs",
+          "line": 1,
+          "end_line": 40
+        }
+      ]
+    },
+    {
+      "id": "preview",
+      "type": "frontend",
+      "label": "Workspace review",
+      "sublabel": "Inspect all three outputs",
+      "tag": "Approve or request a revision",
+      "icon": "none",
+      "pos": [
+        364,
+        104
+      ],
+      "size": [
+        222,
+        76
+      ],
+      "sources": [
+        {
+          "path": "docs/workflow/library-preview.md",
+          "line": 3,
+          "end_line": 13
+        },
+        {
+          "path": "modules/vuelibre-logos/publication.mjs",
+          "line": 13,
+          "end_line": 35
+        }
+      ]
+    },
+    {
+      "id": "metadata",
+      "type": "backend",
+      "label": "Recheck metadata",
+      "sublabel": "Industry and Category",
+      "tag": "Confirm the canonical Brand name",
+      "icon": "none",
+      "pos": [
+        688,
+        104
+      ],
+      "size": [
+        222,
+        76
+      ],
+      "sources": [
+        {
+          "path": "docs/operations/vuelibre-logos-handoff.md",
+          "line": 1338,
+          "end_line": 1345
+        },
+        {
+          "path": "docs/operations/vuelibre-logos-handoff.md",
+          "line": 1297,
+          "end_line": 1301
+        },
+        {
+          "path": "modules/vuelibre-logos/publication.mjs",
+          "line": 9,
+          "end_line": 21
+        }
+      ]
+    },
+    {
+      "id": "domains",
+      "type": "database",
+      "label": "Screen every domain",
+      "sublabel": "Names, aliases and redirects",
+      "tag": "Compare links and source hashes",
+      "icon": "none",
+      "pos": [
+        1012,
+        104
+      ],
+      "size": [
+        222,
+        76
+      ],
+      "sources": [
+        {
+          "path": "modules/catalog-api/src/brand-inheritance.mjs",
+          "line": 30,
+          "end_line": 83
+        },
+        {
+          "path": "docs/workflow/brand-inheritance.md",
+          "line": 6,
+          "end_line": 9
+        }
+      ]
+    },
+    {
+      "id": "identity",
+      "type": "backend",
+      "label": "Verify identity",
+      "sublabel": "Same brand and artwork?",
+      "tag": "Require first-party evidence",
+      "icon": "none",
+      "pos": [
+        1012,
+        276
+      ],
+      "size": [
+        222,
+        76
+      ],
+      "sources": [
+        {
+          "path": "docs/workflow/brand-inheritance.md",
+          "line": 7,
+          "end_line": 12
+        },
+        {
+          "path": "modules/catalog-api/src/brand-inheritance.mjs",
+          "line": 65,
+          "end_line": 107
+        }
+      ]
+    },
+    {
+      "id": "hold",
+      "type": "database",
+      "label": "Hold for review",
+      "sublabel": "Different or uncertain identity",
+      "tag": "Keep separate records",
+      "icon": "none",
+      "pos": [
+        688,
+        276
+      ],
+      "size": [
+        222,
+        76
+      ],
+      "sources": [
+        {
+          "path": "docs/workflow/brand-inheritance.md",
+          "line": 8,
+          "end_line": 12
+        },
+        {
+          "path": "docs/workflow/brand-inheritance.md",
+          "line": 19,
+          "end_line": 23
+        }
+      ]
+    },
+    {
+      "id": "reuse",
+      "type": "backend",
+      "label": "Inherit accepted SVGs",
+      "sublabel": "Bind the approved outputs",
+      "tag": "Reuse exact source and run",
+      "icon": "none",
+      "pos": [
+        1012,
+        448
+      ],
+      "size": [
+        222,
+        76
+      ],
+      "sources": [
+        {
+          "path": "docs/workflow/brand-inheritance.md",
+          "line": 10,
+          "end_line": 17
+        },
+        {
+          "path": "scripts/operations/brand-inheritance.mjs",
+          "line": 66,
+          "end_line": 93
+        }
+      ]
+    },
+    {
+      "id": "readback",
+      "type": "database",
+      "label": "Verify publication",
+      "sublabel": "Read back recipient bindings",
+      "tag": "Check the accepted revision",
+      "icon": "none",
+      "pos": [
+        688,
+        448
+      ],
+      "size": [
+        222,
+        76
+      ],
+      "sources": [
+        {
+          "path": "modules/vuelibre-logos/publication.mjs",
+          "line": 25,
+          "end_line": 60
+        },
+        {
+          "path": "docs/workflow/brand-inheritance.md",
+          "line": 17,
+          "end_line": 23
+        }
+      ]
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Source selection",
+      "wraps": [
+        "catalog",
+        "source"
+      ],
+      "pad": 32
+    },
+    {
+      "kind": "region",
+      "label": "Optical production",
+      "wraps": [
+        "fit",
+        "preview"
+      ],
+      "pad": 32
+    },
+    {
+      "kind": "region",
+      "label": "Post-submit verification",
+      "wraps": [
+        "metadata",
+        "domains",
+        "identity",
+        "hold",
+        "reuse",
+        "readback"
+      ],
+      "pad": 32
+    }
+  ],
+  "connections": [
+    {
+      "id": "catalog-source",
+      "from": "catalog",
+      "to": "source",
+      "label": "",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "source-fit",
+      "from": "source",
+      "to": "fit",
+      "label": "Verified SVG",
+      "route": "straight"
+    },
+    {
+      "id": "fit-preview",
+      "from": "fit",
+      "to": "preview",
+      "label": "",
+      "fromSide": "top",
+      "toSide": "bottom"
+    },
+    {
+      "id": "preview-fit",
+      "from": "preview",
+      "to": "fit",
+      "label": "Comment",
+      "variant": "dashed",
+      "fromSide": "right",
+      "toSide": "right",
+      "via": [
+        [
+          628,
+          142
+        ],
+        [
+          628,
+          314
+        ]
+      ],
+      "labelAt": [
+        628,
+        227
+      ]
+    },
+    {
+      "id": "preview-metadata",
+      "from": "preview",
+      "to": "metadata",
+      "label": "Submit",
+      "route": "straight"
+    },
+    {
+      "id": "metadata-domains",
+      "from": "metadata",
+      "to": "domains",
+      "label": "",
+      "route": "straight"
+    },
+    {
+      "id": "domains-identity",
+      "from": "domains",
+      "to": "identity",
+      "label": "",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "identity-hold",
+      "from": "identity",
+      "to": "hold",
+      "label": "Unconfirmed",
+      "route": "straight",
+      "variant": "dashed"
+    },
+    {
+      "id": "identity-reuse",
+      "from": "identity",
+      "to": "reuse",
+      "label": "Confirmed",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "reuse-readback",
+      "from": "reuse",
+      "to": "readback",
+      "label": "Read back",
+      "route": "straight"
+    }
+  ]
+}
