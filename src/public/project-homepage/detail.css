@@ -232,9 +232,15 @@ html { scroll-behavior: smooth; }
 
 /* Scroll distance equals the drawing's horizontal overflow. */
 [data-diagram-track] {
-  --diagram-reading-width: 90rem;
-  --diagram-available-height: calc(100svh - var(--bar-clearance) - 1rem);
+  --diagram-viewport-span: 100vw;
+  --diagram-mobile-inset: clamp(0rem, 10rem - .2 * var(--diagram-viewport-span), 5.5rem);
+  --diagram-reading-width: calc(90rem - 2 * var(--diagram-mobile-inset));
+  --diagram-height-inset: min(9svh, var(--diagram-mobile-inset));
+  --diagram-available-height: calc(100svh - var(--bar-clearance) - 1rem - var(--diagram-height-inset));
   min-width: 0;
+}
+@media (orientation: landscape) and (pointer: coarse) {
+  [data-diagram-track] { --diagram-viewport-span: 100svh; }
 }
 [data-diagram-track]::after {
   content: "";

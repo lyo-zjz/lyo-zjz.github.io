@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.36.0
+Document version: 3.36.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -8,8 +8,11 @@ All project detail pages label the link to `/` as `Homepage` in the opening navi
 ## Reading project flowcharts
 
 Project detail flowcharts use the homepage Story timeline interaction. Each
-SVG retains its aspect ratio and desktop reading size as the window narrows.
-Available viewport height limits the drawing in short windows. A drawing with
+SVG retains its aspect ratio. Below a 50rem viewport width, the reading width
+decreases continuously from 90rem to a minimum of 79rem. A 390px phone renders
+a typical 1440px-wide diagram at 1276px. Touch devices in landscape use their
+short edge for the same adjustment. Height-limited drawings, including the Logos
+workflow below its heading, give up at most 9% of the viewport height. A drawing with
 horizontal overflow pins below the navigation for exactly its overflow width.
 Vertical page scroll traverses the drawing in either direction, then continues
 into the adjacent content. Fitting diagrams add no travel. Horizontal touch,
@@ -433,7 +436,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   specification feedback. Append two nodes after publication in the review group:
   check Industry, Category and canonical Brand name, then screen the whole
   catalog and bind only verified same-brand, same-artwork recipients.
-  Target a diagram height of about 671px at the 1440px reference width and retain that reading scale on narrower windows. Cap its height in shorter windows so the heading and complete drawing fit
+  Target a diagram height of about 671px at the 1440px reference width and use the shared mobile reading scale on narrower windows. Cap its height in shorter windows so the heading and complete drawing fit
   below navigation. Preserve the SVG aspect ratio. Use the homepage Story timeline’s
   scroll interaction whenever the drawing overflows horizontally. The heading and
   diagram pin below the navigation and ordinary vertical page scrolling moves the
