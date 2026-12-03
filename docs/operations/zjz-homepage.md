@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.35.4
+Document version: 3.35.5
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -123,6 +123,8 @@ Wave 1 owns its editorial stylesheet and browser entry point, preloads medium
 and semibold OpenAI Sans, and registers its surfaces with the glass sampler.
 Student Archives opens with Background and three dated accounts in the order
 Black Hole (1989–1994), Microfiche (1955–1969), Saved Paper Files (1969–1989).
+The introductory paragraph and dated accounts share the Motivation body type and
+color; the format names use the same semibold ink as emphasized Motivation text.
 The other Wave 1 pages open with three motivations and a thesis. Each has diagram notes, numbered systems,
 an accessible specification tablist, four engineering highlights and a closing philosophy paragraph. Demo playback uses the viewport-aware media loader and a rounded frame.
 Regenerate the Wave 1 diagrams with

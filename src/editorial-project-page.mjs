@@ -60,8 +60,8 @@ export function renderEditorialDetail(project, video) {
       <div class="editorial-container editorial-editorial-grid">
         <div><p class="editorial-eyebrow">01 · ${entry.background ? 'Background' : 'Motivation'}</p><h2 class="editorial-section-title" id="overview-title">${entry.overview}</h2></div>
         <div class="editorial-editorial-body">
-          ${entry.background ? `<p class="editorial-section-desc">${entry.intro}</p>
-            ${entry.background.map(([label, body]) => `<p class="editorial-section-desc"><strong>${label}</strong> · ${body}</p>`).join('')}`
+          ${entry.background ? `<p class="editorial-overview-copy">${entry.intro}</p>
+            ${entry.background.map(([label, body]) => `<p class="editorial-overview-copy"><strong>${label}</strong> · ${body}</p>`).join('')}`
             : `<ul class="editorial-bullets">${entry.motives.map(item => `<li>${item}</li>`).join('')}</ul>
           <p class="editorial-thesis"><strong>${entry.thesis}</strong></p>`}</div>
       </div>
