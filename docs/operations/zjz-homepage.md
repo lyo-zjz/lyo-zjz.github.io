@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.31.0
+Document version: 3.31.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -607,7 +607,8 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
      a linked category doughnut and class pie. Coffee and Beverage count
      toward Food but fall outside the original dietary chart. All amounts
      are synthetic CNY values. The shortcut records transactions; the workbook
-     uses SUMIF and category sums. Neither source calculates health grades.
+     uses SUMIF and category sums. Neither source calculates health grades. The
+     homepage and directory describe the same category and class breakdown.
 - **Closing Philosophy (`#philosophy`)**: Concise synthesis above the `Homepage` and
   `All projects ↗` footer.
 This presentation has no invented project descriptions.
