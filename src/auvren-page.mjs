@@ -278,7 +278,7 @@ export function renderAuvrenDetail(project) {
     <section class="auvren-hero auvren-surface" aria-labelledby="project-name">
       <div class="auvren-container">
         <nav class="auvren-breadcrumb" aria-label="Breadcrumb">
-          <a href="/">ZJZ</a>
+          <a href="/">Homepage</a>
           <span aria-hidden="true">/</span>
           <a href="/projects/">Projects</a>
           <span aria-hidden="true">/</span>
@@ -499,7 +499,7 @@ export function renderAuvrenDetail(project) {
   </dialog>
 
   <footer class="footer auvren-footer">
-    <a class="brand" href="/" aria-label="ZJZ home">ZJZ</a>
+    <a class="brand" href="/">Homepage</a>
     <div class="auvren-footer-links">
       <a class="nav-link" href="/projects/logos/">Logos <span aria-hidden="true">↗</span></a>
       <a class="nav-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a>

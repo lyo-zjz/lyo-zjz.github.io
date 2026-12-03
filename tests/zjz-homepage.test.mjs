@@ -318,7 +318,7 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   assert.doesNotMatch(html, /logos-scroll-hint/);
   assert.ok(html.includes('10,000+'));
   assert.ok(html.includes('Browse all verified brands live'));
-  assert.ok(html.includes('>ZJZ</a>'));
+  assert.ok(html.includes('>Homepage</a>'));
   assert.ok(html.includes('φ 0.786'), 'preserves golden-ratio tier parameters');
   assert.equal([...html.matchAll(/class="mm-leaf(?:"| )/g)].length, 11);
   assert.equal([...html.matchAll(/class="mm-ref-leaf"/g)].length, 3);
@@ -401,7 +401,7 @@ test('Nodus detail serves scroll-zoom architecture, 5 parts, simulated 80%/83% P
   assert.ok(html.includes('>80%</span>'), 'simulated Project UI displays 80% completion');
   assert.ok(html.includes('83% active'), 'simulated Project UI displays 83% Git Pulse activity');
   assert.ok(html.includes('Modules → Components → Atoms'), 'includes tokenized decomposition model');
-  assert.ok(html.includes('>ZJZ</a>'));
+  assert.ok(html.includes('>Homepage</a>'));
   assert.doesNotMatch(html, /<video[^>]*\bautoplay\b/, 'all Nodus videos lazy-load');
   for (const [mediaPath] of nodusDetailMedia) {
     assert.ok(html.includes(`${mediaPath}?v=${mediaVersions.get(mediaPath)}`), `HTML includes hashed ${mediaPath}`);
@@ -470,6 +470,10 @@ test('each project detail has both route prefixes, slash forms, and synced demo'
     const expected = await (await fetchPage(`/projects/${slug}/`)).text();
     assert.match(expected, new RegExp(`<title>ZJZ - Projects - ${name}<\\/title>`));
     assert.ok(expected.includes(`<link rel="canonical" href="https://zjz.one/projects/${slug}/">`));
+    for (const section of ['nav', 'footer']) {
+      const regions = [...expected.matchAll(new RegExp('<' + section + '\\b[^>]*>([\\s\\S]*?)</' + section + '>', 'g'))];
+      assert.ok(regions.some(([, body]) => /<a(?: class="brand")? href="\/">Homepage<\/a>/.test(body)), slug + ' ' + section);
+    }
     assert.doesNotMatch(expected, /<!-- detail-/);
     assert.match(expected, new RegExp(`/project-homepage/detail\\.css\\?ui=${revision}`));
     assert.doesNotMatch(expected, /\/logos\/fonts\//);

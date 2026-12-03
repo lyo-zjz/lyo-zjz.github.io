@@ -216,7 +216,7 @@ export function renderLogosDetail(project) {
     <section class="logos-hero logos-surface" aria-labelledby="project-name">
       <div class="logos-container">
         <nav class="logos-breadcrumb" aria-label="Breadcrumb">
-          <a href="/">ZJZ</a>
+          <a href="/">Homepage</a>
           <span aria-hidden="true">/</span>
           <a href="/projects/">Projects</a>
           <span aria-hidden="true">/</span>
@@ -535,7 +535,7 @@ export function renderLogosDetail(project) {
   </dialog>
 
   <footer class="footer logos-footer">
-    <a class="brand" href="/" aria-label="ZJZ home">ZJZ</a>
+    <a class="brand" href="/">Homepage</a>
     <div class="logos-footer-links">
       <a class="nav-link" href="https://vuelibre.com/logos/" target="_blank" rel="noopener noreferrer">vuelibre.com/logos/ <span aria-hidden="true">↗</span></a>
       <a class="nav-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a>

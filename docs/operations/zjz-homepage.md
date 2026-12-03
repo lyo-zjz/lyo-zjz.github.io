@@ -1,7 +1,9 @@
 # ZJZ Homepage
 
-Document version: 3.26.0
+Document version: 3.26.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
+
+All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer.
 
 ## Wave 2 project details
 
@@ -277,7 +279,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   so WebKit samples the light canvas faithfully beneath the floating glass pill.
   Expose five balanced links in the floating bar (`Overview`, `Taxonomy`,
   `Engine`, `Workflow`, `Live ↗` to `https://vuelibre.com/logos/`), paired with
-  a minimal `ZJZ / Projects / Logos` breadcrumb and primary `Visit
+  a minimal `Homepage / Projects / Logos` breadcrumb and primary `Visit
   vuelibre.com/logos/ ↗` CTA in the Hero.
 - **Interactive Live Showcase & Concise Narrative (`#overview`)**: Embed the
   interactive `https://vuelibre.com/logos/` catalog directly inside `.logos-demo-frame`
@@ -289,7 +291,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   and Brand SVGs.` and `Open Live ↗` action. Accompany the Hero with four
   metrics: `1.3M+` (`Immutable Rank · Sustainable Maintenance`), `4 Stages`
   (`Agentic Workflow`), `5 Tiers` (`Golden-Ratio Ladder`), and `10,000+`
-  (`Published Live`). Use `ZJZ` in both the Hero breadcrumb and footer brand
+  (`Published Live`). Use `Homepage` in both the Hero breadcrumb and footer brand
   link, keep the closing CTA headline as `Browse all verified brands live`, and
   avoid `Atlas` terminology across Logos copy and workflow nodes. Keep
   Motivation concise: three sharp bullets (outdated third-party archives,
@@ -351,7 +353,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
 - **Chrome, Scroll & Visual System**: Reuse the exact Logos light editorial
   design language (`#ffffff` / `#f7f7f5` alternating surfaces, `OpenAI Sans`,
   pure full-width Liquid Glass floating `<nav class="top-bar">` with zero
-  frosted half-mask, compact `--bar-type`, `ZJZ` breadcrumb and footer, and
+  frosted half-mask, compact `--bar-type`, `Homepage` breadcrumb and footer, and
   `Lenis` `virtual-scroll` smooth scrolling with `scroll-behavior: auto`).
   Admit `/project-homepage/detail-nodus.html` to `img-src 'self' data:` in
   `src/handler.mjs` for the Liquid Glass displacement lens, admit `.png` in
@@ -459,7 +461,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
 - **Closing Philosophy (`#philosophy`)**: Summarize the overarching capability
   behind Nodus—full-lifecycle systems engineering, tokenized plugin-level
   decomposition, and desk-free mobile control forged across `$175,000+` in
-  equivalent token consumption—above the `ZJZ` and `All projects ↗` footer.
+  equivalent token consumption—above the `Homepage` and `All projects ↗` footer.
 
 ### Auvren project detail page
 
@@ -472,7 +474,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
 - **Chrome, Scroll & Visual System**: Share the exact Nodus and Logos light
   editorial design system (`#ffffff` / `#f7f7f5` alternating bands, `OpenAI Sans`,
   pure full-width Liquid Glass floating `<nav class="top-bar">` with five links
-  `Overview`, `Architecture`, `Systems`, `Philosophy`, `Projects`, `ZJZ`
+  `Overview`, `Architecture`, `Systems`, `Philosophy`, `Projects`, `Homepage`
   breadcrumb and footer, and `Lenis` smooth scrolling with `scroll-behavior:
   auto`). Admit `/project-homepage/detail-auvren.html` to `img-src 'self' data:`
   in `src/handler.mjs` and register `.auvren-surface` and `.auvren-arch-stage` in
@@ -528,7 +530,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
      Interactive personal heuristic evaluation preview combining **Financial
      Health** and **Body Health** lenses over linked cards and recurring bills,
      explicitly framed as a personal, non-clinical self-reflection signal.
-- **Closing Philosophy (`#philosophy`)**: Concise synthesis above the `ZJZ` and
+- **Closing Philosophy (`#philosophy`)**: Concise synthesis above the `Homepage` and
   `All projects ↗` footer.
 This presentation has no invented project descriptions.
 Unknown project paths stay 404. Do not change Workspace or VueLibre catalogue data,

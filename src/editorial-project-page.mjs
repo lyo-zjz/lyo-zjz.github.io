@@ -37,7 +37,7 @@ export function renderEditorialDetail(project, video) {
     <section class="editorial-hero editorial-surface" aria-labelledby="project-name">
       <div class="editorial-container">
         <nav class="editorial-breadcrumb" aria-label="Breadcrumb">
-          <a href="/">ZJZ</a><span aria-hidden="true">/</span>
+          <a href="/">Homepage</a><span aria-hidden="true">/</span>
           <a href="/projects/">Projects</a><span aria-hidden="true">/</span>
           <span aria-current="page">${project.name}</span>
         </nav>
@@ -110,7 +110,7 @@ export function renderEditorialDetail(project, video) {
     </div>
   </dialog>
   <footer class="footer editorial-footer">
-    <a class="brand" href="/" aria-label="ZJZ home">ZJZ</a>
+    <a class="brand" href="/">Homepage</a>
     <div class="editorial-footer-links"><a class="nav-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a></div>
   </footer>
 </body>

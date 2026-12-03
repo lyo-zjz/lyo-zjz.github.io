@@ -442,7 +442,7 @@ export function renderNodusDetail(project) {
     <section class="nodus-hero nodus-surface" aria-labelledby="project-name">
       <div class="nodus-container">
         <nav class="nodus-breadcrumb" aria-label="Breadcrumb">
-          <a href="/">ZJZ</a>
+          <a href="/">Homepage</a>
           <span aria-hidden="true">/</span>
           <a href="/projects/">Projects</a>
           <span aria-hidden="true">/</span>
@@ -828,7 +828,7 @@ export function renderNodusDetail(project) {
   </dialog>
 
   <footer class="footer nodus-footer">
-    <a class="brand" href="/" aria-label="ZJZ home">ZJZ</a>
+    <a class="brand" href="/">Homepage</a>
     <div class="nodus-footer-links">
       <a class="nav-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a>
     </div>
