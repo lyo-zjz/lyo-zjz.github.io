@@ -29,27 +29,33 @@ graphSvgNodes.forEach((node) => {
 });
 if (graphTabs.length) selectGraphEntity(graphTabs[0].dataset.graphTab);
 
-const report = document.getElementById('ex-report');
-const sheet = document.getElementById('ex-sheet');
-const category = document.getElementById('ex-category');
-category.addEventListener('change', () => {
-  for (const panel of report.querySelectorAll('[data-ex-group]')) {
-    panel.toggleAttribute('hidden', panel.dataset.exGroup !== category.value);
-  }
-});
-report.querySelector('.ex-tree[data-ex-group="all"]').addEventListener('click', event => {
+const overview = document.querySelector('.ex-tree[data-ex-group="all"]');
+const subtrees = [...document.querySelectorAll('.ex-tree:not([data-ex-group="all"])')];
+const back = document.querySelector('.ex-back');
+let selectedBranch;
+
+function openBranch(event) {
   const branch = event.target.closest('[data-ex-branch]');
-  if (branch) {
-    category.value = branch.dataset.exBranch;
-    category.dispatchEvent(new Event('change'));
+  if (!branch) return;
+  selectedBranch = branch;
+  for (const tree of subtrees) {
+    tree.toggleAttribute('hidden', tree.dataset.exGroup !== branch.dataset.exBranch);
+  }
+  overview.setAttribute('hidden', '');
+  back.hidden = false;
+  back.focus({ preventScroll: true });
+}
+
+overview.addEventListener('click', openBranch);
+overview.addEventListener('keydown', event => {
+  if (event.key === 'Enter' || event.key === ' ') {
+    event.preventDefault();
+    openBranch(event);
   }
 });
-document.getElementById('ex-open').addEventListener('click', () => {
-  document.getElementById('ex-sheet-body').append(report);
-  sheet.showModal();
-});
-document.getElementById('ex-done').addEventListener('click', () => sheet.close());
-sheet.addEventListener('close', () => {
-  document.getElementById('ex-inline').append(report);
-  document.getElementById('ex-open').focus({ preventScroll: true });
+back.addEventListener('click', () => {
+  for (const tree of subtrees) tree.setAttribute('hidden', '');
+  overview.removeAttribute('hidden');
+  back.hidden = true;
+  selectedBranch.focus({ preventScroll: true });
 });

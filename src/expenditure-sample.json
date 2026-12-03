@@ -1,5 +1,5 @@
 {
-  "currency": "CNY",
+  "currencySymbol": "$",
   "mealClasses": [
     "Snack",
     "Western fast food",

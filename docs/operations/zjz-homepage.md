@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.32.0
+Document version: 3.32.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -601,13 +601,13 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
      artwork-matched vivid-diffusion native iOS 27 detail chrome), paired with
      calm native design principles ("it is just a credential manager").
   4. **Expenditure Tracker (`#part-spending`)**. Show the Auvren sample report
-     inline or in its sheet. Two independent amount charts use the workbook’s
+     directly in the page. The two amount charts span the section in desktop columns and stack at phone widths. They use the workbook’s
      colors: an expenditure doughnut for the 12 categories, and a dining pie
      for the original seven meal classes. Coffee and Beverage count toward
      Food but not the dining pie. Below them a radial classification tree
      connects all 12 categories to all 41 classes, including zero-spend
-     classes. A category selection focuses the tree only. Both amount charts
-     keep their original scope, total and colors. All amounts are sample CNY.
+     classes. Pressing a branch focuses the tree; Back returns to its overview. Both amount charts
+     keep their original scope, total and colors. Label the report “Sample amounts · $” and prefix the sample values with $.
 - **Closing Philosophy (`#philosophy`)**: Concise synthesis above the `Homepage` and
   `All projects ↗` footer.
 This presentation has no invented project descriptions.

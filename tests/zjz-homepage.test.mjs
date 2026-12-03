@@ -436,11 +436,11 @@ test('Auvren detail serves full-bleed Agent Access dual-worker architecture, 3 d
   assert.ok(html.includes('1,499'), 'documents 1,499 pre-configured providers');
   assert.ok(html.includes('Decrypt Worker') && html.includes('Inject Worker'), 'documents dual-worker Decrypt & Inject separation');
   assert.ok(html.includes('id="auvren-graph-explorer"'), 'includes interactive 5-entity credential graph explorer');
-  assert.match(html, /id="ex-open"[\s\S]*Open Expenditure Tracker/);
-  const report = html.slice(html.indexOf('id="ex-report"'), html.indexOf('id="ex-sheet"'));
-  assert.doesNotMatch(report, /<table\b/);
-  assert.match(report, /data-ex-chart="doughnut"[\s\S]*?Expenditure<\/strong><span>CNY 3,454\.00/);
-  assert.match(report, /data-ex-chart="pie"[\s\S]*?Dining<\/strong><span>CNY 470\.00/);
+  const report = html.match(/<div class="ex-report" id="ex-report">[\s\S]*?<\/section>\s*<\/div>\s*<\/section>/)[0];
+  assert.doesNotMatch(html, /Open Expenditure Tracker|All categories|ex-sheet|ex-open|ex-category|\bCNY\b/);
+  assert.doesNotMatch(report, /<table\b|<select\b/);
+  assert.match(report, /data-ex-chart="doughnut"[\s\S]*?Expenditure<\/strong><span>\$3,454\.00/);
+  assert.match(report, /data-ex-chart="pie"[\s\S]*?Dining<\/strong><span>\$470\.00/);
   assert.equal((report.match(/data-ex-chart=/g) || []).length, 2);
   const overview = report.match(/data-ex-group="all"[\s\S]*?<\/svg>/)[0];
   assert.equal((overview.match(/data-ex-branch=/g) || []).length, 12);
@@ -452,7 +452,7 @@ test('Auvren detail serves full-bleed Agent Access dual-worker architecture, 3 d
   assert.match(overview, /data-ex-class="Mortgage"/);
   assert.match(html, /#52D6FC/);
   assert.match(html, /#FFF056/);
-  assert.match(html, /Sample amounts · CNY/);
+  assert.match(html, /Sample amounts · \$/);
   assert.doesNotMatch(html, /health-grade|Body Health|Financial Health/);
   assert.doesNotMatch(html, /<video[^>]*\bautoplay\b/, 'all Auvren videos lazy-load');
 
