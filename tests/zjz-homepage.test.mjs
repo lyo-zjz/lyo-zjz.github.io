@@ -69,6 +69,7 @@ const waveOne = [
   ['viarc', 'viarc', 860, /Private Mesh[\s\S]*Remote Control[\s\S]*Host-Backed Location/],
   ['ios-ota', 'ios-ota', 860, /Remote Installation[\s\S]*Remote Control[\s\S]*Live Debugging/],
 ];
+const paperClassifierDiagram = '/project-homepage/project-paper-classifier-architecture.svg';
 const waveOneAssets = [
   ['/project-homepage/project-microfiche-architecture.svg', 'image/svg+xml'],
   ['/project-homepage/project-saved-paper-files-architecture.svg', 'image/svg+xml'],
@@ -85,7 +86,7 @@ const directoryOnlyDemoMedia = [
   [ragDiagram, 'image/svg+xml'], [logosWorkflowDiagram, 'image/svg+xml'], ...logosCatalogMedia, ...nodusDetailMedia, ...auvrenDetailMedia, ...waveOneAssets,
 ];
 const projectDemoMedia = [...homepageDemoMedia, ...directoryOnlyDemoMedia];
-const mediaBytes = new Map(await Promise.all([...visionMedia, ...projectDemoMedia, ...blackHoleVideos, ...archiveGallery].map(async ([path, type]) => [
+const mediaBytes = new Map(await Promise.all([...visionMedia, ...projectDemoMedia, ...blackHoleVideos, ...archiveGallery, [paperClassifierDiagram, 'image/svg+xml']].map(async ([path, type]) => [
   path, { body: await readFile(new URL(`../src/public${path}`, import.meta.url)), type },
 ])));
 const fontFiles = ['regular', 'medium', 'semibold', 'bold'].map((w) => `openai-sans-v2-${w}.woff2`);
@@ -698,10 +699,20 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
       const micro = html.match(/<section[^>]*aria-labelledby="system-1"[\s\S]*?<\/section>/)[0];
       const paper = html.match(/<section[^>]*aria-labelledby="system-2"[\s\S]*?<\/section>/)[0];
       assert.deepEqual([...micro.matchAll(/<li><strong>([^<]+)<\/strong>/g)].map(m => m[1]), ['Detect.', 'Isolate.', 'Crop.']);
-      assert.deepEqual([...paper.matchAll(/data-lightbox-title="([^"]+)"/g)].map(m => m[1]), ['Templates', 'Study', 'Classify']);
-      assert.match(paper, /width="1080" height="1980" alt="[^"]*18 learned layouts/);
-      assert.match(paper, /five unlearned candidates/);
-      assert.match(paper, /<video[^>]+saved-paper-files\.mp4[^>]+muted loop playsinline preload="none"[^>]*>[\s\S]*Personal insight[\s\S]*Hugging Face/);
+      assert.deepEqual([...paper.matchAll(/data-lightbox-title="([^"]+)"/g)].map(m => m[1]), ['Templates', 'Study', 'Classify', 'Saved Paper Files classification algorithm']);
+      assert.match(micro, /Microfiche · Overlap/);
+      assert.doesNotMatch(micro, /<video|delicate crop|film frame/i);
+      assert.match(paper, /width="1486" height="1340" alt="[^"]*third row partially visible/);
+      assert.doesNotMatch(paper, /18 learned layouts visible together/);
+      assert.match(paper, /<video[^>]+saved-paper-files\.mp4[^>]+muted loop playsinline preload="none"[^>]*>[\s\S]*How the classifier recognizes a form[\s\S]*<details>[\s\S]*Personal insight[\s\S]*Hugging Face/);
+      assert.match(paper, /4,230 values[\s\S]*1\.30[\s\S]*1\.15[\s\S]*0\.06[\s\S]*medoids/);
+      assert.match(html.match(/id="philosophy"[\s\S]*?<\/section>/)[0], /What 300 layouts taught me[\s\S]*I kept pushing[\s\S]*where the project got stuck/);
+      const classifier = await fetchPage(paperClassifierDiagram);
+      assert.equal(classifier.status, 200);
+      const algorithm = await classifier.text();
+      for (const [from,to] of [['page','fingerprint'],['library','rank'],['rank','margin'],['margin','matched'],['margin','low'],['margin','unknown'],['matched','receipt'],['low','receipt'],['unknown','receipt'],['margin','distant'],['distant','cluster'],['cluster','study'],['study','library']]) {
+        assert.ok(algorithm.includes(`data-from="${from}" data-to="${to}"`), from + ' → ' + to);
+      }
       assert.doesNotMatch(paper, /Unparsed-line sidecar|Schema-checked|\bcontrols\b/);
       for (const [path, type] of archiveGallery) {
         assert.ok(html.includes(path + '?v=' + mediaVersions.get(path)), path);

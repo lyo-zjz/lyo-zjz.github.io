@@ -51,6 +51,38 @@ ${[...regions,...paths,...shapes,...captions].join('\n')}
   return {region,node,edge,save};
 }
 
+async function paperClassifier() {
+  const {region,node,edge,save}=drawing('How Saved Paper Files classifies a page',648);
+  region(20,20,550,350,'01 · Page fingerprint');
+  region(590,20,615,350,'02 · Template comparison');
+  region(1225,20,875,350,'03 · File and record');
+  region(20,390,2080,236,'04 · Discover unfamiliar layouts');
+  node('page',154,190,220,'One PDF page',['Fit inside 192 × 272 px']);
+  node('fingerprint',435,190,226,'Layout fingerprint',['Ink · edges · geometry','4,230 normalized values'],{height:90});
+  node('rank',740,190,230,'Rank templates',['Nearest example per layout','Cosine distance'],{height:90});
+  node('library',740,308,230,'Studied examples',['Named template library']);
+  node('margin',1040,190,252,'Compare the best two',['Runner-up ÷ best distance']);
+  node('matched',1514,106,358,'Named template',['Medium ≥ 1.15 · high ≥ 1.30']);
+  node('low',1514,204,358,'Low confidence',['Named candidate · margin < 1.15']);
+  node('unknown',1514,302,358,'Unknown',['No usable candidate']);
+  node('receipt',1943,204,252,'Move PDF and log',['Append one CSV receipt']);
+  node('distant',1040,510,300,'Check rejected pages',['Nearest known distance ≥ 0.06']);
+  node('cluster',1460,510,322,'Group similar pages',['Nearest member distance ≤ 0.06']);
+  node('study',1884,510,328,'Human review at five pages',['Study examples or dismiss']);
+  edge('page','fingerprint'); edge('fingerprint','rank'); edge('rank','margin');
+  edge('library','rank',{start:'t',end:'b'});
+  edge('margin','matched',{startOffset:-15,via:[[1260,175],[1260,106]]});
+  edge('margin','low',{via:[[1280,190],[1280,204]]});
+  edge('margin','unknown',{startOffset:15,via:[[1240,205],[1240,302]]});
+  edge('low','receipt');
+  edge('matched','receipt',{endOffset:-14,via:[[1765,106],[1765,190]]});
+  edge('unknown','receipt',{endOffset:14,via:[[1765,302],[1765,218]]});
+  edge('margin','distant',{start:'b',end:'l',dashed:true,startOffset:-95,via:[[945,260],[877,260],[877,510]]});
+  edge('distant','cluster'); edge('cluster','study');
+  edge('study','library',{start:'b',end:'l',dashed:true,via:[[1884,590],[390,590],[390,308]],label:[1210,590,'Approved samples join the library']});
+  await save('paper-classifier');
+}
+
 async function blackHole() {
   const {region,node,edge,save}=drawing('Black Hole',440);
   region(20,18,1050,400,'Decode school records');
@@ -193,6 +225,7 @@ async function ota() {
 }
 
 await blackHole();
+await paperClassifier();
 await microfiche();
 await savedPaperFiles();
 await viarc();
