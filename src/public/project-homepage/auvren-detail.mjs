@@ -34,7 +34,14 @@ const sheet = document.getElementById('ex-sheet');
 const category = document.getElementById('ex-category');
 category.addEventListener('change', () => {
   for (const panel of report.querySelectorAll('[data-ex-group]')) {
-    panel.hidden = panel.dataset.exGroup !== category.value;
+    panel.toggleAttribute('hidden', panel.dataset.exGroup !== category.value);
+  }
+});
+report.querySelector('.ex-tree[data-ex-group="all"]').addEventListener('click', event => {
+  const branch = event.target.closest('[data-ex-branch]');
+  if (branch) {
+    category.value = branch.dataset.exBranch;
+    category.dispatchEvent(new Event('change'));
   }
 });
 document.getElementById('ex-open').addEventListener('click', () => {

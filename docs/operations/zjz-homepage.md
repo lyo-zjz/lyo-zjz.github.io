@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.31.1
+Document version: 3.32.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -600,15 +600,14 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
      and inline TOTP capsules, and `/project-homepage/auvren/ui-chexy.webp` with
      artwork-matched vivid-diffusion native iOS 27 detail chrome), paired with
      calm native design principles ("it is just a credential manager").
-  4. **Expenditure Tracker (`#part-spending`)**. The button opens the same
-     sample expenditure report as the Auvren Recurrings sheet. Use the Numbers
-     workbook’s twelve category colors, seven meal-class colors and blue table
-     header. Show category totals, the seven-class dietary breakdown, and
-     a linked category doughnut and class pie. Coffee and Beverage count
-     toward Food but fall outside the original dietary chart. All amounts
-     are synthetic CNY values. The shortcut records transactions; the workbook
-     uses SUMIF and category sums. Neither source calculates health grades. The
-     homepage and directory describe the same category and class breakdown.
+  4. **Expenditure Tracker (`#part-spending`)**. Show the Auvren sample report
+     inline or in its sheet. Two independent amount charts use the workbook’s
+     colors: an expenditure doughnut for the 12 categories, and a dining pie
+     for the original seven meal classes. Coffee and Beverage count toward
+     Food but not the dining pie. Below them a radial classification tree
+     connects all 12 categories to all 41 classes, including zero-spend
+     classes. A category selection focuses the tree only. Both amount charts
+     keep their original scope, total and colors. All amounts are sample CNY.
 - **Closing Philosophy (`#philosophy`)**: Concise synthesis above the `Homepage` and
   `All projects ↗` footer.
 This presentation has no invented project descriptions.
