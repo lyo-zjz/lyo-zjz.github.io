@@ -91,7 +91,10 @@ function schedule() {
 
 function configureScrolling() {
   wheelScroll?.destroy();
-  wheelScroll = reducedMotion.matches ? null : new Lenis();
+  wheelScroll = reducedMotion.matches ? null : new Lenis({
+    virtualScroll: ({ deltaX, deltaY, event }) =>
+      !event.target.closest?.('[data-workflow-pan]') || !(event.shiftKey || Math.abs(deltaX) > Math.abs(deltaY)),
+  });
   wheelScroll?.on('virtual-scroll', ({ event }) => {
     if (event.type !== 'wheel' || event.ctrlKey) return;
     if (wheelScroll.isScrolling !== 'smooth') wheelScroll.raf(performance.now());
@@ -141,6 +144,59 @@ await document.fonts.ready;
 wheelScroll?.resize();
 schedule();
 
+const catalog = document.getElementById('logos-live-catalog');
+const interact = document.getElementById('logos-demo-interact');
+interact.hidden = false;
+interact.addEventListener('click', () => {
+  catalog.inert = !catalog.inert;
+  interact.textContent = catalog.inert ? 'Interact' : 'Done';
+  if (!catalog.inert) catalog.focus({ preventScroll: true });
+});
+
+for (const stage of document.querySelectorAll('[data-workflow-pan]')) {
+  let drag;
+  let dragged = false;
+  stage.addEventListener('pointerdown', event => {
+    if (event.pointerType !== 'mouse' || event.button !== 0) return;
+    drag = { x: event.clientX, left: stage.scrollLeft };
+    dragged = false;
+  });
+  stage.addEventListener('pointermove', event => {
+    if (event.pointerType !== 'mouse' || !drag) return;
+    if (!(event.buttons & 1)) { drag = null; return; }
+    const dx = event.clientX - drag.x;
+    if (!dragged && Math.abs(dx) < 5) return;
+    if (!dragged) {
+      stage.setPointerCapture(event.pointerId);
+      stage.setAttribute('data-dragging', '');
+      dragged = true;
+    }
+    stage.scrollLeft = drag.left - dx;
+  });
+  function endDrag() {
+    drag = null;
+    stage.removeAttribute('data-dragging');
+  }
+  stage.addEventListener('pointerup', endDrag);
+  stage.addEventListener('pointercancel', endDrag);
+  stage.addEventListener('lostpointercapture', endDrag);
+  stage.addEventListener('click', event => {
+    if (dragged && event.detail) { event.preventDefault(); event.stopPropagation(); }
+    dragged = false;
+  }, true);
+  stage.addEventListener('keydown', event => {
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    event.preventDefault();
+    stage.scrollLeft += stage.clientWidth * (event.key === 'ArrowLeft' ? -.5 : .5);
+  });
+  stage.addEventListener('wheel', event => {
+    if (!event.shiftKey || event.ctrlKey || Math.abs(event.deltaX) >= Math.abs(event.deltaY)) return;
+    event.preventDefault();
+    const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? stage.clientWidth : 1;
+    stage.scrollLeft += event.deltaY * unit;
+  }, { passive: false });
+}
+
 // Workflow diagram full-size lightbox
 const lightbox = document.getElementById('logos-lightbox');
 const openZoom = document.getElementById('logos-workflow-zoom');
@@ -149,7 +205,10 @@ const closeZoom = document.getElementById('logos-lightbox-close');
 if (lightbox && openZoom) {
   openZoom.addEventListener('click', () => {
     wheelScroll?.stop();
+    const stage = lightbox.querySelector('.logos-lightbox-stage');
+    const inline = openZoom.parentElement;
     lightbox.showModal();
+    stage.scrollLeft = inline.scrollLeft;
   });
   closeZoom?.addEventListener('click', () => lightbox.close());
   lightbox.addEventListener('close', () => {

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "diagram_type": "architecture",
   "meta": {
-    "title": "Logos · From source to verified domains",
+    "title": "Logos · From discovery to publication",
     "output": "system-architecture.html",
     "quality_profile": "standard",
     "locale": "en",
@@ -19,21 +19,47 @@
   },
   "components": [
     {
-      "id": "catalog",
+      "id": "SW",
+      "label": "Global Web Index",
+      "sublabel": "1.3M+ consolidated domains",
       "type": "database",
-      "label": "Ranked catalog",
-      "sublabel": "1.3M+ domains",
-      "tag": "Stable rank IDs",
       "icon": "none",
       "pos": [
-        40,
-        104
+        49.28,
+        104.96
       ],
       "size": [
-        222,
-        76
+        199.68,
+        60.16
       ],
       "sources": [
+        {
+          "path": "docs/workflow/website-logo-workflow.md",
+          "line": 109,
+          "end_line": 112
+        }
+      ]
+    },
+    {
+      "id": "RID",
+      "label": "Immutable Rank Registry",
+      "sublabel": "PostgreSQL rank_id · permanent",
+      "type": "database",
+      "icon": "none",
+      "pos": [
+        49.28,
+        238.08
+      ],
+      "size": [
+        199.68,
+        60.16
+      ],
+      "sources": [
+        {
+          "path": "docs/workflow/website-logo-workflow.md",
+          "line": 85,
+          "end_line": 87
+        },
         {
           "path": "modules/acquisition/web-rank-workflow.mjs",
           "line": 381,
@@ -42,170 +68,450 @@
       ]
     },
     {
-      "id": "source",
+      "id": "QUE",
+      "label": "Acquisition Dispatch Queue",
+      "sublabel": "New & stale discovery batches",
       "type": "backend",
-      "label": "Find the source",
-      "sublabel": "Official kits and site SVGs",
-      "tag": "Check favicon and app icon",
       "icon": "none",
       "pos": [
-        40,
-        276
+        49.28,
+        371.2
       ],
       "size": [
-        222,
-        76
+        199.68,
+        60.16
+      ],
+      "sources": [
+        {
+          "path": "docs/workflow/website-logo-workflow.md",
+          "line": 217,
+          "end_line": 235
+        }
+      ]
+    },
+    {
+      "id": "KIT",
+      "label": "Official Brand Kits",
+      "sublabel": "Tier 1 · Press ZIP, PDF, AI, EPS",
+      "type": "backend",
+      "icon": "none",
+      "pos": [
+        355.84,
+        86.4
+      ],
+      "size": [
+        217.6,
+        58.24
       ],
       "sources": [
         {
           "path": "modules/acquisition/web-rank-workflow.mjs",
-          "line": 1392,
-          "end_line": 1445
+          "line": 77,
+          "end_line": 89
         },
         {
           "path": "docs/workflow/website-logo-workflow.md",
-          "line": 230,
-          "end_line": 264
+          "line": 209,
+          "end_line": 213
         }
       ]
     },
     {
-      "id": "fit",
+      "id": "HTM",
+      "label": "Official Site HTML Vectors",
+      "sublabel": "Tier 2 · Inline SVG & header marks",
       "type": "backend",
-      "label": "Fit the mark",
-      "sublabel": "Scale, measure, center",
-      "tag": "Circle · Squircle · Brand",
       "icon": "none",
       "pos": [
-        364,
-        276
+        355.84,
+        184.96
       ],
       "size": [
-        222,
-        76
+        217.6,
+        58.24
       ],
       "sources": [
         {
-          "path": "modules/asset-pipeline/src/source-renderer.mjs",
-          "line": 1,
-          "end_line": 24
-        },
-        {
-          "path": "modules/asset-pipeline/src/optical-anchor.mjs",
-          "line": 1,
-          "end_line": 40
+          "path": "modules/acquisition/web-rank-workflow.mjs",
+          "line": 88,
+          "end_line": 95
         }
       ]
     },
     {
-      "id": "preview",
-      "type": "frontend",
-      "label": "Workspace review",
-      "sublabel": "Inspect all three outputs",
-      "tag": "Approve or request a revision",
+      "id": "ARC",
+      "label": "Logopedia + Wikimedia",
+      "sublabel": "Tier 3 · Community vector archives",
+      "type": "backend",
       "icon": "none",
       "pos": [
-        364,
-        104
+        355.84,
+        282.88
       ],
       "size": [
-        222,
-        76
+        217.6,
+        58.24
+      ],
+      "sources": [
+        {
+          "path": "modules/acquisition/web-rank-workflow.mjs",
+          "line": 96,
+          "end_line": 103
+        }
+      ]
+    },
+    {
+      "id": "IDX",
+      "label": "Third-Party Indexes",
+      "sublabel": "Tier 4 · Fallback index discovery",
+      "type": "backend",
+      "icon": "none",
+      "pos": [
+        355.84,
+        380.8
+      ],
+      "size": [
+        217.6,
+        58.24
+      ],
+      "sources": [
+        {
+          "path": "modules/acquisition/web-rank-workflow.mjs",
+          "line": 104,
+          "end_line": 115
+        }
+      ]
+    },
+    {
+      "id": "XVAL",
+      "label": "Multi-Surface Cross-Validator",
+      "sublabel": "Favicons · Touch Icons · App Stores",
+      "type": "backend",
+      "icon": "none",
+      "pos": [
+        639.36,
+        131.2
+      ],
+      "size": [
+        217.6,
+        61.44
       ],
       "sources": [
         {
           "path": "docs/workflow/library-preview.md",
-          "line": 3,
-          "end_line": 13
+          "line": 15,
+          "end_line": 24
         },
         {
-          "path": "modules/vuelibre-logos/publication.mjs",
-          "line": 13,
+          "path": "docs/workflow/library-preview.md",
+          "line": 29,
           "end_line": 35
         }
       ]
     },
     {
-      "id": "metadata",
-      "type": "backend",
-      "label": "Recheck metadata",
-      "sublabel": "Industry and Category",
-      "tag": "Confirm the canonical Brand name",
+      "id": "CAND",
+      "label": "Verified Source Bundle",
+      "sublabel": "Selected vector and palette",
+      "type": "database",
       "icon": "none",
       "pos": [
-        688,
-        104
+        639.36,
+        259.84
       ],
       "size": [
-        222,
-        76
+        217.6,
+        61.44
       ],
       "sources": [
         {
-          "path": "docs/operations/vuelibre-logos-handoff.md",
-          "line": 1338,
-          "end_line": 1345
+          "path": "docs/workflow/website-logo-workflow.md",
+          "line": 217,
+          "end_line": 221
+        }
+      ]
+    },
+    {
+      "id": "SORT",
+      "label": "Agentic Taxonomy Classifier",
+      "sublabel": "Canonical catalog branch routing",
+      "type": "backend",
+      "icon": "none",
+      "pos": [
+        639.36,
+        387.84
+      ],
+      "size": [
+        217.6,
+        61.44
+      ],
+      "sources": [
+        {
+          "path": "docs/workflow/library-preview.md",
+          "line": 8,
+          "end_line": 9
         },
+        {
+          "path": "docs/rules/logo-manufacture-standard.md",
+          "line": 505,
+          "end_line": 526
+        }
+      ]
+    },
+    {
+      "id": "TREE",
+      "label": "Class Decision Tree",
+      "sublabel": "Route by catalog class",
+      "type": "backend",
+      "icon": "none",
+      "pos": [
+        969.6,
+        83.2
+      ],
+      "size": [
+        241.28,
+        56.32
+      ],
+      "sources": [
+        {
+          "path": "docs/rules/logo-manufacture-standard.md",
+          "line": 505,
+          "end_line": 526
+        }
+      ]
+    },
+    {
+      "id": "PHI",
+      "label": "Golden-Ratio Tier Engine",
+      "sublabel": "Five tiers · 0.697 to 0.887",
+      "type": "backend",
+      "icon": "none",
+      "pos": [
+        969.6,
+        171.52
+      ],
+      "size": [
+        241.28,
+        56.32
+      ],
+      "sources": [
+        {
+          "path": "modules/asset-pipeline/src/ratio-tiers.mjs",
+          "line": 2,
+          "end_line": 15
+        }
+      ]
+    },
+    {
+      "id": "HULL",
+      "label": "Chord + Hull Geometry",
+      "sublabel": "Measure the visible spans",
+      "type": "backend",
+      "icon": "none",
+      "pos": [
+        969.6,
+        259.84
+      ],
+      "size": [
+        241.28,
+        56.32
+      ],
+      "sources": [
+        {
+          "path": "docs/rules/logo-manufacture-standard.md",
+          "line": 476,
+          "end_line": 495
+        }
+      ]
+    },
+    {
+      "id": "VCTR",
+      "label": "Structural Consensus Visual Centre",
+      "sublabel": "Balanced optical centroid alignment",
+      "type": "backend",
+      "icon": "none",
+      "pos": [
+        969.6,
+        347.52
+      ],
+      "size": [
+        241.28,
+        56.32
+      ],
+      "sources": [
+        {
+          "path": "modules/asset-pipeline/src/optical-anchor.mjs",
+          "line": 5,
+          "end_line": 45
+        }
+      ]
+    },
+    {
+      "id": "PRF",
+      "label": "Exact-Source Replay + Proof",
+      "sublabel": "Replay the accepted source",
+      "type": "backend",
+      "icon": "none",
+      "pos": [
+        969.6,
+        435.84
+      ],
+      "size": [
+        241.28,
+        56.32
+      ],
+      "sources": [
+        {
+          "path": "modules/asset-pipeline/src/final-product-proof.mjs",
+          "line": 47,
+          "end_line": 68
+        },
+        {
+          "path": "modules/asset-pipeline/src/sizing-replay.mjs",
+          "line": 1,
+          "end_line": 19
+        }
+      ]
+    },
+    {
+      "id": "PREV",
+      "label": "Workspace Preview",
+      "sublabel": "Review all three outputs",
+      "type": "frontend",
+      "icon": "none",
+      "pos": [
+        1323.52,
+        174.72
+      ],
+      "size": [
+        193.92,
+        63.36
+      ],
+      "sources": [
+        {
+          "path": "docs/workflow/library-preview.md",
+          "line": 8,
+          "end_line": 13
+        }
+      ]
+    },
+    {
+      "id": "PUB",
+      "label": "VueLibre Live Catalog",
+      "sublabel": "Circle · Squircle · Brand",
+      "type": "database",
+      "icon": "none",
+      "pos": [
+        1566.72,
+        174.72
+      ],
+      "size": [
+        193.92,
+        63.36
+      ],
+      "sources": [
+        {
+          "path": "modules/vuelibre-logos/publication.mjs",
+          "line": 13,
+          "end_line": 41
+        }
+      ]
+    },
+    {
+      "id": "REV",
+      "label": "Agent Revision Trigger",
+      "sublabel": "Review comments → targeted fix",
+      "type": "backend",
+      "icon": "none",
+      "pos": [
+        1323.52,
+        351.36
+      ],
+      "size": [
+        193.92,
+        63.36
+      ],
+      "sources": [
+        {
+          "path": "docs/workflow/library-preview.md",
+          "line": 29,
+          "end_line": 35
+        }
+      ]
+    },
+    {
+      "id": "SPEC",
+      "label": "Normative Markdown Specs",
+      "sublabel": "Update shared production rules",
+      "type": "database",
+      "icon": "none",
+      "pos": [
+        1566.72,
+        351.36
+      ],
+      "size": [
+        193.92,
+        63.36
+      ],
+      "sources": [
+        {
+          "path": "docs/workflow/library-preview.md",
+          "line": 29,
+          "end_line": 35
+        },
+        {
+          "path": "docs/rules/logo-manufacture-standard.md",
+          "line": 175,
+          "end_line": 184
+        }
+      ]
+    },
+    {
+      "id": "META",
+      "label": "Review catalog metadata",
+      "sublabel": "Industry · Category · Brand name",
+      "type": "backend",
+      "icon": "none",
+      "pos": [
+        1848.96,
+        174.72
+      ],
+      "size": [
+        222.08,
+        63.36
+      ],
+      "sources": [
         {
           "path": "docs/operations/vuelibre-logos-handoff.md",
           "line": 1297,
           "end_line": 1301
         },
         {
-          "path": "modules/vuelibre-logos/publication.mjs",
-          "line": 9,
-          "end_line": 21
+          "path": "docs/operations/vuelibre-logos-handoff.md",
+          "line": 1338,
+          "end_line": 1345
         }
       ]
     },
     {
-      "id": "domains",
-      "type": "database",
-      "label": "Screen every domain",
-      "sublabel": "Names, aliases and redirects",
-      "tag": "Compare links and source hashes",
+      "id": "SITES",
+      "label": "Screen all catalog domains",
+      "sublabel": "Inherit only same-brand artwork",
+      "type": "backend",
       "icon": "none",
       "pos": [
-        1012,
-        104
+        1848.96,
+        351.36
       ],
       "size": [
-        222,
-        76
+        222.08,
+        63.36
       ],
       "sources": [
-        {
-          "path": "modules/catalog-api/src/brand-inheritance.mjs",
-          "line": 30,
-          "end_line": 83
-        },
         {
           "path": "docs/workflow/brand-inheritance.md",
           "line": 6,
-          "end_line": 9
-        }
-      ]
-    },
-    {
-      "id": "identity",
-      "type": "backend",
-      "label": "Verify identity",
-      "sublabel": "Same brand and artwork?",
-      "tag": "Require first-party evidence",
-      "icon": "none",
-      "pos": [
-        1012,
-        276
-      ],
-      "size": [
-        222,
-        76
-      ],
-      "sources": [
-        {
-          "path": "docs/workflow/brand-inheritance.md",
-          "line": 7,
-          "end_line": 12
+          "end_line": 23
         },
         {
           "path": "modules/catalog-api/src/brand-inheritance.mjs",
@@ -213,216 +519,393 @@
           "end_line": 107
         }
       ]
-    },
-    {
-      "id": "hold",
-      "type": "database",
-      "label": "Hold for review",
-      "sublabel": "Different or uncertain identity",
-      "tag": "Keep separate records",
-      "icon": "none",
-      "pos": [
-        688,
-        276
-      ],
-      "size": [
-        222,
-        76
-      ],
-      "sources": [
-        {
-          "path": "docs/workflow/brand-inheritance.md",
-          "line": 8,
-          "end_line": 12
-        },
-        {
-          "path": "docs/workflow/brand-inheritance.md",
-          "line": 19,
-          "end_line": 23
-        }
-      ]
-    },
-    {
-      "id": "reuse",
-      "type": "backend",
-      "label": "Inherit accepted SVGs",
-      "sublabel": "Bind the approved outputs",
-      "tag": "Reuse exact source and run",
-      "icon": "none",
-      "pos": [
-        1012,
-        448
-      ],
-      "size": [
-        222,
-        76
-      ],
-      "sources": [
-        {
-          "path": "docs/workflow/brand-inheritance.md",
-          "line": 10,
-          "end_line": 17
-        },
-        {
-          "path": "scripts/operations/brand-inheritance.mjs",
-          "line": 66,
-          "end_line": 93
-        }
-      ]
-    },
-    {
-      "id": "readback",
-      "type": "database",
-      "label": "Verify publication",
-      "sublabel": "Read back recipient bindings",
-      "tag": "Check the accepted revision",
-      "icon": "none",
-      "pos": [
-        688,
-        448
-      ],
-      "size": [
-        222,
-        76
-      ],
-      "sources": [
-        {
-          "path": "modules/vuelibre-logos/publication.mjs",
-          "line": 25,
-          "end_line": 60
-        },
-        {
-          "path": "docs/workflow/brand-inheritance.md",
-          "line": 17,
-          "end_line": 23
-        }
-      ]
     }
   ],
   "boundaries": [
     {
       "kind": "region",
-      "label": "Source selection",
+      "label": "Catalog and dispatch",
       "wraps": [
-        "catalog",
-        "source"
+        "SW",
+        "RID",
+        "QUE"
       ],
-      "pad": 32
+      "pad": 24
     },
     {
       "kind": "region",
-      "label": "Optical production",
+      "label": "Discovery and cross-validation",
       "wraps": [
-        "fit",
-        "preview"
+        "KIT",
+        "HTM",
+        "ARC",
+        "IDX",
+        "XVAL",
+        "CAND",
+        "SORT"
       ],
-      "pad": 32
+      "pad": 24
     },
     {
       "kind": "region",
-      "label": "Post-submit verification",
+      "label": "Optical calibration and proof",
       "wraps": [
-        "metadata",
-        "domains",
-        "identity",
-        "hold",
-        "reuse",
-        "readback"
+        "TREE",
+        "PHI",
+        "HULL",
+        "VCTR",
+        "PRF"
       ],
-      "pad": 32
+      "pad": 24
+    },
+    {
+      "kind": "region",
+      "label": "Workspace, publication and review",
+      "wraps": [
+        "PREV",
+        "PUB",
+        "REV",
+        "SPEC",
+        "META",
+        "SITES"
+      ],
+      "pad": 24
     }
   ],
   "connections": [
     {
-      "id": "catalog-source",
-      "from": "catalog",
-      "to": "source",
-      "label": "",
+      "id": "SW-RID",
+      "from": "SW",
+      "to": "RID",
       "fromSide": "bottom",
       "toSide": "top"
     },
     {
-      "id": "source-fit",
-      "from": "source",
-      "to": "fit",
-      "label": "Verified SVG",
-      "route": "straight"
+      "id": "RID-QUE",
+      "from": "RID",
+      "to": "QUE",
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
-      "id": "fit-preview",
-      "from": "fit",
-      "to": "preview",
-      "label": "",
-      "fromSide": "top",
-      "toSide": "bottom"
-    },
-    {
-      "id": "preview-fit",
-      "from": "preview",
-      "to": "fit",
-      "label": "Comment",
-      "variant": "dashed",
+      "id": "QUE-KIT",
+      "from": "QUE",
+      "to": "KIT",
       "fromSide": "right",
-      "toSide": "right",
+      "toSide": "left",
       "via": [
         [
-          628,
-          142
+          296.96,
+          401.28
         ],
         [
-          628,
-          314
+          296.96,
+          115.52
         ]
-      ],
-      "labelAt": [
-        628,
-        227
       ]
     },
     {
-      "id": "preview-metadata",
-      "from": "preview",
-      "to": "metadata",
-      "label": "Submit",
-      "route": "straight"
-    },
-    {
-      "id": "metadata-domains",
-      "from": "metadata",
-      "to": "domains",
-      "label": "",
-      "route": "straight"
-    },
-    {
-      "id": "domains-identity",
-      "from": "domains",
-      "to": "identity",
-      "label": "",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "identity-hold",
-      "from": "identity",
-      "to": "hold",
-      "label": "Unconfirmed",
-      "route": "straight",
+      "id": "QUE-HTM",
+      "from": "QUE",
+      "to": "HTM",
+      "fromSide": "right",
+      "toSide": "left",
+      "via": [
+        [
+          303.36,
+          401.28
+        ],
+        [
+          303.36,
+          214.08
+        ]
+      ],
       "variant": "dashed"
     },
     {
-      "id": "identity-reuse",
-      "from": "identity",
-      "to": "reuse",
-      "label": "Confirmed",
+      "id": "QUE-ARC",
+      "from": "QUE",
+      "to": "ARC",
+      "fromSide": "right",
+      "toSide": "left",
+      "via": [
+        [
+          309.76,
+          401.28
+        ],
+        [
+          309.76,
+          312.0
+        ]
+      ],
+      "variant": "dashed"
+    },
+    {
+      "id": "QUE-IDX",
+      "from": "QUE",
+      "to": "IDX",
+      "fromSide": "right",
+      "toSide": "left",
+      "via": [
+        [
+          316.16,
+          401.28
+        ],
+        [
+          316.16,
+          409.92
+        ]
+      ],
+      "variant": "dashed"
+    },
+    {
+      "id": "KIT-XVAL",
+      "from": "KIT",
+      "to": "XVAL",
+      "fromSide": "right",
+      "toSide": "left",
+      "via": [
+        [
+          601.6,
+          115.52
+        ],
+        [
+          601.6,
+          161.92
+        ]
+      ]
+    },
+    {
+      "id": "HTM-XVAL",
+      "from": "HTM",
+      "to": "XVAL",
+      "fromSide": "right",
+      "toSide": "left",
+      "via": [
+        [
+          608.0,
+          214.08
+        ],
+        [
+          608.0,
+          161.92
+        ]
+      ]
+    },
+    {
+      "id": "ARC-XVAL",
+      "from": "ARC",
+      "to": "XVAL",
+      "fromSide": "right",
+      "toSide": "left",
+      "via": [
+        [
+          614.4,
+          312.0
+        ],
+        [
+          614.4,
+          161.92
+        ]
+      ],
+      "variant": "dashed"
+    },
+    {
+      "id": "IDX-XVAL",
+      "from": "IDX",
+      "to": "XVAL",
+      "fromSide": "right",
+      "toSide": "left",
+      "via": [
+        [
+          620.8,
+          409.92
+        ],
+        [
+          620.8,
+          161.92
+        ]
+      ],
+      "variant": "dashed"
+    },
+    {
+      "id": "XVAL-CAND",
+      "from": "XVAL",
+      "to": "CAND",
       "fromSide": "bottom",
       "toSide": "top"
     },
     {
-      "id": "reuse-readback",
-      "from": "reuse",
-      "to": "readback",
-      "label": "Read back",
-      "route": "straight"
+      "id": "CAND-SORT",
+      "from": "CAND",
+      "to": "SORT",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "SORT-TREE",
+      "from": "SORT",
+      "to": "TREE",
+      "fromSide": "right",
+      "toSide": "left",
+      "via": [
+        [
+          903.04,
+          418.56
+        ],
+        [
+          903.04,
+          111.36
+        ]
+      ]
+    },
+    {
+      "id": "TREE-PHI",
+      "from": "TREE",
+      "to": "PHI",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "PHI-HULL",
+      "from": "PHI",
+      "to": "HULL",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "HULL-VCTR",
+      "from": "HULL",
+      "to": "VCTR",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "VCTR-PRF",
+      "from": "VCTR",
+      "to": "PRF",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "PRF-PREV",
+      "from": "PRF",
+      "to": "PREV",
+      "fromSide": "right",
+      "toSide": "left",
+      "via": [
+        [
+          1277.44,
+          464.0
+        ],
+        [
+          1277.44,
+          206.4
+        ]
+      ]
+    },
+    {
+      "id": "PREV-PUB",
+      "from": "PREV",
+      "to": "PUB",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "Submit"
+    },
+    {
+      "id": "PREV-REV",
+      "from": "PREV",
+      "to": "REV",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "variant": "dashed",
+      "label": "Comments"
+    },
+    {
+      "id": "REV-SPEC",
+      "from": "REV",
+      "to": "SPEC",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "SPEC-VCTR",
+      "from": "SPEC",
+      "to": "VCTR",
+      "fromSide": "bottom",
+      "toSide": "right",
+      "via": [
+        [
+          1663.68,
+          604.16
+        ],
+        [
+          1255.68,
+          604.16
+        ],
+        [
+          1255.68,
+          375.68
+        ]
+      ],
+      "variant": "dashed",
+      "label": "Optical rules"
+    },
+    {
+      "id": "SPEC-TREE",
+      "from": "SPEC",
+      "to": "TREE",
+      "fromSide": "bottom",
+      "toSide": "left",
+      "via": [
+        [
+          1663.68,
+          635.52
+        ],
+        [
+          925.44,
+          635.52
+        ],
+        [
+          925.44,
+          111.36
+        ]
+      ],
+      "variant": "dashed",
+      "label": "Class rules"
+    },
+    {
+      "id": "REV-QUE",
+      "from": "REV",
+      "to": "QUE",
+      "fromSide": "bottom",
+      "toSide": "bottom",
+      "via": [
+        [
+          1420.48,
+          667.52
+        ],
+        [
+          149.12,
+          667.52
+        ]
+      ],
+      "variant": "dashed",
+      "label": "Re-acquire"
+    },
+    {
+      "id": "PUB-META",
+      "from": "PUB",
+      "to": "META",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "META-SITES",
+      "from": "META",
+      "to": "SITES",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ]
 }

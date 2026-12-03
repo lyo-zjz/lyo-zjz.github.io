@@ -260,16 +260,19 @@ export function renderLogosDetail(project) {
     </section>
 
     <section class="logos-demo logos-surface" aria-label="Logos live showcase">
-      <div class="logos-demo-shell">
-        <div class="detail-demo-frame logos-demo-frame" id="logos-demo-frame">
-          <iframe class="project-preview-embed" src="https://vuelibre.com/logos/" title="${esc(project.name)} live preview" loading="lazy"></iframe>
-        </div>
-        <div class="logos-container">
-          <div class="logos-demo-caption">
-            <span>Live production feed from <strong>vuelibre.com/logos/</strong> — Circle, Squircle, and Brand SVGs.</span>
-            <a href="https://vuelibre.com/logos/" target="_blank" rel="noopener noreferrer">Open Live <span aria-hidden="true">↗</span></a>
+      <div class="logos-container">
+        <figure class="logos-demo-shell">
+          <div class="detail-demo-frame logos-demo-frame">
+            <iframe id="logos-live-catalog" class="project-preview-embed" src="https://vuelibre.com/logos/" title="Logos live catalog" loading="lazy" inert></iframe>
           </div>
-        </div>
+          <figcaption class="logos-demo-caption">
+            <span>Circle, Squircle, and Brand SVGs.</span>
+            <span class="logos-demo-actions">
+              <button type="button" id="logos-demo-interact" aria-controls="logos-live-catalog" hidden>Interact</button>
+              <a href="https://vuelibre.com/logos/" target="_blank" rel="noopener noreferrer">Open Live <span aria-hidden="true">↗</span></a>
+            </span>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
@@ -377,22 +380,15 @@ export function renderLogosDetail(project) {
         <div class="logos-section-header">
           <div>
             <p class="logos-eyebrow">04 · Workflow</p>
-            <h2 id="workflow-title" class="logos-section-title">From source artwork to verified domains</h2>
+            <h2 id="workflow-title" class="logos-section-title">From discovery to publication</h2>
           </div>
           <a class="logos-btn logos-btn-secondary" href="${logosSystemMap}?theme=light">Explore interactive map <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div class="logos-workflow-frame" data-lenis-prevent role="region" aria-label="Scrollable Logos workflow">
+      <div class="logos-workflow-frame" data-workflow-pan role="region" aria-label="Scrollable Logos workflow">
         <button type="button" class="logos-workflow-trigger" id="logos-workflow-zoom" aria-label="Enlarge Logos workflow" aria-haspopup="dialog">
-          <img class="logos-workflow-svg" src="${logosWorkflowDiagram}" alt="Source review and optical fitting lead to Workspace. After Submit, verify release metadata, screen domains, and reuse artwork for confirmed identities." width="1306" height="612" loading="lazy" decoding="async">
+          <img class="logos-workflow-svg" src="${logosWorkflowDiagram}" draggable="false" alt="The Logos workflow from ranked domains through source discovery, optical fitting, human review and publication, including revision loops and domain inheritance." width="2136" height="736" loading="lazy" decoding="async">
         </button>
-      </div>
-      <div class="logos-container">
-        <ol class="logos-stage-list" aria-label="After Submit">
-          <li><h3>Recheck the record</h3><p>Verify the Industry, its Category and the canonical Brand name against the accepted revision.</p></li>
-          <li><h3>Find related sites</h3><p>Screen the whole catalog using aliases, redirects, recorded relationships and source hashes.</p></li>
-          <li><h3>Confirm inheritance</h3><p>First-party evidence must establish the same brand and artwork. Reuse the approved SVGs, verify the published bindings and hold unresolved sites for review.</p></li>
-        </ol>
       </div>
     </section>
 
@@ -410,11 +406,11 @@ export function renderLogosDetail(project) {
 
   <dialog class="logos-lightbox" id="logos-lightbox" aria-label="Logos workflow diagram full view">
     <div class="logos-lightbox-bar">
-      <span>Logos · Source to verified domains</span>
+      <span>Logos · From discovery to publication</span>
       <button type="button" class="diagram-close" id="logos-lightbox-close" aria-label="Close diagram">Close</button>
     </div>
-    <div class="logos-lightbox-stage" data-lenis-prevent>
-      <img src="${logosWorkflowDiagram}" alt="Logos workflow architecture full view" width="1306" height="612">
+    <div class="logos-lightbox-stage" data-workflow-pan data-lenis-prevent tabindex="0">
+      <img src="${logosWorkflowDiagram}" draggable="false" alt="Logos workflow architecture full view" width="2136" height="736">
     </div>
   </dialog>
 

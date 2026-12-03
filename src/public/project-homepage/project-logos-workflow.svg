@@ -1,6 +1,6 @@
-<svg aria-labelledby="title description" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1306 612" role="img">
-  <title id="title">Logos · From source to verified domains</title>
-  <desc id="description">After Submit, review Industry, Category and Brand name. Screen the catalog, check first-party identity and reuse the accepted SVGs for verified recipients.</desc>
+<svg aria-labelledby="title description" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2136 736" role="img">
+  <title id="title">Logos · From discovery to publication</title>
+  <desc id="description">Catalog and dispatch, four source channels and cross-validation, optical production and human review. Publication leads to metadata and inheritance checks. Revision and specification changes feed back into acquisition and rendering.</desc>
   <style>text{font-family:Arial,sans-serif;text-anchor:middle;dominant-baseline:middle;fill:#191919}@media(prefers-reduced-motion:reduce){.pulse{display:none}}</style>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto">
@@ -8,130 +8,221 @@
     </marker>
   </defs>
   <rect width="100%" height="100%" fill="#ffffff" />
-  <g id="group-SOURCE">
-    <rect x="8" y="72" width="286" height="300" rx="0" fill="#fcfcfc" stroke="#888888" />
-    <text font-size="17" font-weight="600" x="151.0" y="88.0">Source selection</text>
+  <g id="group-CAT">
+    <rect x="25.28" y="75.96" width="247.68" height="375.40000000000003" rx="0" fill="#fcfcfc" stroke="#888888" />
+    <text font-size="13" font-weight="600" x="149.12" y="87.96">Catalog and dispatch</text>
   </g>
-  <g id="group-OPTICAL">
-    <rect x="332" y="72" width="286" height="300" rx="0" fill="#fcfcfc" stroke="#888888" />
-    <text font-size="17" font-weight="600" x="475.0" y="88.0">Optical production</text>
+  <g id="group-DISC">
+    <rect x="331.84" y="57.400000000000006" width="549.1200000000001" height="411.88" rx="0" fill="#fcfcfc" stroke="#888888" />
+    <text font-size="13" font-weight="600" x="606.4000000000001" y="69.4">Discovery and cross-validation</text>
   </g>
-  <g id="group-POST_SUBMIT">
-    <rect x="656" y="72" width="610" height="472" rx="0" fill="#fcfcfc" stroke="#888888" />
-    <text font-size="17" font-weight="600" x="961.0" y="88.0">Post-submit verification</text>
+  <g id="group-ENG">
+    <rect x="945.6" y="54.2" width="289.2800000000001" height="457.96" rx="0" fill="#fcfcfc" stroke="#888888" />
+    <text font-size="13" font-weight="600" x="1090.24" y="66.2">Optical calibration and proof</text>
   </g>
-  <path id="edge-catalog-source" d="M 151 180 L 151 276" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
-  <path id="edge-source-fit" d="M 262 314 L 364 314" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
-  <path id="edge-fit-preview" d="M 475 276 L 475 180" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
-  <path id="edge-preview-fit" d="M 586 142 L 620 142 Q 628 142 628 150 L 628 306 Q 628 314 620 314 L 586 314" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" stroke-dasharray="6 5" />
-  <path id="edge-preview-metadata" d="M 586 142 L 688 142" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
-  <path id="edge-metadata-domains" d="M 910 142 L 1012 142" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
-  <path id="edge-domains-identity" d="M 1123 180 L 1123 276" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
-  <path id="edge-identity-hold" d="M 1012 314 L 910 314" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" stroke-dasharray="6 5" />
-  <path id="edge-identity-reuse" d="M 1123 352 L 1123 448" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
-  <path id="edge-reuse-readback" d="M 1012 486 L 910 486" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <g id="group-HITL">
+    <rect x="1299.52" y="145.72" width="795.52" height="289" rx="0" fill="#fcfcfc" stroke="#888888" />
+    <text font-size="13" font-weight="600" x="1697.28" y="157.72">Workspace, publication and review</text>
+  </g>
+  <path id="edge-SW-RID" d="M 149.12 165.12 L 149.12 238.08" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-RID-QUE" d="M 149.12 298.24 L 149.12 371.2" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-QUE-KIT" d="M 248.96 401.28 L 288.96 401.28 Q 296.96 401.28 296.96 393.28 L 296.96 123.52 Q 296.96 115.52 304.96 115.52 L 355.84 115.52000000000001" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-QUE-HTM" d="M 248.96 401.28 L 295.36 401.28 Q 303.36 401.28 303.36 393.28 L 303.36 222.08 Q 303.36 214.08 311.36 214.08 L 355.84 214.08" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" stroke-dasharray="6 5" />
+  <path id="edge-QUE-ARC" d="M 248.96 401.28 L 301.76 401.28 Q 309.76 401.28 309.76 393.28 L 309.76 320 Q 309.76 312 317.76 312 L 355.84 312" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" stroke-dasharray="6 5" />
+  <path id="edge-QUE-IDX" d="M 248.96 401.28 L 311.84000000000003 401.28 Q 316.16 401.28 316.16 405.6 L 316.16 405.6 Q 316.16 409.92 320.48 409.92 L 355.84 409.92" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" stroke-dasharray="6 5" />
+  <path id="edge-KIT-XVAL" d="M 573.4399999999999 115.52000000000001 L 593.6 115.52 Q 601.6 115.52 601.6 123.52 L 601.6 153.92 Q 601.6 161.92 609.6 161.92 L 639.36 161.92" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-HTM-XVAL" d="M 573.4399999999999 214.08 L 600 214.08 Q 608 214.08 608 206.08 L 608 169.92 Q 608 161.92 616 161.92 L 639.36 161.92" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-ARC-XVAL" d="M 573.4399999999999 312 L 606.4 312 Q 614.4 312 614.4 304 L 614.4 169.92 Q 614.4 161.92 622.4 161.92 L 639.36 161.92" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" stroke-dasharray="6 5" />
+  <path id="edge-IDX-XVAL" d="M 573.4399999999999 409.92 L 612.8 409.92 Q 620.8 409.92 620.8 401.92 L 620.8 169.92 Q 620.8 161.92 628.8 161.92 L 639.36 161.92" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" stroke-dasharray="6 5" />
+  <path id="edge-XVAL-CAND" d="M 748.16 192.64 L 748.16 259.84" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-CAND-SORT" d="M 748.16 321.28 L 748.16 387.84" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-SORT-TREE" d="M 856.96 418.55999999999995 L 895.04 418.56 Q 903.04 418.56 903.04 410.56 L 903.04 119.36 Q 903.04 111.36 911.04 111.36 L 969.6 111.36" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-TREE-PHI" d="M 1090.24 139.52 L 1090.24 171.52" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-PHI-HULL" d="M 1090.24 227.84 L 1090.24 259.84" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-HULL-VCTR" d="M 1090.24 316.15999999999997 L 1090.24 347.52" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-VCTR-PRF" d="M 1090.24 403.84 L 1090.24 435.84" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-PRF-PREV" d="M 1210.88 464 L 1269.44 464 Q 1277.44 464 1277.44 456 L 1277.44 214.4 Q 1277.44 206.4 1285.44 206.4 L 1323.52 206.4" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-PREV-PUB" d="M 1517.44 206.4 L 1566.72 206.4" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-PREV-REV" d="M 1420.48 238.07999999999998 L 1420.48 351.36" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" stroke-dasharray="6 5" />
+  <path id="edge-REV-SPEC" d="M 1517.44 383.04 L 1566.72 383.04" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-SPEC-VCTR" d="M 1663.68 414.72 L 1663.68 596.16 Q 1663.68 604.16 1655.68 604.16 L 1263.68 604.16 Q 1255.68 604.16 1255.68 596.16 L 1255.68 383.68 Q 1255.68 375.68 1247.68 375.68 L 1210.88 375.68" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" stroke-dasharray="6 5" />
+  <path id="edge-SPEC-TREE" d="M 1663.68 414.72 L 1663.68 627.52 Q 1663.68 635.52 1655.68 635.52 L 933.44 635.52 Q 925.44 635.52 925.44 627.52 L 925.44 119.36 Q 925.44 111.36 933.44 111.36 L 969.6 111.36" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" stroke-dasharray="6 5" />
+  <path id="edge-REV-QUE" d="M 1420.48 414.72 L 1420.48 659.52 Q 1420.48 667.52 1412.48 667.52 L 157.12 667.52 Q 149.12 667.52 149.12 659.52 L 149.12 431.36" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" stroke-dasharray="6 5" />
+  <path id="edge-PUB-META" d="M 1760.64 206.4 L 1848.96 206.4" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
+  <path id="edge-META-SITES" d="M 1960 238.07999999999998 L 1960 351.36" fill="none" stroke="#666666" marker-end="url(#arrow)" stroke-width="1.6" />
   <circle class="pulse" r="3" fill="#555555" opacity="0">
-    <animateMotion path="M 151 180 L 151 276" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="0s" repeatCount="indefinite" keyTimes="0;0.125;1" />
-    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="0s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+    <animateMotion path="M 149.12 165.12 L 149.12 238.08" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="0s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="0s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
   </circle>
   <circle class="pulse" r="3" fill="#555555" opacity="0">
-    <animateMotion path="M 262 314 L 364 314" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="2.25s" repeatCount="indefinite" keyTimes="0;0.125;1" />
-    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="2.25s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+    <animateMotion path="M 149.12 298.24 L 149.12 371.2" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="1.2s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="1.2s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
   </circle>
   <circle class="pulse" r="3" fill="#555555" opacity="0">
-    <animateMotion path="M 475 276 L 475 180" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="4.5s" repeatCount="indefinite" keyTimes="0;0.125;1" />
-    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="4.5s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+    <animateMotion path="M 248.96 401.28 L 288.96 401.28 Q 296.96 401.28 296.96 393.28 L 296.96 123.52 Q 296.96 115.52 304.96 115.52 L 355.84 115.52000000000001" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="2.4s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="2.4s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
   </circle>
   <circle class="pulse" r="3" fill="#555555" opacity="0">
-    <animateMotion path="M 586 142 L 688 142" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="6.75s" repeatCount="indefinite" keyTimes="0;0.125;1" />
-    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="6.75s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+    <animateMotion path="M 573.4399999999999 115.52000000000001 L 593.6 115.52 Q 601.6 115.52 601.6 123.52 L 601.6 153.92 Q 601.6 161.92 609.6 161.92 L 639.36 161.92" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="3.6s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="3.6s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
   </circle>
   <circle class="pulse" r="3" fill="#555555" opacity="0">
-    <animateMotion path="M 910 142 L 1012 142" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="9s" repeatCount="indefinite" keyTimes="0;0.125;1" />
-    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="9s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+    <animateMotion path="M 748.16 192.64 L 748.16 259.84" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="4.8s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="4.8s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
   </circle>
   <circle class="pulse" r="3" fill="#555555" opacity="0">
-    <animateMotion path="M 1123 180 L 1123 276" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="11.25s" repeatCount="indefinite" keyTimes="0;0.125;1" />
-    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="11.25s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+    <animateMotion path="M 748.16 321.28 L 748.16 387.84" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="6s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="6s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
   </circle>
   <circle class="pulse" r="3" fill="#555555" opacity="0">
-    <animateMotion path="M 1123 352 L 1123 448" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="13.5s" repeatCount="indefinite" keyTimes="0;0.125;1" />
-    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="13.5s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+    <animateMotion path="M 856.96 418.55999999999995 L 895.04 418.56 Q 903.04 418.56 903.04 410.56 L 903.04 119.36 Q 903.04 111.36 911.04 111.36 L 969.6 111.36" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="7.2s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="7.2s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
   </circle>
   <circle class="pulse" r="3" fill="#555555" opacity="0">
-    <animateMotion path="M 1012 486 L 910 486" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="15.75s" repeatCount="indefinite" keyTimes="0;0.125;1" />
-    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="15.75s" repeatCount="indefinite" keyTimes="0;0.125;1" />
+    <animateMotion path="M 1090.24 139.52 L 1090.24 171.52" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="8.4s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="8.4s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
   </circle>
-  <g id="node-catalog">
-    <rect x="40" y="104" width="222" height="76" rx="0" fill="#eeeeee" stroke="#999999" />
-    <text font-size="19" font-weight="600" x="151.0" y="123.0">Ranked catalog</text>
-    <text font-size="15" font-weight="400" x="151.0" y="145.0">1.3M+ domains</text>
-    <text font-size="12.5" font-weight="400" x="151.0" y="165.0">Stable rank IDs</text>
+  <circle class="pulse" r="3" fill="#555555" opacity="0">
+    <animateMotion path="M 1090.24 227.84 L 1090.24 259.84" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="9.6s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="9.6s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+  </circle>
+  <circle class="pulse" r="3" fill="#555555" opacity="0">
+    <animateMotion path="M 1090.24 316.15999999999997 L 1090.24 347.52" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="10.8s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="10.8s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+  </circle>
+  <circle class="pulse" r="3" fill="#555555" opacity="0">
+    <animateMotion path="M 1090.24 403.84 L 1090.24 435.84" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="12s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="12s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+  </circle>
+  <circle class="pulse" r="3" fill="#555555" opacity="0">
+    <animateMotion path="M 1210.88 464 L 1269.44 464 Q 1277.44 464 1277.44 456 L 1277.44 214.4 Q 1277.44 206.4 1285.44 206.4 L 1323.52 206.4" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="13.2s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="13.2s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+  </circle>
+  <circle class="pulse" r="3" fill="#555555" opacity="0">
+    <animateMotion path="M 1517.44 206.4 L 1566.72 206.4" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="14.4s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="14.4s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+  </circle>
+  <circle class="pulse" r="3" fill="#555555" opacity="0">
+    <animateMotion path="M 1760.64 206.4 L 1848.96 206.4" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="15.6s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="15.6s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+  </circle>
+  <circle class="pulse" r="3" fill="#555555" opacity="0">
+    <animateMotion path="M 1960 238.07999999999998 L 1960 351.36" calcMode="linear" keyPoints="0;1;1" dur="18s" begin="16.8s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+    <animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="18s" begin="16.8s" repeatCount="indefinite" keyTimes="0;0.06666666666666667;1" />
+  </circle>
+  <g id="node-SW">
+    <rect x="49.28" y="104.96" width="199.68" height="60.16" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="14" font-weight="600" x="149.12" y="127.03999999999999">Global Web Index</text>
+    <text font-size="11" font-weight="400" x="149.12" y="145.04">1.3M+ consolidated domains</text>
   </g>
-  <g id="node-source">
-    <rect x="40" y="276" width="222" height="76" rx="0" fill="#eeeeee" stroke="#999999" />
-    <text font-size="19" font-weight="600" x="151.0" y="295.0">Find the source</text>
-    <text font-size="15" font-weight="400" x="151.0" y="317.0">Official kits and site SVGs</text>
-    <text font-size="12.5" font-weight="400" x="151.0" y="337.0">Check favicon and app icon</text>
+  <g id="node-RID">
+    <rect x="49.28" y="238.08" width="199.68" height="60.16" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="14" font-weight="600" x="149.12" y="260.16">Immutable Rank Registry</text>
+    <text font-size="11" font-weight="400" x="149.12" y="278.16">PostgreSQL rank_id · permanent</text>
   </g>
-  <g id="node-fit">
-    <rect x="364" y="276" width="222" height="76" rx="0" fill="#eeeeee" stroke="#999999" />
-    <text font-size="19" font-weight="600" x="475.0" y="295.0">Fit the mark</text>
-    <text font-size="15" font-weight="400" x="475.0" y="317.0">Scale, measure, center</text>
-    <text font-size="12.5" font-weight="400" x="475.0" y="337.0">Circle · Squircle · Brand</text>
+  <g id="node-QUE">
+    <rect x="49.28" y="371.2" width="199.68" height="60.16" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="14" font-weight="600" x="149.12" y="393.28">Acquisition Dispatch Queue</text>
+    <text font-size="11" font-weight="400" x="149.12" y="411.28">New &amp; stale discovery batches</text>
   </g>
-  <g id="node-preview">
-    <rect x="364" y="104" width="222" height="76" rx="0" fill="#eeeeee" stroke="#999999" />
-    <text font-size="19" font-weight="600" x="475.0" y="123.0">Workspace review</text>
-    <text font-size="15" font-weight="400" x="475.0" y="145.0">Inspect all three outputs</text>
-    <text font-size="12.5" font-weight="400" x="475.0" y="165.0">Approve or request a revision</text>
+  <g id="node-KIT">
+    <rect x="355.84" y="86.4" width="217.6" height="58.24" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="14" font-weight="600" x="464.64" y="107.52000000000001">Official Brand Kits</text>
+    <text font-size="11" font-weight="400" x="464.64" y="125.52000000000001">Tier 1 · Press ZIP, PDF, AI, EPS</text>
   </g>
-  <g id="node-metadata">
-    <rect x="688" y="104" width="222" height="76" rx="0" fill="#eeeeee" stroke="#999999" />
-    <text font-size="19" font-weight="600" x="799.0" y="123.0">Recheck metadata</text>
-    <text font-size="15" font-weight="400" x="799.0" y="145.0">Industry and Category</text>
-    <text font-size="12.5" font-weight="400" x="799.0" y="165.0">Confirm the canonical Brand name</text>
+  <g id="node-HTM">
+    <rect x="355.84" y="184.96" width="217.6" height="58.24" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="14" font-weight="600" x="464.64" y="206.08">Official Site HTML Vectors</text>
+    <text font-size="11" font-weight="400" x="464.64" y="224.08">Tier 2 · Inline SVG &amp; header marks</text>
   </g>
-  <g id="node-domains">
-    <rect x="1012" y="104" width="222" height="76" rx="0" fill="#eeeeee" stroke="#999999" />
-    <text font-size="19" font-weight="600" x="1123.0" y="123.0">Screen every domain</text>
-    <text font-size="15" font-weight="400" x="1123.0" y="145.0">Names, aliases and redirects</text>
-    <text font-size="12.5" font-weight="400" x="1123.0" y="165.0">Compare links and source hashes</text>
+  <g id="node-ARC">
+    <rect x="355.84" y="282.88" width="217.6" height="58.24" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="14" font-weight="600" x="464.64" y="304.0">Logopedia + Wikimedia</text>
+    <text font-size="11" font-weight="400" x="464.64" y="322.0">Tier 3 · Community vector archives</text>
   </g>
-  <g id="node-identity">
-    <rect x="1012" y="276" width="222" height="76" rx="0" fill="#eeeeee" stroke="#999999" />
-    <text font-size="19" font-weight="600" x="1123.0" y="295.0">Verify identity</text>
-    <text font-size="15" font-weight="400" x="1123.0" y="317.0">Same brand and artwork?</text>
-    <text font-size="12.5" font-weight="400" x="1123.0" y="337.0">Require first-party evidence</text>
+  <g id="node-IDX">
+    <rect x="355.84" y="380.8" width="217.6" height="58.24" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="14" font-weight="600" x="464.64" y="401.92">Third-Party Indexes</text>
+    <text font-size="11" font-weight="400" x="464.64" y="419.92">Tier 4 · Fallback index discovery</text>
   </g>
-  <g id="node-hold">
-    <rect x="688" y="276" width="222" height="76" rx="0" fill="#eeeeee" stroke="#999999" />
-    <text font-size="19" font-weight="600" x="799.0" y="295.0">Hold for review</text>
-    <text font-size="15" font-weight="400" x="799.0" y="317.0">Different or uncertain identity</text>
-    <text font-size="12.5" font-weight="400" x="799.0" y="337.0">Keep separate records</text>
+  <g id="node-XVAL">
+    <rect x="639.36" y="131.2" width="217.6" height="61.44" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="14" font-weight="600" x="748.16" y="153.92">Multi-Surface Cross-Validator</text>
+    <text font-size="11" font-weight="400" x="748.16" y="171.92">Favicons · Touch Icons · App Stores</text>
   </g>
-  <g id="node-reuse">
-    <rect x="1012" y="448" width="222" height="76" rx="0" fill="#eeeeee" stroke="#999999" />
-    <text font-size="19" font-weight="600" x="1123.0" y="467.0">Inherit accepted SVGs</text>
-    <text font-size="15" font-weight="400" x="1123.0" y="489.0">Bind the approved outputs</text>
-    <text font-size="12.5" font-weight="400" x="1123.0" y="509.0">Reuse exact source and run</text>
+  <g id="node-CAND">
+    <rect x="639.36" y="259.84" width="217.6" height="61.44" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="14" font-weight="600" x="748.16" y="282.55999999999995">Verified Source Bundle</text>
+    <text font-size="11" font-weight="400" x="748.16" y="300.55999999999995">Selected vector and palette</text>
   </g>
-  <g id="node-readback">
-    <rect x="688" y="448" width="222" height="76" rx="0" fill="#eeeeee" stroke="#999999" />
-    <text font-size="19" font-weight="600" x="799.0" y="467.0">Verify publication</text>
-    <text font-size="15" font-weight="400" x="799.0" y="489.0">Read back recipient bindings</text>
-    <text font-size="12.5" font-weight="400" x="799.0" y="509.0">Check the accepted revision</text>
+  <g id="node-SORT">
+    <rect x="639.36" y="387.84" width="217.6" height="61.44" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="14" font-weight="600" x="748.16" y="410.55999999999995">Agentic Taxonomy Classifier</text>
+    <text font-size="11" font-weight="400" x="748.16" y="428.55999999999995">Canonical catalog branch routing</text>
   </g>
-  <rect x="263.0" y="296.0" width="100.0" height="16" fill="#ffffff" />
-  <text font-size="12" font-weight="400" x="313.0" y="304.0">Verified SVG</text>
-  <rect x="596.75" y="219.0" width="62.5" height="16" fill="#ffffff" />
-  <text font-size="12" font-weight="400" x="628.0" y="227.0">Comment</text>
-  <rect x="609.5" y="124.0" width="55.0" height="16" fill="#ffffff" />
-  <text font-size="12" font-weight="400" x="637.0" y="132.0">Submit</text>
-  <rect x="914.75" y="296.0" width="92.5" height="16" fill="#ffffff" />
-  <text font-size="12" font-weight="400" x="961.0" y="304.0">Unconfirmed</text>
-  <rect x="1111.6499999999999" y="395.0" width="77.5" height="16" fill="#ffffff" />
-  <text font-size="12" font-weight="400" x="1150.3999999999999" y="403.0">Confirmed</text>
-  <rect x="922.25" y="468.0" width="77.5" height="16" fill="#ffffff" />
-  <text font-size="12" font-weight="400" x="961.0" y="476.0">Read back</text>
+  <g id="node-TREE">
+    <rect x="969.6" y="83.2" width="241.28" height="56.32" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="14" font-weight="600" x="1090.24" y="103.36">Class Decision Tree</text>
+    <text font-size="11" font-weight="400" x="1090.24" y="121.36">Route by catalog class</text>
+  </g>
+  <g id="node-PHI">
+    <rect x="969.6" y="171.52" width="241.28" height="56.32" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="14" font-weight="600" x="1090.24" y="191.68">Golden-Ratio Tier Engine</text>
+    <text font-size="11" font-weight="400" x="1090.24" y="209.68">Five tiers · 0.697 to 0.887</text>
+  </g>
+  <g id="node-HULL">
+    <rect x="969.6" y="259.84" width="241.28" height="56.32" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="14" font-weight="600" x="1090.24" y="280.0">Chord + Hull Geometry</text>
+    <text font-size="11" font-weight="400" x="1090.24" y="298.0">Measure the visible spans</text>
+  </g>
+  <g id="node-VCTR">
+    <rect x="969.6" y="347.52" width="241.28" height="56.32" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="14" font-weight="600" x="1090.24" y="367.68">Structural Consensus Visual Centre</text>
+    <text font-size="11" font-weight="400" x="1090.24" y="385.68">Balanced optical centroid alignment</text>
+  </g>
+  <g id="node-PRF">
+    <rect x="969.6" y="435.84" width="241.28" height="56.32" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="14" font-weight="600" x="1090.24" y="456.0">Exact-Source Replay + Proof</text>
+    <text font-size="11" font-weight="400" x="1090.24" y="474.0">Replay the accepted source</text>
+  </g>
+  <g id="node-PREV">
+    <rect x="1323.52" y="174.72" width="193.92" height="63.36" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="14" font-weight="600" x="1420.48" y="198.4">Workspace Preview</text>
+    <text font-size="11" font-weight="400" x="1420.48" y="216.4">Review all three outputs</text>
+  </g>
+  <g id="node-PUB">
+    <rect x="1566.72" y="174.72" width="193.92" height="63.36" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="14" font-weight="600" x="1663.68" y="198.4">VueLibre Live Catalog</text>
+    <text font-size="11" font-weight="400" x="1663.68" y="216.4">Circle · Squircle · Brand</text>
+  </g>
+  <g id="node-REV">
+    <rect x="1323.52" y="351.36" width="193.92" height="63.36" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="14" font-weight="600" x="1420.48" y="375.04">Agent Revision Trigger</text>
+    <text font-size="11" font-weight="400" x="1420.48" y="393.04">Review comments → targeted fix</text>
+  </g>
+  <g id="node-SPEC">
+    <rect x="1566.72" y="351.36" width="193.92" height="63.36" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="14" font-weight="600" x="1663.68" y="375.04">Normative Markdown Specs</text>
+    <text font-size="11" font-weight="400" x="1663.68" y="393.04">Update shared production rules</text>
+  </g>
+  <g id="node-META">
+    <rect x="1848.96" y="174.72" width="222.08" height="63.36" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="14" font-weight="600" x="1960.0" y="198.4">Review catalog metadata</text>
+    <text font-size="11" font-weight="400" x="1960.0" y="216.4">Industry · Category · Brand name</text>
+  </g>
+  <g id="node-SITES">
+    <rect x="1848.96" y="351.36" width="222.08" height="63.36" rx="0" fill="#eeeeee" stroke="#999999" />
+    <text font-size="14" font-weight="600" x="1960.0" y="375.04">Screen all catalog domains</text>
+    <text font-size="11" font-weight="400" x="1960.0" y="393.04">Inherit only same-brand artwork</text>
+  </g>
+  <rect x="1514.58" y="188.4" width="55.0" height="16" fill="#ffffff" />
+  <text font-size="12" font-weight="400" x="1542.08" y="196.4">Submit</text>
+  <rect x="1360.28" y="289.72" width="70.0" height="16" fill="#ffffff" />
+  <text font-size="12" font-weight="400" x="1395.28" y="297.72">Comments</text>
+  <rect x="1405.93" y="586.16" width="107.5" height="16" fill="#ffffff" />
+  <text font-size="12" font-weight="400" x="1459.68" y="594.16">Optical rules</text>
+  <rect x="1248.31" y="617.52" width="92.5" height="16" fill="#ffffff" />
+  <text font-size="12" font-weight="400" x="1294.56" y="625.52">Class rules</text>
+  <rect x="742.3" y="649.52" width="85.0" height="16" fill="#ffffff" />
+  <text font-size="12" font-weight="400" x="784.8" y="657.52">Re-acquire</text>
 </svg>

@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.34.0
+Document version: 3.34.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -408,7 +408,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   check Industry, Category and canonical Brand name, then screen the whole
   catalog and bind only verified same-brand, same-artwork recipients.
   From mobile through ultrawide desktop widths the drawing extends beyond the viewport
-  at reading size. The diagram alone pans with a horizontal gesture, Shift-wheel,
+  at reading size (a 204rem minimum, or 125vw on wider displays). The diagram alone pans with a horizontal gesture, Shift-wheel,
   mouse drag or arrow keys. Vertical article scrolling also works over the drawing.
   The same drawing opens in a full-screen dialog. The separate interactive map
   supports source inspection. Regenerate the viewer from

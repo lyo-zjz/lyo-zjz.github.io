@@ -15,8 +15,9 @@ svg = ET.Element('svg', xmlns=ns['s'], viewBox=export.get('viewBox'), role='img'
                  attrib={'aria-labelledby': 'title description'})
 ET.SubElement(svg, 'title', id='title').text = spec['meta']['title']
 ET.SubElement(svg, 'desc', id='description').text = (
-    'After Submit, review Industry, Category and Brand name. Screen the catalog, '
-    'check first-party identity and reuse the accepted SVGs for verified recipients.')
+    'Catalog and dispatch, four source channels and cross-validation, optical production and '
+    'human review. Publication leads to metadata and inheritance checks. Revision and '
+    'specification changes feed back into acquisition and rendering.')
 ET.SubElement(svg, 'style').text = (
     'text{font-family:Arial,sans-serif;text-anchor:middle;dominant-baseline:middle;fill:#191919}'
     '@media(prefers-reduced-motion:reduce){.pulse{display:none}}')
@@ -39,10 +40,10 @@ groups = {g['label']:g for g in spec['boundaries']}
 mermaid = ['flowchart LR']
 for rect in export.findall('.//s:rect[@data-graph-role="structural-frame"]',ns):
     label = rect.attrib['data-composition-frame-label']
-    group_id = label.split()[0].upper().replace('-', '_')
+    group_id = {'Catalog': 'CAT', 'Discovery': 'DISC', 'Optical': 'ENG', 'Workspace': 'HITL'}[label.split()[0].rstrip(',')]
     group = ET.SubElement(svg, 'g', id='group-'+group_id)
     x,y = frame(group,rect,'#fcfcfc','#888888')
-    text(group,x,y+16,label,17,'600')
+    text(group,x,y+12,label,13,'600')
     mermaid.append(f'    subgraph {group_id}["{label}"]')
     for key in groups[label]['wraps']:
         node = next(n for n in spec['components'] if n['id']==key)
@@ -63,7 +64,12 @@ for edge in spec['connections']:
     mermaid.append(f'    {edge["from"]} {"-.->" if dashed else "-->"} {edge["to"]}')
 
 # Use the exported connectors themselves so the pulse stays on the drawn route.
-route = [e['id'] for e in spec['connections'] if e.get('variant') != 'dashed']
+route = []
+stage = 'SW'
+while stage != 'SITES':
+    step = next(e for e in spec['connections'] if e['from'] == stage and e.get('variant') != 'dashed')
+    route.append(step['id'])
+    stage = step['to']
 for i,key in enumerate(route):
     dot = ET.SubElement(svg,'circle',r='3',fill='#555555',opacity='0',attrib={'class':'pulse'})
     timing = dict(dur='18s', begin=f'{18*i/len(route):g}s', repeatCount='indefinite',
@@ -76,9 +82,9 @@ for node in spec['components']:
     rect = raw.find('s:rect',ns)
     group = ET.SubElement(svg,'g',id='node-'+node['id'])
     x,y = frame(group,rect,'#eeeeee','#999999')
-    text(group,x,y+19,node['label'],19,'600')
-    text(group,x,y+41,node['sublabel'],15)
-    text(group,x,y+61,node['tag'],12.5)
+    mid = y + float(rect.get('height')) / 2
+    text(group,x,mid-8,node['label'],14,'600')
+    text(group,x,mid+10,node['sublabel'],11)
 
 for edge in spec['connections']:
     if not edge.get('label'): continue
@@ -93,8 +99,8 @@ light = 'html[data-theme="light"] svg[data-preset="classic"]'
 rules = {
     '[data-node-id] > rect:not(.c-mask)': 'fill:#eee;stroke:#999;rx:0;filter:none',
     '[data-node-id] > rect.c-mask': 'rx:0',
-    '[data-node-id] > text[data-node-label]': 'font-size:18px;fill:#171717',
-    '[data-node-id] > text.t-muted': 'font-size:13px;fill:#444',
+    '[data-node-id] > text[data-node-label]': 'font-size:14px;fill:#171717',
+    '[data-node-id] > text.t-muted': 'font-size:11px;fill:#444',
     '[data-node-id] > text:last-child': 'font-size:12px;fill:#444',
     '[data-graph-role="structural-frame"]': 'fill:#fcfcfc;stroke:#888;rx:0',
     '[data-edge-from][d]': 'stroke:#666',

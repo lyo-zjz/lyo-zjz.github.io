@@ -266,18 +266,14 @@ html:has(.logos-page) {
   color: var(--subtle);
 }
 
-/* Live showcase frame (full-bleed, unboxed) */
-.logos-demo {
-  padding: 0 0 clamp(4rem, 7vw, 6.5rem);
-}
-.logos-demo-shell {
-  width: 100%;
-}
-.logos-demo-frame {
-  width: 100%;
-  border: 0;
-  border-radius: 0;
-}
+/* Keep the live browsing surface inside the article. */
+.logos-demo { padding-bottom: clamp(4rem, 7vw, 6.5rem); }
+.logos-demo-shell { width: min(100%, 116svh); margin: 0 auto; }
+.logos-demo-frame { width: 100%; border: 1px solid var(--hairline); border-radius: .75rem; corner-shape: round; }
+/* Keep wheel hit-testing in the parent document above the embedded browsing context. */
+.logos-demo-frame:has(iframe[inert])::after { content: ""; position: absolute; inset: 0; z-index: 1; transform: translateZ(0); }
+.logos-demo-actions { display: inline-flex; align-items: baseline; gap: 1.1rem; }
+.logos-demo-actions button { appearance: none; border: 0; padding: 0; background: none; color: var(--ink); font: inherit; cursor: pointer; }
 .logos-demo-caption {
   margin-top: 0.9rem;
   display: flex;
@@ -573,24 +569,23 @@ html:has(.logos-page) {
   gap: clamp(2rem,5vw,6rem); align-items: center;
   padding-block: clamp(1.5rem,3.8vw,3.5rem); border-top: 1px solid var(--hairline);
 }
-.logos-engine-item h3, .logos-stage-list h3 {
+.logos-engine-item h3 {
   margin: 0; font-size: clamp(1.35rem,2.15vw,2.2rem);
   font-weight: 500; letter-spacing: -.025em; line-height: 1.12;
 }
-.logos-engine-item p, .logos-stage-list p { margin: .7em 0 0; font-size: clamp(1rem,1.2vw,1.15rem); line-height: 1.5; color: var(--muted); }
+.logos-engine-item p { margin: .7em 0 0; font-size: clamp(1rem,1.2vw,1.15rem); line-height: 1.5; color: var(--muted); }
 .logos-engine-item svg { display: block; width: 100%; height: auto; }
 .logos-engine-item svg text { text-anchor: middle; font: 14px "OpenAI Sans",sans-serif; fill: #363633; }
-.logos-workflow-frame { width: 100%; overflow: auto hidden; scrollbar-width: none; overscroll-behavior-x: contain; }
+/* Use the drawing's reading width on every screen; contain overflow in the figure. */
+.logos-page { --workflow-reading-width: max(204rem, 125vw); }
+.logos-workflow-frame { width: 100%; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; }
 .logos-workflow-trigger {
-  display: block; width: max(100%,82rem); padding: 0; border: 0; background: #fff; cursor: zoom-in;
+  display: block; width: max(100%, var(--workflow-reading-width)); padding: 0; border: 0; background: #fff; cursor: grab;
 }
 .logos-workflow-svg { display: block; width: 100%; height: auto; }
+[data-workflow-pan] img { user-select: none; -webkit-user-drag: none; }
+[data-workflow-pan][data-dragging], [data-workflow-pan][data-dragging] button { cursor: grabbing; }
 .logos-workflow-trigger:focus-visible { outline: 2px solid var(--ink); outline-offset: -3px; }
-.logos-stage-list {
-  list-style: none; margin: clamp(1.75rem,4vw,3.5rem) 0 0; padding: 0;
-  display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 2rem;
-}
-.logos-stage-list h3 { font-size: clamp(1.2rem,1.6vw,1.65rem); }
 /* Closing CTA band */
 .logos-cta { padding-block: clamp(3rem, 6vw, 4.5rem); }
 .logos-cta-inner {
@@ -616,8 +611,8 @@ html:has(.logos-page) {
 .logos-lightbox[open] { display: grid; grid-template-rows: auto minmax(0,1fr); }
 .logos-lightbox::backdrop { background: #fff; }
 .logos-lightbox-bar { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:1rem 1.25rem; font-weight:500; }
-.logos-lightbox-stage { overflow:auto; display:grid; align-content:safe center; overscroll-behavior:contain; }
-.logos-lightbox-stage img { display:block; width:100%; min-width:82rem; height:auto; }
+.logos-lightbox-stage { overflow:auto; align-content:safe center; overscroll-behavior:contain; cursor:grab; }
+.logos-lightbox-stage img { display:block; width:100%; min-width:var(--workflow-reading-width); height:auto; }
 
 /* Footer */
 .logos-footer {
@@ -647,7 +642,6 @@ html:has(.logos-page) {
 @media (max-width: 768px) {
   .logos-editorial-grid { grid-template-columns: 1fr; gap: 1.75rem; }
   .logos-engine-item { grid-template-columns: 1fr; gap: 1.5rem; }
-  .logos-stage-list { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
   .logos-metrics { grid-template-columns: 1fr 1fr; gap: 1.25rem; }
