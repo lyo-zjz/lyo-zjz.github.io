@@ -443,6 +443,10 @@ test('Auvren detail serves full-bleed Agent Access dual-worker architecture, 3 d
   assert.match(report, /data-ex-chart="doughnut"[\s\S]*?Expenditure<\/strong><span>\$3,454\.00/);
   assert.match(report, /data-ex-chart="pie"[\s\S]*?Dining<\/strong><span>\$470\.00/);
   assert.equal((report.match(/data-ex-chart=/g) || []).length, 2);
+  const radii = [...report.matchAll(/<figure class="ex-amount"[^>]*>[\s\S]*?<path d="M [^"]*? A ([\d.]+) /g)]
+    .map(match => Number(match[1]));
+  assert.equal(radii.length, 2);
+  assert.ok(Math.abs(radii[1] / radii[0] - 0.618) < 1e-6, 'Dining diameter relative to Expenditure');
   const overview = report.match(/data-ex-group="all"[\s\S]*?<\/svg>/)[0];
   assert.equal((overview.match(/data-ex-branch=/g) || []).length, 12);
   assert.equal((overview.match(/data-ex-class=/g) || []).length, 41);

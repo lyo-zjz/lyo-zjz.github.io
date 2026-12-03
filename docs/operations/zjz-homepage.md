@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.32.3
+Document version: 3.32.4
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -612,6 +612,8 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
      restores the overview. Below the tree, “Sample amounts · $” introduces the
      expenditure doughnut and seven-class dining pie in workbook colors. The
      two charts sit side by side on desktop and stack in that order on phones.
+     The dining pie diameter is 61.8% of the expenditure ring’s outer diameter
+     at both sizes, with full-size labels anchored to the smaller pie.
      Coffee and Beverage contribute to Food only.
 - **My Philosophy (`#philosophy`)** closes the page with the author’s reasons for
   building Auvren: everyday credential and expense management, automating manual

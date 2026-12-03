@@ -23,9 +23,10 @@ function sectors(rows, radius, hole = 0) {
   }).join('');
 }
 
-const plotRadius = 160;
+const ringRadius = 160;
+const diningToRingRatio = 0.618;
 
-function labels(rows, ring) {
+function labels(rows, ring, plotRadius) {
   const total = sum(rows);
   let fraction = 0;
   const points = rows.filter(row => row.cents > 0).map(row => {
@@ -55,10 +56,11 @@ function labels(rows, ring) {
 }
 
 function amountChart(title, rows, ring) {
+  const plotRadius = ring ? ringRadius : ringRadius * diningToRingRatio;
   return `<figure class="ex-amount" data-ex-chart="${ring ? 'doughnut' : 'pie'}">
     <figcaption><strong>${title}</strong><span>${amount(sum(rows))}</span></figcaption>
     <svg viewBox="-228 -180 456 360" role="img" aria-label="${title}: ${rows.map(r => r.name + ' ' + amount(r.cents)).join(', ')}">
-      ${sectors(rows,plotRadius,ring ? plotRadius*.67 : 0)}${labels(rows,ring)}</svg>
+      ${sectors(rows,plotRadius,ring ? plotRadius*.67 : 0)}${labels(rows,ring,plotRadius)}</svg>
   </figure>`;
 }
 
