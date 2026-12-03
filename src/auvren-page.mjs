@@ -1,3 +1,4 @@
+import { projectFlowchart } from './project-flowchart.mjs';
 import { expenditureTracker } from './auvren-expenditure.mjs';
 import { projectPhilosophy } from './project-philosophy.mjs';
 import { topBarNav } from './editorial-navigation.mjs';
@@ -254,11 +255,10 @@ export function renderAuvrenDetail(project) {
         </div>
       </div>
 
-      <div class="auvren-arch-stage">
-        <div class="auvren-diagram-canvas auvren-arch-trigger">
-          <img src="${auvrenSystemArchDiagram}" alt="Auvren Agent Access Architecture: AI Agent MCP Client sends reference-only requests to Worker 1 Decrypt Worker (API &amp; MCP Gateway, Vault Decrypt &amp; Admission, Response Scrubber &amp; Audit, Approval &amp; Push Queue, Encrypted Vault &amp; Stores) which triggers Face ID confirmation on the Auvren app and calls Worker 2 Inject Worker over private Service Binding RPC (Auth &amp; Header Injector, 1,499-provider / 16,921-action Provider &amp; Header Catalog across 1,518 lazy ES modules, Egress &amp; SSRF Guard, and First-Pass Redactor) before dispatching HTTPS to Upstream APIs and returning a double-scrubbed receipt." width="2092" height="774" decoding="async">
-        </div>
-      </div>
+      ${projectFlowchart({
+        title: 'Auvren system architecture', src: auvrenSystemArchDiagram, width: 2092, height: 774,
+        alt: 'Auvren Agent Access Architecture: AI Agent MCP Client sends reference-only requests to Worker 1 Decrypt Worker (API &amp; MCP Gateway, Vault Decrypt &amp; Admission, Response Scrubber &amp; Audit, Approval &amp; Push Queue, Encrypted Vault &amp; Stores) which triggers Face ID confirmation on the Auvren app and calls Worker 2 Inject Worker over private Service Binding RPC (Auth &amp; Header Injector, 1,499-provider / 16,921-action Provider &amp; Header Catalog across 1,518 lazy ES modules, Egress &amp; SSRF Guard, and First-Pass Redactor) before dispatching HTTPS to Upstream APIs and returning a double-scrubbed receipt.',
+      })}
 
       <div class="auvren-container">
         <div class="auvren-arch-footnotes">

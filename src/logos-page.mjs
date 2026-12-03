@@ -189,7 +189,7 @@ export function renderLogosDetail(project) {
   <link rel="preload" href="/project-homepage/openai-sans-v2-semibold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/project-homepage/detail.css">
   <link rel="stylesheet" href="/project-homepage/logos-detail.css">
-  <script type="module" src="/project-homepage/logos-detail.mjs"></script>
+  <script type="module" src="/project-homepage/editorial-detail.mjs"></script>
 </head>
 <body class="logos-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -369,8 +369,8 @@ export function renderLogosDetail(project) {
       </div>
     </section>
 
-    <section class="logos-section logos-surface" id="workflow" aria-labelledby="workflow-title">
-      <div class="logos-workflow-pin">
+    <section class="logos-section logos-surface" id="workflow" data-diagram-track aria-labelledby="workflow-title">
+      <div class="logos-workflow-pin" data-diagram-pin>
         <div class="logos-container">
           <div class="logos-section-header">
             <div>
@@ -379,7 +379,7 @@ export function renderLogosDetail(project) {
             </div>
           </div>
         </div>
-        <div class="logos-workflow-frame" data-workflow-pan role="region" aria-label="Scrollable Logos workflow" tabindex="0">
+        <div class="logos-workflow-frame" data-diagram-pan role="region" aria-label="Scrollable Logos workflow" tabindex="0">
           <div class="logos-workflow-canvas">
             <img class="logos-workflow-svg" src="${logosWorkflowDiagram}" draggable="false" alt="The Logos workflow from ranked domains through source discovery, optical fitting, human review and publication, including revision loops and domain inheritance." width="2136" height="736" loading="lazy" decoding="async">
           </div>

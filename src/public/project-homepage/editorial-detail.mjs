@@ -1,3 +1,4 @@
+import { mountDiagramTracks, pageWheel } from './diagram-scroll.mjs';
 import Lenis from './lenis.mjs';
 import './media-loader.mjs';
 import { isLensSupported, liquidGlass } from '/project-homepage/glasswork/lens.mjs';
@@ -80,9 +81,15 @@ let wheelScroll;
 // Lenis and glass share the same animation frame.
 const updateTopBar = topBar ? mountPureLiquidBar(topBar, schedule, nativeRim) : () => {};
 
+const renderDiagrams = mountDiagramTracks(schedule, top => {
+  if (wheelScroll) wheelScroll.scrollTo(top, { immediate: true });
+  else window.scrollTo({ top, behavior: 'instant' });
+});
+
 function tick(time) {
   frame = 0;
   wheelScroll?.raf(time);
+  renderDiagrams();
   updateTopBar();
   if (wheelScroll?.isScrolling === 'smooth') schedule();
 }
@@ -93,7 +100,7 @@ function schedule() {
 
 function configureScrolling() {
   wheelScroll?.destroy();
-  wheelScroll = reducedMotion.matches ? null : new Lenis();
+  wheelScroll = reducedMotion.matches ? null : new Lenis({ virtualScroll: pageWheel });
   wheelScroll?.on('virtual-scroll', ({ event }) => {
     if (event.type !== 'wheel' || event.ctrlKey) return;
     if (wheelScroll.isScrolling !== 'smooth') wheelScroll.raf(performance.now());

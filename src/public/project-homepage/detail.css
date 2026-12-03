@@ -229,3 +229,38 @@ html { scroll-behavior: smooth; }
   html { scroll-behavior: auto; }
   .explore { transition: none; }
 }
+
+/* Scroll distance equals the drawing's horizontal overflow. */
+[data-diagram-track] {
+  --diagram-reading-width: 90rem;
+  --diagram-available-height: calc(100svh - var(--bar-clearance) - 1rem);
+  min-width: 0;
+}
+[data-diagram-track]::after {
+  content: "";
+  display: block;
+  height: var(--diagram-travel, 0px);
+}
+[data-diagram-pin] {
+  position: sticky;
+  top: min(var(--bar-clearance), calc(100svh - var(--diagram-pin-height, 0px) - .5rem));
+}
+[data-diagram-pan] {
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  background: #fff;
+}
+[data-diagram-pan]::-webkit-scrollbar { display: none; }
+[data-diagram-pan]:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+[data-diagram-pan] img { -webkit-user-drag: none; user-select: none; }
+.flowchart-image {
+  display: block;
+  width: max(100%, var(--diagram-reading-width));
+  max-width: calc(var(--diagram-available-height) * var(--diagram-aspect));
+  height: auto;
+  margin-inline: auto;
+}

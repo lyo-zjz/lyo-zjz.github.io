@@ -351,34 +351,6 @@ html:has(.editorial-page) {
 }
 
 /* Full-width project architecture (#architecture) */
-.editorial-arch-stage {
-  width: 100%;
-  background: #ffffff;
-  overflow-x: auto;
-  overflow-y: hidden;
-  scrollbar-width: none;
-}
-.editorial-arch-stage::-webkit-scrollbar { display: none; }
-
-.editorial-diagram-canvas {
-  position: relative;
-  display: block;
-  width: 100%;
-  padding: 0;
-  background: #ffffff;
-}
-.editorial-arch-trigger {
-  width: max(100%, 64rem);
-  height: auto;
-  box-sizing: border-box;
-  padding: clamp(0.5rem, 1.4vw, 1.25rem) clamp(0.75rem, 2vw, 2rem);
-}
-.editorial-arch-trigger img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
 .editorial-arch-footnotes {
   margin-top: 2.25rem;
   padding-top: 1.75rem;
@@ -403,12 +375,6 @@ html:has(.editorial-page) {
 }
 .editorial-footer-links { display: flex; align-items: center; gap: 1.75rem; }
 
-.wave-one-page .editorial-arch-stage {
-  width: 100vw;
-  max-width: 100%;
-  overscroll-behavior-x: contain;
-}
-.wave-one-page .editorial-arch-trigger { padding: 0; }
 .wave-one-page .editorial-editorial-body > .editorial-section-desc { margin-top: 0; }
 .wave-one-demo {
   width: 100%;
@@ -445,7 +411,7 @@ html:has(.editorial-page) {
 }
 
 .editorial-figure-heading { margin-bottom: 1rem; }
-.editorial-arch-stage + .editorial-figure-heading { margin-top: clamp(2rem, 5vw, 4rem); }
+[data-diagram-track] + .editorial-figure-heading { margin-top: clamp(2rem, 5vw, 4rem); }
 
 .editorial-editorial-grid:has(+ .wave-one-demo) { margin-bottom: clamp(2rem, 4vw, 3rem); }
 
@@ -491,7 +457,7 @@ html:has(.editorial-page) {
 .archives-paper > .wave-one-demo, .archives-paper > .archives-algorithm,
 .archives-paper > .editorial-insight { grid-column: 1 / -1; }
 .archives-algorithm { min-width: 0; }
-.archives-algorithm .editorial-arch-stage { width: 100%; margin-block: 1.5rem; }
+.archives-algorithm [data-diagram-track] { width: 100%; margin-block: 1.5rem; }
 .archives-algorithm details {
   max-width: 61rem;
   border-top: 1px solid var(--hairline);

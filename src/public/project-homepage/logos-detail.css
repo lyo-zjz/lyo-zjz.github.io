@@ -562,14 +562,7 @@ html:has(.logos-page) {
 }
 
 #workflow { padding: 0; }
-#workflow::after {
-  content: "";
-  display: block;
-  height: var(--workflow-travel, 0px);
-}
 .logos-workflow-pin {
-  position: sticky;
-  top: var(--bar-clearance);
   display: flex;
   flex-direction: column;
   max-height: calc(100svh - var(--bar-clearance));
@@ -579,7 +572,7 @@ html:has(.logos-page) {
 .logos-workflow-pin > .logos-container { flex: none; }
 #workflow .logos-section-header { margin-bottom: clamp(1rem, 2.5svh, 2rem); }
 .logos-workflow-frame {
-  width: 100%; height: calc(max(24rem, 38.25vw) + 7.5rem); min-height: 0;
+  width: 100%; height: calc(max(var(--diagram-reading-width), 100vw) * .3825 + 7.5rem); min-height: 0;
   container-type: size; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain;
 }
 .logos-workflow-canvas {
@@ -587,11 +580,6 @@ html:has(.logos-page) {
   padding: 0; background: #fff; cursor: grab;
 }
 .logos-workflow-svg { display: block; height: 100%; width: auto; max-width: none; }
-[data-workflow-pan] { scrollbar-width: none; }
-[data-workflow-pan]::-webkit-scrollbar { display: none; }
-[data-workflow-pan] img { user-select: none; -webkit-user-drag: none; }
-[data-workflow-pan][data-dragging], [data-workflow-pan][data-dragging] .logos-workflow-canvas { cursor: grabbing; }
-.logos-workflow-frame:focus-visible { outline: 2px solid var(--ink); outline-offset: -3px; }
 /* Closing CTA band */
 .logos-cta { padding-block: clamp(3rem, 6vw, 4.5rem); }
 .logos-cta-inner {

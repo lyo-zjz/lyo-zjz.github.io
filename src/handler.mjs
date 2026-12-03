@@ -12,7 +12,7 @@ const files = new Set([
   '/project-homepage/project-viewer.mjs',
   '/project-homepage/detail.css',
   '/project-homepage/logos-detail.css',
-  '/project-homepage/logos-detail.mjs',
+  '/project-homepage/diagram-scroll.mjs',
   '/project-homepage/nodus-detail.css',
   '/project-homepage/nodus-detail.mjs',
   '/project-homepage/editorial-detail.mjs',

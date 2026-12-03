@@ -342,34 +342,6 @@ html:has(.auvren-page) {
 }
 
 /* Full-Bleed Agent Access Architecture (#architecture) */
-.auvren-arch-stage {
-  width: 100%;
-  background: #ffffff;
-  overflow-x: auto;
-  overflow-y: hidden;
-  scrollbar-width: none;
-}
-.auvren-arch-stage::-webkit-scrollbar { display: none; }
-
-.auvren-diagram-canvas {
-  position: relative;
-  display: block;
-  width: 100%;
-  padding: 0;
-  background: #ffffff;
-}
-.auvren-arch-trigger {
-  width: max(100%, 64rem);
-  height: auto;
-  box-sizing: border-box;
-  padding: clamp(0.5rem, 1.4vw, 1.25rem) clamp(0.75rem, 2vw, 2rem);
-}
-.auvren-arch-trigger img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
 .auvren-arch-footnotes {
   margin-top: 2.25rem;
   padding-top: 1.75rem;

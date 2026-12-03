@@ -8,7 +8,7 @@ import { staticAssetResponse } from '../src/static-asset.mjs';
 
 const uiFiles = [
   'index.html', 'projects.html', 'directory.mjs', 'media-loader.mjs', 'project-viewer.mjs', 'style.css',
-  'detail.css', 'logos-detail.css', 'logos-detail.mjs', 'nodus-detail.css', 'nodus-detail.mjs', 'auvren-detail.css', 'auvren-detail.mjs', 'wave-one-detail.css', 'wave-one-detail.mjs', 'editorial-detail.mjs', 'app.mjs', 'lenis.mjs', 'top-bar.mjs', 'bar-backdrop.mjs',
+  'detail.css', 'logos-detail.css', 'diagram-scroll.mjs', 'nodus-detail.css', 'nodus-detail.mjs', 'auvren-detail.css', 'auvren-detail.mjs', 'wave-one-detail.css', 'wave-one-detail.mjs', 'editorial-detail.mjs', 'app.mjs', 'lenis.mjs', 'top-bar.mjs', 'bar-backdrop.mjs',
   'glasswork/material.css', 'glasswork/lens.mjs', 'glasswork/refract.mjs',
 ];
 const paintingPath = '/project-homepage/soft-horizon.webp';
@@ -260,6 +260,26 @@ test('detail pages render full-scale diagrams and images without click-to-enlarg
   }
 });
 
+test('detail flowcharts each have a focusable pan region on their own scroll track', async () => {
+  const tracks = {
+    logos: 1, nodus: 3, auvren: 1, 'manitoba-student-archives': 4,
+    viarc: 1, 'ios-ota': 1, cartofolio: 1, 'swiftui-ios': 1, cards: 1, rag: 1,
+  };
+  for (const [slug, count] of Object.entries(tracks)) {
+    const html = await (await fetchPage('/projects/' + slug + '/')).text();
+    assert.equal([...html.matchAll(/ data-diagram-track[ >]/g)].length, count, slug);
+    assert.equal([...html.matchAll(/ data-diagram-pin[ >]/g)].length, count, slug);
+    const frames = html.match(/<div[^>]* data-diagram-pan[^>]*>/g);
+    assert.equal(frames.length, count, slug);
+    for (const frame of frames) {
+      assert.match(frame, /role="region"/);
+      assert.match(frame, /tabindex="0"/);
+      assert.match(frame, /aria-label="[^"]+"/);
+      assert.doesNotMatch(frame, /data-lenis-prevent/);
+    }
+  }
+});
+
 test('RAG serves the untouched horizontal architecture on detail and restores the original 16:9 preview in the directory', async () => {
   const mermaid = await readFile(new URL('../docs/operations/rag-memory.mmd', import.meta.url), 'utf8');
   const svg = mediaBytes.get(ragDiagram).body.toString();
@@ -339,7 +359,7 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   assert.match(csp, /frame-src 'self' https:\/\/vuelibre\.com;/);
   const html = await response.text();
   assert.match(html, new RegExp(`/project-homepage/logos-detail\\.css\\?ui=${revision}`));
-  assert.match(html, new RegExp(`/project-homepage/logos-detail\\.mjs\\?ui=${revision}`));
+  assert.match(html, new RegExp(`/project-homepage/editorial-detail\\.mjs\\?ui=${revision}`));
   const workflowUrl = logosWorkflowDiagram + '?v=' + mediaVersions.get(logosWorkflowDiagram);
   assert.ok(html.includes(workflowUrl), 'Logos page embeds hashed workflow SVG');
   const diagramResponse = await fetchPage(logosWorkflowDiagram);
@@ -364,7 +384,7 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   const philosophy = html.match(/id="philosophy"[\s\S]*?<\/section>/)[0];
   assert.match(philosophy, /I like order and consistency[\s\S]*Google Chrome, Edge, and Safari/);
   const workflow = html.match(/id="workflow"[\s\S]*?<\/section>/)[0];
-  assert.match(workflow, /class="logos-workflow-pin">[\s\S]*id="workflow-title"[\s\S]*class="logos-workflow-frame" data-workflow-pan/);
+  assert.match(workflow, /class="logos-workflow-pin" data-diagram-pin>[\s\S]*id="workflow-title"[\s\S]*class="logos-workflow-frame" data-diagram-pan/);
   assert.match(svg, /Industry · Category · Brand name/);
   assert.match(svg, /Screen all catalog domains/);
   assert.match(html, /<figure class="logos-demo-shell">/);
@@ -424,7 +444,7 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
     assert.ok(html.includes(`data-reference="${ref}"`), ref);
   }
   assert.equal((await fetchPage('/project-homepage/logos-detail.css')).status, 200);
-  assert.equal((await fetchPage('/project-homepage/logos-detail.mjs')).status, 200);
+  assert.equal((await fetchPage('/project-homepage/diagram-scroll.mjs')).status, 200);
   assert.equal((await fetchPage(logosWorkflowDiagram)).status, 200);
 });
 
@@ -737,7 +757,7 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
     assert.deepEqual([...sections.matchAll(/<a href="([^"]+)"/g)].map(([, href]) => href),
       ['#overview', '#architecture', '#systems', '#philosophy', '/projects/']);
     const architecture = html.match(/<section[^>]+id="architecture"[\s\S]*?<\/section>/)[0];
-    assert.match(architecture, /<\/div>\s*<div class="editorial-arch-stage"/);
+    assert.match(architecture, /<\/div>\s*<div data-diagram-track>\s*<div data-diagram-pin data-diagram-pan/);
     const svgPath = `/project-homepage/project-${assetSlug}-architecture.svg`;
     assert.ok(architecture.includes(svgPath + '?v=' + mediaVersions.get(svgPath)));
     const diagram = await fetchPage(svgPath);

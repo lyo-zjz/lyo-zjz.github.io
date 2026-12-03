@@ -1,3 +1,4 @@
+import { projectFlowchart } from './project-flowchart.mjs';
 import { projectPhilosophy } from './project-philosophy.mjs';
 export const nodusSystemMap = '/project-homepage/nodus/system-architecture.html';
 export const nodusSystemArchDiagram = '/project-homepage/project-nodus-arch.svg';
@@ -493,11 +494,10 @@ export function renderNodusDetail(project) {
         </div>
       </div>
 
-      <div class="nodus-arch-stage">
-        <div class="nodus-diagram-canvas nodus-arch-trigger">
-          <img src="${nodusSystemArchDiagram}" alt="Nodus System Architecture: Nodus mobile client authenticates and connects directly over a Private Network to Core on the user-assigned Distributed Compute host, routing commands through Command &amp; Guard (FIFO Priority Lanes and Writer Gate) into Native Harnesses (Codex, Claude Code, Antigravity) and back through Durability &amp; Sync (Durable WAL and Turn Sync &amp; Cache), alongside Files &amp; Archives and a Centralized Service Cloud Server via API Gateway for Device Management, Shared rules/skills/credentials, iOS OTA, Event Stream, Project Tracker, and Usage Ledger." width="2070" height="1000" decoding="async">
-        </div>
-      </div>
+      ${projectFlowchart({
+        title: 'Nodus system architecture', src: nodusSystemArchDiagram, width: 2070, height: 1000,
+        alt: 'Nodus System Architecture: Nodus mobile client authenticates and connects directly over a Private Network to Core on the user-assigned Distributed Compute host, routing commands through Command &amp; Guard (FIFO Priority Lanes and Writer Gate) into Native Harnesses (Codex, Claude Code, Antigravity) and back through Durability &amp; Sync (Durable WAL and Turn Sync &amp; Cache), alongside Files &amp; Archives and a Centralized Service Cloud Server via API Gateway for Device Management, Shared rules/skills/credentials, iOS OTA, Event Stream, Project Tracker, and Usage Ledger.',
+      })}
 
       <div class="nodus-container">
         <div class="nodus-arch-footnotes">
@@ -529,9 +529,9 @@ export function renderNodusDetail(project) {
           </div>
         </div>
 
-        <div class="nodus-sync-scroll" id="nodus-sync-scroll">
-          <div class="nodus-sync-sticky">
-            <div class="nodus-sync-viewport">
+        <div data-diagram-track id="nodus-sync-scroll">
+          <div data-diagram-pin>
+            <div class="nodus-sync-viewport" data-diagram-pan role="region" tabindex="0" aria-label="Thread walkthrough and block sync diagram">
               <div class="nodus-sync-track" id="nodus-sync-track">
                 <!-- Slide 1: Static Live Thread UI -->
                 <div class="nodus-sync-slide nodus-sync-slide-ui">
@@ -558,11 +558,7 @@ export function renderNodusDetail(project) {
 
                 <!-- Slide 2: Full-Bleed Per-Turn Block Sync Horizontal Notion Mermaid SVG -->
                 <div class="nodus-sync-slide nodus-sync-slide-diagram">
-                  <div class="nodus-arch-stage nodus-sync-diagram-stage">
-                    <div class="nodus-diagram-canvas nodus-arch-trigger">
-                      <img src="/project-homepage/project-nodus-thread-sync.svg" alt="Per-turn block sync architecture diagram showing Selected Live Lane timeline/v5, Priority Block Scheduler history-cache/v2, Core 4 FIFO lanes and Codex 1-item quantum, and RFC 8785 JCS SHA-256 SQLite v20 stop-and-wait commits" width="2280" height="760" loading="lazy" decoding="async">
-                    </div>
-                  </div>
+                  <img class="flowchart-image" draggable="false" src="/project-homepage/project-nodus-thread-sync.svg" alt="Per-turn block sync architecture diagram showing Selected Live Lane timeline/v5, Priority Block Scheduler history-cache/v2, Core 4 FIFO lanes and Codex 1-item quantum, and RFC 8785 JCS SHA-256 SQLite v20 stop-and-wait commits" width="2280" height="760" loading="lazy" decoding="async">
                 </div>
               </div>
             </div>
@@ -780,10 +776,10 @@ export function renderNodusDetail(project) {
           <a class="nodus-btn nodus-btn-secondary" href="${nodusAppMap}">Explore the map <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div class="nodus-app-map-preview" role="region" aria-label="App architecture overview" tabindex="0">
-        <img src="${nodusAppPreview}" width="1097" height="800" loading="lazy" decoding="async"
-          alt="Nodus for iOS connects Device and Files to Nodus Core on the selected machine. Core dispatches to agent runtimes and file sources. The iPhone caches thread history in SQLite. Hub and Usage read the Event and Usage APIs and Orvia. Fleet supplies scoped access.">
-      </div>
+      ${projectFlowchart({
+        title: 'App architecture overview', src: nodusAppPreview, width: 1097, height: 800, lazy: true,
+        alt: 'Nodus for iOS connects Device and Files to Nodus Core on the selected machine. Core dispatches to agent runtimes and file sources. The iPhone caches thread history in SQLite. Hub and Usage read the Event and Usage APIs and Orvia. Fleet supplies scoped access.',
+      })}
     </section>
     ${projectPhilosophy(
       `More than a feature set, Nodus reflects a way of building shaped across <strong>$175,000+ in equivalent token consumption</strong>—breaking complex software into tokenized, plugin-scale units (<code>Modules → Components → Atoms</code>), refusing to let a desk define where engineering happens, and knowing when to trust native harnesses versus when to build clean personal infrastructure from first principles.`,

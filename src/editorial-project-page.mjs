@@ -1,3 +1,4 @@
+import { projectFlowchart } from './project-flowchart.mjs';
 import { projectPhilosophy } from './project-philosophy.mjs';
 import { topBarNav } from './editorial-navigation.mjs';
 import { renderStudentArchiveSystems, studentArchiveMediaPaths } from './student-archives-systems.mjs';
@@ -71,11 +72,7 @@ export function renderEditorialDetail(project, video) {
         ${entry.diagrams ? '<h2 class="editorial-eyebrow" id="architecture-title">02 · System Architecture</h2>' : `<div><p class="editorial-eyebrow">02 · System Architecture</p><h2 class="editorial-section-title" id="architecture-title">${entry.architecture}</h2></div>`}
       </div>
       ${figures.map(figure => `${entry.diagrams ? `<div class="editorial-container editorial-figure-heading"><h3 class="editorial-section-title">${figure.title}</h3>${figure.note ? `<p class="editorial-section-desc">${figure.note}</p>` : ''}</div>` : ''}
-      <div class="editorial-arch-stage" role="region" aria-label="Scrollable architecture diagram" data-lenis-prevent>
-        <div class="editorial-diagram-canvas editorial-arch-trigger">
-          <img src="${figure.src}" width="${figure.width}" height="${figure.height}" alt="${figure.alt}" decoding="async">
-        </div>
-      </div>`).join('')}
+      ${projectFlowchart(figure)}`).join('')}
       ${entry.notes ? `<div class="editorial-container"><div class="editorial-arch-footnotes">
         ${entry.notes.map(([name, body]) => `<div><strong>${name}</strong><p>${body}</p></div>`).join('')}
       </div></div>` : ''}

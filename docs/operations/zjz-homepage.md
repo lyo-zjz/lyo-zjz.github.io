@@ -1,9 +1,22 @@
 # ZJZ Homepage
 
-Document version: 3.35.8
+Document version: 3.36.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
+
+## Reading project flowcharts
+
+Project detail flowcharts use the homepage Story timeline interaction. Each
+SVG retains its aspect ratio and desktop reading size as the window narrows.
+Available viewport height limits the drawing in short windows. A drawing with
+horizontal overflow pins below the navigation for exactly its overflow width.
+Vertical page scroll traverses the drawing in either direction, then continues
+into the adjacent content. Fitting diagrams add no travel. Horizontal touch,
+trackpad, mouse drag and keyboard arrows can also pan the drawing, with hidden
+scrollbars. The Logos heading stays with its workflow. Nodus thread sync uses
+one continuous track from its UI walkthrough to the far edge of the diagram.
+The small project directory previews retain their original framing.
 
 ## Restored RAG Directory Preview & Non-Enlargeable Detail Diagrams/Images (v3.35.0)
 
@@ -11,7 +24,7 @@ All project detail pages label the link to `/` as `Homepage` in the opening navi
   - Restores the original 16:9 (`1680 × 945`) monochrome Mermaid SVG from commit `25123b4` as `src/public/project-homepage/project-rag-preview.svg` for the Projects directory preview card (`src/project-pages.mjs`).
   - Leaves `/projects/rag/` detail page's wide horizontal `2480 × 960` architecture diagram (`src/public/project-homepage/project-rag.svg`) completely untouched, pinned to `diagramWidth: 2480, diagramHeight: 960` in `src/wave-two-content.mjs`.
 - **Disabled Click-to-Enlarge / Lightbox on All Detail-Page Diagrams, Flowcharts, and Images**:
-  - Because full-width diagrams, flowcharts, and captures are already rendered at full reading scale on every detail page, removes all `<button data-lightbox-src>` / `#logos-workflow-zoom` zoom triggers, `cursor: zoom-in` affordances, `<dialog>` lightbox elements, and modal JS across Nodus, Auvren, Logos, Student Archives, Viarc, iOS OTA, Cartofolio, SwiftUI iOS, Cards, Agentic Memory System, and generic detail templates. Horizontal panning/scrolling on wide diagrams (e.g., Logos `data-workflow-pan` and scrollable `.editorial-arch-stage`) remains intact.
+  - Because full-width diagrams, flowcharts, and captures are already rendered at full reading scale on every detail page, removes all `<button data-lightbox-src>` / `#logos-workflow-zoom` zoom triggers, `cursor: zoom-in` affordances, `<dialog>` lightbox elements, and modal JS across Nodus, Auvren, Logos, Student Archives, Viarc, iOS OTA, Cartofolio, SwiftUI iOS, Cards, Agentic Memory System, and generic detail templates. Horizontal panning/scrolling on wide diagrams (e.g., the shared `data-diagram-pan` scrollports) remains intact.
 
 ## Golden Dusk Closing Painting, Slogan-Scale Index Links & JUNZE Split-Stencil (v3.34.0)
 
@@ -117,7 +130,7 @@ Student Archives, Viarc and iOS OTA use a shared editorial detail template
 with the same Liquid Glass navigation, OpenAI Sans, Lenis and video loader as
 the Auvren detail page. The homepage and directory use their existing media
 and rendering paths. The architecture stage is full viewport width, scrolls
-horizontally on narrow screens, and opens a native dialog. Its script-free
+horizontally with page scroll on narrow screens. Its script-free
 black-and-white SVGs show repository-backed workflows. The Student Archives
 copy distinguishes native file processing from external automation, and the
 Viarc location copy identifies the transport used by the current app.
@@ -365,7 +378,7 @@ The `/projects/logos/` (and `/project/logos/`) detail document renders through
 `src/logos-page.mjs` (called by `src/project-pages.mjs` for `slug === "logos"`)
 with the shared base stylesheet `/project-homepage/detail.css`, dedicated
 `/project-homepage/logos-detail.css`, and client module
-`/project-homepage/logos-detail.mjs`.
+`/project-homepage/editorial-detail.mjs`.
 
 - **Chrome & Visual System**: Mount a pure full-width Liquid Glass floating
   top bar (`<nav class="top-bar">` powered by `glasswork/lens.mjs`,
@@ -420,8 +433,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   specification feedback. Append two nodes after publication in the review group:
   check Industry, Category and canonical Brand name, then screen the whole
   catalog and bind only verified same-brand, same-artwork recipients.
-  Target a diagram height of about 671px at 1440px wide and 504px on a portrait
-  phone. Cap its height in shorter windows so the heading and complete drawing fit
+  Target a diagram height of about 671px at the 1440px reference width and retain that reading scale on narrower windows. Cap its height in shorter windows so the heading and complete drawing fit
   below navigation. Preserve the SVG aspect ratio. Use the homepage Story timeline’s
   scroll interaction whenever the drawing overflows horizontally. The heading and
   diagram pin below the navigation and ordinary vertical page scrolling moves the
@@ -517,9 +529,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   and Centralized Cloud Services.
 - **Five Vertical Systems with Horizontal Multi-Demo Stages (`#systems`)**: Stack
   five vertical core system walkthroughs where multi-demo sections glide horizontally:
-  1. **Part 01 — Thread Runtime Sync & Per-Turn Block Caching**: Desktop
-     sticky scroll-driven horizontal glide (plus direct buttons and mobile
-     horizontal swipe) starting on the live Thread operations UI capture
+  1. **Part 01 — Thread Runtime Sync & Per-Turn Block Caching**: A pinned, scroll-driven horizontal glide with direct horizontal swipe starting on the live Thread operations UI capture
      (`/project-homepage/nodus/ui-thread.webp`) and sliding left to reveal the
      topology-verified animated Mermaid SVG
      `/project-homepage/project-nodus-thread-sync.svg`
