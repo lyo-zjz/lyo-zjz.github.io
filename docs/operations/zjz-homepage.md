@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.37.1
+Document version: 3.38.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -513,10 +513,12 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   its two script hashes in `src/handler.mjs`. The diagram opens
   without third-party assets. The page loads its vector preview lazily.
 - **Nodus system architecture**. The full-width diagram preserves the direct
-  device control and cloud service paths. Core provides Nodus Files access to
-  local volumes, admitted S3-compatible sources and Google Drive. A separate
-  Nodus Archives mover transfers archived provider sessions and sealed runtime
-  WAL segments to verified NAS storage. File browsing has its own authorization
+  device control and cloud service paths. Core's Files System exposes local volumes, S3 object storage and Cloud Drive.
+  The host shows four peer journals by owner: Core Action Journal, Event WAL,
+  Usage WAL and Session WAL (Claude runtime). Session Archive accepts sealed
+  runtime segments and archived native sessions for verified NAS storage.
+  Event and Usage own independent delivery queues. Turn Sync returns history
+  to Core on a separate path. Vertically center the three Shared label lines as a group. File browsing has its own authorization
   and never implies access to private platform buckets.
   All three inline Nodus diagrams use embedded OpenAI Sans and natural glyph
   widths. Connector labels have space for their text. Project detail sections
@@ -527,6 +529,17 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   the shared diagram typography pass described above.
 - **Five Vertical Systems with Horizontal Multi-Demo Stages (`#systems`)**: Stack
   five vertical core system walkthroughs where multi-demo sections glide horizontally:
+  The opening sync screenshot has a 23rem desktop target with a viewport-height cap.
+  Its five technical notes are set in reading-size type beside the capture. The
+  diagram follows the notes with a single gutter. The UI and Hub galleries use
+  the Story-style scroll track in both directions with direct swipe and keyboard
+  panning. Keep the normal gallery phone scale. Display complete captures at their
+  native aspect with one proportional corner mask. The UI and Event clips use
+  fixed-camera captures (828 × 1800 at 30 fps), and each recording's WebP poster
+  is taken from its opening frame. Apply one normalized continuous-corner clip
+  to the media and cast the shadow from that clipped outline. Single Files and
+  Usage recordings keep their 20rem display limit.
+
   1. **Part 01 — Thread Runtime Sync & Per-Turn Block Caching**: A pinned, scroll-driven horizontal glide with direct horizontal swipe starting on the live Thread operations UI capture
      (`/project-homepage/nodus/ui-thread.webp`) and sliding left to reveal the
      topology-verified animated Mermaid SVG

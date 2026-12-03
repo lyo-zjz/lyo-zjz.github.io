@@ -494,8 +494,8 @@ export function renderNodusDetail(project) {
       </div>
 
       ${projectFlowchart({
-        title: 'Nodus system architecture', src: nodusSystemArchDiagram, width: 2275, height: 1320,
-        alt: 'Nodus connects to Core over a private network. Core routes commands to agent runtimes and returns verified turn blocks. Nodus Files opens local volumes, S3 object storage and Google Drive. Nodus Archives separately transfers archived sessions and sealed runtime logs to verified NAS storage. An API gateway connects clients and hosts to shared cloud services.',
+        title: 'Nodus system architecture', src: nodusSystemArchDiagram, width: 2280, height: 1470,
+        alt: 'Nodus connects to Core over a private network. Core routes commands to agent runtimes and returns verified turn blocks. Files System opens local volumes, S3 object storage and Cloud Drive. Separate action, event, usage and session journals retain different records. Session Archive verifies native session packages and sealed runtime segments on NAS. An API gateway connects clients and hosts to shared cloud services.',
       })}
 
       <div class="nodus-container">
@@ -505,8 +505,8 @@ export function renderNodusDetail(project) {
             <p>The mobile client connects directly to <code>Core</code> on the user-assigned compute host over an encrypted private network—zero central execution relay.</p>
           </div>
           <div>
-            <strong>Dual-Channel Execution Loop</strong>
-            <p>Outbound commands pass through <code>FIFO Priority Lanes</code> and <code>Writer Gate</code> into native <code>Codex</code>, <code>Claude Code</code>, and <code>Antigravity</code> harnesses; responses return via <code>Durable WAL</code> and <code>Turn Sync &amp; Cache</code>.</p>
+            <strong>Independent Journals</strong>
+            <p>Core records command outcomes in its action journal. Event and Usage keep separate delivery logs. The Claude runtime seals session WAL segments for verified NAS storage.</p>
           </div>
           <div>
             <strong>Centralized Cloud Services</strong>
@@ -517,6 +517,11 @@ export function renderNodusDetail(project) {
     </section>
 
     <div id="systems" class="nodus-parts-root">
+      <svg class="nodus-screen-geometry" width="0" height="0" aria-hidden="true" focusable="false">
+        <defs><clipPath id="nodus-screen-outline" clipPathUnits="objectBoundingBox">
+          <path d="M .20 0 H .80 C .948 0 1 .024 1 .092 V .908 C 1 .976 .948 1 .80 1 H .20 C .052 1 0 .976 0 .908 V .092 C 0 .024 .052 0 .20 0 Z"/>
+        </clipPath></defs>
+      </svg>
       <!-- 01: Thread Runtime Sync & Per-Turn Block Caching (Scroll-driven Horizontal Glide) -->
       <section class="nodus-section nodus-band-tinted nodus-surface nodus-part nodus-part-sync" id="part-sync" aria-labelledby="part-1-title">
         <div class="nodus-container">
@@ -533,25 +538,21 @@ export function renderNodusDetail(project) {
             <div class="nodus-sync-viewport" data-diagram-pan role="region" tabindex="0" aria-label="Thread walkthrough and block sync diagram">
               <div class="nodus-sync-track" id="nodus-sync-track">
                 <!-- Slide 1: Static Live Thread UI -->
-                <div class="nodus-sync-slide nodus-sync-slide-ui">
-                  <div class="nodus-container">
-                    <div class="nodus-sync-split">
-                      <figure class="nodus-phone-card nodus-phone-card-lg">
-                        <div class="nodus-phone-bezel">
-                          <img src="/project-homepage/nodus/ui-thread.webp" alt="Nodus live thread operations view displaying 31 reasoning, shell command, file read, and file edit operations inside a single active Turn" width="660" height="1434" loading="lazy" decoding="async">
-                        </div>
-                      </figure>
-                      <div class="nodus-sync-notes">
-                        <h3>Latest Turn first. Zero blank screens.</h3>
-                        <dl class="nodus-spec-list">
-                          <div><dt>Latest-Turn Open</dt><dd><code>page_limit = 1</code> · 512-frame / 8 MiB replay ring</dd></div>
-                          <div><dt>Delta Coalescer</dt><dd>100 ms flush window · 32 KiB wire chunks</dd></div>
-                          <div><dt>Priority Preemption</dt><dd>4 slots (1/thread) · P0 newest 8 Turns preempt P2/P3</dd></div>
-                          <div><dt>Codex Native Quantum</dt><dd>1 Item per RPC keeps interactive Turns unblocked</dd></div>
-                          <div><dt>Transport QoS</dt><dd>4 FIFO Core lanes · RTT-paced 64–512 KiB bulk window</dd></div>
-                        </dl>
-                      </div>
+                <div class="nodus-sync-split">
+                  <figure class="nodus-phone-card nodus-phone-card-lg">
+                    <div class="nodus-phone-bezel">
+                      <img src="/project-homepage/nodus/ui-thread.webp" alt="Nodus live thread operations view displaying 31 reasoning, shell command, file read, and file edit operations inside a single active Turn" width="660" height="1434" loading="lazy" decoding="async">
                     </div>
+                  </figure>
+                  <div class="nodus-sync-notes">
+                    <h3>Latest Turn first. Zero blank screens.</h3>
+                    <dl class="nodus-spec-list">
+                      <div><dt>Latest-Turn Open</dt><dd><code>page_limit = 1</code> · 512-frame / 8 MiB replay ring</dd></div>
+                      <div><dt>Delta Coalescer</dt><dd>100 ms flush window · 32 KiB wire chunks</dd></div>
+                      <div><dt>Priority Preemption</dt><dd>4 slots (1/thread) · P0 newest 8 Turns preempt P2/P3</dd></div>
+                      <div><dt>Codex Native Quantum</dt><dd>1 Item per RPC keeps interactive Turns unblocked</dd></div>
+                      <div><dt>Transport QoS</dt><dd>4 FIFO Core lanes · RTT-paced 64–512 KiB bulk window</dd></div>
+                    </dl>
                   </div>
                 </div>
 
@@ -573,17 +574,15 @@ export function renderNodusDetail(project) {
               <p class="nodus-eyebrow">02 · Mobile UI, Fleet &amp; Control Plane</p>
               <h2 id="part-2-title" class="nodus-section-title">Calm iOS 27 ergonomics backed by private distributed systems</h2>
             </div>
-            <div class="nodus-rail-nav" aria-label="Scroll UI gallery">
-              <button type="button" class="nodus-rail-btn" data-rail-prev="ui-rail" aria-label="Previous UI screen">←</button>
-              <button type="button" class="nodus-rail-btn" data-rail-next="ui-rail" aria-label="Next UI screen">→</button>
-            </div>
           </div>
         </div>
 
-        <div class="nodus-h-rail" id="ui-rail" tabindex="0" aria-label="Nodus UI static and dynamic showcase">
+        <div class="nodus-gallery-track" data-diagram-track>
+          <div id="ui-rail" data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="Nodus UI static and dynamic showcase">
+            <div class="nodus-h-rail">
             <article class="nodus-phone-tile nodus-phone-tile-live">
               <div class="nodus-phone-bezel">
-                <video data-src="/project-homepage/nodus/demo-ui-motion.mp4" poster="/project-homepage/nodus/demo-ui-motion.webp" width="660" height="1434" muted loop playsinline preload="none" aria-label="Live interaction demo of Nodus conversation and discrete model and reasoning slider"></video>
+                <video data-src="/project-homepage/nodus/demo-ui-motion.mp4" poster="/project-homepage/nodus/demo-ui-motion.webp" width="828" height="1800" muted loop playsinline preload="none" aria-label="Live interaction demo of Nodus conversation and discrete model and reasoning slider"></video>
               </div>
               <div class="nodus-tile-meta">
                 <span class="nodus-tile-badge">Live Motion</span>
@@ -646,6 +645,8 @@ export function renderNodusDetail(project) {
                 <p>One control surface for auto-renewing credentials, Shared <code>AGENTS.md</code>, Voice, and Module Health.</p>
               </div>
             </article>
+            </div>
+          </div>
         </div>
 
         <div class="nodus-container">
@@ -682,18 +683,16 @@ export function renderNodusDetail(project) {
               <p class="nodus-eyebrow">03 · Event Stream &amp; Tokenized Projects</p>
               <h2 id="part-3-title" class="nodus-section-title">Follow what every agent is doing—without reading raw code</h2>
             </div>
-            <div class="nodus-rail-nav" aria-label="Scroll Event and Project demos">
-              <button type="button" class="nodus-rail-btn" data-rail-prev="hub-rail" aria-label="Previous Hub panel">←</button>
-              <button type="button" class="nodus-rail-btn" data-rail-next="hub-rail" aria-label="Next Hub panel">→</button>
-            </div>
           </div>
         </div>
 
-        <div class="nodus-h-rail nodus-hub-rail" id="hub-rail" tabindex="0" aria-label="Event Stream and Project Management interactive demos">
+        <div class="nodus-gallery-track" data-diagram-track>
+          <div id="hub-rail" data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="Event Stream and Project Management interactive demos">
+            <div class="nodus-h-rail nodus-hub-rail">
             <!-- Panel 1: Dynamic Event Stream Video -->
             <article class="nodus-hub-card nodus-hub-card-phone">
               <div class="nodus-phone-bezel">
-                <video data-src="/project-homepage/nodus/demo-events.mp4" poster="/project-homepage/nodus/demo-events.webp" width="660" height="1434" muted loop playsinline preload="none" aria-label="Live Nodus Event Hub stream showing 3-tier User, Agent, and Subagent progress across Auvren, Nodus, and Viarc with long-press Thread Focus"></video>
+                <video data-src="/project-homepage/nodus/demo-events.mp4" poster="/project-homepage/nodus/demo-events.webp" width="828" height="1800" muted loop playsinline preload="none" aria-label="Live Nodus Event Hub stream showing 3-tier User, Agent, and Subagent progress across Auvren, Nodus, and Viarc with long-press Thread Focus"></video>
               </div>
               <div class="nodus-tile-meta">
                 <span class="nodus-tile-badge">Dynamic · Event Stream</span>
@@ -716,6 +715,8 @@ export function renderNodusDetail(project) {
             <article class="nodus-hub-card nodus-hub-card-wide">
               ${renderTokenModulePanels()}
             </article>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -725,9 +726,9 @@ export function renderNodusDetail(project) {
           <div class="nodus-split-demo">
             <div class="nodus-split-copy">
               <p class="nodus-eyebrow">04 · Remote Filesystem</p>
-              <h2 id="part-4-title" class="nodus-section-title">Browse device files, S3 buckets and Google Drive</h2>
+              <h2 id="part-4-title" class="nodus-section-title">Browse device files, S3 buckets and Cloud Drive</h2>
               <dl class="nodus-spec-list">
-                <div><dt>File Sources</dt><dd>Core opens local volumes, configured S3-compatible buckets and authorized Google Drive accounts through one file browser.</dd></div>
+                <div><dt>File Sources</dt><dd>Core opens local volumes, configured S3-compatible buckets and authorized cloud drives through one file browser.</dd></div>
                 <div><dt>61.8% Miller Columns</dt><dd>Keeps the parent column visible on the left; the Liquid Glass path pill switches siblings in one tap</dd></div>
                 <div><dt>On-Demand Thumbnails</dt><dd>128 px / 48 KiB server previews (Quick Look, Windows Shell, PDF, FFmpeg) cached by file revision</dd></div>
                 <div><dt>Native Readers</dt><dd>Quick Look, syntax-highlighted code, MarkdownUI, CSV tables, AVPlayer range streaming, ZIP, and Readium EPUB</dd></div>
@@ -759,7 +760,7 @@ export function renderNodusDetail(project) {
                 <div><dt>Every Source Unified</dt><dd>Codex rollouts + Zstd NAS archives, Claude SDK transcripts, Antigravity SQLite, and Orvia OpenAI API calls</dd></div>
                 <div><dt>Cache &amp; Reasoning Split</dt><dd>Separates inclusive input, cached input, cache writes, output, and reasoning tokens with zero double-counting</dd></div>
                 <div><dt>Usage · Detail · Account</dt><dd>Activity trends, Pulse heatmap, 25-model rankings, per-request cost rows linking straight back to the Thread, plus live quotas</dd></div>
-                <div><dt>Resilient Ingestion</dt><dd>Sealed 8 MiB WAL cursors isolate bad rows via binary subdivision so live accounting never stalls</dd></div>
+                <div><dt>Resilient Ingestion</dt><dd>The collector commits usage observations to its local delivery WAL before advancing the source cursor. Acknowledged batches can then leave the queue.</dd></div>
               </dl>
             </div>
           </div>

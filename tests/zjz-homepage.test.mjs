@@ -260,9 +260,9 @@ test('detail pages render full-scale diagrams and images without click-to-enlarg
   }
 });
 
-test('detail flowcharts each have a focusable pan region on their own scroll track', async () => {
+test('detail flowcharts and Nodus demo galleries use focusable timeline tracks', async () => {
   const tracks = {
-    logos: 1, nodus: 3, auvren: 1, 'manitoba-student-archives': 4,
+    logos: 1, nodus: 5, auvren: 1, 'manitoba-student-archives': 4,
     viarc: 1, 'ios-ota': 1, cartofolio: 1, 'swiftui-ios': 1, cards: 1, rag: 1,
   };
   for (const [slug, count] of Object.entries(tracks)) {
@@ -724,9 +724,17 @@ test('project diagrams ship OpenAI Sans and natural-width labels', async () => {
   }
   const spec = JSON.parse(await readFile(new URL('../docs/operations/nodus-architecture.archify.json', import.meta.url)));
   const edges = new Set(spec.connections.map(edge => edge.from + '>' + edge.to));
-  for (const edge of ['nodus_core>files', 'files>volumes', 'files>s3', 'files>drive', 'durable_wal>sealed_wal',
-    'sealed_wal>archives', 'archived_sessions>archives', 'archives>nas']) assert.ok(edges.has(edge), edge);
+  for (const edge of ['nodus_core>files', 'files>volumes', 'files>s3', 'files>drive', 'nodus_core>action_journal', 'history>event_wal',
+    'history>usage_wal', 'claude_rt>session_wal', 'session_wal>archives', 'archived_sessions>archives', 'archives>nas']) assert.ok(edges.has(edge), edge);
   assert.ok(!edges.has('files>archives'));
+  const page = await (await fetchPage('/projects/nodus/')).text();
+  assert.doesNotMatch(page, /data-rail-prev|data-rail-next|>Durable WAL</);
+  for (const id of ['ui-rail', 'hub-rail']) assert.ok(page.includes('id="' + id + '" data-diagram-pin data-diagram-pan'));
+  const journals = spec.boundaries.find(group => group.label === 'Device Journals').wraps;
+  assert.deepEqual(journals, ['action_journal', 'event_wal', 'usage_wal', 'session_wal']);
+  const nodes = new Map(spec.components.map(node => [node.id, node]));
+  assert.equal(new Set(journals.map(id => nodes.get(id).pos[1])).size, 1);
+  assert.deepEqual(['files', 'drive', 'archives'].map(id => nodes.get(id).label), ['Files System', 'Cloud Drive', 'Session Archive']);
 });
 
 test('the Nodus app architecture section loads its inline overview and retains a standalone direct route', async () => {

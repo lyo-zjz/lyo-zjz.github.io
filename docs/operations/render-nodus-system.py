@@ -1,5 +1,5 @@
 # /// script
-# dependencies = ["pillow==13.0.0"]
+# dependencies = ["pillow==13.0.0", "fonttools[woff]==4.69.1"]
 # ///
 """Prepare the inline system map and its viewer from the Archify render of the Nodus spec."""
 import base64
@@ -10,7 +10,8 @@ import sys
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
-from PIL import Image
+from PIL import Image, ImageFont
+from fontTools.ttLib import TTFont
 
 public = Path(__file__).resolve().parents[2] / "src/public/project-homepage"
 viewer = Path(sys.argv[1]).read_text()
@@ -39,6 +40,24 @@ for node in graph.findall('g[@data-node-id]'):
         level = label.get("data-detail")
         label.set("font-size", "13" if level == "fine" else "14" if level == "context" else "18")
     key = node.get("data-node-id")
+    if len(node.findall("text")) == 3:
+        # Center the complete caption by its visible glyphs, including the smaller tag.
+        lines = []
+        for label in node.findall("text"):
+            weight = "semibold" if label.get("data-node-label") is not None else "regular"
+            font = TTFont(public / f"openai-sans-v2-{weight}.woff2")
+            font.flavor = None
+            buf = io.BytesIO()
+            font.save(buf)
+            face = ImageFont.truetype(io.BytesIO(buf.getvalue()), int(label.get("font-size")) * 4)
+            _, top, _, bottom = face.getbbox(label.text, anchor="ls")
+            lines.append((label, top / 4, bottom / 4))
+        gap = 4
+        height_used = sum(bottom-top for _, top, bottom in lines) + gap * (len(lines)-1)
+        y = float(rect.get("y")) + (float(rect.get("height")) - height_used) / 2
+        for label, top, bottom in lines:
+            label.set("y", str(y - top))
+            y += bottom - top + gap
     if key in ("ios_app", "viarc_net"):
         product = "nodus" if key == "ios_app" else "viarc"
         with Image.open(public / product / "app-icon.png") as icon:

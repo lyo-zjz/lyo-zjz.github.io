@@ -382,29 +382,44 @@ html:has(.nodus-page) {
 /* ==========================================================================
    PART 01: Scroll-driven Horizontal Slide (Thread UI -> Block Cache Mermaid)
    ========================================================================== */
+.nodus-parts-root {
+  --demo-gutter: max(clamp(1.25rem, 4vw, 2.5rem), calc((100vw - 74rem) / 2 + 2.5rem));
+  --demo-gap: clamp(1.25rem, 2.5vw, 2.5rem);
+  --phone-width: clamp(16.75rem, calc((100svh - var(--bar-clearance) - 10.25rem) * .46), 18.25rem);
+  --phone-radius: 12% / 5.53%;
+}
 .nodus-sync-viewport { background: var(--surface-tint); }
-.nodus-sync-track { display: flex; align-items: center; }
-.nodus-sync-slide-ui { flex: 0 0 100%; min-width: 0; }
+.nodus-sync-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  gap: var(--demo-gap);
+  padding-inline-start: var(--demo-gutter);
+}
+.nodus-sync-split {
+  display: flex;
+  align-items: center;
+  gap: var(--demo-gap);
+}
+.nodus-phone-card { margin: 0; }
+.nodus-sync-split .nodus-phone-bezel {
+  width: min(23rem, 82vw, calc((100svh - var(--bar-clearance) - 1rem) * .46));
+  max-width: none;
+}
+.nodus-sync-notes { width: min(31rem, calc(100vw - 2.5rem)); }
+.nodus-sync-notes h3 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.75rem, 2.6vw, 2.45rem);
+  font-weight: 500;
+  letter-spacing: -.035em;
+  line-height: 1.1;
+}
+.nodus-sync-notes .nodus-spec-list { gap: clamp(.75rem, 1.5svh, 1rem); }
+.nodus-sync-notes .nodus-spec-list > div { display: block; }
+.nodus-sync-notes .nodus-spec-list dt { font-size: clamp(1rem, 1.25vw, 1.2rem); }
+.nodus-sync-notes .nodus-spec-list dd { margin-top: .16em; font-size: clamp(1rem, 1.2vw, 1.125rem); }
 .nodus-sync-slide-diagram { flex: none; background: #fff; }
 .nodus-sync-slide-diagram .flowchart-image { width: max(100vw, var(--diagram-reading-width)); }
-@media (max-width: 900px), (max-height: 42rem) {
-  .nodus-sync-track { align-items: end; }
-}
-
-.nodus-sync-split {
-  display: grid;
-  grid-template-columns: minmax(15rem, 19rem) minmax(0, 1fr);
-  gap: clamp(2.5rem, 5vw, 5rem);
-  align-items: center;
-}
-.nodus-phone-card { margin: 0; display: flex; justify-content: center; }
-.nodus-sync-notes h3 {
-  margin: 0 0 1.25rem;
-  font-size: clamp(1.45rem, 2.3vw, 1.9rem);
-  font-weight: 500;
-  letter-spacing: -0.028em;
-  line-height: 1.15;
-}
 
 .nodus-spec-list {
   margin: 0;
@@ -435,65 +450,42 @@ html:has(.nodus-page) {
 /* ==========================================================================
    Phone Bezel Framing & Horizontal Multi-Demo Rails (Part 02 & Part 03)
    ========================================================================== */
+.nodus-screen-geometry { position: absolute; pointer-events: none; }
 .nodus-phone-bezel {
   width: 100%;
-  max-width: 18.5rem;
-  aspect-ratio: 660 / 1434;
-  border-radius: 2.35rem;
-  overflow: hidden;
-  background: #ffffff;
-  border: 1px solid rgba(22, 22, 22, 0.12);
-  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.08), 0 2px 6px rgba(0, 0, 0, 0.04);
+  filter: drop-shadow(0 0 .6px rgb(0 0 0 / 20%)) drop-shadow(0 .25rem .65rem rgb(0 0 0 / 7%));
 }
-.nodus-phone-bezel img,
-.nodus-phone-bezel video {
+.nodus-phone-bezel :is(img, video) {
+  clip-path: url(#nodus-screen-outline);
   display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
 }
 .nodus-phone-bezel-feature {
-  max-width: 20rem;
+  width: min(20rem, 82vw);
   margin-inline: auto;
 }
-
-.nodus-rail-nav { display: inline-flex; gap: 0.45rem; }
-.nodus-rail-btn {
-  appearance: none;
-  width: 2.45rem;
-  height: 2.45rem;
-  border-radius: 50%;
-  border: 1px solid var(--hairline-strong);
-  background: #ffffff;
-  color: var(--ink);
-  font-size: 1rem;
-  line-height: 1;
-  cursor: pointer;
-  display: grid;
-  place-items: center;
-  transition: background-color 160ms ease, border-color 160ms ease;
+.nodus-gallery-track [data-diagram-pan] {
+  top: var(--bar-clearance);
+  background: transparent;
 }
-.nodus-rail-btn:hover { background: var(--surface-tint); border-color: var(--ink); }
-
 .nodus-h-rail {
-  width: 100%;
-  box-sizing: border-box;
+  width: max-content;
+  min-width: 100%;
   display: flex;
   align-items: flex-start;
-  gap: clamp(1.75rem, 3vw, 2.75rem);
-  overflow-x: auto;
-  scroll-snap-type: x proximity;
-  padding: 0.5rem max(clamp(1.25rem, 4vw, 2.5rem), calc((100vw - 74rem) / 2 + clamp(1.25rem, 4vw, 2.5rem))) 1.25rem;
-  scrollbar-width: none;
+  gap: var(--demo-gap);
+  padding: .65rem var(--demo-gutter) 1rem;
 }
-.nodus-h-rail::-webkit-scrollbar { display: none; }
-
-.nodus-phone-tile {
-  flex: 0 0 18.25rem;
-  scroll-snap-align: start;
+.nodus-phone-tile, .nodus-hub-card {
+  flex: none;
   display: flex;
   flex-direction: column;
-  gap: 1.1rem;
+  gap: 1rem;
+}
+.nodus-phone-tile, .nodus-hub-card-phone {
+  width: min(var(--phone-width), 79vw);
 }
 .nodus-tile-meta { display: flex; flex-direction: column; gap: 0.35rem; }
 .nodus-tile-badge {
@@ -517,22 +509,13 @@ html:has(.nodus-page) {
 /* ==========================================================================
    PART 03: Event Hub + Simulated Project UI (80% / 83% Pulse) + Token Model
    ========================================================================== */
-.nodus-hub-card {
-  scroll-snap-align: start;
-  display: flex;
-  flex-direction: column;
-  gap: 1.1rem;
-}
-.nodus-hub-card-phone { flex: 0 0 19.5rem; align-items: center; }
-.nodus-hub-card-phone .nodus-tile-meta { width: 100%; }
-.nodus-hub-card-wide { flex: 0 0 min(38rem, 86vw); }
+.nodus-hub-card-wide { width: min(38rem, 86vw); }
 
 /* Simulated iPhone Project UI (matches ProjectOptionAView / ProjectDemoTokens.swift) */
 .nodus-sim-phone {
   width: 100%;
-  max-width: 18.5rem;
   aspect-ratio: 660 / 1434;
-  border-radius: 2.35rem;
+  border-radius: var(--phone-radius);
   overflow: hidden;
   background: #ffffff;
   border: 1px solid rgba(22, 22, 22, 0.12);
@@ -970,7 +953,6 @@ html:has(.nodus-page) {
 }
 @media (max-width: 900px) {
   .nodus-editorial-grid { grid-template-columns: 1fr; gap: 1.75rem; }
-  .nodus-sync-split { grid-template-columns: 1fr; }
   .nodus-split-demo,
   .nodus-split-demo-reverse { grid-template-columns: 1fr; gap: 2rem; }
   .nodus-split-demo-reverse .nodus-split-media { order: 2; }
@@ -978,9 +960,22 @@ html:has(.nodus-page) {
 }
 @media (max-width: 640px) {
   .nodus-sys-grid { grid-template-columns: 1fr; gap: 1.5rem; }
-  .nodus-phone-tile { flex: 0 0 16.75rem; }
-  .nodus-hub-card-phone { flex: 0 0 18.5rem; }
-  .nodus-hub-card-wide { flex: 0 0 88vw; }
+  .nodus-sync-notes { width: calc(100vw - 2 * var(--demo-gutter)); }
 }
 
 .nodus-page :is(code, pre, kbd, samp, button) { font-family: inherit; }
+
+@media (orientation: landscape) and (max-height: 36rem) {
+  .nodus-phone-tile, .nodus-hub-card-phone {
+    width: auto;
+    flex-direction: row;
+    align-items: center;
+  }
+  .nodus-h-rail .nodus-phone-bezel {
+    width: calc((100svh - var(--bar-clearance) - 2rem) * .46);
+  }
+  .nodus-h-rail .nodus-tile-meta { width: min(17rem, 32vw); }
+  .nodus-h-rail .nodus-sim-phone { width: 18.25rem; zoom: .46; }
+  .nodus-sync-notes { width: 32rem; }
+  .nodus-sync-notes .nodus-spec-list > div { display: grid; grid-template-columns: 9.5rem 1fr; }
+}

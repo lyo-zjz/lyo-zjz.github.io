@@ -1,17 +1,5 @@
 import './editorial-detail.mjs';
 
-// 3. Horizontal gallery buttons (Part 02 & Part 03)
-for (const btn of document.querySelectorAll('[data-rail-prev], [data-rail-next]')) {
-  btn.addEventListener('click', () => {
-    const isNext = 'railNext' in btn.dataset;
-    const railId = isNext ? btn.dataset.railNext : btn.dataset.railPrev;
-    const rail = document.getElementById(railId);
-    if (!rail) return;
-    const delta = Math.max(280, Math.round(rail.clientWidth * 0.68));
-    rail.scrollBy({ left: isNext ? delta : -delta, behavior: 'smooth' });
-  });
-}
-
 // 4. Interactive Simulated Project UI (Ring spotlight + Git Pulse range switcher)
 const simPhone = document.getElementById('nodus-project-sim');
 const simPct = document.getElementById('sim-rings-pct');

@@ -8,6 +8,7 @@ function enableDirectPan(frame) {
   let drag;
   frame.addEventListener('pointerdown', event => {
     if (event.pointerType !== 'mouse' || event.button !== 0 || frame.scrollWidth <= frame.clientWidth) return;
+    if (event.target.closest('button, a, input, select, textarea')) return;
     drag = { x: event.clientX, left: frame.scrollLeft };
   });
   frame.addEventListener('pointermove', event => {
@@ -22,6 +23,7 @@ function enableDirectPan(frame) {
     frame.addEventListener(type, () => { drag = null; });
   }
   frame.addEventListener('keydown', event => {
+    if (event.target !== frame) return;
     if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
     if (frame.scrollWidth <= frame.clientWidth) return;
     event.preventDefault();
