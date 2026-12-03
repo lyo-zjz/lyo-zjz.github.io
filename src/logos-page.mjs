@@ -479,13 +479,15 @@ export function renderLogosDetail(project) {
             <p class="logos-section-desc">From monthly 1.3M+ consolidated web discovery through confidence-ordered cross-validation, deterministic manufacturing, and Workspace Preview review that upgrades the Markdown rulebook.</p>
           </div>
         </div>
+      </div>
 
-        <div class="logos-workflow-frame">
-          <button type="button" class="logos-workflow-trigger" id="logos-workflow-zoom" aria-label="Open Logos workflow architecture diagram at full size" aria-haspopup="dialog">
-            <img class="logos-workflow-svg" src="/project-homepage/project-logos-workflow.svg" alt="Logos four-stage workflow architecture showing monthly 1.3M+ consolidated global web catalog, confidence-ranked multi-source discovery and cross-validation, agentic taxonomy and deterministic rendering engine, and human-in-the-loop Workspace Preview with Markdown specification evolution" width="1680" height="945" loading="lazy" decoding="async">
-          </button>
-        </div>
+      <div class="logos-workflow-frame">
+        <button type="button" class="logos-workflow-trigger" id="logos-workflow-zoom" aria-label="Open Logos workflow architecture diagram at full size" aria-haspopup="dialog">
+          <img class="logos-workflow-svg" src="/project-homepage/project-logos-workflow.svg" alt="Logos four-stage workflow architecture showing monthly 1.3M+ consolidated global web catalog, confidence-ranked multi-source discovery and cross-validation, agentic taxonomy and deterministic rendering engine, and human-in-the-loop Workspace Preview with Markdown specification evolution" width="2280" height="840" loading="lazy" decoding="async">
+        </button>
+      </div>
 
+      <div class="logos-container">
         <ol class="logos-stage-list">
           <li class="logos-stage-item">
             <span class="logos-stage-num">01</span>
@@ -528,7 +530,7 @@ export function renderLogosDetail(project) {
       <button type="button" class="diagram-close" id="logos-lightbox-close" aria-label="Close diagram">Close</button>
     </div>
     <div class="logos-lightbox-stage">
-      <img src="/project-homepage/project-logos-workflow.svg" alt="Logos workflow architecture full view" width="1680" height="945">
+      <img src="/project-homepage/project-logos-workflow.svg" alt="Logos workflow architecture full view" width="2280" height="840">
     </div>
   </dialog>
 

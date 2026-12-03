@@ -487,29 +487,31 @@ export function renderNodusDetail(project) {
           <div>
             <p class="nodus-eyebrow">02 · System Architecture</p>
             <h2 id="arch-title" class="nodus-section-title">Direct mobile control over native harnesses and independent authorities</h2>
-            <p class="nodus-section-desc">iPhone sessions terminate TLS directly at the selected personal compute host over Tailscale LyoNet, while authenticated Chicago PostgreSQL and Garage S3 authorities track Fleet manifests, Shared rules and OAuth, live Events, financial Usage, and Orvia project audits.</p>
+            <p class="nodus-section-desc">Mobile sessions authenticate and connect directly to the user-assigned compute host over an encrypted private network, running native coding harnesses through a durable local loop while a centralized cloud server coordinates device management, shared rules, iOS OTA, event streaming, project tracking, and usage ledgers.</p>
           </div>
           <a class="nodus-btn nodus-btn-secondary" href="${nodusSystemMap}?theme=light">Explore interactive map <span aria-hidden="true">↗</span></a>
         </div>
+      </div>
 
-        <div class="nodus-arch-stage">
-          <button type="button" class="nodus-diagram-trigger nodus-arch-trigger" data-lightbox-src="${nodusSystemArchDiagram}" data-lightbox-title="Nodus System Architecture" aria-haspopup="dialog" aria-label="Open full-size Nodus System Architecture diagram">
-            <img src="${nodusSystemArchDiagram}" alt="Nodus System Architecture: Nodus iOS 27 connects directly over Viarc LyoNet Tailscale mesh to Nodus Core on the selected compute host (Mac mini, MacBook Air, Win GPU, or Oracle Linux), routing into Codex Gateway, Claude Runtime, Antigravity ACP, and Files & NAS Archives, while Viarc Ingress bridges authenticated Oracle Chicago PostgreSQL and Garage S3 authorities for Fleet, Shared, Event, Usage, Orvia, and APN/OTA." width="1738" height="868" decoding="async">
-          </button>
-        </div>
+      <div class="nodus-arch-stage">
+        <button type="button" class="nodus-diagram-trigger nodus-arch-trigger" data-lightbox-src="${nodusSystemArchDiagram}" data-lightbox-title="Nodus System Architecture" aria-haspopup="dialog" aria-label="Open full-size Nodus System Architecture diagram">
+          <img src="${nodusSystemArchDiagram}" alt="Nodus System Architecture: Nodus mobile client authenticates and connects directly over a Private Network to Core on the user-assigned Distributed Compute host, routing commands through Command &amp; Guard (FIFO Priority Lanes and Writer Gate) into Native Harnesses (Codex, Claude Code, Antigravity) and back through Durability &amp; Sync (Durable WAL and Turn Sync &amp; Cache), alongside Files &amp; Archives and a Centralized Service Cloud Server via API Gateway for Device Management, Shared rules/skills/credentials, iOS OTA, Event Stream, Project Tracker, and Usage Ledger." width="2070" height="1000" decoding="async">
+        </button>
+      </div>
 
+      <div class="nodus-container">
         <div class="nodus-arch-footnotes">
           <div>
             <strong>Direct Private Control</strong>
-            <p>iPhone connects directly to the selected machine’s <code>lyo-nodus-core</code> over Viarc Tailscale LyoNet (<code>127.0.0.1:8791</code>)—zero central execution relay.</p>
+            <p>The mobile client connects directly to <code>Core</code> on the user-assigned compute host over an encrypted private network—zero central execution relay.</p>
           </div>
           <div>
-            <strong>Native Multi-Harness Execution</strong>
-            <p>Core routes each Thread to singleton <code>Codex Gateway</code>, pinned <code>Claude Runtime</code>, or <code>Antigravity ACP</code> with <code>WriterGate</code> and 4 FIFO lanes.</p>
+            <strong>Dual-Channel Execution Loop</strong>
+            <p>Outbound commands pass through <code>FIFO Priority Lanes</code> and <code>Writer Gate</code> into native <code>Codex</code>, <code>Claude Code</code>, and <code>Antigravity</code> harnesses; responses return via <code>Durable WAL</code> and <code>Turn Sync &amp; Cache</code>.</p>
           </div>
           <div>
-            <strong>Independent Chicago Authorities</strong>
-            <p>Authenticated <code>viarc.lyo.dev</code> ingress fronts separate PostgreSQL 16 and Garage S3 stores for Fleet manifests, Shared rules/OAuth, Events, Usage, and Orvia.</p>
+            <strong>Centralized Cloud Services</strong>
+            <p>An authenticated <code>API Gateway</code> connects clients and compute hosts to Cloud Server services for <code>Device Management</code>, <code>Shared</code> sync, <code>iOS OTA</code>, <code>Event Stream</code>, <code>Project Tracker</code>, and <code>Usage Ledger</code>.</p>
           </div>
         </div>
       </div>

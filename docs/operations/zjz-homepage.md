@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.20.4
+Document version: 3.21.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Source and delivery ownership
@@ -250,14 +250,18 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   Isolation & Independent 3-Witness Proof** (inward low-gradient walk + convex
   hull span reconstruction to decouple fields from internal marks, independent
   full-bleed field expansion with hole closing, and post-render 3-witness Proof).
-- **Animated Four-Stage Workflow Diagram (`#workflow`)**: Author
-  `docs/operations/logos-workflow.mmd` and its full-bleed 16:9 Notion-monochrome
-  animated SVG `/project-homepage/project-logos-workflow.svg` (`viewBox="0 0 1680 945"`,
-  `dur="18s"` SMIL flow pulses, exact visual sibling of `project-rag.svg` and
-  topology-verified in `tests/zjz-homepage.test.mjs`). Cover all four stages:
-  `01 / Monthly 1.3M+ Global Catalog`, `02 / Confidence-Ranked Discovery +
-  Cross-Validation`, `03 / Agentic Taxonomy + Deterministic Engine v5.174`, and
-  `04 / Human-in-the-Loop Preview + Markdown Evolution`.
+- **Full-Bleed Horizontal Notion-Style Workflow Diagram (`#workflow`)**: Author
+  `docs/operations/logos-workflow.mmd` and its panoramic left-to-right pure
+  Notion-monochrome SVG `/project-homepage/project-logos-workflow.svg`
+  (`viewBox="0 0 2280 840"`, sharp `rx="0"` `#eeeeee / #999999` vertically
+  centered nodes, bare centered stage titles on `#fcfcfc / #888888` frames,
+  `dur="18s"` flow pulse, topology-verified in `tests/zjz-homepage.test.mjs`).
+  Render `#workflow` edge-to-edge across the full viewport width (`100vw`) with
+  no outer bordered container card, matching the homepage timeline cadence,
+  spanning all four stages left to right: `01 / Monthly 1.3M+ Global Catalog`,
+  `02 / Confidence-Ranked Discovery + Cross-Validation`, `03 / Deterministic
+  Render + Optical Calibration Engine`, and `04 / Human-in-the-Loop Preview +
+  Markdown Evolution`.
 
 ### Nodus project detail page
 
@@ -309,29 +313,31 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   the manifest in that directory. When the Archify runtime changes, update
   its two script hashes in `src/handler.mjs`. The diagram opens
   without third-party assets. The page loads its vector preview lazily.
-- **Source-Backed Archify System Architecture (`#architecture`)**: Replace the
-  superseded radial neural-cell graph (`src/nodus-neural-graph.mjs`, removed)
-  in `#architecture` with a source-backed **Archify 3.3.4** system architecture
-  diagram authored from the live Nodus repository
+- **Full-Bleed Horizontal Notion-Style System Architecture (`#architecture`)**:
+  Render the source-backed **Archify 3.3.4** system architecture
   (`docs/operations/nodus-architecture.archify.json`, pinned to Nodus commit
-  `5abe9da9ed9e97e93290c120014cc6cb1801145f` with 28 verified source ranges).
-  Apply the custom ZJZ / Nodus light-editorial palette (`#ffffff` canvas,
-  `#f8f8f6` alabaster deployment boundaries, `#161616` obsidian primary control
-  path, `#3f4859` deep slate security/mesh nodes, and subtle Nodus Concentric
-  Telemetry accents: `#5463f0` Indigo, `#1e9662` Emerald, `#854bd0` Orchid, and
-  `#cc7410` Amber) instead of Archify's stock dark neon or parchment palettes.
-  Ship the baked, Camo-safe standalone SVG directly at
-  `/project-homepage/project-nodus-arch.svg` (rendered inside a click-to-zoom
-  lightbox trigger without a boxed expand icon) alongside the matching
-  custom-palette interactive Archify HTML viewer at
-  `/project-homepage/nodus/system-architecture.html` (linked via
-  `Explore interactive map ↗` with `?theme=light` and protected by the same
-  strict two-script SHA-256 CSP policy in `src/handler.mjs`). Hydrate a fresh
-  checkout's `system-architecture.html` from
-  `docs/operations/nodus-system-architecture.sha256` into
-  `src/public/project-homepage/nodus/`. Three concise footnotes below the stage
-  summarize Direct Private Control, Native Multi-Harness Execution, and
-  Independent Chicago Authorities.
+  `5abe9da9ed9e97e93290c120014cc6cb1801145f` with 34 verified source ranges) in
+  a spacious, panoramic left-to-right **pure Notion Mermaid monochrome** style
+  (`#ffffff` canvas, sharp `rx="0"` `#eeeeee / #999999` vertically centered
+  nodes, bare top-centered frame titles on `#fcfcfc / #888888` regions,
+  `#666666` orthogonal protocol-labeled connectors, and authentic Apple iOS
+  superellipse squircle icons on `Nodus` and `Private Network`). Use universal
+  engineering naming throughout (`Authentication`, `Nodus`, `Private Network`,
+  `API Gateway`, `Distributed Compute · User-Assigned Host`, `Core`, `Files &
+  Archives`, `Command & Guard` [`FIFO Priority Lanes` → `Writer Gate`], `Native
+  Harnesses` [`Codex`, `Claude Code`, `Antigravity`], `Durability & Sync`
+  [`Durable WAL` → `Turn Sync & Cache`], and `Centralized Service: Cloud Server`
+  [`Device Management`, `Shared`, `iOS OTA`, `Event Stream`, `Project Tracker`,
+  `Usage Ledger`]). Expand the baked SVG
+  (`/project-homepage/project-nodus-arch.svg`) edge-to-edge across the full
+  viewport width (`100vw`) with no outer bordered container card (clickable for
+  full-screen lightbox zoom without a boxed expand icon), alongside the matching
+  interactive Archify HTML viewer at
+  `/project-homepage/nodus/system-architecture.html` (`Explore interactive map
+  ↗` with `?theme=light`, strict two-script SHA-256 CSP, hydrated via
+  `docs/operations/nodus-system-architecture.sha256`). Three concise universal
+  footnotes below summarize Direct Private Control, Dual-Channel Execution Loop,
+  and Centralized Cloud Services.
 - **Five Vertical Systems with Horizontal Multi-Demo Stages (`#systems`)**: Stack
   five vertical core system walkthroughs where multi-demo sections glide horizontally:
   1. **Part 01 — Thread Runtime Sync & Per-Turn Block Caching**: Desktop

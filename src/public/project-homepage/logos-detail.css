@@ -649,17 +649,19 @@ html:has(.logos-page) {
 /* Workflow diagram & 4-stage strip */
 .logos-workflow-frame {
   position: relative;
-  border-radius: 1.125rem;
-  border: 1px solid var(--hairline-strong);
+  width: 100%;
   background: #ffffff;
-  overflow: hidden;
-  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.045);
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
 }
+.logos-workflow-frame::-webkit-scrollbar { display: none; }
 .logos-workflow-trigger {
   position: relative;
   display: block;
-  width: 100%;
-  padding: 0;
+  width: max(100%, 68rem);
+  box-sizing: border-box;
+  padding: clamp(0.5rem, 1.4vw, 1.25rem) clamp(0.75rem, 2vw, 2rem);
   border: 0;
   background: #ffffff;
   cursor: zoom-in;

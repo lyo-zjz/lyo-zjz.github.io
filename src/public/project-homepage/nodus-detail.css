@@ -361,10 +361,8 @@ html:has(.nodus-page) {
    Source-Backed Archify System Architecture (#architecture)
    ========================================================================== */
 .nodus-arch-stage {
-  border-radius: 1.25rem;
-  border: 1px solid var(--hairline-strong);
+  width: 100%;
   background: #ffffff;
-  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.045);
   overflow-x: auto;
   overflow-y: hidden;
   scrollbar-width: none;
@@ -388,15 +386,14 @@ html:has(.nodus-page) {
   object-fit: contain;
 }
 .nodus-arch-trigger {
-  width: max-content;
-  min-width: 100%;
+  width: max(100%, 64rem);
   height: auto;
-  padding: clamp(0.5rem, 1.5vw, 1.1rem);
+  box-sizing: border-box;
+  padding: clamp(0.5rem, 1.4vw, 1.25rem) clamp(0.75rem, 2vw, 2rem);
 }
 .nodus-arch-trigger img {
   height: auto;
   width: 100%;
-  min-width: 48rem;
 }
 .nodus-diagram-trigger:focus-visible { outline: 2px solid var(--ink); outline-offset: -3px; }
 

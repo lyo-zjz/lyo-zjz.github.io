@@ -246,8 +246,11 @@ test('RAG serves the full 16:9 diagram with the supplied Mermaid topology', asyn
 test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and Mermaid-matched animated workflow', async () => {
   const mermaid = await readFile(new URL('../docs/operations/logos-workflow.mmd', import.meta.url), 'utf8');
   const svg = mediaBytes.get(logosWorkflowDiagram).body.toString();
-  assert.match(svg, /viewBox="0 0 1680 945"/);
+  assert.match(svg, /viewBox="0 0 2280 840"/);
   assert.match(svg, /dur="18s"/);
+  assert.match(svg, /#eeeeee/i, 'Logos workflow SVG uses Notion node fill');
+  assert.match(svg, /#999999/i, 'Logos workflow SVG uses Notion node stroke');
+  assert.ok(svg.includes('rx="0"'), 'Logos workflow SVG uses sharp Notion corners');
   for (const [prefix, pattern] of [
     ['group', /^\s*subgraph (\w+)\["([^"]+)"\]/gm],
     ['node', /^\s*(\w+)\["([^"]+)"\]/gm],
@@ -346,9 +349,10 @@ test('Nodus detail serves scroll-zoom architecture, 5 parts, simulated 80%/83% P
   assert.doesNotMatch(html, /id="nodus-neural-svg"/, 'superseded radial neural graph is removed');
   const archSpec = JSON.parse(await readFile(new URL('../docs/operations/nodus-architecture.archify.json', import.meta.url), 'utf8'));
   const archSvg = mediaBytes.get(nodusSystemArchDiagram).body.toString();
-  assert.match(archSvg, /data-quality-profile="showcase"/);
+  assert.match(archSvg, /data-quality-profile="standard"/);
   assert.doesNotMatch(archSvg, /<script\b/i, 'baked Archify system SVG carries no scripts');
-  assert.ok(archSvg.includes('#5463f0') && archSvg.includes('#3f4859'), 'Archify SVG uses custom ZJZ editorial palette');
+  assert.ok(archSvg.includes('#eeeeee') && archSvg.includes('#999999') && archSvg.includes('rx="0"'), 'Archify SVG uses pure Notion monochrome styling');
+  assert.doesNotMatch(archSvg, /viarc\.lyo\.dev|Oracle Chicago|127\.0\.0\.1:8791/i, 'Archify SVG uses universal engineering naming');
   for (const component of archSpec.components) {
     assert.ok(archSvg.includes(`data-node-id="${component.id}"`), `Archify SVG contains ${component.id}`);
   }
