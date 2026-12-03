@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.35.3
+Document version: 3.35.4
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -389,45 +389,22 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   tiers and published coverage, followed by three motivation bullets. The
   Golden-Ratio Ladder metric lists all five published ratios below its eighth-root
   step symbol; it shares the tier data with the Engine figure.
-- **Branching Catalog & References Mind-Maps (`#taxonomy`)**: Present two clean
-  light-surface horizontal branching mind-maps with non-black white root nodes,
-  preserving the `φ` golden-ratio tier indicators while omitting internal
-  standard build numbers:
-  (1) `Catalog` ordered `Lockup` (`Horizontal Lockup`, `Vertical Lockup`) →
-  `Pictorial` → `Lettermark` → `Wordmark` → `Contained` (`Symbol`, `Lettermark`,
-  `Wordmark`) → `Emblem` → `Alternative` (`Monochrome`, `Others`), displaying
-  authentic raw transparent-background Workspace SVG candidates bundled under
-  `/project-homepage/logos-catalog/` directly on clean white leaf nodes with
-  no grey backing box (TikTok transparent horizontal & vertical lockups, YouTube
-  official transparent pictorial, Netflix lettermark, Sony wordmark, Airbnb /
-  Adobe / Ford contained marks, and the UPS shield), and (2) a compact
-  `References` tree branching into `Site Favicon`, `Apple Touch Icon`, and
-  `Store App Icons`. Place each classification label first and its sample artwork to the right.
-  Center the sample rows within each panel. Their right half starts at the
-  panel midpoint; this is the common left edge of the Catalog and References
-  artwork. Leave a 0.625rem gutter on the label side. Frame padded source vectors to their painted
-  bounds in the example viewport, preserving the source paths. Use brand names
-  as accessible image names only. The
-  reference leaves each show an actual Wikipedia icon from its corresponding
-  source. Use the portal’s declared favicon and Apple Touch Icon and the
-  iOS App Store listing (ID 324715238). The local PNG release images are
-  `wikipedia-favicon.png`, `wikipedia-touch.png` and `wikipedia-store.png`
-  under `/project-homepage/logos-catalog/`. Hydrate these release assets from
-  the same path on `https://zjz.one` and verify the tracked
-  `docs/operations/logos-reference-icons.sha256` from the catalog directory.
-  The [portal](https://www.wikipedia.org/) declares both original web icons.
-  The [App Store listing](https://apps.apple.com/us/app/wikipedia/id324715238)
-  supplies the store artwork. Keep strict `img-src 'self' data:` CSP on
-  `/project-homepage/detail-logos.html` so all bundled SVGs and the Liquid Glass
-  displacement lens load with zero external image dependencies.
-- **03 · Optical engine**. Explain the golden ratio φ, its reciprocal and the
-  ideal eighth-root step, ⁸√φ ≈ 1.061997. Draw five equal-width reference
-  canvases. Each circle's diameter divided by the canvas width must equal the
-  corresponding value from the Logos engine’s `modules/asset-pipeline/src/ratio-tiers.mjs`:
-  0.6971477, 0.7403132, 0.7861514, 0.8348278 and 0.8866518. The other two
-  illustrations cover the silhouette and the visual center of asymmetric marks.
-  My Philosophy expresses the author's preference for order and consistency
-  and the small part of the web's visual details that Logos seeks to unify.
+- **Catalog and References (`#taxonomy`)**. Show a category label at the left
+  edge of each row's first column, and left-align its example at the start of
+  the second column at the panel midpoint. The horizontal lockup is TikTok,
+  the vertical lockup is the official bright-green WhatsApp artwork, the
+  pictorial is YouTube, the lettermark is Netflix and the wordmark is Facebook.
+  Under Contained use Pictorial (Discord), Lettermark (VK) and Wordmark (Samsung).
+  Brave illustrates Emblem. Keep brand names in accessible artwork labels.
+  The References tree contains three text labels only: Site Favicon, Apple
+  Touch Icon and Store App Icons.
+- **03 · Optical engine**. Explain φ and the ideal eighth-root step, ⁸√φ.
+  Draw five equal-size reference canvases and use the precise circle-to-canvas
+  ratios from the Logos asset-pipeline tier module. List the numeric targets
+  only in the hero’s Golden-Ratio Ladder. The scale illustration and taxonomy
+  rows carry no numeric tier captions. The other two illustrations cover the
+  silhouette and the visual center of asymmetric marks. My Philosophy describes
+  the author's preference for order and consistency in favicon presentation.
 - **04 · Workflow**. Render a source-backed Archify 3.3.4 map, in the same light
   monochrome treatment as Nodus and Auvren. Preserve the four original groups,
   19 stages and their review loops: rank registry and dispatch; four discovery

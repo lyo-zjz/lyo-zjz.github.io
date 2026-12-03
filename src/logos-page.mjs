@@ -7,17 +7,14 @@ const eighthRoot = '<math aria-label="eighth root of phi" alttext="⁸√φ"><mr
 
 const CATALOG_ASSETS = {
   tiktokHorizontal: '/project-homepage/logos-catalog/tiktok-horizontal.svg',
-  tiktokVertical: '/project-homepage/logos-catalog/tiktok-vertical.svg',
+  whatsappVertical: '/project-homepage/logos-catalog/whatsapp-vertical.svg',
   youtubePictorial: '/project-homepage/logos-catalog/youtube-pictorial.svg',
   netflixLettermark: '/project-homepage/logos-catalog/netflix-lettermark.svg',
-  sonyWordmark: '/project-homepage/logos-catalog/sony-wordmark.svg',
-  airbnbContained: '/project-homepage/logos-catalog/airbnb-contained-symbol.svg',
-  adobeContained: '/project-homepage/logos-catalog/adobe-contained-lettermark.svg',
-  fordContained: '/project-homepage/logos-catalog/ford-contained-wordmark.svg',
-  upsEmblem: '/project-homepage/logos-catalog/ups-emblem.svg',
-  siteFavicon: '/project-homepage/logos-catalog/wikipedia-favicon.png',
-  appleTouchIcon: '/project-homepage/logos-catalog/wikipedia-touch.png',
-  storeAppIcon: '/project-homepage/logos-catalog/wikipedia-store.png',
+  facebookWordmark: '/project-homepage/logos-catalog/facebook-wordmark.svg',
+  discordContained: '/project-homepage/logos-catalog/discord-contained-pictorial.svg',
+  vkContained: '/project-homepage/logos-catalog/vk-contained-lettermark.svg',
+  samsungContained: '/project-homepage/logos-catalog/samsung-contained-wordmark.svg',
+  braveEmblem: '/project-homepage/logos-catalog/brave-emblem.svg',
 };
 
 export const logosWorkflowDiagram = '/project-homepage/project-logos-workflow.svg';
@@ -37,58 +34,50 @@ const TAXONOMY_TREE = [
       {
         id: 'lockup-vertical',
         label: 'Vertical Lockup',
-        tier: 'φ 0.786 / 0.740',
-        example: { name: 'TikTok', src: CATALOG_ASSETS.tiktokVertical, shape: 'square', crop: { viewBox: '133 133 610 507', width: 876.452, height: 770.853 } },
+        example: { name: 'WhatsApp', src: CATALOG_ASSETS.whatsappVertical, shape: 'square' },
       },
     ],
   },
   {
     id: 'pictorial',
     label: 'Pictorial',
-    tier: 'φ 0.786 · ↓0.740',
     example: { name: 'YouTube', src: CATALOG_ASSETS.youtubePictorial, shape: 'mark', crop: { viewBox: '102 119 397 278', width: 602.187, height: 515.868 } },
   },
   {
     id: 'lettermark',
     label: 'Lettermark',
-    tier: 'φ 0.786 · ↓0.740',
     example: { name: 'Netflix', src: CATALOG_ASSETS.netflixLettermark, shape: 'mark' },
   },
   {
     id: 'wordmark',
     label: 'Wordmark',
-    tier: 'φ 0.887',
-    example: { name: 'Sony', src: CATALOG_ASSETS.sonyWordmark, shape: 'wide' },
+    example: { name: 'Facebook', src: CATALOG_ASSETS.facebookWordmark, shape: 'wide' },
   },
   {
     id: 'contained',
     label: 'Contained',
     children: [
       {
-        id: 'contained-symbol',
-        label: 'Symbol',
-        tier: 'φ 0.740 · 0.786',
-        example: { name: 'Airbnb', src: CATALOG_ASSETS.airbnbContained, shape: 'badge' },
+        id: 'contained-pictorial',
+        label: 'Pictorial',
+        example: { name: 'Discord', src: CATALOG_ASSETS.discordContained, shape: 'badge' },
       },
       {
         id: 'contained-lettermark',
         label: 'Lettermark',
-        tier: 'φ 0.740 · 0.786',
-        example: { name: 'Adobe', src: CATALOG_ASSETS.adobeContained, shape: 'badge' },
+        example: { name: 'VK', src: CATALOG_ASSETS.vkContained, shape: 'badge' },
       },
       {
         id: 'contained-wordmark',
         label: 'Wordmark',
-        tier: 'φ 0.887',
-        example: { name: 'Ford', src: CATALOG_ASSETS.fordContained, shape: 'badge' },
+        example: { name: 'Samsung', src: CATALOG_ASSETS.samsungContained, shape: 'wide' },
       },
     ],
   },
   {
     id: 'emblem',
     label: 'Emblem',
-    tier: 'φ 0.835',
-    example: { name: 'UPS', src: CATALOG_ASSETS.upsEmblem, shape: 'mark' },
+    example: { name: 'Brave', src: CATALOG_ASSETS.braveEmblem, shape: 'mark' },
   },
   {
     id: 'alternative',
@@ -101,21 +90,9 @@ const TAXONOMY_TREE = [
 ];
 
 const REFERENCE_TREE = [
-  {
-    id: 'site-favicon',
-    label: 'Site Favicon',
-    example: { name: 'Wikipedia', src: CATALOG_ASSETS.siteFavicon, shape: 'badge' },
-  },
-  {
-    id: 'apple-touch-icon',
-    label: 'Apple Touch Icon',
-    example: { name: 'Wikipedia', src: CATALOG_ASSETS.appleTouchIcon, shape: 'badge' },
-  },
-  {
-    id: 'store-app-icons',
-    label: 'Store App Icons',
-    example: { name: 'Wikipedia', src: CATALOG_ASSETS.storeAppIcon, shape: 'badge' },
-  },
+  { id: 'site-favicon', label: 'Site Favicon' },
+  { id: 'apple-touch-icon', label: 'Apple Touch Icon' },
+  { id: 'store-app-icons', label: 'Store App Icons' },
 ];
 
 function esc(value) {
@@ -158,10 +135,7 @@ function renderExample({ name, src, shape, crop }) {
 function renderLeaf(node) {
   if (node.example) {
     return `<div class="mm-leaf">
-                <div class="mm-leaf-info">
-                  <span class="mm-node-title">${esc(node.label)}</span>
-                  ${node.tier ? `<span class="mm-tier">${esc(node.tier)}</span>` : ''}
-                </div>
+                <span class="mm-node-title">${esc(node.label)}</span>
                 ${renderExample(node.example)}
               </div>`;
   }
@@ -196,7 +170,6 @@ function renderReferenceBranches() {
   return REFERENCE_TREE.map((ref) => `<li class="mm-item" data-reference="${ref.id}">
           <div class="mm-ref-leaf">
             <span class="mm-node-title">${esc(ref.label)}</span>
-            ${renderExample(ref.example)}
           </div>
         </li>`).join('\n        ');
 }
@@ -354,18 +327,12 @@ export function renderLogosDetail(project) {
               <p>The logo type sets the starting optical size. Shape and surface rules can move the mark up or down a tier.</p>
               <p>The golden ratio is φ = (1 + √5) / 2 ≈ ${GOLDEN_RATIO.toFixed(6)}. Its reciprocal is 1/φ ≈ ${(1 / GOLDEN_RATIO).toFixed(6)}. An ideal step up multiplies by the eighth root, ${eighthRoot} ≈ ${TIER_STEP.toFixed(6)}. A step down multiplies by its reciprocal, about ${(1 / TIER_STEP).toFixed(6)}.</p>
             </div>
-            <figure class="logos-scale-figure">
-              <ol class="logos-scale-steps" aria-label="Optical tiers from smallest to largest">
-                ${OPTICAL_TIERS.map(ratio => `<li>
-                  <svg viewBox="-1 -1 102 102" aria-hidden="true">
-                    <rect width="100" height="100" class="engine-guide"/>
-                    <circle cx="50" cy="50" r="${(ratio * 50).toFixed(7)}" fill="currentColor"/>
-                  </svg>
-                  <span>${ratio.toFixed(7)}</span>
-                </li>`).join('')}
-              </ol>
-              <figcaption>Circle diameter ÷ canvas width, using the five production ratios.</figcaption>
-            </figure>
+            <div class="logos-scale-steps" role="img" aria-label="Five equal canvases showing the production sizes from smallest to largest">
+              ${OPTICAL_TIERS.map(ratio => `<svg viewBox="-1 -1 102 102" aria-hidden="true">
+                <rect width="100" height="100" class="engine-guide"/>
+                <circle cx="50" cy="50" r="${(ratio * 50).toFixed(7)}" fill="currentColor"/>
+              </svg>`).join('')}
+            </div>
           </article>
           <article class="logos-engine-item">
             <div><h3>Read the silhouette</h3><p>Logos traces the outer contour, measures the area it encloses, and uses the convex hull to describe the mark’s overall shape.</p></div>

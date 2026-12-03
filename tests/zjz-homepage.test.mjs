@@ -39,12 +39,19 @@ const ragDiagram = '/project-homepage/project-rag.svg';
 const ragPreviewDiagram = '/project-homepage/project-rag-preview.svg';
 const logosSystemMapPath = '/project-homepage/logos/system-architecture.html';
 const logosWorkflowDiagram = '/project-homepage/project-logos-workflow.svg';
-const logosCatalogMedia = [
-  'tiktok-horizontal', 'tiktok-vertical', 'youtube-pictorial', 'netflix-lettermark', 'sony-wordmark',
-  'airbnb-contained-symbol', 'adobe-contained-lettermark', 'ford-contained-wordmark', 'ups-emblem',
-].map((name) => [`/project-homepage/logos-catalog/${name}.svg`, 'image/svg+xml']).concat(
-  ['favicon', 'touch', 'store'].map(kind => [`/project-homepage/logos-catalog/wikipedia-${kind}.png`, 'image/png'])
-);
+const logosCatalogExamples = {
+  'lockup-horizontal': ['TikTok', 'tiktok-horizontal'],
+  'lockup-vertical': ['WhatsApp', 'whatsapp-vertical'],
+  pictorial: ['YouTube', 'youtube-pictorial'],
+  lettermark: ['Netflix', 'netflix-lettermark'],
+  wordmark: ['Facebook', 'facebook-wordmark'],
+  'contained-pictorial': ['Discord', 'discord-contained-pictorial'],
+  'contained-lettermark': ['VK', 'vk-contained-lettermark'],
+  'contained-wordmark': ['Samsung', 'samsung-contained-wordmark'],
+  emblem: ['Brave', 'brave-emblem'],
+};
+const logosCatalogMedia = Object.values(logosCatalogExamples)
+  .map(([, name]) => [`/project-homepage/logos-catalog/${name}.svg`, 'image/svg+xml']);
 const nodusSystemArchDiagram = '/project-homepage/project-nodus-arch.svg';
 const nodusSystemMapPath = '/project-homepage/nodus/system-architecture.html';
 const nodusDiagrams = [
@@ -346,10 +353,11 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   const ladder = html.match(/<ol class="logos-metric-ratios"[^>]*>([\s\S]*?)<\/ol>/)[1];
   assert.deepEqual([...ladder.matchAll(/<li>([\d.]+)<\/li>/g)].map(m => Number(m[1])), productionTiers);
   assert.equal((html.match(/<mroot><mi>φ<\/mi><mn>8<\/mn><\/mroot>/g) || []).length, 2);
-  const swatches = engine.match(/<ol class="logos-scale-steps"[\s\S]*?<\/ol>/)[0];
-  const samples = [...swatches.matchAll(/<rect width="([\d.]+)" height="100"[^>]*>\s*<circle[^>]* r="([\d.]+)"[^>]*>[\s\S]*?<span>([\d.]+)<\/span>/g)];
-  assert.deepEqual(samples.map(m => Number(m[3])), productionTiers);
-  for (const [, width, radius, label] of samples) assert.ok(Math.abs(2 * radius / width - Number(label)) < 1e-12);
+  const swatches = engine.match(/<div class="logos-scale-steps"[\s\S]*?<\/div>/)[0];
+  const samples = [...swatches.matchAll(/<rect width="([\d.]+)" height="100"[^>]*>\s*<circle[^>]* r="([\d.]+)"/g)];
+  assert.equal(samples.length, productionTiers.length);
+  samples.forEach(([, width, radius], i) => assert.ok(Math.abs(2 * radius / width - productionTiers[i]) < 1e-12));
+  assert.equal(swatches.replace(/<[^>]*>/g, '').trim(), '');
   assert.match(engine, /outer contour[\s\S]*convex hull/i);
   assert.match(engine, /placement of asymmetric marks/);
   assert.match(engine, /M -18 -28 L 29 0 L -18 28 Z/);
@@ -365,10 +373,20 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   assert.doesNotMatch(liveCatalog, /\binert\b|tabindex="-1"|embed=showcase/);
   assert.doesNotMatch(html, /logos-demo-interact|mm-example-name/);
   const taxonomy = html.match(/id="taxonomy"[\s\S]*?<\/section>/)[0];
-  const examples = [...taxonomy.matchAll(/<div class="(?:mm-leaf|mm-ref-leaf)">([\s\S]*?)<\/li>/g)];
-  assert.equal(examples.length, 12);
-  for (const [, row] of examples) assert.match(row, /class="mm-node-title"[\s\S]*?<(?:img|svg) class="mm-art /);
-  assert.doesNotMatch(taxonomy.replace(/<[^>]*>/g, ''), /TikTok|YouTube|Netflix|Sony|Wikipedia|Airbnb|Adobe|Ford|UPS/);
+  assert.doesNotMatch(taxonomy, /mm-tier|φ|0\.7\d\d|0\.8\d\d|contained-symbol/);
+  assert.equal((taxonomy.match(/class="mm-art /g) || []).length, 9);
+  for (const [id, [brand, file]] of Object.entries(logosCatalogExamples)) {
+    const row = taxonomy.split(`data-taxonomy="${id}">`)[1].split('</li>')[0];
+    assert.match(row, /class="mm-node-title"[\s\S]*?<(?:img|svg) class="mm-art /);
+    assert.ok(row.includes(`/logos-catalog/${file}.svg`), file);
+    assert.ok(row.includes(`="${brand}"`), brand);
+  }
+  assert.match(taxonomy, /data-taxonomy="contained-pictorial">\s*<div class="mm-leaf">\s*<span class="mm-node-title">Pictorial<\/span>/);
+  const references = [...taxonomy.matchAll(/data-reference="[^"]+">([\s\S]*?)<\/li>/g)].map(([, row]) => {
+    assert.doesNotMatch(row, /<(?:img|svg)\b|mm-ref-detail/);
+    return row.replace(/<[^>]*>/g, '').trim();
+  });
+  assert.deepEqual(references, ['Site Favicon', 'Apple Touch Icon', 'Store App Icons']);
   assert.ok(!workflow.includes(logosSystemMapPath));
   assert.doesNotMatch(workflow, /Explore interactive map/);
   const spec = JSON.parse(await readFile(new URL('../docs/operations/logos-workflow.archify.json', import.meta.url), 'utf8'));
@@ -397,7 +415,6 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   assert.ok(html.includes('10,000+'));
   assert.ok(html.includes('Browse all verified brands live'));
   assert.ok(html.includes('>Homepage</a>'));
-  assert.ok(html.includes('φ 0.786'), 'preserves golden-ratio tier parameters');
   assert.equal([...html.matchAll(/class="mm-leaf(?:"| )/g)].length, 11);
   assert.equal([...html.matchAll(/class="mm-ref-leaf"/g)].length, 3);
   for (const branch of ['lockup', 'lockup-horizontal', 'lockup-vertical', 'pictorial', 'lettermark', 'wordmark', 'contained', 'emblem', 'alternative', 'alt-monochrome', 'alt-others']) {

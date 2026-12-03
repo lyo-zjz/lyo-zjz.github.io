@@ -266,7 +266,7 @@ html:has(.logos-page) {
   color: var(--subtle);
 }
 
-.logos-metric-ratios, .logos-scale-steps {
+.logos-metric-ratios {
   margin: 0; padding: 0; list-style: none; font-variant-numeric: tabular-nums;
 }
 .logos-metric-ratios { display: flex; flex-wrap: wrap; gap: .15em .85em; }
@@ -409,7 +409,7 @@ html:has(.logos-page) {
   flex: 0 0 auto;
   display: inline-flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   padding: .72rem clamp(.4rem, 1cqi, 1.25rem);
   border-radius: 0.7rem;
   background: #ffffff;
@@ -503,13 +503,11 @@ html:has(.logos-page) {
   background: #fff;
   border: 1px solid var(--hairline);
 }
-.mm-leaf-info, .mm-ref-leaf > .mm-node-title {
-  justify-self: end; width: min(calc(100% - .625rem), 8rem); margin-inline-end: .625rem;
-}
-.mm-leaf-info {
-  display: flex;
-  flex-direction: column;
-  gap: 0.18rem;
+.mm-leaf:not(.mm-leaf-note) > .mm-node-title {
+  min-width: 0; max-width: 100%; white-space: normal; overflow-wrap: anywhere;
+  justify-self: start;
+  text-align: start;
+  padding-inline-end: .625rem;
 }
 .mm-leaf-note {
   display: flex;
@@ -525,11 +523,6 @@ html:has(.logos-page) {
   color: var(--ink);
   white-space: nowrap;
 }
-.mm-tier {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.73rem;
-  color: var(--muted);
-}
 .mm-art {
   display: block;
   justify-self: start;
@@ -541,7 +534,7 @@ html:has(.logos-page) {
 .mm-art-wide { max-width: 8.5rem; height: 2.6rem; }
 .mm-art-square, .mm-art-mark { max-width: 3.5rem; }
 .mm-art-badge { width: 2.35rem; height: 2.35rem; }
-.mm-ref-leaf { background: var(--surface-tint); }
+.mm-ref-leaf { display: block; width: fit-content; text-align: start; background: var(--surface-tint); }
 .mm-ref-detail {
   font-size: 0.85rem;
   color: var(--muted);
@@ -563,13 +556,10 @@ html:has(.logos-page) {
 .logos-engine-item svg { display: block; width: 100%; height: auto; }
 .logos-engine-item .engine-guide { fill: none; stroke: #a4a4a0; stroke-width: 1.25; }
 .logos-engine-item svg text { text-anchor: middle; font: 14px "OpenAI Sans",sans-serif; fill: #363633; }
-.logos-scale-figure { margin: 0; min-width: 0; }
 .logos-scale-steps {
   display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: clamp(.2rem, 1vw, 1rem); align-items: start; text-align: center;
 }
-.logos-scale-steps span { display: block; margin-top: .55em; font-size: clamp(.65rem, 1.05vw, .9rem); }
-.logos-scale-figure figcaption { margin-top: 1rem; font-size: .8125rem; color: var(--muted); }
 
 #workflow { padding: 0; }
 #workflow::after {
