@@ -1,9 +1,23 @@
 # ZJZ Homepage
 
-Document version: 3.27.0
+Document version: 3.28.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer.
+
+## Unboxed Full-Bleed Systems, Concise Section Headers & Nodus Architecture Updates (v3.28.0)
+
+- **Nodus System Architecture (`project-nodus-arch.svg`, `nodus-architecture.archify.json`, `nodus/system-architecture.html`)**:
+  - `iOS OTA` sublabel updated to `Remote Install · Test · Control`.
+  - `Event Stream` sublabel updated to `Action Normalization · Live Feed`.
+  - `Project Tracker` sublabel updated to `GitHub Repo Decompose · Audit`.
+- **Nodus Per-Turn Block Sync Mermaid (`project-nodus-thread-sync.svg`)**:
+  - Redesigned as a spacious, left-to-right horizontal pure Notion monochrome SVG (`2280 × 760`, `#ffffff` canvas, `#eeeeee / #999999` `rx="0"` vertically centered nodes, `#fcfcfc / #888888` stage frames with bare top-centered titles, white-backed edge labels, and `dur="18s"` flow pulse) matching `docs/operations/nodus-thread-sync.mmd`.
+  - Part 01 (`#part-sync`) removes the `.nodus-stage-controls` toggle capsule and transitions purely via natural scroll-driven horizontal glide from the containerless Slide 1 (`ui-thread.webp` + 5 concise bullets) directly into the full-bleed enlarged Slide 2 Mermaid diagram.
+- **Full-Bleed Unboxed `#systems` Demos Across All Project Detail Pages**:
+  - Nodus (`#part-sync`, `#part-ui`, `#part-events-project`, `#app-architecture`), Auvren (`#part-ui`), Logos (`.logos-demo`), and all Wave 1 / Wave 2 editorial detail pages (`.wave-one-demo`) remove outer demo card containers, borders, and rounded boxes so static screenshots, recorded videos, and diagrams span full viewport width (`100vw`) cleanly, consistent with `#architecture`.
+- **Concise Section Headings**:
+  - Remove redundant explanatory `.section-desc` paragraphs beneath section headings across Nodus, Auvren, Logos, and editorial project detail pages—keeping the eyebrow + display title directly paired with visual demos, diagrams, specs, and highlights.
 
 ## Wave 2 project details
 

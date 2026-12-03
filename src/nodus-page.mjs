@@ -487,7 +487,6 @@ export function renderNodusDetail(project) {
           <div>
             <p class="nodus-eyebrow">02 · System Architecture</p>
             <h2 id="arch-title" class="nodus-section-title">Direct mobile control over native harnesses and independent authorities</h2>
-            <p class="nodus-section-desc">Mobile sessions authenticate and connect directly to the user-assigned compute host over an encrypted private network, running native coding harnesses through a durable local loop while a centralized cloud server coordinates device management, shared rules, iOS OTA, event streaming, project tracking, and usage ledgers.</p>
           </div>
           <a class="nodus-btn nodus-btn-secondary" href="${nodusSystemMap}?theme=light">Explore interactive map <span aria-hidden="true">↗</span></a>
         </div>
@@ -525,22 +524,17 @@ export function renderNodusDetail(project) {
             <div>
               <p class="nodus-eyebrow">01 · Thread Sync &amp; Block Cache</p>
               <h2 id="part-1-title" class="nodus-section-title">Per-turn block sync that loads history in under 3 seconds</h2>
-              <p class="nodus-section-desc">Opening a thread never waits on older history. The active Turn streams first over <code>node-thread-timeline/v5</code> with 100 ms delta coalescing, while <code>node-thread-history-cache/v2</code> backfills older Turns by priority—verifying every unit with RFC 8785 JCS SHA-256 before committing to SQLite v20.</p>
-            </div>
-            <div class="nodus-stage-controls" role="group" aria-label="Thread sync panels">
-              <button type="button" class="nodus-stage-pill is-active" data-sync-step="0" aria-pressed="true">01 Live Thread UI</button>
-              <button type="button" class="nodus-stage-pill" data-sync-step="1" aria-pressed="false">02 Block-Cache Mermaid</button>
             </div>
           </div>
         </div>
 
         <div class="nodus-sync-scroll" id="nodus-sync-scroll">
           <div class="nodus-sync-sticky">
-            <div class="nodus-container">
-              <div class="nodus-sync-viewport">
-                <div class="nodus-sync-track" id="nodus-sync-track">
-                  <!-- Slide 1: Static Live Thread UI -->
-                  <div class="nodus-sync-slide nodus-sync-slide-ui">
+            <div class="nodus-sync-viewport">
+              <div class="nodus-sync-track" id="nodus-sync-track">
+                <!-- Slide 1: Static Live Thread UI -->
+                <div class="nodus-sync-slide nodus-sync-slide-ui">
+                  <div class="nodus-container">
                     <div class="nodus-sync-split">
                       <figure class="nodus-phone-card nodus-phone-card-lg">
                         <div class="nodus-phone-bezel">
@@ -548,31 +542,25 @@ export function renderNodusDetail(project) {
                         </div>
                       </figure>
                       <div class="nodus-sync-notes">
-                        <span class="nodus-slide-tag">01 / Live Thread Operations</span>
                         <h3>Latest Turn first. Zero blank screens.</h3>
-                        <p>While reconnecting, iOS keeps the last verified SQLite timeline on screen, stages recovery frames in memory, and commits atomically behind a per-thread <code>selectedWriters</code> lease.</p>
                         <dl class="nodus-spec-list">
-                          <div><dt>Latest-Turn Open</dt><dd><code>page_limit = 1</code> + 512-frame / 8 MiB replay ring</dd></div>
+                          <div><dt>Latest-Turn Open</dt><dd><code>page_limit = 1</code> · 512-frame / 8 MiB replay ring</dd></div>
                           <div><dt>Delta Coalescer</dt><dd>100 ms flush window · 32 KiB wire chunks</dd></div>
-                          <div><dt>Priority Preemption</dt><dd>4 concurrent jobs (max 1/thread) · P0 newest 8 Turns preempt P2/P3 backfill</dd></div>
-                          <div><dt>Codex Native Quantum</dt><dd>Reads 1 Item per RPC so history never stalls interactive Turns</dd></div>
-                          <div><dt>Transport QoS</dt><dd>4 FIFO Core lanes + RTT-paced 64–512 KiB bulk window</dd></div>
+                          <div><dt>Priority Preemption</dt><dd>4 slots (1/thread) · P0 newest 8 Turns preempt P2/P3</dd></div>
+                          <div><dt>Codex Native Quantum</dt><dd>1 Item per RPC keeps interactive Turns unblocked</dd></div>
+                          <div><dt>Transport QoS</dt><dd>4 FIFO Core lanes · RTT-paced 64–512 KiB bulk window</dd></div>
                         </dl>
                       </div>
                     </div>
                   </div>
+                </div>
 
-                  <!-- Slide 2: Per-Turn Block Sync Mermaid SVG -->
-                  <div class="nodus-sync-slide nodus-sync-slide-diagram">
-                    <div class="nodus-diagram-card">
-                      <div class="nodus-diagram-card-head">
-                        <span class="nodus-slide-tag">02 / Per-Turn Block Sync Architecture</span>
-                        <span>RFC 8785 JCS SHA-256 · SQLite v20 WAL · Stop-and-Wait Backpressure</span>
-                      </div>
-                      <button type="button" class="nodus-diagram-trigger" data-lightbox-src="/project-homepage/project-nodus-thread-sync.svg" data-lightbox-title="Nodus Thread Runtime Sync & Per-Turn Block Caching" aria-label="Open Thread Runtime Sync diagram at full size" aria-haspopup="dialog">
-                        <img src="/project-homepage/project-nodus-thread-sync.svg" alt="Per-turn block sync architecture diagram showing Selected Live Lane timeline/v5, Priority Block Scheduler history-cache/v2, Core 4 FIFO lanes and Codex 1-item quantum, and RFC 8785 JCS SHA-256 SQLite v20 stop-and-wait commits" width="1680" height="945" loading="lazy" decoding="async">
-                      </button>
-                    </div>
+                <!-- Slide 2: Full-Bleed Per-Turn Block Sync Horizontal Notion Mermaid SVG -->
+                <div class="nodus-sync-slide nodus-sync-slide-diagram">
+                  <div class="nodus-arch-stage nodus-sync-diagram-stage">
+                    <button type="button" class="nodus-diagram-trigger nodus-arch-trigger" data-lightbox-src="/project-homepage/project-nodus-thread-sync.svg" data-lightbox-title="Nodus Thread Runtime Sync & Per-Turn Block Caching" aria-label="Open Thread Runtime Sync diagram at full size" aria-haspopup="dialog">
+                      <img src="/project-homepage/project-nodus-thread-sync.svg" alt="Per-turn block sync architecture diagram showing Selected Live Lane timeline/v5, Priority Block Scheduler history-cache/v2, Core 4 FIFO lanes and Codex 1-item quantum, and RFC 8785 JCS SHA-256 SQLite v20 stop-and-wait commits" width="2280" height="760" loading="lazy" decoding="async">
+                    </button>
                   </div>
                 </div>
               </div>
@@ -588,15 +576,15 @@ export function renderNodusDetail(project) {
             <div>
               <p class="nodus-eyebrow">02 · Mobile UI, Fleet &amp; Control Plane</p>
               <h2 id="part-2-title" class="nodus-section-title">Calm iOS 27 ergonomics backed by private distributed systems</h2>
-              <p class="nodus-section-desc">Designed natively for Xcode 27 and Liquid Glass—stripping away desktop clutter so multi-harness threads, stepped model sliders, distributed compute nodes, auto-renewing credentials, and Shared rules remain effortless one-handed.</p>
             </div>
             <div class="nodus-rail-nav" aria-label="Scroll UI gallery">
               <button type="button" class="nodus-rail-btn" data-rail-prev="ui-rail" aria-label="Previous UI screen">←</button>
               <button type="button" class="nodus-rail-btn" data-rail-next="ui-rail" aria-label="Next UI screen">→</button>
             </div>
           </div>
+        </div>
 
-          <div class="nodus-h-rail" id="ui-rail" tabindex="0" aria-label="Nodus UI static and dynamic showcase">
+        <div class="nodus-h-rail" id="ui-rail" tabindex="0" aria-label="Nodus UI static and dynamic showcase">
             <article class="nodus-phone-tile nodus-phone-tile-live">
               <div class="nodus-phone-bezel">
                 <video data-src="/project-homepage/nodus/demo-ui-motion.mp4" poster="/project-homepage/nodus/demo-ui-motion.webp" width="660" height="1434" muted loop playsinline preload="none" aria-label="Live interaction demo of Nodus conversation and discrete model and reasoning slider"></video>
@@ -662,8 +650,9 @@ export function renderNodusDetail(project) {
                 <p>One control surface for auto-renewing credentials, Shared <code>AGENTS.md</code>, Voice, and Module Health.</p>
               </div>
             </article>
-          </div>
+        </div>
 
+        <div class="nodus-container">
           <div class="nodus-sys-grid" aria-label="Control plane systems">
             <article class="nodus-sys-card">
               <span class="nodus-sys-index">Distributed Compute</span>
@@ -696,15 +685,15 @@ export function renderNodusDetail(project) {
             <div>
               <p class="nodus-eyebrow">03 · Event Stream &amp; Tokenized Projects</p>
               <h2 id="part-3-title" class="nodus-section-title">Follow what every agent is doing—without reading raw code</h2>
-              <p class="nodus-section-desc"><code>lyo-nodus-event</code> distills live work into crisp 96-unit progress updates across User, Agent, and Subagent tiers—while <strong>Project Hub</strong> combines concentric completion telemetry (<code>80%</code>) and Git Pulse activity (<code>83%</code>) with a verifiable <code>Modules → Components → Atoms</code> model.</p>
             </div>
             <div class="nodus-rail-nav" aria-label="Scroll Event and Project demos">
               <button type="button" class="nodus-rail-btn" data-rail-prev="hub-rail" aria-label="Previous Hub panel">←</button>
               <button type="button" class="nodus-rail-btn" data-rail-next="hub-rail" aria-label="Next Hub panel">→</button>
             </div>
           </div>
+        </div>
 
-          <div class="nodus-h-rail nodus-hub-rail" id="hub-rail" tabindex="0" aria-label="Event Stream and Project Management interactive demos">
+        <div class="nodus-h-rail nodus-hub-rail" id="hub-rail" tabindex="0" aria-label="Event Stream and Project Management interactive demos">
             <!-- Panel 1: Dynamic Event Stream Video -->
             <article class="nodus-hub-card nodus-hub-card-phone">
               <div class="nodus-phone-bezel">
@@ -731,7 +720,6 @@ export function renderNodusDetail(project) {
             <article class="nodus-hub-card nodus-hub-card-wide">
               ${renderTokenModulePanels()}
             </article>
-          </div>
         </div>
       </section>
 
@@ -742,7 +730,6 @@ export function renderNodusDetail(project) {
             <div class="nodus-split-copy">
               <p class="nodus-eyebrow">04 · Remote Filesystem</p>
               <h2 id="part-4-title" class="nodus-section-title">Every machine and cloud bucket in golden-ratio Miller columns</h2>
-              <p class="nodus-section-desc">Navigate local files across Mac mini, MacBook Air, Windows Desktop, and Oracle Chicago alongside Garage S3, IDrive e2, and Google Drive—without ever storing raw cloud keys on the phone.</p>
               <dl class="nodus-spec-list">
                 <div><dt>61.8% Miller Columns</dt><dd>Keeps the parent column visible on the left; the Liquid Glass path pill switches siblings in one tap</dd></div>
                 <div><dt>On-Demand Thumbnails</dt><dd>128 px / 48 KiB server previews (Quick Look, Windows Shell, PDF, FFmpeg) cached by file revision</dd></div>
@@ -771,7 +758,6 @@ export function renderNodusDetail(project) {
             <div class="nodus-split-copy">
               <p class="nodus-eyebrow">05 · Full-Lifecycle Usage</p>
               <h2 id="part-5-title" class="nodus-section-title">Clear token and cost accounting across every harness</h2>
-              <p class="nodus-section-desc">Most coding clients treat usage as an afterthought. Nodus runs independent collectors on every host feeding a 28-column append-only PostgreSQL ledger with exact <code>numeric(30,18)</code> USD valuation.</p>
               <dl class="nodus-spec-list">
                 <div><dt>Every Source Unified</dt><dd>Codex rollouts + Zstd NAS archives, Claude SDK transcripts, Antigravity SQLite, and Orvia OpenAI API calls</dd></div>
                 <div><dt>Cache &amp; Reasoning Split</dt><dd>Separates inclusive input, cached input, cache writes, output, and reasoning tokens with zero double-counting</dd></div>
@@ -805,14 +791,13 @@ export function renderNodusDetail(project) {
         <div class="nodus-section-header">
           <div>
             <h2 class="nodus-section-title" id="app-architecture-title">Inside the Nodus app</h2>
-            <p class="nodus-section-desc">Follow a chat turn to the selected machine, a thread back to the iPhone’s local history, or a project review to Orvia.</p>
           </div>
           <a class="nodus-btn nodus-btn-secondary" href="${nodusAppMap}">Explore the map <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="nodus-app-map-preview" role="region" aria-label="App architecture overview" tabindex="0">
-          <img src="${nodusAppPreview}" width="1097" height="800" loading="lazy" decoding="async"
-            alt="Nodus for iOS connects Device and Files to Nodus Core on the selected machine. Core dispatches to agent runtimes and file sources. The iPhone caches thread history in SQLite. Hub and Usage read the Event and Usage APIs and Orvia. Fleet supplies scoped access.">
-        </div>
+      </div>
+      <div class="nodus-app-map-preview" role="region" aria-label="App architecture overview" tabindex="0">
+        <img src="${nodusAppPreview}" width="1097" height="800" loading="lazy" decoding="async"
+          alt="Nodus for iOS connects Device and Files to Nodus Core on the selected machine. Core dispatches to agent runtimes and file sources. The iPhone caches thread history in SQLite. Hub and Usage read the Event and Usage APIs and Orvia. Fleet supplies scoped access.">
       </div>
     </section>
   </main>
@@ -823,7 +808,7 @@ export function renderNodusDetail(project) {
       <button type="button" class="diagram-close" id="nodus-lightbox-close" aria-label="Close diagram">Close</button>
     </div>
     <div class="nodus-lightbox-stage">
-      <img id="nodus-lightbox-img" src="/project-homepage/project-nodus-thread-sync.svg" alt="Nodus diagram full view" width="1680" height="945">
+      <img id="nodus-lightbox-img" src="/project-homepage/project-nodus-thread-sync.svg" alt="Nodus diagram full view" width="2280" height="760">
     </div>
   </dialog>
 

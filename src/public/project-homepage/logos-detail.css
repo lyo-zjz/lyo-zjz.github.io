@@ -266,18 +266,17 @@ html:has(.logos-page) {
   color: var(--subtle);
 }
 
-/* Live showcase frame */
+/* Live showcase frame (full-bleed, unboxed) */
 .logos-demo {
-  padding: 0 clamp(1.25rem, 4vw, 2.5rem) clamp(4rem, 7vw, 6.5rem);
+  padding: 0 0 clamp(4rem, 7vw, 6.5rem);
 }
 .logos-demo-shell {
-  width: min(100%, 74rem);
-  margin: 0 auto;
+  width: 100%;
 }
 .logos-demo-frame {
   width: 100%;
-  border: 1px solid var(--hairline);
-  corner-shape: round;
+  border: 0;
+  border-radius: 0;
 }
 .logos-demo-caption {
   margin-top: 0.9rem;

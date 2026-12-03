@@ -261,9 +261,11 @@ export function renderLogosDetail(project) {
         <div class="detail-demo-frame logos-demo-frame" id="logos-demo-frame">
           <iframe class="project-preview-embed" src="https://vuelibre.com/logos/" title="${esc(project.name)} live preview" loading="lazy"></iframe>
         </div>
-        <div class="logos-demo-caption">
-          <span>Live production feed from <strong>vuelibre.com/logos/</strong> — Circle, Squircle, and Brand SVGs.</span>
-          <a href="https://vuelibre.com/logos/" target="_blank" rel="noopener noreferrer">Open Live <span aria-hidden="true">↗</span></a>
+        <div class="logos-container">
+          <div class="logos-demo-caption">
+            <span>Live production feed from <strong>vuelibre.com/logos/</strong> — Circle, Squircle, and Brand SVGs.</span>
+            <a href="https://vuelibre.com/logos/" target="_blank" rel="noopener noreferrer">Open Live <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
       </div>
     </section>
@@ -311,7 +313,6 @@ export function renderLogosDetail(project) {
           <div>
             <p class="logos-eyebrow">02 · Brand Taxonomy &amp; References</p>
             <h2 id="taxonomy-title" class="logos-section-title">Every raw SVG classified before a single pixel is fitted</h2>
-            <p class="logos-section-desc">Incoming original SVG candidates are sorted into canonical catalog branches—each with its golden-ratio sizing tier—and cross-checked against three live icon references.</p>
           </div>
         </div>
 
@@ -347,7 +348,6 @@ export function renderLogosDetail(project) {
           <div>
             <p class="logos-eyebrow">03 · Rendering &amp; Optical Engine</p>
             <h2 id="engine-title" class="logos-section-title">Deterministic geometry instead of guesswork</h2>
-            <p class="logos-section-desc">Built from first principles as a four-stage geometric solver: size-tier selection, 3-witness chord fitting, structural optical centering, and gradient-aware field isolation with independent Proof.</p>
           </div>
         </div>
 
@@ -476,7 +476,6 @@ export function renderLogosDetail(project) {
           <div>
             <p class="logos-eyebrow">04 · End-to-End Architecture</p>
             <h2 id="workflow-title" class="logos-section-title">Four-stage agentic pipeline with human-in-the-loop evolution</h2>
-            <p class="logos-section-desc">From monthly 1.3M+ consolidated web discovery through confidence-ordered cross-validation, deterministic manufacturing, and Workspace Preview review that upgrades the Markdown rulebook.</p>
           </div>
         </div>
       </div>

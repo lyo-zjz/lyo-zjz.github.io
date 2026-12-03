@@ -339,8 +339,9 @@ test('Nodus detail serves scroll-zoom architecture, 5 parts, simulated 80%/83% P
   for (const [mmdFile, svgPath] of nodusDiagrams) {
     const mermaid = await readFile(new URL(`../docs/operations/${mmdFile}`, import.meta.url), 'utf8');
     const svg = mediaBytes.get(svgPath).body.toString();
-    assert.match(svg, /viewBox="0 0 1680 945"/, svgPath);
+    assert.match(svg, /viewBox="0 0 2280 760"/, svgPath);
     assert.match(svg, /dur="18s"/, svgPath);
+    assert.ok(svg.includes('#eeeeee') && svg.includes('#999999') && svg.includes('rx="0"'), `${svgPath} uses pure Notion monochrome styling`);
     for (const [prefix, pattern] of [
       ['group', /^\s*subgraph (\w+)\["([^"]+)"\]/gm],
       ['node', /^\s*(\w+)\["([^"]+)"\]/gm],
@@ -379,6 +380,10 @@ test('Nodus detail serves scroll-zoom architecture, 5 parts, simulated 80%/83% P
   assert.match(archSvg, /data-quality-profile="standard"/);
   assert.doesNotMatch(archSvg, /<script\b/i, 'baked Archify system SVG carries no scripts');
   assert.ok(archSvg.includes('#eeeeee') && archSvg.includes('#999999') && archSvg.includes('rx="0"'), 'Archify SVG uses pure Notion monochrome styling');
+  assert.ok(archSvg.includes('Remote Install · Test · Control'), 'iOS OTA uses three-part sublabel');
+  assert.ok(archSvg.includes('Action Normalization · Live Feed'), 'Event Stream uses Action Normalization · Live Feed');
+  assert.ok(archSvg.includes('GitHub Repo Decompose · Audit'), 'Project Tracker uses GitHub Repo Decompose · Audit');
+  assert.doesNotMatch(html, /class="nodus-stage-controls"/, 'Part 01 omits capsule toggles in favor of pure scroll glide');
   assert.doesNotMatch(archSvg, /viarc\.lyo\.dev|Oracle Chicago|127\.0\.0\.1:8791/i, 'Archify SVG uses universal engineering naming');
   for (const component of archSpec.components) {
     assert.ok(archSvg.includes(`data-node-id="${component.id}"`), `Archify SVG contains ${component.id}`);

@@ -66,7 +66,7 @@ export function renderEditorialDetail(project, video) {
     </section>
     <section class="editorial-section editorial-surface" id="architecture" aria-labelledby="architecture-title">
       <div class="editorial-container editorial-section-header">
-        ${entry.diagrams ? '<h2 class="editorial-eyebrow" id="architecture-title">02 · System Architecture</h2>' : `<div><p class="editorial-eyebrow">02 · System Architecture</p><h2 class="editorial-section-title" id="architecture-title">${entry.architecture}</h2><p class="editorial-section-desc">${entry.diagramGuide}</p></div>`}
+        ${entry.diagrams ? '<h2 class="editorial-eyebrow" id="architecture-title">02 · System Architecture</h2>' : `<div><p class="editorial-eyebrow">02 · System Architecture</p><h2 class="editorial-section-title" id="architecture-title">${entry.architecture}</h2></div>`}
       </div>
       ${figures.map(figure => `${entry.diagrams ? `<div class="editorial-container editorial-figure-heading"><h3 class="editorial-section-title">${figure.title}</h3>${figure.note ? `<p class="editorial-section-desc">${figure.note}</p>` : ''}</div>` : ''}
       <div class="editorial-arch-stage" role="region" aria-label="Scrollable architecture diagram" data-lenis-prevent>
@@ -80,24 +80,32 @@ export function renderEditorialDetail(project, video) {
       </div></div>` : ''}
     </section>
     <div id="systems" class="editorial-parts-root">
-      ${entry.systems.map(([label, title, copy], index) => `
+      ${entry.systems.map(([label, title, copy], index) => {
+        const hasDemo = index === 0 && Boolean(video);
+        const hasSpecs = index === 1;
+        const hasHighlights = index === entry.systems.length - 1;
+        const hasWidget = hasDemo || hasSpecs || hasHighlights;
+        return `
       <section class="editorial-section editorial-surface${index % 2 === 0 ? ' editorial-band-tinted' : ''}" aria-labelledby="system-${index}">
-        <div class="editorial-container editorial-editorial-grid">
-          <div>
-            <p class="editorial-eyebrow">${String(index+1).padStart(2, '0')} · ${label}</p>
-            <h2 class="editorial-section-title" id="system-${index}">${title}</h2>
+        <div class="editorial-container${hasWidget ? '' : ' editorial-editorial-grid'}">
+          <div class="${hasWidget ? 'editorial-section-header' : ''}">
+            <div>
+              <p class="editorial-eyebrow">${String(index+1).padStart(2, '0')} · ${label}</p>
+              <h2 class="editorial-section-title" id="system-${index}">${title}</h2>
+            </div>
           </div>
-          <div class="editorial-editorial-body"><p class="editorial-section-desc">${copy}</p></div>
-          ${index === 0 && video ? `<div class="wave-one-demo">
-            <video data-src="${video.compact}" data-hd="${video.hd}" data-av1="${video.av1}"
-              poster="${project.previewVideo.poster}" width="1280" height="720"
-              muted loop playsinline preload="none" aria-label="${project.name} recorded demo"></video>
-          </div>` : ''}
-          ${index === 1 ? renderSpecs(entry) : ''}
-          ${index === entry.systems.length - 1 ? `<div class="editorial-highlights">${entry.highlights.map(([name, body]) =>
+          ${hasWidget ? '' : `<div class="editorial-editorial-body"><p class="editorial-section-desc">${copy}</p></div>`}
+          ${hasSpecs ? renderSpecs(entry) : ''}
+          ${hasHighlights ? `<div class="editorial-highlights">${entry.highlights.map(([name, body]) =>
             `<article><h3>${name}</h3><p>${body}</p></article>`).join('')}</div>` : ''}
         </div>
-      </section>`).join('')}
+        ${hasDemo ? `<div class="wave-one-demo">
+          <video data-src="${video.compact}" data-hd="${video.hd}" data-av1="${video.av1}"
+            poster="${project.previewVideo.poster}" width="1280" height="720"
+            muted loop playsinline preload="none" aria-label="${project.name} recorded demo"></video>
+        </div>` : ''}
+      </section>`;
+      }).join('')}
     </div>
     <section class="editorial-section editorial-surface editorial-philosophy" id="philosophy" aria-labelledby="philosophy-title">
       <div class="editorial-container editorial-philosophy-inner">

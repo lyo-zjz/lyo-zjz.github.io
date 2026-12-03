@@ -84,16 +84,6 @@ function mountPureLiquidBar(bar, onChange, rimLight) {
 
 // 1. Part 01 Scroll-Driven Horizontal Glide (Thread UI -> Per-Turn Block Cache Mermaid)
 const syncScroll = document.getElementById('nodus-sync-scroll');
-const syncViewport = syncScroll?.querySelector('.nodus-sync-viewport');
-const syncButtons = [...document.querySelectorAll('[data-sync-step]')];
-
-function setSyncButtons(isDiagram) {
-  syncButtons.forEach((btn) => {
-    const active = (btn.dataset.syncStep === '1') === isDiagram;
-    btn.classList.toggle('is-active', active);
-    btn.setAttribute('aria-pressed', String(active));
-  });
-}
 
 function updateSyncGlide() {
   if (!syncScroll) return;
@@ -107,31 +97,7 @@ function updateSyncGlide() {
   const raw = clamp01((stickyTop - rect.top) / travel);
   const p = clamp01((raw - 0.06) / 0.82);
   syncScroll.style.setProperty('--sync-p', p.toFixed(4));
-  setSyncButtons(p >= 0.5);
 }
-
-syncButtons.forEach((btn) => {
-  btn.addEventListener('click', () => {
-    const step = Number(btn.dataset.syncStep);
-    if (!desktopMotion.matches || reducedMotion.matches || !syncScroll) {
-      if (syncViewport) {
-        syncViewport.scrollTo({ left: step === 1 ? syncViewport.clientWidth : 0, behavior: 'smooth' });
-      }
-      setSyncButtons(step === 1);
-      return;
-    }
-    cancelWheelMotion();
-    const stickyTop = (topBar?.getBoundingClientRect().bottom ?? 72) + 16;
-    const topY = syncScroll.getBoundingClientRect().top + window.scrollY - stickyTop;
-    const travel = Math.max(0, syncScroll.offsetHeight - (window.innerHeight - stickyTop));
-    window.scrollTo({ top: topY + (step === 1 ? travel * 0.96 : 0), behavior: 'smooth' });
-  });
-});
-
-syncViewport?.addEventListener('scroll', () => {
-  if (desktopMotion.matches && !reducedMotion.matches) return;
-  setSyncButtons(syncViewport.scrollLeft > syncViewport.clientWidth * 0.45);
-}, { passive: true });
 
 // 3. Horizontal gallery buttons (Part 02 & Part 03)
 for (const btn of document.querySelectorAll('[data-rail-prev], [data-rail-next]')) {

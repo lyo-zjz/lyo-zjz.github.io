@@ -323,7 +323,6 @@ export function renderAuvrenDetail(project) {
           <div>
             <p class="auvren-eyebrow">02 · Agent Access Architecture</p>
             <h2 id="arch-title" class="auvren-section-title">Dual-worker Decrypt &amp; Inject isolation across 1,499 pre-configured API providers</h2>
-            <p class="auvren-section-desc">Agents speak reference-only MCP tools and never receive raw credentials. A public <code>Decrypt Worker</code> holds encrypted vault custody and Face ID approval gates with zero third-party API egress, invoking a private, zero-route <code>Inject Worker</code> over Service Binding RPC to inject headers from 1,499 pre-configured providers and scrub responses twice before returning a receipt.</p>
           </div>
           <a class="auvren-btn auvren-btn-secondary" href="${auvrenSystemMap}?theme=light">Explore interactive map <span aria-hidden="true">↗</span></a>
         </div>
@@ -361,7 +360,6 @@ export function renderAuvrenDetail(project) {
             <div class="auvren-split-copy">
               <p class="auvren-eyebrow">01 · Agent Access in Practice</p>
               <h2 id="part-1-title" class="auvren-section-title">Approve an agent in one glance—without ever handing it a secret</h2>
-              <p class="auvren-section-desc">When an AI agent needs a credentialed API call, Auvren freezes the request plan, wakes the owner with a redacted APNs notification, and presents a native Liquid Glass confirmation sheet backed by a fresh biometric challenge.</p>
               <dl class="auvren-spec-list">
                 <div><dt>Four MCP Tools</dt><dd><code>discover</code> · <code>catalog</code> · <code>execute</code> · <code>operation</code> — strictly reference-only</dd></div>
                 <div><dt>Pinned 15-Min Window</dt><dd>Non-sliding window bound to grant, record revision, policy, and auth hash</dd></div>
@@ -386,7 +384,6 @@ export function renderAuvrenDetail(project) {
             <div>
               <p class="auvren-eyebrow">02 · Unified Credential Graph</p>
               <h2 id="part-2-title" class="auvren-section-title">Logins, keys, wallets, cards, and subscriptions modeled as one encrypted graph</h2>
-              <p class="auvren-section-desc">Instead of five disconnected flat lists, every entity in Auvren participates in typed, individually AES-256-GCM encrypted graph relationships—so you can trace SSO chains, linked API keys, paying bank cards, and active renewals from a single place.</p>
             </div>
           </div>
 
@@ -401,34 +398,33 @@ export function renderAuvrenDetail(project) {
             <div>
               <p class="auvren-eyebrow">03 · Native SwiftUI &amp; Logos Unity</p>
               <h2 id="part-3-title" class="auvren-section-title">System-native calm powered by standardized vector brand identity</h2>
-              <p class="auvren-section-desc">A credential manager should disappear into iOS—not compete for attention with decorative chrome. Auvren pairs strict native SwiftUI ergonomics with optically calibrated vector SVGs from <a href="/projects/logos/">Logos</a> for crisp, uniform recognition across every login and connected asset.</p>
             </div>
           </div>
+        </div>
 
-          <div class="auvren-demo-pair">
-            <article class="auvren-phone-tile">
-              <div class="auvren-phone-bezel">
-                <img src="/project-homepage/auvren/ui-logins.webp" alt="Auvren Logins list displaying crisp unified Logos vector icons for Figma, GitHub, Google, and Hugging Face alongside live green inline TOTP capsules and the five-tab Liquid Glass bar" width="660" height="1434" loading="lazy" decoding="async">
-              </div>
-              <div class="auvren-tile-meta">
-                <span class="auvren-tile-badge">Vault List · Logos SVGs</span>
-                <h3>Consistent Identity &amp; Inline TOTP</h3>
-                <p>Every brand icon is rendered from standardized Logos SVGs with live green 2FA countdown capsules and a calm five-tab native Liquid Glass navigation bar.</p>
-              </div>
-            </article>
+        <div class="auvren-demo-pair">
+          <article class="auvren-phone-tile">
+            <div class="auvren-phone-bezel">
+              <img src="/project-homepage/auvren/ui-logins.webp" alt="Auvren Logins list displaying crisp unified Logos vector icons for Figma, GitHub, Google, and Hugging Face alongside live green inline TOTP capsules and the five-tab Liquid Glass bar" width="660" height="1434" loading="lazy" decoding="async">
+            </div>
+            <div class="auvren-tile-meta">
+              <h3>Consistent Identity &amp; Inline TOTP</h3>
+              <p>Standardized Logos SVGs with live green 2FA countdown capsules and a calm native Liquid Glass bar.</p>
+            </div>
+          </article>
 
-            <article class="auvren-phone-tile">
-              <div class="auvren-phone-bezel">
-                <img src="/project-homepage/auvren/ui-chexy.webp" alt="Auvren Chexy login detail screen featuring artwork-matched vivid diffusion MeshGradient, circular Logos mark, and one-tap Username, Password, and Website Liquid Glass controls" width="660" height="1434" loading="lazy" decoding="async">
-              </div>
-              <div class="auvren-tile-meta">
-                <span class="auvren-tile-badge">Native Detail · iOS 27</span>
-                <h3>Restrained, Artwork-Led Detail</h3>
-                <p>Subtle artwork-derived diffusion grounds native grouped forms and one-tap copy controls—keeping focus strictly on credentials without gimmicky widgets.</p>
-              </div>
-            </article>
-          </div>
+          <article class="auvren-phone-tile">
+            <div class="auvren-phone-bezel">
+              <img src="/project-homepage/auvren/ui-chexy.webp" alt="Auvren Chexy login detail screen featuring artwork-matched vivid diffusion MeshGradient, circular Logos mark, and one-tap Username, Password, and Website Liquid Glass controls" width="660" height="1434" loading="lazy" decoding="async">
+            </div>
+            <div class="auvren-tile-meta">
+              <h3>Restrained, Artwork-Led Detail</h3>
+              <p>Artwork-derived diffusion grounds native grouped forms and one-tap copy controls.</p>
+            </div>
+          </article>
+        </div>
 
+        <div class="auvren-container">
           <div class="auvren-sys-grid" aria-label="Native craft highlights">
             <article class="auvren-sys-card">
               <span class="auvren-sys-index">Brand Unity</span>
@@ -461,8 +457,7 @@ export function renderAuvrenDetail(project) {
             <div class="auvren-editorial-head">
               <p class="auvren-eyebrow">04 · Personal Spending &amp; Health Rating</p>
               <h2 id="part-4-title" class="auvren-section-title">A personal dual-lens rating across financial health and body health</h2>
-              <p class="auvren-section-desc">Because Auvren links bank cards, recurring bills, and everyday spending context together, it pairs cash-flow tracking with a lightweight personal health rating across two complementary lenses: <strong>Financial Health</strong> and <strong>Body Health</strong>.</p>
-              <p class="auvren-spending-note">Intentionally opinionated and personal—built as a calm self-reflection signal on spending balance and daily lifestyle habits rather than a clinical or formal accounting audit.</p>
+              <p class="auvren-spending-note">Personal heuristic across Financial Health and Body Health—non-clinical self-reflection.</p>
             </div>
             <div>
               ${renderHealthRatingWidget()}

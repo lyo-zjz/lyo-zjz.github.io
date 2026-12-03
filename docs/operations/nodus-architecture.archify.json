@@ -217,10 +217,10 @@
       "id": "apn_ota",
       "type": "external",
       "label": "iOS OTA",
-      "sublabel": "Remote Install · Test Control",
+      "sublabel": "Remote Install · Test · Control",
       "icon": "none",
       "pos": [1512, 636],
-      "size": [244, 76],
+      "size": [264, 76],
       "sources": [
         { "path": "docs/modules/nodus-notifications.md", "line": 1, "end_line": 40 },
         { "path": "docs/architecture/oracle-data-services.md", "line": 23, "end_line": 27 }
@@ -230,10 +230,10 @@
       "id": "event_auth",
       "type": "messagebus",
       "label": "Event Stream",
-      "sublabel": "Extractive stream · Live feed",
+      "sublabel": "Action Normalization · Live Feed",
       "icon": "none",
-      "pos": [740, 840],
-      "size": [244, 72],
+      "pos": [724, 840],
+      "size": [272, 72],
       "sources": [
         { "path": "docs/modules/event-hub.md", "line": 1, "end_line": 40 }
       ]
@@ -242,10 +242,10 @@
       "id": "orvia_hub",
       "type": "backend",
       "label": "Project Tracker",
-      "sublabel": "GitHub webhooks · Repo audits",
+      "sublabel": "GitHub Repo Decompose · Audit",
       "icon": "none",
-      "pos": [1132, 840],
-      "size": [256, 72],
+      "pos": [1120, 840],
+      "size": [280, 72],
       "sources": [
         { "path": "docs/modules/orvia.md", "line": 1, "end_line": 40 },
         { "path": "modules/orvia" }
