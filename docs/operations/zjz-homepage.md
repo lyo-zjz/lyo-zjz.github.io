@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.30.0
+Document version: 3.31.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -600,10 +600,14 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
      and inline TOTP capsules, and `/project-homepage/auvren/ui-chexy.webp` with
      artwork-matched vivid-diffusion native iOS 27 detail chrome), paired with
      calm native design principles ("it is just a credential manager").
-  4. **Part 04 — Personal Spending & Health Rating (`#part-spending`)**:
-     Interactive personal heuristic evaluation preview combining **Financial
-     Health** and **Body Health** lenses over linked cards and recurring bills,
-     explicitly framed as a personal, non-clinical self-reflection signal.
+  4. **Expenditure Tracker (`#part-spending`)**. The button opens the same
+     sample expenditure report as the Auvren Recurrings sheet. Use the Numbers
+     workbook’s twelve category colors, seven meal-class colors and blue table
+     header. Show category totals, the seven-class dietary breakdown, and
+     a linked category doughnut and class pie. Coffee and Beverage count
+     toward Food but fall outside the original dietary chart. All amounts
+     are synthetic CNY values. The shortcut records transactions; the workbook
+     uses SUMIF and category sums. Neither source calculates health grades.
 - **Closing Philosophy (`#philosophy`)**: Concise synthesis above the `Homepage` and
   `All projects ↗` footer.
 This presentation has no invented project descriptions.

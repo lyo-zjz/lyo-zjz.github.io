@@ -1,3 +1,4 @@
+import { expenditureTracker } from './auvren-expenditure.mjs';
 import { projectPhilosophy } from './project-philosophy.mjs';
 import { topBarNav } from './editorial-navigation.mjs';
 export const auvrenSystemMap = '/project-homepage/auvren/system-architecture.html';
@@ -74,37 +75,6 @@ const GRAPH_ENTITIES = [
     edges: [
       { rel: 'connected_account', direction: 'Recurring → Login (0..1)', detail: 'Links each subscription or bill directly to the account where billing and cancellation are managed.' },
       { rel: 'connected_card', direction: 'Recurring → Card (0..1)', detail: 'Links directly to the active paying bank card, completing the Account ↔ Subscription ↔ Card triangle.' },
-    ],
-  },
-];
-
-const HEALTH_LENSES = [
-  {
-    id: 'financial',
-    name: 'Financial Health',
-    grade: 'A−',
-    score: '86',
-    subtitle: 'Personal cash-flow & recurring discipline signal',
-    note: 'Personal heuristic — not formal financial advice',
-    metrics: [
-      { label: 'Recurring Commitment Load', value: 'Low · 14.2%', fill: 'w-86' },
-      { label: 'Unused / Stale Subscriptions', value: '1 flagged', fill: 'w-82' },
-      { label: 'Card Concentration Balance', value: 'Well distributed', fill: 'w-90' },
-      { label: 'Essential vs. Discretionary Ratio', value: '68 / 32', fill: 'w-84' },
-    ],
-  },
-  {
-    id: 'body',
-    name: 'Body Health',
-    grade: 'B+',
-    score: '81',
-    subtitle: 'Lifestyle & physical-wellbeing reflection from everyday spending',
-    note: 'Personal heuristic — non-clinical self-reflection',
-    metrics: [
-      { label: 'Fresh Groceries vs. Ultra-Processed Delivery', value: '74% whole-food', fill: 'w-78' },
-      { label: 'Fitness, Sport & Recovery Consistency', value: 'Active · 4×/wk', fill: 'w-88' },
-      { label: 'Late-Night Takeout & Impulse Frequency', value: 'Low · 2/mo', fill: 'w-82' },
-      { label: 'Preventive Care & Sleep / Wellness Spend', value: 'Steady', fill: 'w-76' },
     ],
   },
 ];
@@ -203,51 +173,6 @@ function renderGraphExplorer() {
     </div>
     <div class="graph-tabs" role="tablist" aria-label="Inspect credential graph entity types">
       ${tabs}
-    </div>
-    ${panels}
-  </div>`;
-}
-
-function renderHealthRatingWidget() {
-  const pills = HEALTH_LENSES.map((lens, idx) =>
-    `<button type="button" class="auvren-stage-pill${idx === 0 ? ' is-active' : ''}" data-health-tab="${lens.id}" aria-pressed="${idx === 0 ? 'true' : 'false'}">${esc(lens.name)}</button>`
-  ).join('\n');
-
-  const panels = HEALTH_LENSES.map((lens, idx) => {
-    const rows = lens.metrics.map((m) =>
-      `<div class="health-bar-row">
-        <div class="health-bar-meta">
-          <span>${esc(m.label)}</span>
-          <strong>${esc(m.value)}</strong>
-        </div>
-        <div class="health-bar-track"><span class="health-bar-fill ${m.fill}"></span></div>
-      </div>`
-    ).join('\n');
-
-    return `<div class="health-panel${idx === 0 ? ' is-active' : ''}" data-health-panel="${lens.id}"${idx === 0 ? '' : ' hidden'}>
-      <div class="health-score-head">
-        <div>
-          <span class="health-kicker">${esc(lens.name)}</span>
-          <h3>${esc(lens.subtitle)}</h3>
-          <p class="health-disclaimer">${esc(lens.note)}</p>
-        </div>
-        <div class="health-grade-badge" aria-label="Illustrative rating ${esc(lens.grade)} (${esc(lens.score)} out of 100)">
-          <span class="health-grade">${esc(lens.grade)}</span>
-          <span class="health-num">${esc(lens.score)} / 100</span>
-        </div>
-      </div>
-      <div class="health-bars">
-        ${rows}
-      </div>
-    </div>`;
-  }).join('\n');
-
-  return `<div class="health-shell" id="auvren-health-rating">
-    <div class="health-toolbar">
-      <div class="auvren-stage-controls" role="group" aria-label="Switch spending health lens">
-        ${pills}
-      </div>
-      <span class="health-pill-note">Illustrative personal heuristic · non-clinical</span>
     </div>
     ${panels}
   </div>`;
@@ -451,21 +376,7 @@ export function renderAuvrenDetail(project) {
         </div>
       </section>
 
-      <!-- 04: Personal Spending & Health Rating (Financial Health + Body Health) -->
-      <section class="auvren-section auvren-surface auvren-part" id="part-spending" aria-labelledby="part-4-title">
-        <div class="auvren-container">
-          <div class="auvren-editorial-grid auvren-spending-grid">
-            <div class="auvren-editorial-head">
-              <p class="auvren-eyebrow">04 · Personal Spending &amp; Health Rating</p>
-              <h2 id="part-4-title" class="auvren-section-title">A personal dual-lens rating across financial health and body health</h2>
-              <p class="auvren-spending-note">Personal heuristic across Financial Health and Body Health—non-clinical self-reflection.</p>
-            </div>
-            <div>
-              ${renderHealthRatingWidget()}
-            </div>
-          </div>
-        </div>
-      </section>
+      ${expenditureTracker()}
     </div>
 
     ${projectPhilosophy(

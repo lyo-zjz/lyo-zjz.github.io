@@ -29,22 +29,20 @@ graphSvgNodes.forEach((node) => {
 });
 if (graphTabs.length) selectGraphEntity(graphTabs[0].dataset.graphTab);
 
-// 2. Interactive Personal Spending & Health Rating Lens Switcher
-const healthTabs = [...document.querySelectorAll('[data-health-tab]')];
-const healthPanels = [...document.querySelectorAll('[data-health-panel]')];
-
-healthTabs.forEach((tab) => {
-  tab.addEventListener('click', () => {
-    const id = tab.dataset.healthTab;
-    healthTabs.forEach((t) => {
-      const active = t === tab;
-      t.classList.toggle('is-active', active);
-      t.setAttribute('aria-pressed', String(active));
-    });
-    healthPanels.forEach((panel) => {
-      const active = panel.dataset.healthPanel === id;
-      panel.classList.toggle('is-active', active);
-      panel.hidden = !active;
-    });
-  });
+const report = document.getElementById('ex-report');
+const sheet = document.getElementById('ex-sheet');
+const category = document.getElementById('ex-category');
+category.addEventListener('change', () => {
+  for (const panel of report.querySelectorAll('[data-ex-group]')) {
+    panel.hidden = panel.dataset.exGroup !== category.value;
+  }
+});
+document.getElementById('ex-open').addEventListener('click', () => {
+  document.getElementById('ex-sheet-body').append(report);
+  sheet.showModal();
+});
+document.getElementById('ex-done').addEventListener('click', () => sheet.close());
+sheet.addEventListener('close', () => {
+  document.getElementById('ex-inline').append(report);
+  document.getElementById('ex-open').focus({ preventScroll: true });
 });

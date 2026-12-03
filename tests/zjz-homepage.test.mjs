@@ -423,7 +423,7 @@ test('Nodus detail serves scroll-zoom architecture, 5 parts, simulated 80%/83% P
   assert.equal((await fetchPage('/project-homepage/nodus-detail.mjs')).status, 200);
 });
 
-test('Auvren detail serves full-bleed Agent Access dual-worker architecture, 3 demo assets, credential graph, and personal health rating', async () => {
+test('Auvren detail serves full-bleed Agent Access dual-worker architecture, 3 demo assets, credential graph, and Numbers expenditure report', async () => {
   const response = await fetchPage('/projects/auvren/');
   assert.equal(response.status, 200);
   const csp = response.headers.get('content-security-policy');
@@ -436,8 +436,15 @@ test('Auvren detail serves full-bleed Agent Access dual-worker architecture, 3 d
   assert.ok(html.includes('1,499'), 'documents 1,499 pre-configured providers');
   assert.ok(html.includes('Decrypt Worker') && html.includes('Inject Worker'), 'documents dual-worker Decrypt & Inject separation');
   assert.ok(html.includes('id="auvren-graph-explorer"'), 'includes interactive 5-entity credential graph explorer');
-  assert.ok(html.includes('id="auvren-health-rating"'), 'includes personal Financial Health and Body Health rating');
-  assert.ok(html.includes('Financial Health') && html.includes('Body Health'));
+  assert.match(html, /id="ex-open"[\s\S]*Open Expenditure Tracker/);
+  assert.match(html, /<caption>Expenditure<\/caption>[\s\S]*3,454\.00/);
+  assert.match(html, /<caption>Dining<\/caption>[\s\S]*470\.00/);
+  assert.match(html, /Food<\/th><td>521\.00/);
+  assert.equal((html.match(/class="ex-breakdown"/g) || []).length, 12);
+  assert.match(html, /#52D6FC/);
+  assert.match(html, /#FFF056/);
+  assert.match(html, /Sample amounts · CNY/);
+  assert.doesNotMatch(html, /health-grade|Body Health|Financial Health/);
   assert.doesNotMatch(html, /<video[^>]*\bautoplay\b/, 'all Auvren videos lazy-load');
 
   const archSpec = JSON.parse(await readFile(new URL('../docs/operations/auvren-architecture.archify.json', import.meta.url), 'utf8'));

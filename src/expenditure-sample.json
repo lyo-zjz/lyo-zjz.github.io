@@ -1,0 +1,260 @@
+{
+  "currency": "CNY",
+  "headerColor": "00A2FF",
+  "mealClasses": [
+    "Snack",
+    "Western fast food",
+    "Chinese fast food",
+    "Healthy light meal",
+    "Casual dining",
+    "Boutique",
+    "Fine dining"
+  ],
+  "classPalette": [
+    "FFF056",
+    "61D836",
+    "929292",
+    "F8BA00",
+    "FF2600",
+    "D41876",
+    "01C7FC"
+  ],
+  "categories": [
+    {
+      "name": "Food",
+      "color": "52D6FC",
+      "classes": [
+        {
+          "name": "Snack",
+          "cents": 1800
+        },
+        {
+          "name": "Western fast food",
+          "cents": 5600
+        },
+        {
+          "name": "Chinese fast food",
+          "cents": 4800
+        },
+        {
+          "name": "Healthy light meal",
+          "cents": 7200
+        },
+        {
+          "name": "Casual dining",
+          "cents": 9600
+        },
+        {
+          "name": "Boutique",
+          "cents": 5200
+        },
+        {
+          "name": "Fine dining",
+          "cents": 12800
+        },
+        {
+          "name": "Coffee",
+          "cents": 3400
+        },
+        {
+          "name": "Beverage",
+          "cents": 1700
+        }
+      ]
+    },
+    {
+      "name": "Groceries",
+      "color": "74A7FF",
+      "classes": [
+        {
+          "name": "Convenience",
+          "cents": 2200
+        },
+        {
+          "name": "Chain store",
+          "cents": 4100
+        },
+        {
+          "name": "Supermarket",
+          "cents": 18700
+        }
+      ]
+    },
+    {
+      "name": "Shopping",
+      "color": "864FFE",
+      "classes": [
+        {
+          "name": "Clothes",
+          "cents": 6500
+        },
+        {
+          "name": "Electronics",
+          "cents": 9900
+        },
+        {
+          "name": "Subscriptions",
+          "cents": 3200
+        },
+        {
+          "name": "Other shopping",
+          "cents": 2800
+        }
+      ]
+    },
+    {
+      "name": "Finance",
+      "color": "D357FE",
+      "classes": [
+        {
+          "name": "Mortgage",
+          "cents": 0
+        },
+        {
+          "name": "Rent",
+          "cents": 160000
+        },
+        {
+          "name": "Loans",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "name": "Commute",
+      "color": "EE719E",
+      "classes": [
+        {
+          "name": "Bus",
+          "cents": 1200
+        },
+        {
+          "name": "Métro",
+          "cents": 2600
+        },
+        {
+          "name": "Taxi",
+          "cents": 3300
+        }
+      ]
+    },
+    {
+      "name": "Utilities",
+      "color": "FF8C82",
+      "classes": [
+        {
+          "name": "Electricity",
+          "cents": 4800
+        },
+        {
+          "name": "Water",
+          "cents": 2400
+        },
+        {
+          "name": "Mobile",
+          "cents": 5500
+        }
+      ]
+    },
+    {
+      "name": "Travel",
+      "color": "FFA57D",
+      "classes": [
+        {
+          "name": "Train",
+          "cents": 8800
+        },
+        {
+          "name": "Avion",
+          "cents": 0
+        },
+        {
+          "name": "Hôtel",
+          "cents": 23000
+        }
+      ]
+    },
+    {
+      "name": "Healthcare",
+      "color": "FFC777",
+      "classes": [
+        {
+          "name": "Medicine",
+          "cents": 2800
+        },
+        {
+          "name": "Médical",
+          "cents": 6400
+        },
+        {
+          "name": "Dental",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "name": "Entertainment",
+      "color": "FFD977",
+      "classes": [
+        {
+          "name": "Movie",
+          "cents": 4500
+        },
+        {
+          "name": "Show",
+          "cents": 0
+        },
+        {
+          "name": "Party",
+          "cents": 7200
+        },
+        {
+          "name": "Other entertainment",
+          "cents": 1500
+        }
+      ]
+    },
+    {
+      "name": "High-end",
+      "color": "FFF994",
+      "classes": [
+        {
+          "name": "Bijoux",
+          "cents": 0
+        },
+        {
+          "name": "Luxe",
+          "cents": 0
+        },
+        {
+          "name": "Auto",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "name": "Fitness",
+      "color": "EAF28F",
+      "classes": [
+        {
+          "name": "Workout",
+          "cents": 6500
+        },
+        {
+          "name": "Sports activities",
+          "cents": 3600
+        }
+      ]
+    },
+    {
+      "name": "Les autres",
+      "color": "B1DD8B",
+      "classes": [
+        {
+          "name": "Les autres",
+          "cents": 1800
+        }
+      ]
+    }
+  ]
+}

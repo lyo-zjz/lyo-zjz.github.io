@@ -658,154 +658,41 @@ html:has(.auvren-page) {
 }
 .auvren-sys-card p { margin: 0; font-size: 0.93rem; line-height: 1.56; color: var(--muted); }
 
-/* Part 04: Personal Spending & Health Rating */
-.auvren-spending-note {
-  margin: 1.1rem 0 0;
-  font-size: 0.88rem;
-  line-height: 1.55;
-  color: var(--subtle);
+/* Expenditure Tracker */
+.ex-heading, .ex-sheet > header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.ex-heading { margin-bottom: 2rem; }
+.ex-report { color: #111; background: #fff; font-family: "Helvetica Neue", Arial, sans-serif; max-width: 52rem; margin-inline: auto; }
+.ex-report .ex-sample, .ex-breakdown p { color: #555; font-size: .875rem; }
+.ex-tables { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(.5rem,3vw,1.8rem); align-items: start; }
+.ex-tables table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: clamp(.73rem,1.3vw,.95rem); }
+.ex-tables caption { font-weight: 700; margin-bottom: .4rem; }
+.ex-tables :is(th,td) { border: 1px solid #aaa; padding: .28em .45em; text-align: left; }
+.ex-tables td, .ex-tables thead th:last-child { text-align: right; white-space: nowrap; }
+.ex-tables th svg, .ex-breakdown li svg { margin-right: .4em; }
+.ex-tables thead { background: #00a2ff; color: white; }
+.ex-tables tfoot { background: #f2f2f2; font-weight: 700; }
+.ex-selector { display:flex; align-items: center; gap:.6rem; margin:1.4rem 0 .6rem; font-size:.9rem; }
+.ex-selector select { border:1px solid #aaa; border-radius:.4rem; padding:.35rem .5rem; background:white; color:#111; font:inherit; }
+.ex-defs { display:block; }
+.ex-breakdown { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items:center; gap:1.4rem; }
+.ex-breakdown[hidden] { display:none; }
+.ex-chart { display:block; margin:auto; width:min(100%,27.5rem); font: 7.5px "Helvetica Neue",Arial,sans-serif; }
+.ex-chart path { filter: drop-shadow(0 .3px .35px #0003); }
+.ex-breakdown h4 { margin:0 0 .5rem; }
+.ex-breakdown ul { list-style:none; padding:0; margin:0; }
+.ex-breakdown li { display:flex; justify-content:space-between; gap:.5rem; font-size:.875rem; padding:.18rem 0; font-variant-numeric:tabular-nums; }
+.ex-sheet { width:min(44rem,100%); max-width:100vw; max-height:86dvh; border:0; border-radius:1.2rem; padding:0; background:white; color:#111; overscroll-behavior:contain; }
+.ex-sheet::backdrop { background:#0006; }
+.ex-sheet > header { position:sticky; top:0; z-index:1; background:#fff; padding:.9rem 1.15rem; border-bottom:1px solid #ddd; }
+.ex-sheet h3 { margin:0; font-size:1.1rem; }
+.ex-sheet header button { font:inherit; color:#1864a5; background:transparent; border:0; cursor:pointer; }
+#ex-sheet-body { padding:0 1rem 1rem; }
+html:has(.ex-sheet[open]) { overflow:hidden; }
+@media(max-width:38rem) {
+  .ex-breakdown { grid-template-columns: minmax(0,1fr); }
+  .ex-sheet { margin:auto 0 0; border-radius:1.25rem 1.25rem 0 0; }
 }
-.auvren-stage-controls {
-  display: inline-flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.3rem;
-  padding: 0.28rem;
-  border-radius: 999px;
-  background: var(--surface-tint);
-  border: 1px solid var(--hairline);
-}
-.auvren-stage-pill {
-  appearance: none;
-  border: 0;
-  background: transparent;
-  color: var(--muted);
-  font: 500 0.84rem/1.2 "OpenAI Sans", sans-serif;
-  letter-spacing: -0.01em;
-  padding: 0.48rem 0.95rem;
-  border-radius: 999px;
-  cursor: pointer;
-  transition: background-color 180ms ease, color 180ms ease;
-}
-.auvren-stage-pill:hover { color: var(--ink); }
-.auvren-stage-pill.is-active { background: #161616; color: #ffffff; }
-
-.health-shell {
-  padding: clamp(1.35rem, 2.8vw, 1.85rem);
-  border-radius: 1.125rem;
-  background: var(--surface-tint);
-  border: 1px solid var(--hairline);
-  display: flex;
-  flex-direction: column;
-  gap: 1.25rem;
-}
-.health-toolbar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem 1rem;
-}
-.health-toolbar .auvren-stage-controls { background: #ffffff; }
-.health-pill-note {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.73rem;
-  color: var(--subtle);
-}
-.health-panel { display: flex; flex-direction: column; gap: 1.25rem; }
-.health-panel[hidden] { display: none; }
-.health-score-head {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 1rem;
-  padding-bottom: 1rem;
-  border-bottom: 1px solid var(--hairline);
-}
-.health-kicker {
-  display: block;
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.74rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
-  color: var(--auvren-green);
-}
-.health-score-head h3 {
-  margin: 0.25rem 0 0;
-  font-size: 1.18rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  color: var(--ink);
-}
-.health-disclaimer {
-  margin: 0.3rem 0 0;
-  font-size: 0.82rem;
-  color: var(--muted);
-}
-.health-grade-badge {
-  flex: 0 0 auto;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  min-width: 4.75rem;
-  padding: 0.55rem 0.85rem;
-  border-radius: 0.875rem;
-  background: #ffffff;
-  border: 1px solid var(--auvren-green-border);
-}
-.health-grade {
-  font-size: 1.55rem;
-  font-weight: 600;
-  line-height: 1.05;
-  letter-spacing: -0.03em;
-  color: var(--ink);
-}
-.health-num {
-  margin-top: 0.15rem;
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.7rem;
-  color: var(--auvren-green);
-  font-weight: 600;
-}
-.health-bars { display: flex; flex-direction: column; gap: 0.9rem; }
-.health-bar-row { display: flex; flex-direction: column; gap: 0.32rem; }
-.health-bar-meta {
-  display: flex;
-  justify-content: space-between;
-  gap: 0.75rem;
-  font-size: 0.85rem;
-  color: #2b2b29;
-}
-.health-bar-meta strong {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.79rem;
-  font-weight: 600;
-  color: var(--ink);
-  white-space: nowrap;
-}
-.health-bar-track {
-  height: 7px;
-  border-radius: 999px;
-  background: rgba(22, 22, 22, 0.08);
-  overflow: hidden;
-}
-.health-bar-fill {
-  display: block;
-  height: 100%;
-  border-radius: 999px;
-  background: var(--auvren-green);
-}
-.health-bar-fill.w-90 { width: 90%; }
-.health-bar-fill.w-88 { width: 88%; }
-.health-bar-fill.w-86 { width: 86%; }
-.health-bar-fill.w-84 { width: 84%; }
-.health-bar-fill.w-82 { width: 82%; }
-.health-bar-fill.w-78 { width: 78%; }
-.health-bar-fill.w-76 { width: 76%; }
-
-/* Closing Philosophy */
+@media(max-width:21rem) { .ex-tables { grid-template-columns: minmax(0,1fr); } }
 
 /* Lightbox dialog */
 .auvren-lightbox {
