@@ -22,8 +22,8 @@
 <path class="edge" data-from="study" data-to="library" d="M 1884 546 V 590 H 390 V 308 H 625" fill="none" stroke="#666666" stroke-width="1.4" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
 <g class="node" id="page"><rect x="44" y="154" width="220" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
 
-      <text x="154" y="190" font-size="18" font-weight="600">One PDF page</text>
-      </g>
+      <text x="154" y="179.5" font-size="18" font-weight="600">One PDF page</text>
+      <text x="154" y="200.5" font-size="15">Standardize page size</text></g>
 <g class="node" id="fingerprint"><rect x="322" y="145" width="226" height="90" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
 
       <text x="435" y="169" font-size="18" font-weight="600">Layout fingerprint</text>

@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.35.6
+Document version: 3.35.7
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -39,7 +39,9 @@ templates with script-discovered candidates. Classify uses actual receipts.
 Keep every window edge visible in the gallery and full-size viewer. The
 looping recording follows the stills. Immediately after the recording a
 diagram traces the original Windows Classify implementation. The page fingerprint
-starts with a title-only “One PDF page” node. Its three
+starts with “One PDF page” and the caption “Standardize page size”. The
+expanded explanation describes scaling to a common canvas while preserving
+page proportions. Its three
 expandable notes explain the 4,230-dimensional fingerprint, nearest-example
 ranking, relative margins (1.15 and 1.30), routing and CSV receipts, and
 discovery (distance from library ≥ 0.06, distance to another group member
@@ -48,7 +50,7 @@ the Wave 1 diagram script alongside the other Student Archives figures.
 The Saved Paper Files personal insight
 explains the proposed local OCR route (cost, in-house handling and broad
 grouping) and the rule-based implementation that shipped. The original
-Windows classifier renders a page at 192 × 272, extracts ink/edge features
+Windows classifier renders each page at a standard size, extracts ink/edge features
 and compares normalized sample vectors by cosine distance. More learned
 samples increase the resident feature set. Nearly identical layouts can leave
 too little separation between the top two matches. The closing My Philosophy section follows the author’s first-person account of

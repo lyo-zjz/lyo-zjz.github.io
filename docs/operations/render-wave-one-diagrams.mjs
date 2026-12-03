@@ -57,7 +57,7 @@ async function paperClassifier() {
   region(590,20,615,350,'02 · Template comparison');
   region(1225,20,875,350,'03 · File and record');
   region(20,390,2080,236,'04 · Discover unfamiliar layouts');
-  node('page',154,190,220,'One PDF page');
+  node('page',154,190,220,'One PDF page',['Standardize page size']);
   node('fingerprint',435,190,226,'Layout fingerprint',['Ink · edges · geometry','4,230 normalized values'],{height:90});
   node('rank',740,190,230,'Rank templates',['Nearest example per layout','Cosine distance'],{height:90});
   node('library',740,308,230,'Studied examples',['Named template library']);

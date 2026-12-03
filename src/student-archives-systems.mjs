@@ -67,11 +67,11 @@ export function renderStudentArchiveSystems(project, video) {
         <p class="editorial-section-desc">Handwriting changes from student to student. The printed lines, columns and boxes tell me which form I’m looking at. The classifier measures that layout before OCR reads a word.</p>
         <div class="editorial-arch-stage" role="region" aria-label="Scrollable classifier diagram" data-lenis-prevent>
           <div class="editorial-diagram-canvas editorial-arch-trigger">
-            <img src="${classifierDiagram}" alt="A page fingerprint is compared with learned examples. The match margin determines filing. Groups of unfamiliar pages can return to the library after human study." width="2120" height="648" decoding="async">
+            <img src="${classifierDiagram}" alt="Each page is scaled to a standard size before its fingerprint is compared with learned examples. The match margin determines filing. Groups of unfamiliar pages can return to the library after human study." width="2120" height="648" decoding="async">
           </div>
         </div>
         <details><summary>Build the page fingerprint</summary>
-          <p>Classify streams the folder in batches of 64. It reads the first page of each split PDF, keeps its proportions and centers it on a white 192 × 272 canvas. A 32 × 45 grid records average ink density and a thresholded ink mask. A 24 × 34 grid records edges. Row and column profiles capture where headings, rules and tables sit.</p>
+          <p>Classify streams the folder in batches of 64. It renders the first page of each split PDF on a standard-size canvas, preserving its proportions. A 32 × 45 grid records average ink density and a thresholded ink mask. A 24 × 34 grid records edges. Row and column profiles capture where headings, rules and tables sit.</p>
           <p>Eight measurements describe the page and its largest embedded image, the ink’s center, its bounding box and its density. The classifier repeats those measurements 36 times to give them weight. It mean-centers the resulting 4,230 values and scales the vector to unit length.</p>
         </details>
         <details><summary>Rank the matches and file the page</summary>
