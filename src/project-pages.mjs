@@ -111,7 +111,7 @@ const projects = [
     previewImage: {
       src: "/project-homepage/project-rag.svg",
       alt: "Agentic Memory System architecture showing MCP multi-tenant gateway, OpenViking three-tier retrieval, memory/knowledge/skill separation, six-worker pipeline, and closed-loop governance",
-      width: 2120, height: 860,
+      width: 2480, height: 960,
     },
     subtitle: "Three-Tier Agent Retrieval Architecture · Archived",
     detail: "Extending OpenViking’s three-tier retrieval and multi-tenant core, this system separates memory, knowledge, and skill while eliminating write-blocking through an async writer. A six-worker pipeline handles promotion, invocation auditing, decay, and adaptive down-ranking, pushing Top-3 retrieval accuracy past 90%. Yet long-term production use exposed a deeper architectural truth: with Git and a clean modular codebase, modern models already orient themselves effortlessly. Cached engineering fixes quickly turn stale and constrain stronger foundation models, while personal-assistant memory is increasingly solved natively by frontier platforms\u00A0– leading to a deliberate decision to stop building and archive the experiment."

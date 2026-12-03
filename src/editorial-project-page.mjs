@@ -13,6 +13,7 @@ export function renderEditorialDetail(project, video) {
   const entry = content[project.slug];
   const svg = diagramPath(entry);
   const description = entry.diagramGuide;
+  const { width = 2120, height = 860 } = project.previewImage ?? {};
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -65,7 +66,7 @@ export function renderEditorialDetail(project, video) {
       <div class="editorial-arch-stage" role="region" aria-label="Scrollable architecture diagram" data-lenis-prevent>
         <button class="editorial-diagram-trigger editorial-arch-trigger" type="button" aria-haspopup="dialog"
           aria-label="Open full-size ${project.name} architecture" data-lightbox-src="${svg}" data-lightbox-title="${project.name} architecture">
-          <img src="${svg}" width="2120" height="860" alt="${description}" decoding="async">
+          <img src="${svg}" width="${width}" height="${height}" alt="${description}" decoding="async">
         </button>
       </div>
       <div class="editorial-container"><div class="editorial-arch-footnotes">
@@ -105,7 +106,7 @@ export function renderEditorialDetail(project, video) {
       <button type="button" class="diagram-close" id="editorial-lightbox-close" aria-label="Close diagram">Close</button>
     </div>
     <div class="editorial-lightbox-stage" data-lenis-prevent>
-      <img id="editorial-lightbox-img" src="${svg}" alt="${description}" width="2120" height="860">
+      <img id="editorial-lightbox-img" src="${svg}" alt="${description}" width="${width}" height="${height}">
     </div>
   </dialog>
   <footer class="footer editorial-footer">

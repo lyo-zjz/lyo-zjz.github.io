@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.25.0
+Document version: 3.26.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 ## Wave 2 project details
@@ -26,6 +26,15 @@ Evidence for this edition:
 - Agentic Memory System: rag-memory.mmd fixes all five groups, 22 nodes and
   41 edges. The portfolio retrospective records the historical Top-3 result
   and archival decision; an independent benchmark is outside the available evidence.
+
+Cartofolio, SwiftUI iOS and Cards retain their 2120 × 860 canvases and mark
+key transfers with white-backed edge captions. Cards separates candidate
+production from layer assembly and routes QA rework around the outside.
+The memory diagram uses dedicated upper context-return and lower governance
+corridors. Browser acceptance checks each orthogonal connector segment against
+rendered SVG text bounds, including group titles and edge captions. Run
+`node docs/operations/check-diagram-geometry.cjs` with Playwright available.
+`PLAYWRIGHT_PACKAGE` and `CHROMIUM_EXECUTABLE` may select the local installation.
 
 Each of the three video pages uses the 512 × 512 iOS Default icon exported
 from its project's Icon Composer document. The Cartofolio and SwiftUI iOS
@@ -905,7 +914,7 @@ five-layer systems architecture of `z-memory` from `docs/operations/rag-memory.m
 Multi-Tenant MCP Gateway, 02 OpenViking Three-Tier `L0 → L1 → L2` Retrieval & Tri-Domain
 `Memory / Knowledge / Skill` Separation, 03 Non-Blocking Capture & Multi-Device Archive,
 04 Autonomous Six-Worker Pipeline & `runtime-ops` Rail, and 05 Telemetry & Closed-Loop
-Adaptive Decay / Redecision Governance) in the 2120 × 860 black-and-white artwork
+Adaptive Decay / Redecision Governance) in the 2480 × 960 black-and-white artwork
 `src/public/project-homepage/project-rag.svg`. The directory contains its full
 width inside the existing 16:9 preview. The detail page uses the editorial
 scrollable stage and native dialog. Each Mermaid group, node, directed edge

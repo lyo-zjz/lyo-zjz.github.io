@@ -33,4 +33,9 @@
 <g id="node-pins" class="node"><rect x="1670" y="540" width="300" height="60" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"></rect><text x="1820" y="560" font-size="17" font-weight="600">Visible annotations</text><text x="1820" y="582" font-size="14">Current query result</text></g>
 <g id="node-camera" class="node"><rect x="1260" y="660" width="280" height="60" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"></rect><text x="1400" y="680" font-size="17" font-weight="600">Camera reducer</text><text x="1400" y="702" font-size="14">Latest pending command</text></g>
 <g id="node-gesture" class="node"><rect x="1670" y="700" width="300" height="60" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"></rect><text x="1820" y="720" font-size="17" font-weight="600">Selection or gesture</text><text x="1820" y="742" font-size="14">Commit or cancel movement</text></g>
+<g class="edge-label" data-edge="snap-hotel"><rect x="616.0" y="194.0" width="78" height="20" fill="#ffffff"/><text x="655.0" y="204.0" font-size="14">snapshot</text></g>
+<g class="edge-label" data-edge="source-project"><rect x="597.0" y="592.0" width="126" height="20" fill="#ffffff"/><text x="660.0" y="602.0" font-size="14">WGS84 / GCJ-02</text></g>
+<g class="edge-label" data-edge="project-pins"><rect x="1249.0" y="624.0" width="142" height="20" fill="#ffffff"/><text x="1320.0" y="634.0" font-size="14">projected coords</text></g>
+<g class="edge-label" data-edge="index-viewport"><rect x="1522.0" y="204.0" width="126" height="20" fill="#ffffff"/><text x="1585.0" y="214.0" font-size="14">viewport query</text></g>
+<g class="edge-label" data-edge="camera-viewport"><rect x="1301.0" y="513.5" width="94" height="20" fill="#ffffff"/><text x="1348.0" y="523.5" font-size="14">camera cmd</text></g>
 </g></svg>

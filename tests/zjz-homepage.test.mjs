@@ -241,7 +241,7 @@ test('detail diagrams keep their full-size actions without boxed expand icons or
 test('RAG serves the full horizontal diagram with the supplied Mermaid topology', async () => {
   const mermaid = await readFile(new URL('../docs/operations/rag-memory.mmd', import.meta.url), 'utf8');
   const svg = mediaBytes.get(ragDiagram).body.toString();
-  assert.match(svg, /viewBox="0 0 2120 860"/);
+  assert.match(svg, /viewBox="0 0 2480 960"/);
   assert.match(svg, /dur="18s"/);
   for (const [prefix, pattern] of [
     ['group', /^\s*subgraph (\w+)\["([^"]+)"\]/gm],
@@ -681,8 +681,18 @@ for (const [slug, sectionCount] of [['cartofolio',3], ['swiftui-ios',3], ['cards
     const diagram = await fetchPage(diagramPath);
     const svg = await diagram.text();
     assert.equal(diagram.status, 200);
-    assert.match(svg, /viewBox="0 0 2120 860"/);
+    assert.match(svg, slug === 'rag' ? /viewBox="0 0 2480 960"/ : /viewBox="0 0 2120 860"/);
     assert.doesNotMatch(svg, /<script|foreignObject|<filter|<pattern/i);
+    const captions = {
+      cartofolio: ['snapshot','WGS84 / GCJ-02','projected coords','viewport query','camera cmd'],
+      'swiftui-ios': ['symbol graph','manifests','snapshot','example ID','live render','captures'],
+      cards: ['official refs','optional gen','selected bytes','bg token','elements + z-order','QA gate','card-face ID','rework'],
+    };
+    if (captions[slug]) {
+      const labels = [...svg.matchAll(/<g class="edge-label" data-edge="([^"]+)"><rect[^>]+fill="#ffffff"\/><text[^>]*>([^<]+)<\/text><\/g>/g)];
+      assert.deepEqual(labels.map(match => match[2]).sort(), [...captions[slug]].sort());
+      for (const [, edge] of labels) assert.ok(svg.includes('id="edge-' + edge + '"'));
+    }
     const publicText = html.replace(/<[^>]*>/g,'') + svg.replace(/<image[^>]*>/g,'');
     assert.doesNotMatch(publicText, /lyo\.dev|zjz\.one|Oracle Chicago|MacBook Air|localhost|127\.0\.0\.1/i);
     if (slug === 'rag') {
