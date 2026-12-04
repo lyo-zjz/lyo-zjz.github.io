@@ -142,6 +142,15 @@ for (const name of fontFiles) {
   source.set(path, { body: await readFile(new URL(`../src/public${path}`, import.meta.url)), type: 'font/woff2' });
 }
 
+const resumePDF = '/project-homepage/resume/Lyo_Master_Resume.pdf';
+const resumeSheets = [1, 2, 3, 4, 5].map(page => `/project-homepage/resume/page-${page}.svg`);
+for (const path of [resumePDF, ...resumeSheets]) {
+  source.set(path, {
+    body: await readFile(new URL('../src/public' + path, import.meta.url)),
+    type: path === resumePDF ? 'application/pdf' : 'image/svg+xml',
+  });
+}
+
 const { assets, revision, mediaVersions } = prepareUIAssets(source);
 const handler = createHandler();
 const env = { ASSETS: { fetch: (request) => staticAssetResponse(request, assets.get(new URL(request.url).pathname)) } };
@@ -172,11 +181,18 @@ test('homepage Index opens the readable master résumé and both route spellings
   assert.equal(await (await fetchPage('/master-resume')).text(), html);
   assert.equal((await fetchPage('/master-resume/', 'HEAD')).status, 200);
   assert.match(html, /<title>Junze - Master Resume<\/title>/);
-  for (const id of ['profile', 'skills', 'education', 'experience', 'research', 'projects']) {
-    assert.ok(html.includes('href="#' + id + '"') && html.includes('<section id="' + id + '"'));
+  assert.equal([...html.matchAll(/<section class="paper"/g)].length, 5);
+  for (const path of resumeSheets) {
+    assert.ok(html.includes(`src="${path}?v=${mediaVersions.get(path)}"`));
+    assert.match(await (await fetchPage(path)).text(), /viewBox="0 0 612 792"/);
   }
-  assert.equal([...html.matchAll(/<article>/g)].length, 18);
-  assert.ok(html.includes('Government of Manitoba') && html.includes('Additional personal software experiments'));
+  assert.equal([...html.matchAll(/<rect x=/g)].length, 15, 'preserve PDF link annotations');
+  assert.ok(html.includes(`href="${resumePDF}?v=${mediaVersions.get(resumePDF)}" download="Lyo_Master_Resume.pdf"`));
+  const download = await fetchPage(resumePDF);
+  assert.equal(download.headers.get('content-type'), 'application/pdf');
+  assert.match(download.headers.get('content-disposition'), /attachment/);
+  assert.equal(createHash('sha256').update(Buffer.from(await download.arrayBuffer())).digest('hex'),
+    '023b5ee525338116221e93169acf53f231a9b1e059a90595fc804871617fd2b8');
   assert.match(html, /master-resume\.css\?ui=[a-f0-9]{20}/);
   assert.equal((await fetchPage('/project-homepage/master-resume.css')).status, 200);
 });

@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.48.2
+Document version: 3.49.0
 
 ## GitHub Pages mirror
 
@@ -10,7 +10,10 @@ VueLibre Logos is mirrored at `/vuelibre/logos/`, including all published catalo
 
 ## Master Resume
 
-The homepage Index links to `https://zjz.one/master-resume/`. Both slash spellings serve the same English HTML résumé. The source edition is the five-page *Lyo_Master_Resume.pdf* dated December 4, 2026. The web edition preserves the résumé's entries, dates, qualifications, bullet text and link destinations. Its section navigation covers the profile, skills, education, experience, research and engineering projects. Desktop readers get a side index. On narrow screens the index stays in the reading flow. The print stylesheet omits navigation. The source HTML and CSS live under `src/public/project-homepage/master-resume.*`. The public tunnel must admit `^/master-resume/?$` to the existing homepage origin.
+The homepage Index links to `https://zjz.one/master-resume/`. Both slash spellings display the five US Letter pages of the December 4, 2026 original at their PDF proportions. Each page is a vector rendering of the PDF's glyph outlines and graphics. Links use the original annotation rectangles. Screen readers can read the page text. Printing uses the original paper size, and the Download PDF link serves the unmodified `Lyo_Master_Resume.pdf` (SHA-256 `023b5ee525338116221e93169acf53f231a9b1e059a90595fc804871617fd2b8`). The mirror serves its own copy of the PDF and page images.
+
+The release files under `src/public/project-homepage/resume/` are listed in `docs/operations/master-resume.sha256`. Hydrate a fresh checkout from the published asset paths and verify the manifest before testing. To prepare another edition, run `uv run --script docs/operations/render-master-resume.py /path/to/Lyo_Master_Resume.pdf`. Review the page images and the document's links, then ship the release files with the updated HTML and manifest. The tunnel admits `^/master-resume/?$` to the homepage origin.
+
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Insight” heading and project-specific prose. The existing section anchor is `#philosophy`. Personal notes in the Black Hole and Saved Paper Files sections retain their text and formatting without an inline label. On Nodus it follows Systems. On Logos it follows the live catalog link.
