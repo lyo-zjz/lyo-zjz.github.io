@@ -1,4 +1,4 @@
-import '/project-homepage/editorial-detail.mjs?ui=741c6db42d63f509396d';
+import '/project-homepage/editorial-detail.mjs?ui=cbd481781a761c7fba73';
 
 // Scrub the editorial camera with the real playhead, including after an offscreen pause or seek.
 for (const video of document.querySelectorAll('video[data-calculator-camera]')) {

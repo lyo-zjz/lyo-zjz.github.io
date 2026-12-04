@@ -1,6 +1,6 @@
-import { isLensSupported, liquidGlass } from '/project-homepage/glasswork/lens.mjs?ui=741c6db42d63f509396d';
-import { nativeMaterial, materialOptics, cssBackdrop, surfaceShadow } from '/project-homepage/glasswork/refract.mjs?ui=741c6db42d63f509396d';
-import { createBarBackdrop } from '/project-homepage/bar-backdrop.mjs?ui=741c6db42d63f509396d';
+import { isLensSupported, liquidGlass } from '/project-homepage/glasswork/lens.mjs?ui=cbd481781a761c7fba73';
+import { nativeMaterial, materialOptics, cssBackdrop, surfaceShadow } from '/project-homepage/glasswork/refract.mjs?ui=cbd481781a761c7fba73';
+import { createBarBackdrop } from '/project-homepage/bar-backdrop.mjs?ui=cbd481781a761c7fba73';
 
 function mountGlass(bar, schedule, rimLight) {
   const glass = bar.querySelector('.top-bar-glass');
