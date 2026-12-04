@@ -54,7 +54,7 @@
       <text x="922" y="365.5" font-size="15">App-contained transport</text></g>
 <g class="node" id="host"><rect x="1420" y="319" width="340" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
 
-      <text x="1590" y="344.5" font-size="18" font-weight="600">Moonlight / Sunshine Host</text>
+      <text x="1590" y="344.5" font-size="18" font-weight="600">Remote Streaming Host</text>
       <text x="1590" y="365.5" font-size="15">Encrypted media · return input</text></g>
 <g class="node" id="picker"><rect x="368" y="452" width="224" height="72" rx="0" fill="#eeeeee" stroke="#999999" stroke-width="1"/>
 

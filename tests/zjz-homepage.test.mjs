@@ -88,6 +88,7 @@ const waveOneAssets = [
   ['/project-homepage/project-saved-paper-files-architecture.svg', 'image/svg+xml'],
   ...waveOne.map(([, name]) => [`/project-homepage/project-${name}-architecture.svg`, 'image/svg+xml']),
   ['/project-homepage/viarc/app-icon.png', 'image/png'],
+  ...['private-mesh','device-details'].map(name => [`/project-homepage/viarc/${name}.webp`, 'image/webp']),
 ];
 const waveTwoAssets = ['cartofolio','swiftui-ios','cards'].flatMap(slug => [
   [`/project-homepage/${slug}/app-icon.png`, 'image/png'],
@@ -864,9 +865,9 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
       assert.match(overview, /more than 300 distinct layouts/);
     }
     for (const label of [assetSlug === 'student-archives' ? '01 · Background' : '01 · Motivation', '02 · System Architecture', 'My Philosophy']) assert.ok(html.includes(label));
-    assert.equal((html.match(/role="tab"/g) || []).length, assetSlug === 'student-archives' ? 0 : 3);
-    assert.equal((html.match(/role="tabpanel"/g) || []).length, assetSlug === 'student-archives' ? 0 : 3);
-    assert.equal((html.match(/<article>/g) || []).length, assetSlug === 'student-archives' ? 0 : 4);
+    assert.equal((html.match(/role="tab"/g) || []).length, assetSlug === 'ios-ota' ? 3 : 0);
+    assert.equal((html.match(/role="tabpanel"/g) || []).length, assetSlug === 'ios-ota' ? 3 : 0);
+    assert.equal((html.match(/<article>/g) || []).length, assetSlug === 'ios-ota' ? 4 : 0);
     for (const weight of ['medium','semibold']) assert.ok(html.includes('rel="preload" href="/project-homepage/openai-sans-v2-' + weight));
     if (assetSlug === 'student-archives') {
       assert.deepEqual([...architecture.matchAll(/<h3[^>]*>([^<]+)<\/h3>/g)].map(m => m[1]), ['Black Hole','Microfiche','Saved Paper Files']);
@@ -942,6 +943,23 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
       assert.ok(Number(media.headers.get('content-length')) > 0);
     }
     if (slug === 'viarc') {
+      assert.doesNotMatch(html + svg, /Moonlight|Sunshine/i);
+      assert.ok(svg.includes('Remote Streaming Host'));
+      const systems = html.slice(html.indexOf('id="systems"'), html.indexOf('id="philosophy"'));
+      const sections = [...systems.matchAll(/<section\b[^>]*>[\s\S]*?<\/section>/g)].map(match => match[0]);
+      assert.equal(sections.length, 2);
+      const [mesh, remote] = sections;
+      assert.match(mesh, />Private Mesh<\/h2>/);
+      assert.equal([...mesh.matchAll(/<img /g)].length, 2);
+      for (const name of ['private-mesh', 'device-details']) {
+        const path = '/project-homepage/viarc/' + name + '.webp';
+        assert.ok(mesh.includes(path + '?v=' + mediaVersions.get(path)));
+        assert.equal((await fetchPage(path)).status, 200);
+      }
+      assert.doesNotMatch(mesh, /<video/);
+      assert.match(remote, />Remote Control<\/h2>[\s\S]*<video data-src="\/project-homepage\/project-viarc\.mp4/);
+      assert.doesNotMatch(systems, /role="tab|Location/);
+      assert.match(html.slice(html.indexOf('id="philosophy"')), /private network[\s\S]*VPS proxy[\s\S]*virtual location[\s\S]*Nodus[\s\S]*network foundation/);
       const iconPath = '/project-homepage/viarc/app-icon.png';
       assert.match(html, /class="editorial-hero-icon"[^>]* width="512" height="512"/);
       const icon = await fetchPage(iconPath);

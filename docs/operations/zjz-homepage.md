@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.43.1
+Document version: 3.44.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and project-specific prose. This section has no eyebrow or tag list. On Nodus it follows Systems. On Logos it follows the live catalog link.
@@ -157,8 +157,7 @@ Manitoba Student Archives opens with Background and three dated accounts in the 
 Black Hole (1989–1994), Microfiche (1955–1969), Saved Paper Files (1969–1989).
 The introductory paragraph and dated accounts share the Motivation body type and
 color; the format names use the same semibold ink as emphasized Motivation text.
-The other Wave 1 pages open with three motivations and a thesis. Each has diagram notes, numbered systems,
-an accessible specification tablist, four engineering highlights and a closing philosophy paragraph. Demo playback uses the viewport-aware media loader and a rounded frame.
+The other Wave 1 pages open with three motivations and a thesis. Both have diagram notes, numbered systems and a closing philosophy paragraph. iOS OTA also includes a specification tablist and engineering highlights. Demo playback uses the viewport-aware media loader and a rounded frame.
 Regenerate the Wave 1 diagrams with
 `node docs/operations/render-wave-one-diagrams.mjs`. Each has independently
 routed edges. Manitoba Student Archives presents three separate full-width figures: Black
@@ -170,8 +169,15 @@ Viarc’s Motivation introduces its four iPhone features: Tailnet, VPS proxy,
 remote control and location. Its three first-person bullets cover switching
 between separate apps, using screen control to recover a distributed task
 manually, and wanting a free, self-hosted remote client designed for a phone.
-The closing note distinguishes Headscale coordination for enrolled remote devices
-from the official Tailscale network in the Tailnet tab.
+The motivation note distinguishes Headscale coordination for enrolled remote devices
+from the official Tailscale network in the Tailnet tab. The remote-control branch
+of the diagram describes the streaming host, encrypted media and input without
+naming its streaming components. Systems has two sections: Private Mesh shows
+two full-resolution lossless WebP screenshots, IMG_1442.PNG (mesh and devices)
+and IMG_1583.PNG (device details); Remote Control plays the existing
+full-screen and single-window demo. Location stays in the architecture diagram.
+My Philosophy connects the four use cases, explains screen control as a backup
+for Nodus, and describes Viarc as the network foundation for the other projects.
 
 Source references for editorial review:
 
@@ -273,7 +279,7 @@ reduced motion. The poster and three MP4 renditions are published together.
 Viarc plays an 18.2-second two-device iPhone 18 Pro Max Silver studio demo
 (`/project-homepage/project-viarc.mp4`, `-1080p.mp4`, `-1080p-av1.mp4`, and
 poster `/project-homepage/project-viarc.webp`) on the homepage, Projects
-directory, and `/projects/viarc/` detail page. The left phone presents LyoNet’s
+directory, and the Remote Control section of `/projects/viarc/`. The left phone presents LyoNet’s
 sovereign Tailscale mesh with all five devices online, while the right hero
 phone demonstrates the Remote device list (all four computers active in black
 ink), tapping MacBook Air, full-screen remote control (with a brief ~0.5 s
@@ -283,7 +289,7 @@ the Safari window card in the Windows grid, a brief ~0.45 s connecting
 transition, and an enlarged close-up of per-window vertical remote control
 before returning smoothly to the opening two-phone frame.
 
-For a fresh checkout, restore the Auvren, Nodus and Manitoba Student Archives media before running the site or its
+For a fresh checkout, restore the Auvren, Nodus, Viarc and Manitoba Student Archives media before running the site or its
 integration tests. From the repository root, use the published assets and the
 release digests in Git:
 
@@ -292,7 +298,7 @@ release digests in Git:
   set -eu
   cd src/public/project-homepage
   mkdir -p student-archives
-  for manifest in ../../../docs/operations/auvren-demo.sha256 ../../../docs/operations/black-hole-demo.sha256 ../../../docs/operations/student-archives-systems.sha256 ../../../docs/operations/nodus-recordings.sha256; do
+  for manifest in ../../../docs/operations/auvren-demo.sha256 ../../../docs/operations/black-hole-demo.sha256 ../../../docs/operations/student-archives-systems.sha256 ../../../docs/operations/nodus-recordings.sha256 ../../../docs/operations/viarc-systems.sha256; do
     while read -r digest file; do
       version=$(printf '%.12s' "$digest")
       curl -fsSL "https://zjz.one/project-homepage/$file?v=$version" -o "$file"

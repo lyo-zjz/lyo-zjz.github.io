@@ -1,3 +1,4 @@
+import { recording } from './editorial-recording.mjs';
 import { projectFlowchart } from './project-flowchart.mjs';
 const root = '/project-homepage/student-archives/';
 const captures = [
@@ -20,11 +21,6 @@ function screenshot({ file, alt, width, height }) {
   return `<div class="archives-shot">
     <img src="${src}" loading="lazy" decoding="async" width="${width}" height="${height}" alt="${alt}">
   </div>`;
-}
-
-function recording(sources, poster, label, loop) {
-  return `<div class="wave-one-demo"><video data-src="${sources.compact}" data-hd="${sources.hd}" data-av1="${sources.av1}"
-    poster="${poster}" width="1280" height="720" muted${loop ? ' loop' : ''} playsinline preload="none" aria-label="${label}"></video></div>`;
 }
 
 export function renderStudentArchiveSystems(project, video) {

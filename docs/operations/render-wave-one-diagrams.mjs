@@ -168,7 +168,7 @@ async function viarc() {
   node('peers',1860,127,254,'Admitted Peers');
   node('admit',480,355,275,'Remote Admission',['Owner-scoped lease']);
   node('link',922,355,310,'Private Remote Link',['App-contained transport']);
-  node('host',1590,355,340,'Moonlight / Sunshine Host',['Encrypted media · return input']);
+  node('host',1590,355,340,'Remote Streaming Host',['Encrypted media · return input']);
   node('picker',480,488,224,'Window Picker');
   node('broker',817,488,240,'Workspace Broker');
   node('portrait',1154,488,235,'Portrait Display');

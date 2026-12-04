@@ -44,80 +44,12 @@ export const waveOneContent = {
         "Set and Restore express intent. A device reply confirms application and Core Location supplies a separate observation."
       ]
     ],
-    specs: [
-      [
-        [
-          "Packet path",
-          "NEPacketTunnelFlow exchanges complete IPv4 and IPv6 packets with the native engine."
-        ],
-        [
-          "Readiness",
-          "The engine must be running with its effective network settings applied."
-        ],
-        [
-          "DNS scope",
-          "The extension applies split DNS for mesh destinations."
-        ]
-      ],
-      [
-        [
-          "Admission",
-          "The service grants a bounded remote-network lease for the device owner."
-        ],
-        [
-          "Media and input",
-          "Sunshine hosts capture and encoding. Moonlight decodes the stream and returns input."
-        ],
-        [
-          "Phone workspace",
-          "The demo revision fits a chosen window to a portrait virtual display and journals its prior placement."
-        ]
-      ],
-      [
-        [
-          "Intent",
-          "MapKit supplies the coordinate or Restore action."
-        ],
-        [
-          "Transport",
-          "Pinned HTTPS reaches the paired host that owns the developer session."
-        ],
-        [
-          "Readback",
-          "A fresh Core Location observation is tracked separately from the host response."
-        ]
-      ]
-    ],
-    highlights: [
-      [
-        "Independent leases",
-        "An admitted session expires at its existing deadline."
-      ],
-      [
-        "Private Remote Link",
-        "The remote transport operates inside the app."
-      ],
-      [
-        "Keyframe handoff",
-        "Display switching waits for a frame from the selected source."
-      ],
-      [
-        "Recoverable placement",
-        "The demo workspace journals host window changes for restoration."
-      ]
-    ],
-
     icon: '/project-homepage/viarc/app-icon.png',
     lead: 'A native client for private networking, encrypted desktop streaming, and host-backed iPhone location control.',
     overview: 'One app for my private network, VPS proxy, remote control, and location',
     intro: 'The network extension carries the private mesh. The remote controller has its own identity and admission, and the location interface delegates system changes to a paired host.',
     architecture: 'Private networking, desktop streaming and location',
-    systems: [
-      ['Private mesh', 'Apply device routes before reporting readiness', 'The packet extension exchanges IPv4 and IPv6 packets with an embedded Tailscale engine. Readiness requires the engine to be running and the effective routes, addresses, MTU and split DNS to be applied. Remote control separately admits the signed-in owner and leases access to selected devices through an app-contained private link.'],
-      ['Remote control', 'Stream the desktop or adapt a window for a phone', 'The desktop stream uses Moonlight and Sunshine for encrypted media and input. The version shown in the project demo also implemented a Mac phone workspace. It moved the selected window onto a portrait virtual display sized to the phone, switched the Sunshine capture source, and waited for a fresh keyframe. A journal supported restoring host window placement when the session ended. The current checked-in controller opens the Desktop stream.'],
-      ['Location', 'Keep the selected target on the host', 'The iPhone chooses a coordinate in MapKit and sends Set or Restore over pinned HTTPS. The iOS OTA host applies the intent through its existing paired developer session and retains it across reconnects until Restore. The app distinguishes a selected destination, a host acknowledgement, and a fresh Core Location observation. Bluetooth in the bundled remote client supports mouse input.'],
-    ],
-    closing: 'Give each session its own lifecycle so disconnecting a stream does not change the mesh or the location intent.',
+    closing: 'I use a private network, a VPS proxy, remote control, and virtual location in many of the same situations. I could find separate apps for each, but I wanted one app that brought all four together. That’s why I built Viarc. My projects fit together. When I can’t get something done through Nodus, I can fall back on Viarc to control the machine directly. Viarc is the network foundation for all of my projects.',
   },
   'ios-ota': {
     media: 'ios-ota',

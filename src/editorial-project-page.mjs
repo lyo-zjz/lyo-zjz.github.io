@@ -1,3 +1,5 @@
+import { recording } from './editorial-recording.mjs';
+import { renderViarcSystems, viarcMediaPaths } from './viarc-systems.mjs';
 import { projectFlowchart } from './project-flowchart.mjs';
 import { projectPhilosophy } from './project-philosophy.mjs';
 import { topBarNav } from './editorial-navigation.mjs';
@@ -10,7 +12,7 @@ export const editorialSlugs = Object.keys(content);
 
 const diagramPath = ({ media, diagram }) => diagram ?? `/project-homepage/project-${media}-architecture.svg`;
 export const editorialMediaPaths = Object.values(content)
-  .flatMap(entry => [...(entry.diagrams?.map(figure => figure.src) ?? [diagramPath(entry)]), ...(entry.icon ? [entry.icon] : [])]).concat(studentArchiveMediaPaths);
+  .flatMap(entry => [...(entry.diagrams?.map(figure => figure.src) ?? [diagramPath(entry)]), ...(entry.icon ? [entry.icon] : [])]).concat(studentArchiveMediaPaths, viarcMediaPaths);
 
 export function renderEditorialDetail(project, video) {
   const entry = content[project.slug];
@@ -78,7 +80,9 @@ export function renderEditorialDetail(project, video) {
       </div></div>` : ''}
     </section>
     <div id="systems" class="editorial-parts-root">
-      ${project.slug === 'manitoba-student-archives' ? renderStudentArchiveSystems(project, video) : entry.systems.map(([label, title, copy], index) => {
+      ${project.slug === 'manitoba-student-archives' ? renderStudentArchiveSystems(project, video)
+        : project.slug === 'viarc' ? renderViarcSystems(project, video)
+        : entry.systems.map(([label, title, copy], index) => {
         const hasDemo = index === 0 && Boolean(video);
         const hasSpecs = index === 1;
         const hasHighlights = index === entry.systems.length - 1;
@@ -97,11 +101,8 @@ export function renderEditorialDetail(project, video) {
           ${hasHighlights ? `<div class="editorial-highlights">${entry.highlights.map(([name, body]) =>
             `<article><h3>${name}</h3><p>${body}</p></article>`).join('')}</div>` : ''}
         </div>
-        ${hasDemo ? `<div class="wave-one-demo">
-          <video data-src="${video.compact}" data-hd="${video.hd}" data-av1="${video.av1}"
-            poster="${project.previewVideo.poster}" width="1280" height="720"
-            muted${project.systemsVideo?.loop === false ? '' : ' loop'} playsinline preload="none" aria-label="${project.systemsVideo?.label ?? project.name + ' recorded demo'}"></video>
-        </div>` : ''}
+        ${hasDemo ? recording(video, project.previewVideo.poster,
+          project.systemsVideo?.label ?? project.name + ' recorded demo', project.systemsVideo?.loop !== false) : ''}
       </section>`;
       }).join('')}
     </div>
