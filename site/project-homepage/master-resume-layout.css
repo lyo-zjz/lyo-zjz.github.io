@@ -1,4 +1,5 @@
 /* Derived from the released PDF, in Letter-page coordinates. */
+:root { --resume-link: #00eb5b; }
 @media print, screen and (min-width: 78rem) {
 #line-1 { left:35.48791%; top:4.79798%; font-size:3.59477cqw; }
 #line-2 { left:21.20711%; top:8.49066%; font-size:1.51144cqw; }
@@ -37,15 +38,15 @@
 #line-35 { left:9.96732%; top:86.27898%; font-size:1.63399cqw; }
 #line-36 { left:9.04575%; top:88.60599%; font-size:1.63399cqw; }
 #line-37 { left:9.96732%; top:90.56307%; font-size:1.63399cqw; }
-#mark-1-1 { left:58.52451%; top:11.46935%; width:12.74142%; height:0.06313%; background:#2a5275; }
-#mark-1-2 { left:72.39044%; top:11.46935%; width:6.44779%; height:0.06313%; background:#2a5275; }
+#mark-1-1 { left:58.52451%; top:11.46935%; width:12.74142%; height:0.06313%; background:#00eb5b; }
+#mark-1-2 { left:72.39044%; top:11.46935%; width:6.44779%; height:0.06313%; background:#00eb5b; }
 #mark-1-3 { left:6.86275%; top:15.29577%; width:86.27451%; height:0.06313%; background:#b0b0b0; }
 #mark-1-4 { left:6.86275%; top:27.58983%; width:86.27451%; height:0.06313%; background:#b0b0b0; }
 #mark-1-5 { left:6.86275%; top:51.14905%; width:86.27451%; height:0.06313%; background:#b0b0b0; }
 #mark-1-6 { left:6.86275%; top:70.13845%; width:86.27451%; height:0.06313%; background:#b0b0b0; }
 #mark-1-7 { left:6.86275%; top:71.41761%; width:86.27451%; height:1.83081%; background:#f1f2f2; }
 #mark-1-8 { left:6.86275%; top:71.70802%; width:0.32680%; height:1.31313%; background:#1b2127; }
-#mark-1-9 { left:8.16993%; top:76.69571%; width:11.96348%; height:0.06313%; background:#2a5275; }
+#mark-1-9 { left:8.16993%; top:76.69571%; width:11.96348%; height:0.06313%; background:#00eb5b; }
 #line-47 { left:6.86275%; top:4.79798%; font-size:2.12418cqw; }
 #line-48 { left:8.16993%; top:8.01881%; font-size:1.87908cqw; }
 #line-49 { left:9.04575%; top:10.57178%; font-size:1.63399cqw; }
@@ -99,146 +100,147 @@
 #line-97 { left:9.04575%; top:16.10303%; font-size:1.63399cqw; }
 #line-98 { left:9.96732%; top:18.06010%; font-size:1.63399cqw; }
 #line-99 { left:9.04575%; top:20.38712%; font-size:1.63399cqw; }
-#line-100 { left:9.04575%; top:22.71414%; font-size:1.63399cqw; }
-#line-101 { left:9.96732%; top:24.67121%; font-size:1.63399cqw; }
-#line-102 { left:9.04575%; top:26.99823%; font-size:1.63399cqw; }
-#line-103 { left:9.96732%; top:28.95530%; font-size:1.63399cqw; }
-#line-104 { left:9.04575%; top:31.28232%; font-size:1.63399cqw; }
-#line-105 { left:9.96732%; top:33.23939%; font-size:1.63399cqw; }
-#line-106 { left:8.16993%; top:36.00833%; font-size:1.87908cqw; }
-#line-107 { left:8.16993%; top:38.24565%; font-size:1.47059cqw; }
-#line-108 { left:8.16993%; top:39.98011%; font-size:1.55229cqw; }
-#line-109 { left:9.04575%; top:42.23182%; font-size:1.63399cqw; }
-#line-110 { left:9.96732%; top:44.18889%; font-size:1.63399cqw; }
-#line-111 { left:9.04575%; top:46.51591%; font-size:1.63399cqw; }
-#line-112 { left:9.96732%; top:48.47298%; font-size:1.63399cqw; }
-#line-113 { left:9.04575%; top:50.80000%; font-size:1.63399cqw; }
-#line-114 { left:9.96732%; top:52.75707%; font-size:1.63399cqw; }
-#line-115 { left:6.86275%; top:56.03106%; font-size:2.12418cqw; }
-#line-116 { left:8.16993%; top:59.25189%; font-size:1.87908cqw; }
-#line-117 { left:8.16993%; top:61.48920%; font-size:1.47059cqw; }
-#line-118 { left:8.16993%; top:63.22368%; font-size:1.55229cqw; }
-#line-119 { left:9.04575%; top:65.47537%; font-size:1.63399cqw; }
-#line-120 { left:9.96732%; top:67.43245%; font-size:1.63399cqw; }
-#line-121 { left:9.04575%; top:69.75947%; font-size:1.63399cqw; }
-#line-122 { left:9.96732%; top:71.71654%; font-size:1.63399cqw; }
-#line-123 { left:9.04575%; top:74.04356%; font-size:1.63399cqw; }
-#line-124 { left:9.96732%; top:76.00063%; font-size:1.63399cqw; }
-#line-125 { left:9.04575%; top:78.32765%; font-size:1.63399cqw; }
-#line-126 { left:9.96732%; top:80.28472%; font-size:1.63399cqw; }
-#line-127 { left:9.04575%; top:82.61174%; font-size:1.63399cqw; }
-#line-128 { left:9.96732%; top:84.56881%; font-size:1.63399cqw; }
-#line-129 { left:9.04575%; top:86.89583%; font-size:1.63399cqw; }
-#line-130 { left:9.96732%; top:88.85290%; font-size:1.63399cqw; }
+#line-100 { left:9.96732%; top:22.34419%; font-size:1.63399cqw; }
+#line-101 { left:9.04575%; top:24.67121%; font-size:1.63399cqw; }
+#line-102 { left:9.96732%; top:26.62828%; font-size:1.63399cqw; }
+#line-103 { left:9.04575%; top:28.95530%; font-size:1.63399cqw; }
+#line-104 { left:9.96732%; top:30.91237%; font-size:1.63399cqw; }
+#line-105 { left:9.04575%; top:33.23939%; font-size:1.63399cqw; }
+#line-106 { left:9.96732%; top:35.19646%; font-size:1.63399cqw; }
+#line-107 { left:8.16993%; top:37.96540%; font-size:1.87908cqw; }
+#line-108 { left:8.16993%; top:40.20272%; font-size:1.47059cqw; }
+#line-109 { left:8.16993%; top:41.93718%; font-size:1.55229cqw; }
+#line-110 { left:9.04575%; top:44.18889%; font-size:1.63399cqw; }
+#line-111 { left:9.96732%; top:46.14596%; font-size:1.63399cqw; }
+#line-112 { left:9.04575%; top:48.47298%; font-size:1.63399cqw; }
+#line-113 { left:9.96732%; top:50.43005%; font-size:1.63399cqw; }
+#line-114 { left:9.04575%; top:52.75707%; font-size:1.63399cqw; }
+#line-115 { left:9.96732%; top:54.71414%; font-size:1.63399cqw; }
+#line-116 { left:6.86275%; top:57.98813%; font-size:2.12418cqw; }
+#line-117 { left:8.16993%; top:61.20896%; font-size:1.87908cqw; }
+#line-118 { left:8.16993%; top:63.44628%; font-size:1.47059cqw; }
+#line-119 { left:8.16993%; top:65.18075%; font-size:1.55229cqw; }
+#line-120 { left:9.04575%; top:67.43245%; font-size:1.63399cqw; }
+#line-121 { left:9.96732%; top:69.38952%; font-size:1.63399cqw; }
+#line-122 { left:9.04575%; top:71.71654%; font-size:1.63399cqw; }
+#line-123 { left:9.96732%; top:73.67361%; font-size:1.63399cqw; }
+#line-124 { left:9.04575%; top:76.00063%; font-size:1.63399cqw; }
+#line-125 { left:9.96732%; top:77.95770%; font-size:1.63399cqw; }
+#line-126 { left:9.04575%; top:80.28472%; font-size:1.63399cqw; }
+#line-127 { left:9.96732%; top:82.24179%; font-size:1.63399cqw; }
+#line-128 { left:9.04575%; top:84.56881%; font-size:1.63399cqw; }
+#line-129 { left:9.96732%; top:86.52588%; font-size:1.63399cqw; }
+#line-130 { left:9.04575%; top:88.85290%; font-size:1.63399cqw; }
+#line-131 { left:9.96732%; top:90.80997%; font-size:1.63399cqw; }
 #mark-3-1 { left:6.86275%; top:6.66995%; width:86.27451%; height:0.06313%; background:#b0b0b0; }
 #mark-3-2 { left:6.86275%; top:9.80984%; width:86.27451%; height:1.83081%; background:#f1f2f2; }
 #mark-3-3 { left:6.86275%; top:10.10025%; width:0.32680%; height:1.31313%; background:#1b2127; }
-#mark-3-4 { left:8.16993%; top:15.08794%; width:11.96348%; height:0.06313%; background:#2a5275; }
-#mark-3-5 { left:6.86275%; top:35.93864%; width:86.27451%; height:1.83081%; background:#f1f2f2; }
-#mark-3-6 { left:6.86275%; top:36.22904%; width:0.32680%; height:1.31313%; background:#1b2127; }
-#mark-3-7 { left:8.16993%; top:41.21673%; width:11.96348%; height:0.06313%; background:#2a5275; }
-#mark-3-8 { left:6.86275%; top:57.90303%; width:86.27451%; height:0.06313%; background:#b0b0b0; }
-#mark-3-9 { left:6.86275%; top:59.18220%; width:86.27451%; height:1.83081%; background:#f1f2f2; }
-#mark-3-10 { left:6.86275%; top:59.47260%; width:0.32680%; height:1.31313%; background:#1b2127; }
-#mark-3-11 { left:8.16993%; top:64.46029%; width:11.96348%; height:0.06313%; background:#2a5275; }
-#line-142 { left:6.86275%; top:4.79798%; font-size:2.12418cqw; }
-#line-143 { left:8.16993%; top:8.01881%; font-size:1.87908cqw; }
-#line-144 { left:8.16993%; top:10.25612%; font-size:1.47059cqw; }
-#line-145 { left:8.16993%; top:11.99060%; font-size:1.55229cqw; }
-#line-146 { left:9.04575%; top:14.24229%; font-size:1.63399cqw; }
-#line-147 { left:9.96732%; top:16.19936%; font-size:1.63399cqw; }
-#line-148 { left:9.04575%; top:18.52639%; font-size:1.63399cqw; }
-#line-149 { left:9.96732%; top:20.48346%; font-size:1.63399cqw; }
-#line-150 { left:9.04575%; top:22.81048%; font-size:1.63399cqw; }
-#line-151 { left:9.96732%; top:24.76755%; font-size:1.63399cqw; }
-#line-152 { left:9.04575%; top:27.09457%; font-size:1.63399cqw; }
-#line-153 { left:9.96732%; top:29.05164%; font-size:1.63399cqw; }
-#line-154 { left:8.16993%; top:31.82058%; font-size:1.87908cqw; }
-#line-155 { left:8.16993%; top:34.05789%; font-size:1.47059cqw; }
-#line-156 { left:8.16993%; top:35.79236%; font-size:1.55229cqw; }
-#line-157 { left:9.04575%; top:38.04407%; font-size:1.63399cqw; }
-#line-158 { left:9.96732%; top:40.00114%; font-size:1.63399cqw; }
-#line-159 { left:9.04575%; top:42.32816%; font-size:1.63399cqw; }
-#line-160 { left:9.96732%; top:44.28523%; font-size:1.63399cqw; }
-#line-161 { left:9.04575%; top:46.61225%; font-size:1.63399cqw; }
-#line-162 { left:9.96732%; top:48.56932%; font-size:1.63399cqw; }
-#line-163 { left:9.04575%; top:50.89634%; font-size:1.63399cqw; }
-#line-164 { left:9.96732%; top:52.85341%; font-size:1.63399cqw; }
-#line-165 { left:6.86275%; top:56.12740%; font-size:2.12418cqw; }
-#line-166 { left:8.16993%; top:59.34823%; font-size:1.87908cqw; }
-#line-167 { left:8.16993%; top:61.58554%; font-size:1.47059cqw; }
-#line-168 { left:8.16993%; top:63.32001%; font-size:1.55229cqw; }
-#line-169 { left:9.04575%; top:65.57172%; font-size:1.63399cqw; }
-#line-170 { left:9.96732%; top:67.52879%; font-size:1.63399cqw; }
-#line-171 { left:9.04575%; top:69.85581%; font-size:1.63399cqw; }
-#line-172 { left:9.96732%; top:71.81288%; font-size:1.63399cqw; }
-#line-173 { left:9.04575%; top:74.13990%; font-size:1.63399cqw; }
-#line-174 { left:9.96732%; top:76.09697%; font-size:1.63399cqw; }
-#line-175 { left:9.04575%; top:78.42399%; font-size:1.63399cqw; }
-#line-176 { left:9.96732%; top:80.38106%; font-size:1.63399cqw; }
+#mark-3-4 { left:8.16993%; top:15.08794%; width:11.96348%; height:0.06313%; background:#00eb5b; }
+#mark-3-5 { left:6.86275%; top:37.89571%; width:86.27451%; height:1.83081%; background:#f1f2f2; }
+#mark-3-6 { left:6.86275%; top:38.18611%; width:0.32680%; height:1.31313%; background:#1b2127; }
+#mark-3-7 { left:8.16993%; top:43.17380%; width:11.96348%; height:0.06313%; background:#00eb5b; }
+#mark-3-8 { left:6.86275%; top:59.86010%; width:86.27451%; height:0.06313%; background:#b0b0b0; }
+#mark-3-9 { left:6.86275%; top:61.13927%; width:86.27451%; height:1.83081%; background:#f1f2f2; }
+#mark-3-10 { left:6.86275%; top:61.42967%; width:0.32680%; height:1.31313%; background:#1b2127; }
+#mark-3-11 { left:8.16993%; top:66.41736%; width:11.96348%; height:0.06313%; background:#00eb5b; }
+#line-143 { left:6.86275%; top:4.79798%; font-size:2.12418cqw; }
+#line-144 { left:8.16993%; top:8.01881%; font-size:1.87908cqw; }
+#line-145 { left:8.16993%; top:10.25612%; font-size:1.47059cqw; }
+#line-146 { left:8.16993%; top:11.99060%; font-size:1.55229cqw; }
+#line-147 { left:9.04575%; top:14.24229%; font-size:1.63399cqw; }
+#line-148 { left:9.96732%; top:16.19936%; font-size:1.63399cqw; }
+#line-149 { left:9.04575%; top:18.52639%; font-size:1.63399cqw; }
+#line-150 { left:9.96732%; top:20.48346%; font-size:1.63399cqw; }
+#line-151 { left:9.04575%; top:22.81048%; font-size:1.63399cqw; }
+#line-152 { left:9.96732%; top:24.76755%; font-size:1.63399cqw; }
+#line-153 { left:9.04575%; top:27.09457%; font-size:1.63399cqw; }
+#line-154 { left:9.96732%; top:29.05164%; font-size:1.63399cqw; }
+#line-155 { left:8.16993%; top:31.82058%; font-size:1.87908cqw; }
+#line-156 { left:8.16993%; top:34.05789%; font-size:1.47059cqw; }
+#line-157 { left:8.16993%; top:35.79236%; font-size:1.55229cqw; }
+#line-158 { left:9.04575%; top:38.04407%; font-size:1.63399cqw; }
+#line-159 { left:9.96732%; top:40.00114%; font-size:1.63399cqw; }
+#line-160 { left:9.04575%; top:42.32816%; font-size:1.63399cqw; }
+#line-161 { left:9.96732%; top:44.28523%; font-size:1.63399cqw; }
+#line-162 { left:9.04575%; top:46.61225%; font-size:1.63399cqw; }
+#line-163 { left:9.96732%; top:48.56932%; font-size:1.63399cqw; }
+#line-164 { left:9.04575%; top:50.89634%; font-size:1.63399cqw; }
+#line-165 { left:9.96732%; top:52.85341%; font-size:1.63399cqw; }
+#line-166 { left:6.86275%; top:56.12740%; font-size:2.12418cqw; }
+#line-167 { left:8.16993%; top:59.34823%; font-size:1.87908cqw; }
+#line-168 { left:8.16993%; top:61.58554%; font-size:1.47059cqw; }
+#line-169 { left:8.16993%; top:63.32001%; font-size:1.55229cqw; }
+#line-170 { left:9.04575%; top:65.57172%; font-size:1.63399cqw; }
+#line-171 { left:9.96732%; top:67.52879%; font-size:1.63399cqw; }
+#line-172 { left:9.04575%; top:69.85581%; font-size:1.63399cqw; }
+#line-173 { left:9.96732%; top:71.81288%; font-size:1.63399cqw; }
+#line-174 { left:9.04575%; top:74.13990%; font-size:1.63399cqw; }
+#line-175 { left:9.96732%; top:76.09697%; font-size:1.63399cqw; }
+#line-176 { left:9.04575%; top:78.42399%; font-size:1.63399cqw; }
+#line-177 { left:9.96732%; top:80.38106%; font-size:1.63399cqw; }
 #mark-4-1 { left:6.86275%; top:6.66995%; width:86.27451%; height:0.06313%; background:#b0b0b0; }
 #mark-4-2 { left:6.86275%; top:7.94912%; width:86.27451%; height:1.83081%; background:#f1f2f2; }
 #mark-4-3 { left:6.86275%; top:8.23951%; width:0.32680%; height:1.31313%; background:#1b2127; }
-#mark-4-4 { left:8.16993%; top:13.22721%; width:11.96348%; height:0.06313%; background:#2a5275; }
+#mark-4-4 { left:8.16993%; top:13.22721%; width:11.96348%; height:0.06313%; background:#00eb5b; }
 #mark-4-5 { left:6.86275%; top:31.75089%; width:86.27451%; height:1.83081%; background:#f1f2f2; }
 #mark-4-6 { left:6.86275%; top:32.04128%; width:0.32680%; height:1.31313%; background:#1b2127; }
-#mark-4-7 { left:8.16993%; top:37.02898%; width:11.96348%; height:0.06313%; background:#2a5275; }
+#mark-4-7 { left:8.16993%; top:37.02898%; width:11.96348%; height:0.06313%; background:#00eb5b; }
 #mark-4-8 { left:6.86275%; top:57.99937%; width:86.27451%; height:0.06313%; background:#b0b0b0; }
 #mark-4-9 { left:6.86275%; top:59.27853%; width:86.27451%; height:1.83081%; background:#f1f2f2; }
 #mark-4-10 { left:6.86275%; top:59.56894%; width:0.32680%; height:1.31313%; background:#1b2127; }
-#mark-4-11 { left:8.16993%; top:64.55663%; width:11.96348%; height:0.06313%; background:#2a5275; }
-#line-188 { left:6.86275%; top:4.79798%; font-size:2.12418cqw; }
-#line-189 { left:8.16993%; top:8.01881%; font-size:1.87908cqw; }
-#line-190 { left:8.16993%; top:10.25612%; font-size:1.47059cqw; }
-#line-191 { left:8.16993%; top:11.99060%; font-size:1.55229cqw; }
-#line-192 { left:9.04575%; top:14.24229%; font-size:1.63399cqw; }
-#line-193 { left:9.04575%; top:16.56932%; font-size:1.63399cqw; }
-#line-194 { left:9.96732%; top:18.52639%; font-size:1.63399cqw; }
-#line-195 { left:9.04575%; top:20.85341%; font-size:1.63399cqw; }
-#line-196 { left:9.96732%; top:22.81048%; font-size:1.63399cqw; }
-#line-197 { left:8.16993%; top:25.57942%; font-size:1.87908cqw; }
-#line-198 { left:8.16993%; top:27.81673%; font-size:1.47059cqw; }
-#line-199 { left:8.16993%; top:29.55120%; font-size:1.55229cqw; }
-#line-200 { left:9.04575%; top:31.80290%; font-size:1.63399cqw; }
-#line-201 { left:9.96732%; top:33.75997%; font-size:1.63399cqw; }
-#line-202 { left:9.04575%; top:36.08700%; font-size:1.63399cqw; }
-#line-203 { left:9.96732%; top:38.04407%; font-size:1.63399cqw; }
-#line-204 { left:9.04575%; top:40.37109%; font-size:1.63399cqw; }
-#line-205 { left:9.96732%; top:42.32816%; font-size:1.63399cqw; }
-#line-206 { left:8.16993%; top:45.09710%; font-size:1.87908cqw; }
-#line-207 { left:8.16993%; top:47.33441%; font-size:1.47059cqw; }
-#line-208 { left:8.16993%; top:49.06888%; font-size:1.55229cqw; }
-#line-209 { left:9.04575%; top:51.32058%; font-size:1.63399cqw; }
-#line-210 { left:9.04575%; top:53.64760%; font-size:1.63399cqw; }
-#line-211 { left:9.04575%; top:55.97462%; font-size:1.63399cqw; }
-#line-212 { left:9.96732%; top:57.93169%; font-size:1.63399cqw; }
-#line-213 { left:8.16993%; top:60.70063%; font-size:1.87908cqw; }
-#line-214 { left:8.16993%; top:62.93794%; font-size:1.47059cqw; }
-#line-215 { left:8.16993%; top:64.67241%; font-size:1.55229cqw; }
-#line-216 { left:9.04575%; top:66.92412%; font-size:1.63399cqw; }
-#line-217 { left:9.96732%; top:68.88119%; font-size:1.63399cqw; }
-#line-218 { left:9.04575%; top:71.20821%; font-size:1.63399cqw; }
-#line-219 { left:9.96732%; top:73.16528%; font-size:1.63399cqw; }
-#line-220 { left:9.04575%; top:75.49230%; font-size:1.63399cqw; }
-#line-221 { left:8.16993%; top:78.26123%; font-size:1.87908cqw; }
-#line-222 { left:8.16993%; top:80.49855%; font-size:1.47059cqw; }
-#line-223 { left:9.04575%; top:82.67493%; font-size:1.63399cqw; }
-#line-224 { left:9.04575%; top:85.00195%; font-size:1.63399cqw; }
-#line-225 { left:9.04575%; top:87.32898%; font-size:1.63399cqw; }
-#line-226 { left:9.96732%; top:89.28605%; font-size:1.63399cqw; }
+#mark-4-11 { left:8.16993%; top:64.55663%; width:11.96348%; height:0.06313%; background:#00eb5b; }
+#line-189 { left:6.86275%; top:4.79798%; font-size:2.12418cqw; }
+#line-190 { left:8.16993%; top:8.01881%; font-size:1.87908cqw; }
+#line-191 { left:8.16993%; top:10.25612%; font-size:1.47059cqw; }
+#line-192 { left:8.16993%; top:11.99060%; font-size:1.55229cqw; }
+#line-193 { left:9.04575%; top:14.24229%; font-size:1.63399cqw; }
+#line-194 { left:9.04575%; top:16.56932%; font-size:1.63399cqw; }
+#line-195 { left:9.96732%; top:18.52639%; font-size:1.63399cqw; }
+#line-196 { left:9.04575%; top:20.85341%; font-size:1.63399cqw; }
+#line-197 { left:9.96732%; top:22.81048%; font-size:1.63399cqw; }
+#line-198 { left:8.16993%; top:25.57942%; font-size:1.87908cqw; }
+#line-199 { left:8.16993%; top:27.81673%; font-size:1.47059cqw; }
+#line-200 { left:8.16993%; top:29.55120%; font-size:1.55229cqw; }
+#line-201 { left:9.04575%; top:31.80290%; font-size:1.63399cqw; }
+#line-202 { left:9.96732%; top:33.75997%; font-size:1.63399cqw; }
+#line-203 { left:9.04575%; top:36.08700%; font-size:1.63399cqw; }
+#line-204 { left:9.96732%; top:38.04407%; font-size:1.63399cqw; }
+#line-205 { left:9.04575%; top:40.37109%; font-size:1.63399cqw; }
+#line-206 { left:9.96732%; top:42.32816%; font-size:1.63399cqw; }
+#line-207 { left:8.16993%; top:45.09710%; font-size:1.87908cqw; }
+#line-208 { left:8.16993%; top:47.33441%; font-size:1.47059cqw; }
+#line-209 { left:8.16993%; top:49.06888%; font-size:1.55229cqw; }
+#line-210 { left:9.04575%; top:51.32058%; font-size:1.63399cqw; }
+#line-211 { left:9.04575%; top:53.64760%; font-size:1.63399cqw; }
+#line-212 { left:9.04575%; top:55.97462%; font-size:1.63399cqw; }
+#line-213 { left:9.96732%; top:57.93169%; font-size:1.63399cqw; }
+#line-214 { left:8.16993%; top:60.70063%; font-size:1.87908cqw; }
+#line-215 { left:8.16993%; top:62.93794%; font-size:1.47059cqw; }
+#line-216 { left:8.16993%; top:64.67241%; font-size:1.55229cqw; }
+#line-217 { left:9.04575%; top:66.92412%; font-size:1.63399cqw; }
+#line-218 { left:9.96732%; top:68.88119%; font-size:1.63399cqw; }
+#line-219 { left:9.04575%; top:71.20821%; font-size:1.63399cqw; }
+#line-220 { left:9.96732%; top:73.16528%; font-size:1.63399cqw; }
+#line-221 { left:9.04575%; top:75.49230%; font-size:1.63399cqw; }
+#line-222 { left:8.16993%; top:78.26123%; font-size:1.87908cqw; }
+#line-223 { left:8.16993%; top:80.49855%; font-size:1.47059cqw; }
+#line-224 { left:9.04575%; top:82.67493%; font-size:1.63399cqw; }
+#line-225 { left:9.04575%; top:85.00195%; font-size:1.63399cqw; }
+#line-226 { left:9.04575%; top:87.32898%; font-size:1.63399cqw; }
+#line-227 { left:9.96732%; top:89.28605%; font-size:1.63399cqw; }
 #mark-5-1 { left:6.86275%; top:6.66995%; width:86.27451%; height:0.06313%; background:#b0b0b0; }
 #mark-5-2 { left:6.86275%; top:7.94912%; width:86.27451%; height:1.83081%; background:#f1f2f2; }
 #mark-5-3 { left:6.86275%; top:8.23951%; width:0.32680%; height:1.31313%; background:#1b2127; }
-#mark-5-4 { left:8.16993%; top:13.22721%; width:11.96348%; height:0.06313%; background:#2a5275; }
+#mark-5-4 { left:8.16993%; top:13.22721%; width:11.96348%; height:0.06313%; background:#00eb5b; }
 #mark-5-5 { left:6.86275%; top:25.50972%; width:86.27451%; height:1.83081%; background:#f1f2f2; }
 #mark-5-6 { left:6.86275%; top:25.80012%; width:0.32680%; height:1.31313%; background:#1b2127; }
-#mark-5-7 { left:8.16993%; top:30.78781%; width:11.96348%; height:0.06313%; background:#2a5275; }
+#mark-5-7 { left:8.16993%; top:30.78781%; width:11.96348%; height:0.06313%; background:#00eb5b; }
 #mark-5-8 { left:6.86275%; top:45.02740%; width:86.27451%; height:1.83081%; background:#f1f2f2; }
 #mark-5-9 { left:6.86275%; top:45.31780%; width:0.32680%; height:1.31313%; background:#1b2127; }
-#mark-5-10 { left:8.16993%; top:50.30549%; width:11.96348%; height:0.06313%; background:#2a5275; }
+#mark-5-10 { left:8.16993%; top:50.30549%; width:11.96348%; height:0.06313%; background:#00eb5b; }
 #mark-5-11 { left:6.86275%; top:60.63093%; width:86.27451%; height:1.83081%; background:#f1f2f2; }
 #mark-5-12 { left:6.86275%; top:60.92134%; width:0.32680%; height:1.31313%; background:#1b2127; }
-#mark-5-13 { left:8.16993%; top:65.90903%; width:11.96348%; height:0.06313%; background:#2a5275; }
+#mark-5-13 { left:8.16993%; top:65.90903%; width:11.96348%; height:0.06313%; background:#00eb5b; }
 #mark-5-14 { left:6.86275%; top:78.19154%; width:86.27451%; height:1.83081%; background:#f1f2f2; }
 #mark-5-15 { left:6.86275%; top:78.48195%; width:0.32680%; height:1.31313%; background:#1b2127; }
 }
