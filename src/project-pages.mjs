@@ -209,7 +209,7 @@ function projectRow(project, heading) {
         <${heading} class="project-name">${label}</${heading}>
         ${project.subtitle ? `<p class="project-subtitle">${text(project.subtitle)}</p>` : ''}
       </div>
-      ${project.detail ? `<p class="project-detail">${text(project.detail)}${project.previewVideo?.caption ? '<br>' + text(project.previewVideo.caption) : ''}</p>` : ''}
+      ${project.detail ? `<p class="project-detail">${text(project.detail)}${project.previewVideo?.caption ? `<span class="project-demo-caption">${text(project.previewVideo.caption)}</span>` : ''}</p>` : ''}
     </div>
     ${projectPreview(project)}
   </li>`;

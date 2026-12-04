@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.56.2
+Document version: 3.56.3
 
 ## GitHub Pages mirror
 
@@ -14,7 +14,7 @@ The China edition explains how the map brings hotel groups and restaurant guides
 
 ## iOS OTA paired-device workflows
 
-The homepage, Projects directory and detail introduction describe one stable remote channel to a paired iPhone for installing, testing and debugging apps. A caption on a separate line identifies both scenes: remote build installation and an agent using the iPhone’s Calculator app to find the volume of a cone.
+The homepage, Projects directory and detail introduction describe one stable remote channel to a paired iPhone for installing, testing and debugging apps. A caption on a separate line identifies both scenes: remote build installation and an agent using the iPhone’s Calculator app to find the volume of a cone. Opening the demo from either project list also shows this caption directly beneath the enlarged video.
 
 The homepage and Projects directory share a muted 16:9 studio loop. The original signed-build installation demo moves first while Calculator holds its opening frame. At the end of installation, the left phone holds its final frame while the camera moves into Calculator, follows the entry and settles on the result. Both screens use the silver iPhone housing. One composed video keeps the handoff frame-accurate in the card, enlarged viewer and detail page. The original install film retains all 288 frames at 30 fps. Static waits are cut only from the calculator capture; each calculator input and the final result remain readable. The 9.4-second portrait edit preserves the calculator result at 1320 × 2868. The directory loop is 19.0 seconds. Renditions and posters are listed in `ios-ota-remote-control.sha256`. Regenerate from the native calculator MOV with `uv run --script docs/operations/render-ios-ota-demo.py CAPTURE.mov OUTPUT.mp4`. Remote Installation retains the original film. Detail pages omit text-only technical-specification tabs. The iOS OTA Demo shows only demonstrated workflows, with alternating media/text rows, a separate closing statement and the author’s mobile-first, bidirectional distributed-computing insight. Live debugging remains an underlying capability in the architecture. The Remote Control section shows two large portrait recordings in alternating left/right rows, Instagram followed by Calculator. A clip plays when it is in view, and the calculator camera follows its playhead. The viewport-aware player advances on the active clip’s ended event and freezes the inactive phone. The existing Instagram recording keeps its original 22.8-second edit.
 

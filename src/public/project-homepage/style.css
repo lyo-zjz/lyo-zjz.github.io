@@ -566,6 +566,7 @@ main { isolation: isolate; }
   line-height: 1.25;
   letter-spacing: -.01em;
 }
+.project-detail .project-demo-caption { display: block; margin-block-start: .5em; }
 .project-preview {
   position: relative;
   grid-row: 1;
@@ -744,12 +745,25 @@ html:has(.project-demo-dialog[open]) { overflow: hidden; }
 }
 .project-demo-dialog:focus { outline: none; }
 .project-demo-dialog[open] { display: grid; place-items: center; }
+.project-demo-dialog[aria-describedby] {
+  --demo-width: min(96vw, calc((100dvh - 5rem) * 16 / 9));
+  align-content: center;
+  row-gap: .65rem;
+}
+.project-demo-dialog .project-demo-caption {
+  grid-row: 2;
+  width: min(var(--demo-width), 75ch);
+  margin: 0;
+  text-align: center;
+  font-size: clamp(.9rem, 1.25vw, 1.15rem);
+  line-height: 1.4;
+}
 .project-demo-dialog::backdrop { background: rgb(10 12 15 / 88%); }
 .project-demo-dialog .project-player {
   pointer-events: none;
   position: relative;
   inset: auto;
-  width: min(96vw, 165dvh);
+  width: var(--demo-width, min(96vw, 165dvh));
   aspect-ratio: 16 / 9;
   border-radius: var(--work-media-radius);
   overflow: hidden;
