@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["pymupdf==2.2"]
+# dependencies = ["pymupdf==2.2", "fonttools==4.69.1", "brotli==1.2.1"]
 # ///
 """Prepare the five-page public resume from the supplied original PDF."""
 from hashlib import sha256
@@ -11,15 +11,18 @@ from urllib.parse import urlsplit
 
 import pymupdf
 
+from resume_typography import HOME, typeset
+
 ops = Path(__file__).resolve().parent
 public = ops.parents[1] / "src/public/project-homepage"
 release = public / "resume"
 original = Path(sys.argv[1]).read_bytes()
-pdf = pymupdf.open(stream=original, filetype="pdf")
+edition = typeset(original, public)
+pdf = pymupdf.open(stream=edition, filetype="pdf")
 if len(pdf) != 5 or any(p.rect != pymupdf.Rect(0, 0, 612, 792) for p in pdf):
     raise ValueError("Review layout for a new page count or paper size")
 
-assets = {"Lyo_Master_Resume.pdf": original}
+assets = {"Lyo_Master_Resume.pdf": edition}
 sheets = []
 for page in pdf:
     number = page.number + 1
@@ -65,7 +68,7 @@ for name, content in assets.items():
 </head>
 <body>
   <nav aria-label="Resume navigation">
-    <a href="/">Homepage</a>
+    <a href="{HOME}">Homepage</a>
     <a href="/project-homepage/resume/Lyo_Master_Resume.pdf" download="Lyo_Master_Resume.pdf">Download PDF</a>
   </nav>
   <main aria-label="Junze Zhou — Master Resume">{"".join(sheets)}

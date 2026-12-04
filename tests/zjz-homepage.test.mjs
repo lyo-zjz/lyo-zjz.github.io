@@ -187,12 +187,17 @@ test('homepage Index opens the readable master résumé and both route spellings
     assert.match(await (await fetchPage(path)).text(), /viewBox="0 0 612 792"/);
   }
   assert.equal([...html.matchAll(/<rect x=/g)].length, 15, 'preserve PDF link annotations');
+  assert.ok(html.includes('Junze Zhou (Lyo)'));
+  const documentLinks = [...html.matchAll(/<a href="([^"]+)" aria-label=/g)].map(match => match[1]);
+  assert.equal(documentLinks.length, 15);
+  assert.ok(documentLinks.every(uri => uri.startsWith('https://lyo-zjz.github.io/') || uri.startsWith('https://github.com/lyo-zjz')));
+  assert.ok(documentLinks.includes('https://lyo-zjz.github.io/vuelibre/logos/'));
   assert.ok(html.includes(`href="${resumePDF}?v=${mediaVersions.get(resumePDF)}" download="Lyo_Master_Resume.pdf"`));
   const download = await fetchPage(resumePDF);
   assert.equal(download.headers.get('content-type'), 'application/pdf');
   assert.match(download.headers.get('content-disposition'), /attachment/);
   assert.equal(createHash('sha256').update(Buffer.from(await download.arrayBuffer())).digest('hex'),
-    '023b5ee525338116221e93169acf53f231a9b1e059a90595fc804871617fd2b8');
+    '898c1c53d5bed2896e2a6fe24de1ba97c7cd93b8dbfeb9c5a330d40e5d2a1c9b');
   assert.match(html, /master-resume\.css\?ui=[a-f0-9]{20}/);
   assert.equal((await fetchPage('/project-homepage/master-resume.css')).status, 200);
 });

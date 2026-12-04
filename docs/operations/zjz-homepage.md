@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.49.0
+Document version: 3.50.0
 
 ## GitHub Pages mirror
 
@@ -10,7 +10,7 @@ VueLibre Logos is mirrored at `/vuelibre/logos/`, including all published catalo
 
 ## Master Resume
 
-The homepage Index links to `https://zjz.one/master-resume/`. Both slash spellings display the five US Letter pages of the December 4, 2026 original at their PDF proportions. Each page is a vector rendering of the PDF's glyph outlines and graphics. Links use the original annotation rectangles. Screen readers can read the page text. Printing uses the original paper size, and the Download PDF link serves the unmodified `Lyo_Master_Resume.pdf` (SHA-256 `023b5ee525338116221e93169acf53f231a9b1e059a90595fc804871617fd2b8`). The mirror serves its own copy of the PDF and page images.
+The homepage Index links to `https://zjz.one/master-resume/`. Both slash spellings display the downloadable five-page US Letter résumé. The edition preserves the uploaded PDF's original page and line breaks, alignment, shading, rules and emphasis. It sets the complete text in embedded OpenAI Sans Regular and Bold, uses the name Junze Zhou (Lyo) and gives the printed GitHub Pages homepage address. Body type uses one proportional fit to the original margins. The HTML page sheets are vector renderings of that same PDF, with text for screen readers and clickable annotation rectangles. The toolbar, document annotations and downloaded PDF use GitHub Pages for Homepage, project portfolios and VueLibre Logos. Original GitHub repository links retain their destinations. Printing uses the original paper size. The input edition is the December 4, 2026 PDF (SHA-256 `023b5ee525338116221e93169acf53f231a9b1e059a90595fc804871617fd2b8`); the download digest is in the release manifest.
 
 The release files under `src/public/project-homepage/resume/` are listed in `docs/operations/master-resume.sha256`. Hydrate a fresh checkout from the published asset paths and verify the manifest before testing. To prepare another edition, run `uv run --script docs/operations/render-master-resume.py /path/to/Lyo_Master_Resume.pdf`. Review the page images and the document's links, then ship the release files with the updated HTML and manifest. The tunnel admits `^/master-resume/?$` to the homepage origin.
 
