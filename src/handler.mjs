@@ -9,7 +9,6 @@ export const publicFiles = new Set([
   '/project-homepage/master-resume.html',
   '/project-homepage/master-resume.css',
   '/project-homepage/resume/Lyo_Master_Resume.pdf',
-  ...[1, 2, 3, 4, 5].map(page => `/project-homepage/resume/page-${page}.svg`),
   '/project-homepage/directory.mjs',
   '/project-homepage/media-loader.mjs',
   '/project-homepage/project-viewer.mjs',

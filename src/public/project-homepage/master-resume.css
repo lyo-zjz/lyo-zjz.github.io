@@ -1,36 +1,102 @@
 @font-face {
   font-family: "OpenAI Sans";
-  src: url("/project-homepage/openai-sans-v2-medium.woff2") format("woff2");
+  src: url("/project-homepage/openai-sans-v2-bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
   font-display: swap;
 }
-:root { color-scheme: light; background: #f3f3f1; font-family: "OpenAI Sans", sans-serif; }
-body { margin: 0; }
-nav, main {
-  width: min(100% - 2rem, 51rem);
-  margin-inline: auto;
+:root {
+  --ink: #192322;
+  --secondary: #495654;
+  --accent: #293f82;
+  --rule: #d6dcd8;
+  --gutter: clamp(1.25rem, 4.7vw, 4.5rem);
+  color: var(--ink);
+  scroll-padding-top: 1.5rem;
 }
-nav { display: flex; align-items: center; justify-content: space-between; min-height: 3.5rem; }
-nav a { color: #252a2b; text-underline-offset: .2em; font-size: .95rem; }
-nav a:first-child { text-decoration: none; }
-a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
-main { display: grid; gap: 1rem; padding-bottom: 1rem; }
-.paper { position: relative; background: white; }
-.paper img { display: block; width: 100%; height: auto; }
-.annotations { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-.annotations rect { fill: transparent; pointer-events: all; }
-.annotations a:focus-visible rect { stroke: #12578a; stroke-width: 1; }
-.transcript {
-  position: absolute; inset: 0 auto auto 0; width: 1px; height: 1px; overflow: hidden;
-  clip-path: inset(50%); white-space: pre-wrap;
+.frame { width: min(100%, 78rem); padding-inline: var(--gutter); margin-inline: auto; }
+.masthead { background: #f7f7f5; }
+.mast-nav, .end {
+  display: flex; align-items: center; justify-content: space-between;
+  padding-block: 1.5rem; font-weight: 500;
 }
-@media (max-width: 40rem) {
-  main { width: 100%; gap: .5rem; }
+.mast-nav a:first-child { font-size: 1.22rem; letter-spacing: -.045em; }
+.mast-body {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2.5rem; align-items: end;
+  padding-block: clamp(1.5rem, 3.8vw, 3.75rem);
 }
+.kicker, .discipline {
+  color: var(--accent); font-size: .89rem; font-weight: 600; letter-spacing: .07em;
+  text-transform: uppercase;
+}
+.kicker { margin: 0 0 1rem; }
+h1 { font-size: clamp(2.85rem, 5.5vw, 5.15rem); line-height: 1; letter-spacing: -.058em; font-weight: 500; margin: 0; }
+h1 span { color: var(--secondary); font-size: .43em; white-space: nowrap; letter-spacing: -.045em; }
+.specialties { margin: 1.2rem 0 0; font-size: clamp(1.05rem, 1.65vw, 1.45rem); letter-spacing: -.025em; }
+address { display: grid; gap: .2rem; justify-items: start; font-style: normal; font-size: 1rem; line-height: 1.5; }
+address div { display: flex; gap: 1rem; margin-top: .25rem; }
+address a, .case-study { color: var(--accent); text-decoration: underline; text-decoration-color: #a5bdb7; text-underline-offset: .2em; }
+a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }
+.reading {
+  display: grid; grid-template-columns: minmax(8rem, 12rem) minmax(0, 1fr); align-items: start;
+  column-gap: clamp(2rem, 5vw, 5rem); padding-block: clamp(2rem, 4.6vw, 4rem);
+}
+.contents { position: sticky; top: 1.5rem; display: grid; justify-items: start; align-content: start; gap: .4rem; border-left: 1px solid var(--rule); padding-left: 1rem; }
+.contents a { padding-block: .24rem; color: var(--secondary); font-size: 1rem; }
+.entries { min-width: 0; max-width: 74ch; font-size: clamp(1.125rem, 1rem + .38vw, 1.375rem); line-height: 1.55; overflow-wrap: anywhere; }
+.entries section + section { margin-top: 3.4rem; padding-top: 2.2rem; border-top: 1px solid var(--rule); }
+h2, h3 { font-weight: 500; text-wrap: balance; margin: 0; letter-spacing: -.04em; }
+h2 { font-size: clamp(1.8rem, 3vw, 2.85rem); line-height: 1.12; }
+h3 { font-size: clamp(1.25rem, 1.9vw, 1.72rem); line-height: 1.2; }
+.entries article { margin-top: 1.9rem; }
+.entries article + article { margin-top: 2.6rem; }
+.entries ul { margin: 1rem 0 0; padding-left: 1.25rem; }
+.entries li { padding-left: .17rem; margin-block: .48rem; }
+.entries li::marker { color: var(--accent); font-size: .78em; }
+.entries strong, dt { font-weight: 700; }
+#profile ul { font-size: 1.06em; }
+.entries dl { margin: 1.3rem 0 0; }
+.entries dl div { display: grid; grid-template-columns: minmax(8rem,.55fr) 1.45fr; gap: 1.5rem; margin-top: .95rem; }
+.entries dd { margin: 0; }
+.role { margin: .35rem 0 0; font-size: 1.04em; }
+.date, .tools { color: var(--secondary); font-size: 1.05rem; }
+.date { margin: .33rem 0 0; }
+.tools { margin: .75rem 0 0; }
+.references { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin: .8rem 0 0; font-size: 1.06rem; }
+.discipline { margin: 2.8rem 0 0; }
+.discipline + article { margin-top: .68rem; }
+.end { border-top: 1px solid var(--rule); }
+.download {
+  padding: .55rem .95rem;
+  border: 1px solid var(--ink);
+  border-radius: 2rem;
+  text-decoration: none;
+}
+.download:hover { background: var(--ink); color: white; text-decoration: none; }
+.case-study::after { content: " ↗" / ""; white-space: nowrap; font-size: .7em; }
+@media (max-width: 48rem) {
+  .mast-body { grid-template-columns: 1fr; gap: 1rem; }
+  .entries { font-size: 1.125rem; }
+  .mast-nav, .end { padding-block: 1rem; }
+  .reading { display: block; }
+  .contents { position: static; display: flex; flex-wrap: wrap; gap: .2rem 1.1rem; border: 0; border-block: 1px solid var(--rule); padding: .65rem 0; margin-bottom: 2rem; }
+  .entries dl div { display: block; }
+  .entries dd { margin-top: .15rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print {
-  @page { size: letter; margin: 0; }
-  :root { background: white; }
-  nav { display: none; }
-  main { display: block; width: 100%; padding: 0; }
-  .paper { break-inside: avoid; }
-  .paper + .paper { break-before: page; }
+  @page { margin: 14mm; }
+  :root { color: #000; font-size: 10pt; }
+  .mast-nav, .contents, .end, .skip-link { display: none; }
+  .masthead { background: none; }
+  .frame { width: 100%; max-width: none; padding: 0; }
+  .mast-body, .reading { display: block; }
+  .mast-body address { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin-top: .6rem; }
+  h1 { font-size: 25pt; }
+  .entries { max-width: none; line-height: 1.33; }
+  .entries li { margin-block: .25rem; }
+  .entries section, .entries section + section { margin-top: 1.5rem; padding-top: 0; border: 0; }
+  .entries article, .entries article + article, .discipline { margin-top: 1.2rem; }
+  h2, h3, .discipline, article header, .tools { break-after: avoid; }
+  li, dl div { break-inside: avoid; }
 }

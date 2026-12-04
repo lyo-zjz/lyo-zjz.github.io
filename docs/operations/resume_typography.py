@@ -35,10 +35,18 @@ def load_face(public, weight):
     return Face("OpenAI" + weight.capitalize(), data, fitz.Font(fontbuffer=data))
 
 
-def runs(page, faces):
+def runs(page, faces, projects):
+    heading = None
     annotations = page.get_links()
     for block in page.get_text("dict")["blocks"]:
         for line in block.get("lines", []):
+            content = "".join(span["text"] for span in line["spans"])
+            if content.startswith("▌"):
+                heading = content.lstrip("▌ ").split(" | ")[0].strip()
+            if heading and "↗" in content:
+                span = line["spans"][0]
+                yield span["origin"], [("Project details ↗", faces["bold"], span["size"], span["color"], projects[heading])]
+                continue
             spans = []
             for span in line["spans"]:
                 original = span["text"]
@@ -71,10 +79,10 @@ def draw_background(page, dest):
             raise ValueError("Review new source drawing type")
 
 
-def typeset(original, public):
+def typeset(original, public, projects):
     source = fitz.open(stream=original, filetype="pdf")
     faces = {w: load_face(public, w) for w in ("regular", "bold")}
-    pages = [list(runs(page, faces)) for page in source]
+    pages = [list(runs(page, faces, projects)) for page in source]
     # A single point-size adjustment keeps body type consistent, preserves the
     # original line breaks and avoids condensing individual glyphs or long rows.
     body_fit = min([1.] + [(RIGHT_MARGIN - xy[0]) / sum(advance(t, f, s) for t, f, s, _, _ in line)

@@ -143,13 +143,10 @@ for (const name of fontFiles) {
 }
 
 const resumePDF = '/project-homepage/resume/Lyo_Master_Resume.pdf';
-const resumeSheets = [1, 2, 3, 4, 5].map(page => `/project-homepage/resume/page-${page}.svg`);
-for (const path of [resumePDF, ...resumeSheets]) {
-  source.set(path, {
-    body: await readFile(new URL('../src/public' + path, import.meta.url)),
-    type: path === resumePDF ? 'application/pdf' : 'image/svg+xml',
-  });
-}
+source.set(resumePDF, {
+  body: await readFile(new URL('../src/public' + resumePDF, import.meta.url)),
+  type: 'application/pdf',
+});
 
 const { assets, revision, mediaVersions } = prepareUIAssets(source);
 const handler = createHandler();
@@ -181,23 +178,23 @@ test('homepage Index opens the readable master résumé and both route spellings
   assert.equal(await (await fetchPage('/master-resume')).text(), html);
   assert.equal((await fetchPage('/master-resume/', 'HEAD')).status, 200);
   assert.match(html, /<title>Junze - Master Resume<\/title>/);
-  assert.equal([...html.matchAll(/<section class="paper"/g)].length, 5);
-  for (const path of resumeSheets) {
-    assert.ok(html.includes(`src="${path}?v=${mediaVersions.get(path)}"`));
-    assert.match(await (await fetchPage(path)).text(), /viewBox="0 0 612 792"/);
+  assert.doesNotMatch(html, /<(?:img|svg|iframe|embed|object)\b/);
+  assert.match(html, /<h1>Junze Zhou <span>\(Lyo\)<\/span><\/h1>/);
+  assert.equal([...html.matchAll(/<li>/g)].length + [...html.matchAll(/<dt>/g)].length, 85);
+  for (const id of ['profile', 'skills', 'education', 'experience', 'research', 'projects']) {
+    assert.ok(html.includes(`href="#${id}"`) && html.includes(`<section id="${id}"`));
   }
-  assert.equal([...html.matchAll(/<rect x=/g)].length, 15, 'preserve PDF link annotations');
-  assert.ok(html.includes('Junze Zhou (Lyo)'));
-  const documentLinks = [...html.matchAll(/<a href="([^"]+)" aria-label=/g)].map(match => match[1]);
-  assert.equal(documentLinks.length, 15);
-  assert.ok(documentLinks.every(uri => uri.startsWith('https://lyo-zjz.github.io/') || uri.startsWith('https://github.com/lyo-zjz')));
-  assert.ok(documentLinks.includes('https://lyo-zjz.github.io/vuelibre/logos/'));
+  const projects = [...html.matchAll(/<article>([\s\S]*?)<\/article>/g)]
+    .map(match => [...match[1].matchAll(/<a [^>]*href="([^"]+)"/g)].map(link => link[1]))
+    .filter(links => links.length);
+  assert.deepEqual(projects.map(links => links.sort()).sort(), details.map(([slug]) =>
+    [`https://lyo-zjz.github.io/projects/${slug}/`]).sort());
   assert.ok(html.includes(`href="${resumePDF}?v=${mediaVersions.get(resumePDF)}" download="Lyo_Master_Resume.pdf"`));
   const download = await fetchPage(resumePDF);
   assert.equal(download.headers.get('content-type'), 'application/pdf');
   assert.match(download.headers.get('content-disposition'), /attachment/);
   assert.equal(createHash('sha256').update(Buffer.from(await download.arrayBuffer())).digest('hex'),
-    '898c1c53d5bed2896e2a6fe24de1ba97c7cd93b8dbfeb9c5a330d40e5d2a1c9b');
+    '7646d12d6369b9bee7237959e138191ded4507b31746be1f1778aa54d340a0b4');
   assert.match(html, /master-resume\.css\?ui=[a-f0-9]{20}/);
   assert.equal((await fetchPage('/project-homepage/master-resume.css')).status, 200);
 });

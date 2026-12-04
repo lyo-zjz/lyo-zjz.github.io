@@ -3,155 +3,322 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f5">
   <title>Junze - Master Resume</title>
+  <meta name="description" content="Junze Zhou’s master resume. Software engineering, systems architecture, data and automation.">
   <link rel="canonical" href="https://zjz.one/master-resume/">
   <link rel="icon" href="/project-homepage/favicon.svg">
+  <link rel="preload" href="/project-homepage/openai-sans-v2-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/project-homepage/detail.css">
   <link rel="stylesheet" href="/project-homepage/master-resume.css">
 </head>
-<body>
-  <nav aria-label="Resume navigation">
-    <a href="https://lyo-zjz.github.io/">Homepage</a>
-    <a href="/project-homepage/resume/Lyo_Master_Resume.pdf" download="Lyo_Master_Resume.pdf">Download PDF</a>
-  </nav>
-  <main aria-label="Junze Zhou — Master Resume">
-    <section class="paper" aria-label="Page 1 of 5">
-      <img src="/project-homepage/resume/page-1.svg" alt="" width="612" height="792">
-      <div class="transcript"><p>Junze Zhou (Lyo)</p>
-<p>Master Resume | Software Engineering · Systems Architecture · Data &amp; Automation Winnipeg, MB, Canada | 250-522-5999 | zjz@lyo.dev | lyo-zjz.github.io ↗ | GitHub ↗</p>
-<p>PROFESSIONAL PROFILE</p>
-<p>• Systems-oriented independent engineer combining AI-assisted software delivery, deterministic automation, data engineering and secure distributed infrastructure with public-sector and commercial experience.</p>
-<p>• Focus on horizontal engineering integration: translate business requirements into maintainable architectures, validate implementation, and connect diverse tools into reliable systems.</p>
-<p>TECHNICAL SKILLS</p>
-<p>• Languages: Python, JavaScript / TypeScript, Go, Swift, SQL; HTML/CSS and application integration.</p>
-<p>• AI &amp; Agent Systems: Codex, Claude Code, MCP, tool integrations, agent instructions, orchestration, structured workflows, human approval, evaluation gates, audit and recovery.</p>
-<p>• Data &amp; Analytics: PostgreSQL, SQLite, ETL, data modeling, validation, reconciliation, Excel, Power BI, statistical analysis, classification and anomaly detection.</p>
-<p>• Infrastructure &amp; Security: Linux, macOS, Windows, iOS, Oracle-hosted services, Cloudflare Workers, S3-compatible object storage, Tailscale, TLS, identity, authorization and secret isolation.</p>
-<p>• Application &amp; Delivery: SwiftUI, Qt/PySide6, Electron, Node.js, REST APIs, Git/GitHub, automated testing, signed release verification, technical documentation.</p>
-<p>• Business Platforms: Microsoft Power Automate, Power Apps, AI Builder, SharePoint, OneDrive; executive reporting, SOP development and stakeholder coordination.</p>
-<p>EDUCATION</p>
-<p>University of Manitoba | B.A., Economics &amp; Statistics | Sep 2024 – Dec 2026 (expected) • Relevant coursework: econometrics, quantitative methods, mathematical economics, statistics and computing.</p>
-<p>University of Alberta, School of Business | Commerce / Finance studies | Sep 2014 – Apr 2018 (not completed) • Relevant coursework: finance, management information systems, marketing, organization and entrepreneurship.</p>
-<p>PROFESSIONAL EXPERIENCE</p>
-<p>Government of Manitoba — Education and Early Childhood Learning | Data &amp; Automation Specialist (Student) | Sep 2025 – Present Student Archives · Python · JavaScript · Qt · Power Platform · AI Builder · SharePoint Software &amp; Architecture Demos ↗ • Built four preprocessing applications across three government archive collections, integrating custom software, document intelligence and human-in-the-loop automation.</p>
-<p>• Reconstructed 1.2M+ student-course rows with 10 format-specific parsers, normalization, source-line references and exception reconciliation.</p>
-<p>• Delivered Word and structured CSV outputs from one decoder, satisfying the originating department and enabling direct database integration by a second data team.</p>
-<p>• Flagged approximately 4,500 problematic pages in a 1M+ page microfiche corpus using grayscale projections, DPI- normalized sampling and IQR-filtered width baselines.</p>
-<p>• Engineered a PySide6/Qt PDF repair workbench with source clips, patches, text, rotation, page replacement and reviewable transformations.</p>
-<p>• Classified 300,000 scanned pages across 300 templates using 4,230-dimensional multiscale features, normalized cosine matching and margin-based review routing.</p>
-<p>• Expanded unknown-template coverage through similarity clustering, farthest-point sampling and medoid refinement without neural-network retraining.</p>
-<p>• Built an Electron classification workbench and Node.js PDF splitter with persistent sample libraries, per-file diagnostics, output-conflict preflight and temporary-file publication.</p>
-<p>• Integrated OneDrive placeholder hydration, document repair and synchronization checks into ordered processing workflows.</p>
-<p>• Connected SharePoint, Power Automate, AI Builder and Power Apps for document intake, AI extraction, human review, validation, notifications and downstream Student Records Portal integration.</p>
-<p>• Worked under a Policy Analyst, translating departmental requirements into technical solutions and evidence-based process improvements.</p></div>
-<svg class="annotations" viewBox="0 0 612 792" aria-label="Document links">
-<a href="https://lyo-zjz.github.io/" aria-label="lyo-zjz.github.io ↗"><rect x="357.338" y="69.122" width="76.843" height="10.875"/></a>
-<a href="https://github.com/lyo-zjz" aria-label="GitHub ↗"><rect x="441.108" y="69.122" width="38.886" height="10.875"/></a>
-<a href="https://lyo-zjz.github.io/projects/manitoba-student-archives/" aria-label="Software &amp; Architecture Demos ↗"><rect x="41.850" y="436.672" width="144.278" height="10.875"/></a>
-</svg>
+<body id="top">
+  <a class="skip-link" href="#profile">Skip to resume</a>
+  <header class="masthead">
+    <nav class="frame mast-nav" aria-label="Site"><a href="https://lyo-zjz.github.io/">Homepage</a><a class="download" href="/project-homepage/resume/Lyo_Master_Resume.pdf" download="Lyo_Master_Resume.pdf">Download PDF</a></nav>
+    <div class="frame mast-body">
+      <div>
+        <p class="kicker">Master Resume</p>
+        <h1>Junze Zhou <span>(Lyo)</span></h1>
+        <p class="specialties">Software Engineering · Systems Architecture · Data &amp; Automation</p>
+      </div>
+      <address>
+        <span>Winnipeg, MB, Canada</span>
+        <a href="mailto:zjz@lyo.dev">zjz@lyo.dev</a>
+        <a href="tel:+12505225999">250-522-5999</a>
+        <div><a href="https://lyo-zjz.github.io/">lyo-zjz.github.io ↗</a> <a href="https://github.com/lyo-zjz">GitHub ↗</a></div>
+      </address>
+    </div>
+  </header>
+  <main class="frame reading">
+    <nav class="contents" aria-label="Resume sections">
+      <a href="#profile">Profile</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+    </nav>
+    <div class="entries">
+    <section id="profile" aria-labelledby="profile-heading">
+      <h2 id="profile-heading">Professional profile</h2>
+      <ul>
+          <li>Systems-oriented independent engineer combining <strong>AI-assisted software delivery, deterministic automation, data engineering and secure distributed infrastructure</strong> with public-sector and commercial experience.</li>
+          <li>Focus on <strong>horizontal engineering integration</strong>: translate business requirements into maintainable architectures, validate implementation, and connect diverse tools into reliable systems.</li>
+        </ul>
     </section>
-    <section class="paper" aria-label="Page 2 of 5">
-      <img src="/project-homepage/resume/page-2.svg" alt="" width="612" height="792">
-      <div class="transcript"><p>PROFESSIONAL EXPERIENCE (CONTINUED)</p>
-<p>AVIS China | Account Manager, Apple Client | Aug 2023 – May 2024 SQL · Excel · Power BI · Executive Reporting · SOP Development • Promoted from Call Center Team Leader to Account Manager; managed corporate mobility service delivery for Apple across Greater China.</p>
-<p>• Coordinated Apple executive offices, administrative teams and AVIS management; resolved escalations and aligned service priorities across organizations.</p>
-<p>• Analyzed historical orders and regional travel demand using SQL and Excel, optimizing vehicle allocation and employee shuttle arrangements.</p>
-<p>• Prepared biweekly, monthly and quarterly executive performance reports with Excel, Power BI, Keynote and PowerPoint for Apple and AVIS senior management.</p>
-<p>• Undertook a comprehensive revision of the service SOP, including complaint handling, incident documentation and joint issue logs, translating Apple requirements into operational procedures.</p>
-<p>• Investigated payment failures, order-system defects and app malfunctions; coordinated corrective actions and monitored service performance.</p>
-<p>• Increased monthly Apple order volume by 10% and improved Apple iSurvey service satisfaction by 15%; achieved 100% satisfaction during the 2024 Apple Global VPs annual conference in China.</p>
-<p>PIXI | E-commerce Operations Manager | May 2021 – Mar 2022 Market Research · Power BI · ROI · Cross-Functional Management • Promoted from Marketing Specialist to E-commerce Operations Manager; coordinated platform strategy with headquarters teams in Singapore and London.</p>
-<p>• Optimized traffic acquisition and SEO through search bidding, Alibaba advertising and influencer partnerships; maintained reported campaign ROI of 2:1.</p>
-<p>• Managed a 200K-budget TikTok influencer campaign, building a structured influencer database and screening inflated engagement to identify suitable partners.</p>
-<p>• Designed campaigns spanning top, mid-tier and long-tail influencers; managed creative and delivery workflows, supporting a reported 300% sales increase during major 618 and 11-11 sales events.</p>
-<p>• Conducted audience and cross-platform market research and built Power BI visualizations to guide integrated WeChat, TikTok, RED and BiliBili marketing strategy.</p>
-<p>ADDITIONAL BUSINESS &amp; QUANTITATIVE RESEARCH</p>
-<p>Independent quantitative market research | 2018–2020 and later experiments Python · Pandas · APIs · TradingView · TensorFlow • Collected and normalized exchange market data through APIs, constructed interactive charts and tested technical indicators and relationships across timeframes.</p>
-<p>• Explored systematic trading strategies and machine-learning analysis, focusing on quantitative research, data preparation, technical indicators and evaluation.</p></div>
-
+    <section id="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Technical skills</h2>
+      <dl>
+        <div><dt>Languages</dt><dd>Python, JavaScript / TypeScript, Go, Swift, SQL; HTML/CSS and application integration.</dd></div>
+        <div><dt>AI &amp; Agent Systems</dt><dd>Codex, Claude Code, MCP, tool integrations, agent instructions, orchestration, structured workflows, human approval, evaluation gates, audit and recovery.</dd></div>
+        <div><dt>Data &amp; Analytics</dt><dd>PostgreSQL, SQLite, ETL, data modeling, validation, reconciliation, Excel, Power BI, statistical analysis, classification and anomaly detection.</dd></div>
+        <div><dt>Infrastructure &amp; Security</dt><dd>Linux, macOS, Windows, iOS, Oracle-hosted services, Cloudflare Workers, S3-compatible object storage, Tailscale, TLS, identity, authorization and secret isolation.</dd></div>
+        <div><dt>Application &amp; Delivery</dt><dd>SwiftUI, Qt/PySide6, Electron, Node.js, REST APIs, Git/GitHub, automated testing, signed release verification, technical documentation.</dd></div>
+        <div><dt>Business Platforms</dt><dd>Microsoft Power Automate, Power Apps, AI Builder, SharePoint, OneDrive; executive reporting, SOP development and stakeholder coordination.</dd></div>
+      </dl>
     </section>
-    <section class="paper" aria-label="Page 3 of 5">
-      <img src="/project-homepage/resume/page-3.svg" alt="" width="612" height="792">
-      <div class="transcript"><p>ENGINEERING PROJECTS — AI INFRASTRUCTURE</p>
-<p>Nodus | Distributed AI Control Plane &amp; Agent Observability Swift · Python · Go · SQLite · MCP · Native Agent Harnesses Project &amp; Architecture ↗ • Architected a distributed, multi-device agent control plane linking a native iPhone client directly to device-local OpenAI Codex and Claude Code harnesses, with provider-native tool, skill and MCP integration.</p>
-<p>• Designed user-directed multi-agent execution across macOS, Windows and Linux devices, preserving native runtime ownership and separating device admission, authenticated transport and provider execution.</p>
-<p>• Integrated agent instructions, shared rules, Skills, Plugins and MCP configuration with revision-aware delivery and per- device verification.</p>
-<p>• Engineered real-time agent observability across Threads, Turns, Items, subagents, tool activity, project state and token/cost usage, with independent operational data authorities.</p>
-<p>• Optimized streaming and history synchronization with latest-Turn bootstrap, coalescing, prioritized control lanes, adaptive chunking and bounded backfill.</p>
-<p>• Implemented sequence/hash validation, atomic SQLite commits, durable cursors and generation fencing, preserving verified state through reconnects and incomplete transfers.</p>
-<p>• Built failure-scoped recovery, request deadlines, cancellation and action reconciliation; uncertain outcomes are resolved rather than blindly replayed.</p>
-<p>• Designed module/component/atomic acceptance structures and Git-backed project evidence through Orvia, with independently owned operational services.</p>
-<p>• Implemented checkpointed usage collection from provider-native logs with idempotent delivery, sealed cursors and account attribution.</p>
-<p>• Built verified provider-update delivery around signed catalogues, immutable packages, idle-state activation and operational receipts.</p>
-<p>ENGINEERING PROJECTS — IDENTITY &amp; ACCESS</p>
-<p>Auvren | Credential Vault &amp; Agent Access Swift · JavaScript · SQLite · Cloudflare Workers · MCP · Security Project &amp; Architecture ↗ • Built a native encrypted credential vault and Agent Access layer for logins, API keys, cards and recurring payments, with local/account vault separation and account synchronization.</p>
-<p>• Enabled tool-using agents to execute approved API requests through credential references without exposing plaintext secrets to the model.</p>
-<p>• Separated authorization and vault-key custody from private outbound injection; Inject receives approved fields only, not the vault database or master key.</p>
-<p>• Implemented human-in-the-loop authorization, including explicit account/client consent, expiring execution authority, request approval, credential revisions, destination restrictions and revocation.</p>
-<p>• Integrated provider authentication and action schemas through pinned OpenConnector adapters and a common trusted execution boundary; unsupported capabilities fail explicitly.</p>
-<p>• Designed fresh pre-dispatch admission to reject revoked, changed or expired requests, with immutable approval plans and bounded HTTPS execution.</p>
-<p>• Created redacted audit receipts, operation IDs and idempotent lookup; uncertain upstream outcomes do not authorize duplicate execution.</p>
-<p>• Applied AES-256-GCM authenticated data, device-local Keychain protection, owner-scoped storage, revision checks and durable synchronization outboxes.</p>
-<p>• Designed task-scoped Nodus integration using signed device assertions, short-lived tokens and private task tickets; activation remains subject to coordinated runtime acceptance.</p></div>
-<svg class="annotations" viewBox="0 0 612 792" aria-label="Document links">
-<a href="https://lyo-zjz.github.io/projects/nodus/" aria-label="Project &amp; Architecture ↗"><rect x="41.850" y="79.122" width="104.189" height="10.875"/></a>
-<a href="https://lyo-zjz.github.io/projects/auvren/" aria-label="Project &amp; Architecture ↗"><rect x="41.850" y="407.972" width="104.189" height="10.875"/></a>
-</svg>
+    <section id="education" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <article>
+        <header>
+          <h3>University of Manitoba</h3>
+          <p class="role">B.A., Economics &amp; Statistics</p>
+          <p class="date">Sep 2024 – Dec 2026 (expected)</p>
+        </header>
+        <ul>
+          <li>Relevant coursework: econometrics, quantitative methods, mathematical economics, statistics and computing.</li>
+        </ul>
+      </article>
+      <article>
+        <header>
+          <h3>University of Alberta, School of Business</h3>
+          <p class="role">Commerce / Finance studies</p>
+          <p class="date">Sep 2014 – Apr 2018 (not completed)</p>
+        </header>
+        <ul>
+          <li>Relevant coursework: finance, management information systems, marketing, organization and entrepreneurship.</li>
+        </ul>
+      </article>
     </section>
-    <section class="paper" aria-label="Page 4 of 5">
-      <img src="/project-homepage/resume/page-4.svg" alt="" width="612" height="792">
-      <div class="transcript"><p>ENGINEERING PROJECTS — NETWORK &amp; DEPLOYMENT</p>
-<p>Viarc | Private Networking &amp; Remote Control Swift · Go · Tailscale · Network Extension · Moonlight / Sunshine Project &amp; Architecture ↗ • Built a cross-platform private networking and remote-control platform for iOS, macOS, Windows and Linux, with networking and remote-control capabilities scoped by platform.</p>
-<p>• Integrated Tailscale/Go networking with native packet-tunnel extensions; applied IPv4/IPv6 routing, MTU and split DNS before reporting readiness.</p>
-<p>• Separated account authentication, connection ownership and remote-control authorization; used generation checks and explicit cleanup to avoid competing network state.</p>
-<p>• Integrated Moonlight/Sunshine with an independent authenticated app-contained remote transport, using scoped access and bounded session lifecycles.</p>
-<p>• Designed Viarc Fleet device directory, configuration and official Tailscale API administration with PostgreSQL, owner isolation and revision-confirmed operations; deployment/cutover acceptance is separate.</p>
-<p>• Integrated iOS OTA as a scoped paired-device service; preserved independent system network and developer-session ownership.</p>
-<p>iOS OTA | Cross-Network Software Deployment Go · RemotePairing · TLS-PSK · Native Testing Project &amp; Architecture ↗ · GitHub Repository ↗ • Extended go-ios into a persistent Go deployment bridge for signed iOS applications across private networks, maintaining authenticated RemotePairing/TLS-PSK sessions across supported Wi-Fi-to-cellular roaming.</p>
-<p>• Built an owner-restricted Unix-socket service API, separating persistent session ownership from short-lived deployment commands.</p>
-<p>• Verified exact installed bundle identifier, version and build independently of upload success; documented pairing, recovery and release constraints.</p>
-<p>• Added native remote test execution and structured results including JUnit XML, logs and attachments, plus bounded developer-service profiling observations.</p>
-<p>• Published the project as open source and attracted nearly 50 GitHub stars organically.</p>
-<p>ENGINEERING PROJECTS — AGENTIC DATA SYSTEMS</p>
-<p>Logos | Agentic Visual Asset Engineering Python · JavaScript · PostgreSQL · SVG · S3-compatible Storage Project &amp; Architecture ↗ · Live Catalogue ↗ • Built an agentic acquisition and review platform for a 1.3M+ domain catalogue using isolated research tasks, checkpoints, traceable evidence and deterministic processing.</p>
-<p>• Separated autonomous source discovery and semantic judgment from controlled selection, geometric manufacture, independent validation and human-approved publication.</p>
-<p>• Designed a PostgreSQL-backed catalogue with immutable rank IDs, metadata, provenance, URL/content deduplication and revision-controlled records; private S3-compatible storage holds source assets and versioned outputs.</p>
-<p>• Engineered deterministic SVG optical centering and sizing using geometric classification, chord envelopes, contour analysis, convex-hull measurements and class-specific fitting rules.</p>
-<p>• Built a human review Workspace connecting source evidence, exact-source replay, independent Proof, preview and guarded publication.</p>
-<p>• Encoded accepted geometric corrections into versioned specifications and repeatable verification checks, enabling auditable agent-assisted iteration.</p>
-<p>• Implemented resumable acquisition, durable attempt records, guarded revisions and content-addressed public delivery; preserved historical provenance and separated incomplete items from approved releases.</p></div>
-<svg class="annotations" viewBox="0 0 612 792" aria-label="Document links">
-<a href="https://lyo-zjz.github.io/projects/viarc/" aria-label="Project &amp; Architecture ↗"><rect x="41.850" y="79.122" width="104.189" height="10.875"/></a>
-<a href="https://lyo-zjz.github.io/projects/ios-ota/" aria-label="Project &amp; Architecture ↗"><rect x="41.850" y="281.922" width="104.189" height="10.875"/></a>
-<a href="https://github.com/lyo-zjz/ios-ota" aria-label="GitHub Repository ↗"><rect x="156.686" y="281.922" width="87.918" height="10.875"/></a>
-<a href="https://lyo-zjz.github.io/projects/logos/" aria-label="Project &amp; Architecture ↗"><rect x="41.850" y="462.972" width="104.189" height="10.875"/></a>
-<a href="https://lyo-zjz.github.io/vuelibre/logos/" aria-label="Live Catalogue ↗"><rect x="156.686" y="462.972" width="72.668" height="10.875"/></a>
-</svg>
+    <section id="experience" aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Professional experience</h2>
+      <article>
+        <header>
+          <h3>Government of Manitoba — Education and Early Childhood Learning</h3>
+          <p class="role">Data &amp; Automation Specialist (Student)</p>
+          <p class="date">Sep 2025 – Present</p>
+        </header>
+        <p class="tools">Student Archives · Python · JavaScript · Qt · Power Platform · AI Builder · SharePoint</p>
+        <ul>
+          <li>Built <strong>four preprocessing applications across three government archive collections</strong>, integrating custom software, document intelligence and human-in-the-loop automation.</li>
+          <li>Reconstructed <strong>1.2M+ student-course rows</strong> with 10 format-specific parsers, normalization, source-line references and exception reconciliation.</li>
+          <li>Delivered <strong>Word and structured CSV outputs</strong> from one decoder, satisfying the originating department and enabling direct database integration by a second data team.</li>
+          <li>Flagged approximately <strong>4,500 problematic pages in a 1M+ page microfiche corpus</strong> using grayscale projections, DPI-normalized sampling and IQR-filtered width baselines.</li>
+          <li>Engineered a <strong>PySide6/Qt PDF repair workbench</strong> with source clips, patches, text, rotation, page replacement and reviewable transformations.</li>
+          <li>Classified <strong>300,000 scanned pages across 300 templates</strong> using 4,230-dimensional multiscale features, normalized cosine matching and margin-based review routing.</li>
+          <li>Expanded unknown-template coverage through <strong>similarity clustering, farthest-point sampling and medoid refinement</strong> without neural-network retraining.</li>
+          <li>Built an Electron classification workbench and Node.js PDF splitter with persistent sample libraries, per-file diagnostics, output-conflict preflight and temporary-file publication.</li>
+          <li>Integrated OneDrive placeholder hydration, document repair and synchronization checks into ordered processing workflows.</li>
+          <li>Connected <strong>SharePoint, Power Automate, AI Builder and Power Apps</strong> for document intake, AI extraction, human review, validation, notifications and downstream Student Records Portal integration.</li>
+          <li>Worked under a Policy Analyst, translating departmental requirements into technical solutions and evidence-based process improvements.</li>
+        </ul>
+        <p class="references"><a class="case-study" data-project="Government of Manitoba — Education and Early Childhood Learning" href="https://lyo-zjz.github.io/projects/manitoba-student-archives/">Manitoba Student Archives</a></p>
+      </article>
+      <article>
+        <header>
+          <h3>AVIS China</h3>
+          <p class="role">Account Manager, Apple Client</p>
+          <p class="date">Aug 2023 – May 2024</p>
+        </header>
+        <p class="tools">SQL · Excel · Power BI · Executive Reporting · SOP Development</p>
+        <ul>
+          <li>Promoted from Call Center Team Leader to <strong>Account Manager</strong>; managed corporate mobility service delivery for Apple across Greater China.</li>
+          <li>Coordinated Apple executive offices, administrative teams and AVIS management; resolved escalations and aligned service priorities across organizations.</li>
+          <li>Analyzed historical orders and regional travel demand using <strong>SQL and Excel</strong>, optimizing vehicle allocation and employee shuttle arrangements.</li>
+          <li>Prepared biweekly, monthly and quarterly <strong>executive performance reports</strong> with Excel, Power BI, Keynote and PowerPoint for Apple and AVIS senior management.</li>
+          <li>Undertook a <strong>comprehensive revision of the service SOP</strong>, including complaint handling, incident documentation and joint issue logs, translating Apple requirements into operational procedures.</li>
+          <li>Investigated payment failures, order-system defects and app malfunctions; coordinated corrective actions and monitored service performance.</li>
+          <li>Increased monthly Apple order volume by 10% and improved Apple iSurvey service satisfaction by 15%; achieved 100% satisfaction during the 2024 Apple Global VPs annual conference in China.</li>
+        </ul>
+      </article>
+      <article>
+        <header>
+          <h3>PIXI</h3>
+          <p class="role">E-commerce Operations Manager</p>
+          <p class="date">May 2021 – Mar 2022</p>
+        </header>
+        <p class="tools">Market Research · Power BI · ROI · Cross-Functional Management</p>
+        <ul>
+          <li>Promoted from Marketing Specialist to <strong>E-commerce Operations Manager</strong>; coordinated platform strategy with headquarters teams in Singapore and London.</li>
+          <li>Optimized traffic acquisition and SEO through search bidding, Alibaba advertising and influencer partnerships; maintained reported campaign ROI of 2:1.</li>
+          <li>Managed a 200K-budget TikTok influencer campaign, building a structured influencer database and screening inflated engagement to identify suitable partners.</li>
+          <li>Designed campaigns spanning top, mid-tier and long-tail influencers; managed creative and delivery workflows, supporting a reported 300% sales increase during major 618 and 11-11 sales events.</li>
+          <li>Conducted audience and cross-platform market research and built <strong>Power BI visualizations</strong> to guide integrated WeChat, TikTok, RED and BiliBili marketing strategy.</li>
+        </ul>
+      </article>
     </section>
-    <section class="paper" aria-label="Page 5 of 5">
-      <img src="/project-homepage/resume/page-5.svg" alt="" width="612" height="792">
-      <div class="transcript"><p>ENGINEERING PROJECTS — ADDITIONAL SYSTEMS</p>
-<p>Cards | Structured Bank Card Design Reference (in development) PostgreSQL · S3-compatible Storage · Cloudflare · SVG / Design Assets Portfolio Overview ↗ • Designed a provenance-rich card catalogue and staged acquisition, review, production, assembly and QA workflow.</p>
-<p>• Separated authoritative structured records from private object storage; exposed a read-only review surface without disclosing storage credentials.</p>
-<p>• Explored reusable vector components and controlled asset manufacture for Auvren integration; formal releases remain pending.</p>
-<p>Agentic Memory System | Three-Tier Retrieval Architecture (archived) Agent Memory · Knowledge Retrieval · MCP · OpenViking Portfolio Overview ↗ • Explored a three-tier retrieval architecture separating memory, knowledge and skills, with multi-tenant isolation and asynchronous writes.</p>
-<p>• Designed a multi-worker governance pipeline for promotion, invocation audit, decay and ranking; archived the experiment after evaluating maintenance trade-offs against Git-backed project context and newer model capabilities.</p>
-<p>ENGINEERING PROJECTS — NATIVE APPLICATIONS &amp; RESEARCH</p>
-<p>Cartofolio | Curated Hospitality &amp; Culture Atlas (in development) Swift · Geospatial Data · Provider APIs Portfolio Overview ↗ • Designed a curated destination catalogue spanning accommodation, dining and cultural sites, with normalized source data and provider-aware coordinate handling.</p>
-<p>Roven | Personal Footprints &amp; Spatial Timeline (in development) Swift · CoreLocation · SQLite · Geospatial Indexing Portfolio Overview ↗ • Designed background location capture with accuracy and timestamp admission, energy-aware sampling, durable trajectories and map layers.</p>
-<p>• Explored provider-aware coordinate conversion, incremental spatial rendering, bounded caches and offline-first synchronization with idempotent acknowledgements.</p>
-<p>SwiftUI iOS | Native SDK Reference for Humans &amp; Agents (in development) SwiftUI · UIKit · MapKit · Swift Charts · Xcode Portfolio Overview ↗ • Created a native SDK reference concept organized around compiled, inspectable examples and actual SDK declarations, providing reusable context for human and agent-assisted native iOS development.</p>
-<p>Cloudflare Native Management App (in development) Swift · Cloudflare APIs · OAuth • Designed a native iPhone management interface integrating Cloudflare OAuth and module-scoped management capabilities; implementation and frontend coverage remain in development.</p>
-<p>Additional personal software experiments JavaScript · Python · APIs • Integrated ChatGPT with Siri through Apple Shortcuts in 2023 to streamline personal access to high-quality information.</p>
-<p>• Developed a question-bank tool with configurable self-testing, scoring, mistake review and AI-assisted explanations.</p>
-<p>• Explored topic-based media screening and information aggregation using open-source projects.</p></div>
-<svg class="annotations" viewBox="0 0 612 792" aria-label="Document links">
-<a href="https://lyo-zjz.github.io/projects/" aria-label="Portfolio Overview ↗"><rect x="41.850" y="79.122" width="88.474" height="10.875"/></a>
-<a href="https://lyo-zjz.github.io/projects/" aria-label="Portfolio Overview ↗"><rect x="41.850" y="188.322" width="88.474" height="10.875"/></a>
-<a href="https://lyo-zjz.github.io/projects/" aria-label="Portfolio Overview ↗"><rect x="41.850" y="300.372" width="88.474" height="10.875"/></a>
-<a href="https://lyo-zjz.github.io/projects/" aria-label="Portfolio Overview ↗"><rect x="41.850" y="367.672" width="88.474" height="10.875"/></a>
-<a href="https://lyo-zjz.github.io/projects/" aria-label="Portfolio Overview ↗"><rect x="41.850" y="462.072" width="88.474" height="10.875"/></a>
-</svg>
+    <section id="research" aria-labelledby="research-heading">
+      <h2 id="research-heading">Additional business &amp; quantitative research</h2>
+      <article>
+        <header>
+          <h3>Independent quantitative market research</h3>
+          <p class="date">2018–2020 and later experiments</p>
+        </header>
+        <p class="tools">Python · Pandas · APIs · TradingView · TensorFlow</p>
+        <ul>
+          <li>Collected and normalized exchange market data through APIs, constructed interactive charts and tested technical indicators and relationships across timeframes.</li>
+          <li>Explored systematic trading strategies and machine-learning analysis, focusing on quantitative research, data preparation, technical indicators and evaluation.</li>
+        </ul>
+      </article>
     </section>
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Engineering projects</h2>
+      <p class="discipline">AI infrastructure</p>
+      <article>
+        <header>
+          <h3><a class="case-study" data-project="Nodus" href="https://lyo-zjz.github.io/projects/nodus/">Nodus</a></h3>
+          <p class="role">Distributed AI Control Plane &amp; Agent Observability</p>
+        </header>
+        <p class="tools">Swift · Python · Go · SQLite · MCP · Native Agent Harnesses</p>
+        <ul>
+          <li>Architected a <strong>distributed, multi-device agent control plane</strong> linking a native iPhone client directly to device-local OpenAI Codex and Claude Code harnesses, with provider-native tool, skill and MCP integration.</li>
+          <li>Designed <strong>user-directed multi-agent execution</strong> across macOS, Windows and Linux devices, preserving native runtime ownership and separating device admission, authenticated transport and provider execution.</li>
+          <li>Integrated agent instructions, shared rules, Skills, Plugins and MCP configuration with revision-aware delivery and per-device verification.</li>
+          <li>Engineered <strong>real-time agent observability</strong> across Threads, Turns, Items, subagents, tool activity, project state and token/cost usage, with independent operational data authorities.</li>
+          <li>Optimized streaming and history synchronization with latest-Turn bootstrap, coalescing, prioritized control lanes, adaptive chunking and bounded backfill.</li>
+          <li>Implemented <strong>sequence/hash validation, atomic SQLite commits, durable cursors and generation fencing</strong>, preserving verified state through reconnects and incomplete transfers.</li>
+          <li>Built failure-scoped recovery, request deadlines, cancellation and action reconciliation; uncertain outcomes are resolved rather than blindly replayed.</li>
+          <li>Designed module/component/atomic acceptance structures and Git-backed project evidence through Orvia, with independently owned operational services.</li>
+          <li>Implemented checkpointed usage collection from provider-native logs with idempotent delivery, sealed cursors and account attribution.</li>
+          <li>Built verified provider-update delivery around signed catalogues, immutable packages, idle-state activation and operational receipts.</li>
+        </ul>
+      </article>
+      <p class="discipline">Identity &amp; access</p>
+      <article>
+        <header>
+          <h3><a class="case-study" data-project="Auvren" href="https://lyo-zjz.github.io/projects/auvren/">Auvren</a></h3>
+          <p class="role">Credential Vault &amp; Agent Access</p>
+        </header>
+        <p class="tools">Swift · JavaScript · SQLite · Cloudflare Workers · MCP · Security</p>
+        <ul>
+          <li>Built a <strong>native encrypted credential vault and Agent Access layer</strong> for logins, API keys, cards and recurring payments, with local/account vault separation and account synchronization.</li>
+          <li>Enabled tool-using agents to execute approved API requests through <strong>credential references without exposing plaintext secrets to the model</strong>.</li>
+          <li>Separated authorization and vault-key custody from private outbound injection; Inject receives approved fields only, not the vault database or master key.</li>
+          <li>Implemented <strong>human-in-the-loop authorization</strong>, including explicit account/client consent, expiring execution authority, request approval, credential revisions, destination restrictions and revocation.</li>
+          <li>Integrated provider authentication and action schemas through pinned OpenConnector adapters and a common trusted execution boundary; unsupported capabilities fail explicitly.</li>
+          <li>Designed <strong>fresh pre-dispatch admission</strong> to reject revoked, changed or expired requests, with immutable approval plans and bounded HTTPS execution.</li>
+          <li>Created redacted audit receipts, operation IDs and idempotent lookup; uncertain upstream outcomes do not authorize duplicate execution.</li>
+          <li>Applied AES-256-GCM authenticated data, device-local Keychain protection, owner-scoped storage, revision checks and durable synchronization outboxes.</li>
+          <li>Designed task-scoped Nodus integration using signed device assertions, short-lived tokens and private task tickets; activation remains subject to coordinated runtime acceptance.</li>
+        </ul>
+      </article>
+      <p class="discipline">Network &amp; deployment</p>
+      <article>
+        <header>
+          <h3><a class="case-study" data-project="Viarc" href="https://lyo-zjz.github.io/projects/viarc/">Viarc</a></h3>
+          <p class="role">Private Networking &amp; Remote Control</p>
+        </header>
+        <p class="tools">Swift · Go · Tailscale · Network Extension · Moonlight / Sunshine</p>
+        <ul>
+          <li>Built a <strong>cross-platform private networking and remote-control platform</strong> for iOS, macOS, Windows and Linux, with networking and remote-control capabilities scoped by platform.</li>
+          <li>Integrated Tailscale/Go networking with native packet-tunnel extensions; applied IPv4/IPv6 routing, MTU and split DNS before reporting readiness.</li>
+          <li>Separated account authentication, connection ownership and remote-control authorization; used generation checks and explicit cleanup to avoid competing network state.</li>
+          <li>Integrated Moonlight/Sunshine with an independent authenticated app-contained remote transport, using scoped access and bounded session lifecycles.</li>
+          <li>Designed Viarc Fleet device directory, configuration and official Tailscale API administration with PostgreSQL, owner isolation and revision-confirmed operations; deployment/cutover acceptance is separate.</li>
+          <li>Integrated iOS OTA as a scoped paired-device service; preserved independent system network and developer-session ownership.</li>
+        </ul>
+      </article>
+      <article>
+        <header>
+          <h3><a class="case-study" data-project="iOS OTA" href="https://lyo-zjz.github.io/projects/ios-ota/">iOS OTA</a></h3>
+          <p class="role">Cross-Network Software Deployment</p>
+        </header>
+        <p class="tools">Go · RemotePairing · TLS-PSK · Native Testing</p>
+        <ul>
+          <li>Extended go-ios into a <strong>persistent Go deployment bridge</strong> for signed iOS applications across private networks, maintaining authenticated RemotePairing/TLS-PSK sessions across supported Wi-Fi-to-cellular roaming.</li>
+          <li>Built an owner-restricted Unix-socket service API, separating persistent session ownership from short-lived deployment commands.</li>
+          <li>Verified exact installed <strong>bundle identifier, version and build</strong> independently of upload success; documented pairing, recovery and release constraints.</li>
+          <li>Added native remote test execution and structured results including JUnit XML, logs and attachments, plus bounded developer-service profiling observations.</li>
+          <li>Published the project as open source and attracted nearly 50 GitHub stars organically.</li>
+        </ul>
+      </article>
+      <p class="discipline">Agentic data systems</p>
+      <article>
+        <header>
+          <h3><a class="case-study" data-project="Logos" href="https://lyo-zjz.github.io/projects/logos/">Logos</a></h3>
+          <p class="role">Agentic Visual Asset Engineering</p>
+        </header>
+        <p class="tools">Python · JavaScript · PostgreSQL · SVG · S3-compatible Storage</p>
+        <ul>
+          <li>Built an <strong>agentic acquisition and review platform for a 1.3M+ domain catalogue</strong> using isolated research tasks, checkpoints, traceable evidence and deterministic processing.</li>
+          <li>Separated autonomous source discovery and semantic judgment from controlled selection, geometric manufacture, independent validation and human-approved publication.</li>
+          <li>Designed a PostgreSQL-backed catalogue with <strong>immutable rank IDs, metadata, provenance, URL/content deduplication and revision-controlled records</strong>; private S3-compatible storage holds source assets and versioned outputs.</li>
+          <li>Engineered deterministic SVG optical centering and sizing using geometric classification, chord envelopes, contour analysis, convex-hull measurements and class-specific fitting rules.</li>
+          <li>Built a <strong>human review Workspace</strong> connecting source evidence, exact-source replay, independent Proof, preview and guarded publication.</li>
+          <li>Encoded accepted geometric corrections into versioned specifications and repeatable verification checks, enabling auditable agent-assisted iteration.</li>
+          <li>Implemented resumable acquisition, durable attempt records, guarded revisions and content-addressed public delivery; preserved historical provenance and separated incomplete items from approved releases.</li>
+        </ul>
+      </article>
+      <p class="discipline">Additional systems</p>
+      <article>
+        <header>
+          <h3><a class="case-study" data-project="Cards" href="https://lyo-zjz.github.io/projects/cards/">Cards</a></h3>
+          <p class="role">Structured Bank Card Design Reference (in development)</p>
+        </header>
+        <p class="tools">PostgreSQL · S3-compatible Storage · Cloudflare · SVG / Design Assets</p>
+        <ul>
+          <li>Designed a provenance-rich card catalogue and staged acquisition, review, production, assembly and QA workflow.</li>
+          <li>Separated authoritative structured records from private object storage; exposed a read-only review surface without disclosing storage credentials.</li>
+          <li>Explored reusable vector components and controlled asset manufacture for Auvren integration; formal releases remain pending.</li>
+        </ul>
+      </article>
+      <article>
+        <header>
+          <h3><a class="case-study" data-project="Agentic Memory System" href="https://lyo-zjz.github.io/projects/rag/">Agentic Memory System</a></h3>
+          <p class="role">Three-Tier Retrieval Architecture (archived)</p>
+        </header>
+        <p class="tools">Agent Memory · Knowledge Retrieval · MCP · OpenViking</p>
+        <ul>
+          <li>Explored a three-tier retrieval architecture separating memory, knowledge and skills, with multi-tenant isolation and asynchronous writes.</li>
+          <li>Designed a multi-worker governance pipeline for promotion, invocation audit, decay and ranking; archived the experiment after evaluating maintenance trade-offs against Git-backed project context and newer model capabilities.</li>
+        </ul>
+      </article>
+      <p class="discipline">Native applications &amp; research</p>
+      <article>
+        <header>
+          <h3><a class="case-study" data-project="Cartofolio" href="https://lyo-zjz.github.io/projects/cartofolio/">Cartofolio</a></h3>
+          <p class="role">Curated Hospitality &amp; Culture Atlas (in development)</p>
+        </header>
+        <p class="tools">Swift · Geospatial Data · Provider APIs</p>
+        <ul>
+          <li>Designed a curated destination catalogue spanning accommodation, dining and cultural sites, with normalized source data and provider-aware coordinate handling.</li>
+        </ul>
+      </article>
+      <article>
+        <header>
+          <h3><a class="case-study" data-project="Roven" href="https://lyo-zjz.github.io/projects/roven/">Roven</a></h3>
+          <p class="role">Personal Footprints &amp; Spatial Timeline (in development)</p>
+        </header>
+        <p class="tools">Swift · CoreLocation · SQLite · Geospatial Indexing</p>
+        <ul>
+          <li>Designed background location capture with accuracy and timestamp admission, energy-aware sampling, durable trajectories and map layers.</li>
+          <li>Explored provider-aware coordinate conversion, incremental spatial rendering, bounded caches and offline-first synchronization with idempotent acknowledgements.</li>
+        </ul>
+      </article>
+      <article>
+        <header>
+          <h3><a class="case-study" data-project="SwiftUI iOS" href="https://lyo-zjz.github.io/projects/swiftui-ios/">SwiftUI iOS</a></h3>
+          <p class="role">Native SDK Reference for Humans &amp; Agents (in development)</p>
+        </header>
+        <p class="tools">SwiftUI · UIKit · MapKit · Swift Charts · Xcode</p>
+        <ul>
+          <li>Created a native SDK reference concept organized around compiled, inspectable examples and actual SDK declarations, providing reusable context for human and agent-assisted native iOS development.</li>
+        </ul>
+      </article>
+      <article>
+        <header>
+          <h3>Cloudflare Native Management App (in development)</h3>
+        </header>
+        <p class="tools">Swift · Cloudflare APIs · OAuth</p>
+        <ul>
+          <li>Designed a native iPhone management interface integrating Cloudflare OAuth and module-scoped management capabilities; implementation and frontend coverage remain in development.</li>
+        </ul>
+      </article>
+      <article>
+        <header>
+          <h3>Additional personal software experiments</h3>
+        </header>
+        <p class="tools">JavaScript · Python · APIs</p>
+        <ul>
+          <li>Integrated ChatGPT with Siri through Apple Shortcuts in 2023 to streamline personal access to high-quality information.</li>
+          <li>Developed a question-bank tool with configurable self-testing, scoring, mistake review and AI-assisted explanations.</li>
+          <li>Explored topic-based media screening and information aggregation using open-source projects.</li>
+        </ul>
+      </article>
+    </section>
+    </div>
   </main>
+  <footer class="frame end"><a href="https://lyo-zjz.github.io/">Homepage</a><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>
