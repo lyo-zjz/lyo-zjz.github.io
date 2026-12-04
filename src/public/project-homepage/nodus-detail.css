@@ -7,10 +7,6 @@
   --specimen-bg: #f1f1ee;
   --hairline: rgba(22, 22, 22, 0.09);
   --hairline-strong: rgba(22, 22, 22, 0.16);
-  --mod-indigo: #5c6bfa;
-  --comp-purple: #b85cf2;
-  --atom-amber: #ff9414;
-  --gate-emerald: #29c780;
   --type-step: 1.125;
   --bar-gutter: 1rem;
   --bar-left: max(var(--bar-gutter), env(safe-area-inset-left));
@@ -357,7 +353,6 @@ html:has(.nodus-page) {
   --demo-gutter: max(clamp(1.25rem, 4vw, 2.5rem), calc((100vw - 74rem) / 2 + 2.5rem));
   --demo-gap: clamp(1.25rem, 2.5vw, 2.5rem);
   --phone-width: min(23rem, 82vw, calc((100svh - var(--bar-clearance) - 1rem) * .46));
-  --phone-radius: 12% / 5.53%;
 }
 .nodus-sync-viewport { background: var(--surface-tint); }
 .nodus-sync-track {
@@ -418,12 +413,10 @@ html:has(.nodus-page) {
    Phone Bezel Framing & Horizontal Multi-Demo Rails (Part 02 & Part 03)
    ========================================================================== */
 .nodus-screen-geometry { position: absolute; pointer-events: none; }
-.nodus-phone-bezel, .nodus-sim-phone, .nodus-hub-card-model {
+.nodus-phone-bezel {
   flex: none;
   width: var(--phone-width);
   height: calc(var(--phone-width) * 1434 / 660);
-}
-.nodus-phone-bezel {
   filter: drop-shadow(0 0 .6px rgb(0 0 0 / 20%)) drop-shadow(0 .25rem .65rem rgb(0 0 0 / 7%));
 }
 .nodus-phone-bezel :is(img, video) {
@@ -436,473 +429,42 @@ html:has(.nodus-page) {
 .nodus-phone-bezel-feature {
   margin-inline: auto;
 }
-.nodus-gallery-track [data-diagram-pan] {
-  top: var(--bar-clearance);
-  background: transparent;
-}
-.nodus-h-rail {
+.nodus-gallery-track [data-diagram-pan] { background: transparent; }
+.nodus-h-rail, .nodus-event-demo {
   width: max-content;
   min-width: 100%;
   display: flex;
+  padding-inline: var(--demo-gutter);
+}
+.nodus-h-rail {
   align-items: flex-start;
-  gap: var(--demo-gap);
-  padding: .65rem var(--demo-gutter) 1rem;
+  gap: clamp(5rem, 9vw, 10rem);
 }
-#ui-rail .nodus-h-rail {
-  gap: clamp(2.5rem, 5vw, 5rem);
-  padding-block: 0;
-}
-.nodus-hub-card {
+.nodus-ui-demo {
   flex: none;
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
+  width: var(--phone-width);
+  margin: 0;
 }
-.nodus-hub-card-phone { width: var(--phone-width); }
-.nodus-tile-meta { display: flex; flex-direction: column; gap: 0.35rem; }
-.nodus-tile-badge {
-  align-self: flex-start;
-  font-family: inherit;
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
+.nodus-ui-demo figcaption, .nodus-event-demo p {
+  font-size: clamp(.95rem, 1.15vw, 1.125rem);
   color: var(--muted);
+  line-height: 1.45;
 }
-.nodus-tile-meta h3 {
-  margin: 0.1rem 0 0;
-  font-size: 1.02rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  color: var(--ink);
+.nodus-ui-demo figcaption { margin-top: .85rem; }
+.nodus-event-demo {
+  align-items: center;
+  gap: var(--demo-gap);
+  margin: 0;
 }
-.nodus-tile-meta p { margin: 0; font-size: 0.87rem; line-height: 1.5; color: var(--muted); }
-
-/* ==========================================================================
-   PART 03: Event Hub + Simulated Project UI (80% / 83% Pulse) + Token Model
-   ========================================================================== */
-
-/* Simulated iPhone Project UI (matches ProjectOptionAView / ProjectDemoTokens.swift) */
-.nodus-sim-phone {
-  border-radius: var(--phone-radius);
-  overflow: hidden;
-  background: #ffffff;
-  border: 1px solid rgba(22, 22, 22, 0.12);
-  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.08), 0 2px 6px rgba(0, 0, 0, 0.04);
-  font-family: inherit;
-  display: flex;
-}
-.sim-screen {
-  /* The interactive controls were laid out on an 18.25rem design canvas. */
-  zoom: tan(atan2(var(--phone-width), 18.25rem));
-  flex: 1 1 auto;
-  padding: 0.85rem 0.95rem 1.15rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.54rem;
-  background: #ffffff;
-  color: #161616;
-  overflow: hidden;
-}
-.sim-top-pills {
-  align-self: center;
-  display: inline-flex;
-  padding: 0.18rem;
-  border-radius: 999px;
-  background: rgba(118, 118, 128, 0.1);
-  border: 1px solid rgba(0, 0, 0, 0.05);
-  font-size: 0.72rem;
+.nodus-event-demo figcaption { width: min(29rem, calc(100vw - 2.5rem)); }
+.nodus-event-demo h3 {
+  margin: 0;
+  font-size: clamp(1.55rem, 2.7vw, 2.6rem);
   font-weight: 500;
+  letter-spacing: -.035em;
+  line-height: 1.1;
 }
-.sim-seg { padding: 0.24rem 0.82rem; border-radius: 999px; color: #52514e; }
-.sim-seg.is-selected {
-  background: #ffffff;
-  color: #161616;
-  font-weight: 600;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.09);
-}
-
-.sim-project-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-top: 0.1rem;
-}
-.sim-project-id { display: inline-flex; align-items: center; gap: 0.48rem; }
-.sim-project-id img {
-  width: 24px;
-  height: 24px;
-  border-radius: 6px;
-  display: block;
-}
-.sim-project-name { font-size: 0.92rem; font-weight: 600; letter-spacing: -0.02em; }
-.sim-git-sha {
-  font-family: inherit;
-  font-size: 0.74rem;
-  color: #86868b;
-}
-
-.sim-rings-stage {
-  position: relative;
-  width: 146px;
-  height: 146px;
-  margin: 0.05rem auto 0;
-  display: grid;
-  place-items: center;
-}
-.sim-rings-svg { width: 146px; height: 146px; display: block; }
-.sim-track { fill: none; stroke: rgba(120, 120, 128, 0.13); }
-.sim-arc {
-  fill: none;
-  stroke-linecap: round;
-  transition: opacity 200ms ease;
-}
-.nodus-sim-phone[data-focused-ring] .sim-arc { opacity: 0.22; }
-.nodus-sim-phone[data-focused-ring="modules"] .sim-arc-mod,
-.nodus-sim-phone[data-focused-ring="components"] .sim-arc-comp,
-.nodus-sim-phone[data-focused-ring="atoms"] .sim-arc-atom { opacity: 1; }
-
-.sim-rings-center {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  pointer-events: none;
-}
-.sim-rings-pct {
-  font-size: 1.55rem;
-  font-weight: 700;
-  letter-spacing: -0.04em;
-  line-height: 1;
-  font-variant-numeric: tabular-nums;
-}
-.sim-rings-label {
-  margin-top: 0.14rem;
-  font-size: 0.62rem;
-  font-weight: 500;
-  color: #6e6e73;
-}
-
-.sim-metrics-row {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.25rem;
-}
-.sim-metric-btn {
-  appearance: none;
-  border: 0;
-  background: transparent;
-  padding: 0.26rem 0.15rem;
-  border-radius: 0.55rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.14rem;
-  cursor: pointer;
-  color: inherit;
-  font-family: inherit;
-  transition: background-color 160ms ease;
-}
-.sim-metric-btn:hover,
-.sim-metric-btn.is-focused { background: rgba(92, 107, 250, 0.08); }
-.sim-dot { width: 9px; height: 9px; border-radius: 50%; display: block; }
-.sim-dot-mod { background: var(--mod-indigo); }
-.sim-dot-comp { background: var(--comp-purple); }
-.sim-dot-atom { background: var(--atom-amber); }
-.sim-m-name { font-size: 0.62rem; color: #6e6e73; }
-.sim-metric-btn strong { font-size: 0.78rem; font-weight: 700; font-variant-numeric: tabular-nums; }
-
-.sim-hairline { border: 0; border-top: 0.5px solid rgba(60, 60, 67, 0.14); margin: 0; }
-
-.sim-pulse-section { display: flex; flex-direction: column; gap: 0.4rem; }
-.sim-pulse-head { display: flex; align-items: center; justify-content: space-between; }
-.sim-pulse-title {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.36rem;
-  font-size: 0.84rem;
-  font-weight: 600;
-}
-.sim-range-pills {
-  display: inline-flex;
-  gap: 0.12rem;
-  padding: 0.12rem;
-  border-radius: 999px;
-  background: rgba(118, 118, 128, 0.1);
-}
-.sim-range-btn {
-  appearance: none;
-  border: 0;
-  background: transparent;
-  color: #6e6e73;
-  font: 600 0.62rem/1 inherit;
-  padding: 0.24rem 0.44rem;
-  border-radius: 999px;
-  cursor: pointer;
-}
-.sim-range-btn.is-active {
-  background: rgba(92, 107, 250, 0.14);
-  color: var(--mod-indigo);
-}
-
-.sim-pulse-stats {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-}
-.sim-pulse-kicker {
-  display: block;
-  font-size: 0.56rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  color: #86868b;
-}
-.sim-pulse-stats strong {
-  font-size: 1.05rem;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  font-variant-numeric: tabular-nums;
-}
-.sim-pulse-right { text-align: right; display: flex; flex-direction: column; gap: 0.06rem; }
-.sim-pulse-active {
-  font-size: 0.66rem;
-  font-weight: 600;
-  color: var(--mod-indigo);
-  font-variant-numeric: tabular-nums;
-}
-.sim-pulse-peak { font-size: 0.6rem; color: #86868b; }
-
-.sim-heatmap-grid { display: grid; gap: 2.5px; }
-.sim-heatmap-grid[hidden] { display: none; }
-.sim-grid-all { grid-template-columns: repeat(20, minmax(0, 1fr)); }
-.sim-grid-3m { grid-template-columns: repeat(12, minmax(0, 1fr)); }
-.sim-grid-1m { grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 3.5px; }
-.sim-cell {
-  aspect-ratio: 1;
-  border-radius: 2.5px;
-  display: block;
-}
-.lv-0 { background: rgba(116, 116, 128, 0.12); }
-.lv-1 { background: rgba(92, 107, 250, 0.20); }
-.lv-2 { background: rgba(92, 107, 250, 0.38); }
-.lv-3 { background: rgba(92, 107, 250, 0.58); }
-.lv-4 { background: rgba(92, 107, 250, 0.80); }
-.lv-5 { background: rgba(92, 107, 250, 1.00); }
-
-.sim-pulse-foot {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  font-size: 0.58rem;
-  color: #86868b;
-}
-.sim-pulse-legend { display: inline-flex; align-items: center; gap: 2.5px; }
-.sim-pulse-legend i {
-  width: 7px;
-  height: 7px;
-  border-radius: 2px;
-  display: inline-block;
-}
-
-.sim-gates-mini { display: flex; flex-direction: column; gap: 0.38rem; }
-.sim-gates-head {
-  display: flex;
-  justify-content: space-between;
-  font-size: 0.76rem;
-  font-weight: 600;
-}
-.sim-gates-count { color: var(--gate-emerald); font-variant-numeric: tabular-nums; }
-.sim-gate-item { display: flex; flex-direction: column; gap: 0.2rem; }
-.sim-gate-meta {
-  display: flex;
-  justify-content: space-between;
-  font-size: 0.66rem;
-  color: #3a3a3c;
-}
-.sim-gate-meta .is-pass { color: var(--gate-emerald); font-weight: 600; }
-.sim-gate-track {
-  height: 7px;
-  border-radius: 999px;
-  background: rgba(116, 116, 128, 0.12);
-  overflow: hidden;
-}
-.sim-gate-fill { display: block; height: 100%; border-radius: 999px; background: var(--gate-emerald); }
-.sim-gate-fill.w-100 { width: 100%; }
-.sim-gate-fill.w-84 { width: 84%; }
-
-/* Tokenized Modules -> Components -> Atoms Explorer */
-.tok-shell {
-  zoom: tan(atan2(var(--phone-width), 27rem));
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  min-height: 0;
-  gap: 1rem;
-}
-.tok-header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 0.75rem 1rem;
-}
-.tok-eyebrow {
-  display: block;
-  font-family: inherit;
-  font-size: 0.74rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
-  color: var(--subtle);
-}
-.tok-header h3 {
-  margin: 0.2rem 0 0;
-  font-size: 1.32rem;
-  font-weight: 600;
-  letter-spacing: -0.025em;
-}
-.tok-legend {
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: 0.65rem;
-  font-size: 0.76rem;
-  color: var(--muted);
-}
-.tok-legend span { display: inline-flex; align-items: center; gap: 0.3rem; }
-.tok-dot-i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
-.tok-dot-i.mod { background: var(--mod-indigo); }
-.tok-dot-i.comp { background: var(--comp-purple); }
-.tok-dot-i.atom { background: var(--atom-amber); }
-.tok-dot-i.gate { background: var(--gate-emerald); }
-
-.tok-intro { margin: 0; font-size: 0.89rem; line-height: 1.52; color: var(--muted); }
-.tok-tabs { display: flex; flex-wrap: wrap; gap: 0.45rem; }
-.tok-tab {
-  appearance: none;
-  border: 1px solid var(--hairline);
-  background: var(--surface-tint);
-  color: var(--ink);
-  font: 500 0.81rem/1.2 "OpenAI Sans", sans-serif;
-  padding: 0.42rem 0.75rem;
-  border-radius: 999px;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.42rem;
-  cursor: pointer;
-  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
-}
-.tok-tab:hover { border-color: var(--hairline-strong); }
-.tok-tab.is-active { background: #161616; color: #ffffff; border-color: #161616; }
-.tok-tab-dot { width: 7px; height: 7px; border-radius: 50%; }
-.tok-dot-mod { background: var(--mod-indigo); }
-.tok-dot-data { background: var(--comp-purple); }
-.tok-tab-pct {
-  font-family: inherit;
-  font-size: 0.74rem;
-  opacity: 0.75;
-}
-
-.tok-panel { display: flex; flex-direction: column; gap: 0.85rem; }
-.tok-panel[hidden] { display: none; }
-.tok-mod-head {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  padding-bottom: 0.65rem;
-  border-bottom: 1px solid var(--hairline);
-}
-.tok-mod-kind {
-  font-family: inherit;
-  font-size: 0.73rem;
-  color: var(--mod-indigo);
-  font-weight: 600;
-}
-.tok-mod-head h4 { margin: 0.15rem 0 0; font-size: 1.1rem; font-weight: 600; letter-spacing: -0.02em; }
-.tok-mod-pct {
-  font-family: inherit;
-  font-size: 1.15rem;
-  font-weight: 600;
-  color: var(--ink);
-}
-.tok-mod-summary { margin: 0; font-size: 0.86rem; line-height: 1.5; color: var(--muted); }
-
-.tok-comp-grid { display: grid; gap: 0.75rem; }
-.tok-comp {
-  padding: 0.85rem 0.95rem;
-  border-radius: 0.875rem;
-  background: var(--surface-tint);
-  border: 1px solid var(--hairline);
-}
-.tok-comp-head {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  margin-bottom: 0.65rem;
-}
-.tok-comp-tag {
-  font-family: inherit;
-  font-size: 0.68rem;
-  font-weight: 600;
-  color: var(--comp-purple);
-  background: rgba(184, 92, 242, 0.12);
-  padding: 0.14rem 0.45rem;
-  border-radius: 999px;
-}
-.tok-comp-head strong { font-size: 0.9rem; font-weight: 600; }
-.tok-comp-pct {
-  margin-left: auto;
-  font-family: inherit;
-  font-size: 0.78rem;
-  color: var(--muted);
-}
-
-.tok-atom-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
-.tok-atom { display: flex; align-items: flex-start; gap: 0.55rem; }
-.tok-atom-mark {
-  flex: 0 0 1.1rem;
-  height: 1.1rem;
-  margin-top: 0.1rem;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  font-size: 0.68rem;
-  font-weight: 700;
-  background: rgba(255, 148, 20, 0.14);
-  color: #c26a00;
-}
-.tok-atom.is-done .tok-atom-mark { background: rgba(41, 199, 128, 0.16); color: #168754; }
-.tok-atom-body { display: flex; flex-direction: column; gap: 0.22rem; min-width: 0; }
-.tok-atom-title { font-size: 0.83rem; line-height: 1.38; color: var(--ink); }
-.tok-atom-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; font-size: 0.72rem; }
-.tok-badge {
-  font-family: inherit;
-  padding: 0.08rem 0.38rem;
-  border-radius: 0.3rem;
-}
-.tok-badge-ev { background: #ffffff; border: 1px solid var(--hairline); color: var(--muted); }
-.tok-badge-w { background: rgba(255, 148, 20, 0.13); color: #a95b00; font-weight: 600; }
-
-.tok-gate-row {
-  margin-top: auto;
-  display: flex;
-  align-items: center;
-  gap: 0.55rem;
-  padding: 0.62rem 0.85rem;
-  border-radius: 0.75rem;
-  background: rgba(41, 199, 128, 0.09);
-  border: 1px solid rgba(41, 199, 128, 0.26);
-  font-size: 0.82rem;
-}
-.tok-gate-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gate-emerald); }
-.tok-gate-label { font-weight: 500; color: var(--ink); }
-.tok-gate-status {
-  margin-left: auto;
-  font-family: inherit;
-  font-weight: 600;
-  color: #168754;
-}
+.nodus-event-demo p { margin: .75rem 0 0; }
 
 /* ==========================================================================
    PART 04 (Files) & PART 05 (Usage) Split Video Demos
@@ -941,12 +503,6 @@ html:has(.nodus-page) {
 }
 
 .nodus-page :is(code, pre, kbd, samp, button) { font-family: inherit; }
-
-/* Leave the full phone visible while its gallery is pinned below navigation. */
-@media (max-height: 62rem) {
-  .nodus-hub-card-phone { width: auto; flex-direction: row; align-items: center; }
-  .nodus-hub-card-phone .nodus-tile-meta { width: clamp(12rem, 32vw, 17rem); }
-}
 
 @media (orientation: landscape) and (max-height: 36rem) {
   .nodus-sync-notes { width: 32rem; }

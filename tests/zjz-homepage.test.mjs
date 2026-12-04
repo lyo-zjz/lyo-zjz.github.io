@@ -8,7 +8,7 @@ import { staticAssetResponse } from '../src/static-asset.mjs';
 
 const uiFiles = [
   'index.html', 'projects.html', 'directory.mjs', 'media-loader.mjs', 'project-viewer.mjs', 'style.css',
-  'detail.css', 'logos-detail.css', 'diagram-scroll.mjs', 'nodus-detail.css', 'nodus-detail.mjs', 'auvren-detail.css', 'auvren-detail.mjs', 'wave-one-detail.css', 'wave-one-detail.mjs', 'editorial-detail.mjs', 'app.mjs', 'lenis.mjs', 'top-bar.mjs', 'bar-backdrop.mjs',
+  'detail.css', 'logos-detail.css', 'diagram-scroll.mjs', 'nodus-detail.css', 'auvren-detail.css', 'auvren-detail.mjs', 'wave-one-detail.css', 'wave-one-detail.mjs', 'editorial-detail.mjs', 'app.mjs', 'lenis.mjs', 'top-bar.mjs', 'bar-backdrop.mjs',
   'glasswork/material.css', 'glasswork/lens.mjs', 'glasswork/refract.mjs',
 ];
 const paintingPath = '/project-homepage/soft-horizon.webp';
@@ -61,7 +61,7 @@ const nodusDetailMedia = [
   [nodusSystemArchDiagram, 'image/svg+xml'],
   ...nodusDiagrams.map(([, path]) => [path, 'image/svg+xml']),
   ['/project-homepage/nodus/app-icon.png', 'image/png'],
-  ...['ui-thread', 'ui-sidebar', 'ui-model-slider', 'ui-context-menu', 'ui-devices', 'ui-settings', 'nodus-icon',
+  ...['ui-thread', 'ui-sidebar', 'ui-model-slider', 'ui-context-menu', 'ui-devices', 'ui-settings',
     'demo-ui-motion', 'demo-events', 'demo-files', 'demo-usage',
   ].map((name) => [`/project-homepage/nodus/${name}.webp`, 'image/webp']),
   ...['demo-ui-motion', 'demo-events', 'demo-files', 'demo-usage']
@@ -448,7 +448,7 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   assert.equal((await fetchPage(logosWorkflowDiagram)).status, 200);
 });
 
-test('Nodus detail serves scroll-zoom architecture, 5 parts, simulated 80%/83% Project UI, and Mermaid-matched SVGs', async () => {
+test('Nodus detail serves five Systems sections, the captioned UI gallery, the Event demo and the source-backed diagrams', async () => {
   for (const [mmdFile, svgPath] of nodusDiagrams) {
     const mermaid = await readFile(new URL(`../docs/operations/${mmdFile}`, import.meta.url), 'utf8');
     const svg = mediaBytes.get(svgPath).body.toString();
@@ -480,7 +480,7 @@ test('Nodus detail serves scroll-zoom architecture, 5 parts, simulated 80%/83% P
   assert.match(csp, /img-src 'self' data:;/);
   const html = await response.text();
   assert.match(html, new RegExp(`/project-homepage/nodus-detail\\.css\\?ui=${revision}`));
-  assert.match(html, new RegExp(`/project-homepage/nodus-detail\\.mjs\\?ui=${revision}`));
+  assert.match(html, new RegExp(`/project-homepage/editorial-detail\\.mjs\\?ui=${revision}`));
   assert.match(html, /<nav class="top-bar" aria-label="Sections">/);
   assert.ok(html.includes('href="#systems"'), 'top bar uses Systems tab');
   assert.doesNotMatch(html, /class="nodus-metrics"/, 'hero omits metrics strip');
@@ -522,9 +522,11 @@ test('Nodus detail serves scroll-zoom architecture, 5 parts, simulated 80%/83% P
   for (const partId of ['part-sync', 'part-ui', 'part-events-project', 'part-files', 'part-usage']) {
     assert.ok(html.includes(`id="${partId}"`), partId);
   }
-  assert.ok(html.includes('>80%</span>'), 'simulated Project UI displays 80% completion');
-  assert.ok(html.includes('83% active'), 'simulated Project UI displays 83% Git Pulse activity');
-  assert.ok(html.includes('Modules → Components → Atoms'), 'includes tokenized decomposition model');
+  assert.equal((ui.match(/<figcaption>/g) || []).length, 6);
+  const events = html.match(/<section[^>]+id="part-events-project"[\s\S]*?<\/section>/)[0];
+  assert.equal((events.match(/<video /g) || []).length, 1);
+  assert.match(events, /demo-events\.mp4[\s\S]*<figcaption>\s*<h3>Refined 3-Tier Event Hub<\/h3>/);
+  assert.doesNotMatch(events, /Git Pulse|Project Management|Tokenized|nodus-project-sim|data-tok-tab/);
   assert.ok(html.includes('>Homepage</a>'));
   assert.doesNotMatch(html, /<video[^>]*\bautoplay\b/, 'all Nodus videos lazy-load');
   for (const [mediaPath] of nodusDetailMedia) {
@@ -532,7 +534,7 @@ test('Nodus detail serves scroll-zoom architecture, 5 parts, simulated 80%/83% P
     assert.equal((await fetchPage(mediaPath)).status, 200, mediaPath);
   }
   assert.equal((await fetchPage('/project-homepage/nodus-detail.css')).status, 200);
-  assert.equal((await fetchPage('/project-homepage/nodus-detail.mjs')).status, 200);
+  assert.equal((await fetchPage('/project-homepage/editorial-detail.mjs')).status, 200);
 });
 
 test('Auvren detail serves full-bleed Agent Access dual-worker architecture, 3 demo assets, credential graph, and Numbers expenditure report', async () => {

@@ -13,7 +13,6 @@ const files = new Set([
   '/project-homepage/logos-detail.css',
   '/project-homepage/diagram-scroll.mjs',
   '/project-homepage/nodus-detail.css',
-  '/project-homepage/nodus-detail.mjs',
   '/project-homepage/editorial-detail.mjs',
   '/project-homepage/wave-one-detail.css',
   '/project-homepage/wave-one-detail.mjs',

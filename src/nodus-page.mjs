@@ -22,7 +22,6 @@ export const nodusMediaPaths = [
   '/project-homepage/nodus/ui-context-menu.webp',
   '/project-homepage/nodus/ui-devices.webp',
   '/project-homepage/nodus/ui-settings.webp',
-  '/project-homepage/nodus/nodus-icon.webp',
   '/project-homepage/nodus/demo-ui-motion.mp4',
   '/project-homepage/nodus/demo-ui-motion.webp',
   '/project-homepage/nodus/demo-events.mp4',
@@ -31,150 +30,6 @@ export const nodusMediaPaths = [
   '/project-homepage/nodus/demo-files.webp',
   '/project-homepage/nodus/demo-usage.mp4',
   '/project-homepage/nodus/demo-usage.webp',
-];
-
-// Deterministic 140-day (20 weeks x 7 days) Git Pulse intensity matrix:
-// Exactly 116 active days out of 140 = 82.86% -> 83% active cadence.
-const HEATMAP_ALL = [
-  // 20 weeks, 7 days per week (levels 0..5); 116 non-zero, 24 zero -> 83% active
-  2,3,4,2,1,0,2, 3,4,5,3,2,1,0, 1,2,3,4,2,3,1, 0,2,3,4,5,2,1,
-  3,4,2,0,3,4,2, 2,5,4,3,1,0,2, 4,3,2,5,4,2,0, 1,3,4,3,2,1,0,
-  2,4,5,4,3,0,1, 3,2,4,5,3,2,1, 0,2,3,4,4,3,0, 2,3,5,4,2,1,0,
-  4,5,3,2,4,0,2, 3,4,4,5,3,1,0, 2,3,4,3,5,2,0, 1,4,5,4,3,2,0,
-  3,5,4,3,2,0,2, 4,4,5,3,4,0,1, 3,4,5,4,3,2,0, 4,5,5,4,3,2,1,
-];
-
-// 3M = last 84 days (12 weeks x 7 days): slice from end -> check 70/84 = 83.3%
-const HEATMAP_3M = HEATMAP_ALL.slice(-84);
-
-// M = last 30 days (10 cols x 3 rows): 25/30 = 83.3%
-const HEATMAP_1M = [
-  3,4,5,3,2,0,2,4,5,4,
-  3,2,0,3,4,5,4,3,0,2,
-  4,5,4,3,0,4,5,5,3,0,
-];
-
-const TOKEN_MODULES = [
-  {
-    id: 'core',
-    name: 'Nodus Core',
-    kind: 'Module',
-    pct: '86%',
-    ratioClass: 'r-86',
-    done: '98/114',
-    summary: 'Per-device execution daemon supervising Codex, Claude, and Antigravity harnesses with 4 FIFO request lanes and idempotent action journal.',
-    components: [
-      {
-        name: 'Thread Timeline v5',
-        pct: '92%',
-        atoms: [
-          { title: 'Atomic latest-Turn open fence (page_limit=1)', weight: 'w3', evidence: 'git_path', ref: 'mobile_endpoint_timeline.py', ok: true },
-          { title: '100ms delta coalescer + 32 KiB chunk writer', weight: 'w2', evidence: 'git_commit', ref: '93973af', ok: true },
-          { title: 'Selected writer lease excludes concurrent backfill', weight: 'w2', evidence: 'Orvia gpt-6.2-sol', ref: 'L214-268', ok: true },
-        ],
-      },
-      {
-        name: 'History Cache v2 + QoS',
-        pct: '81%',
-        atoms: [
-          { title: 'Codex 1-item native preemption quantum', weight: 'w3', evidence: 'git_path', ref: 'mobile_endpoint_history_cache.py', ok: true },
-          { title: 'RTT-paced 64-512 KiB bulk window on WS ping', weight: 'w2', evidence: 'git_path', ref: 'mobile_endpoint_outbound.py', ok: true },
-          { title: 'Cross-harness cold resume benchmark <2.0s', weight: 'w3', evidence: 'Orvia gpt-6.2-sol', ref: 'pending verification', ok: false },
-        ],
-      },
-    ],
-    gate: { name: 'Execution & Sync Verification Gate', status: 'Passed', pct: '100%' },
-  },
-  {
-    id: 'ios',
-    name: 'iOS Control Plane',
-    kind: 'Module',
-    pct: '82%',
-    ratioClass: 'r-82',
-    done: '84/102',
-    summary: 'Calm iOS 27 Swift 6 client uniting Device Chat, Event Hub, Project Telemetry, Miller-Column Files, and Usage Ledger on SQLite v20.',
-    components: [
-      {
-        name: 'DeviceContentCache (SQLite v20)',
-        pct: '88%',
-        atoms: [
-          { title: 'RFC 8785 JCS SHA-256 digest parity with Core', weight: 'w3', evidence: 'git_path', ref: 'DeviceHistoryCacheWire.swift', ok: true },
-          { title: '4-slot priority scheduler preempts backfill jobs', weight: 'w3', evidence: 'git_path', ref: 'DeviceHistoryCacheCoordinator.swift', ok: true },
-          { title: 'Resumable mid-item chunk staging in WAL', weight: 'w2', evidence: 'git_commit', ref: '93973af', ok: true },
-        ],
-      },
-      {
-        name: 'Files + Concentric Project UI',
-        pct: '76%',
-        atoms: [
-          { title: '61.8% golden-ratio Miller columns + path menu', weight: 'w2', evidence: 'git_path', ref: 'LyoNodusFilesFeature', ok: true },
-          { title: '3+1 Fitness rings + 140d scrubbable Git Pulse', weight: 'w2', evidence: 'Orvia gpt-6.2-sol', ref: 'ProjectOptionAView.swift', ok: true },
-          { title: 'Offline library conflict merge UI acceptance', weight: 'w3', evidence: 'git_tag', ref: 'in review', ok: false },
-        ],
-      },
-    ],
-    gate: { name: 'Mobile Acceptance Gate', status: '84%', pct: '84%' },
-  },
-  {
-    id: 'shared',
-    name: 'Shared & Credentials',
-    kind: 'Module',
-    pct: '75%',
-    ratioClass: 'r-75',
-    done: '66/88',
-    summary: 'Chicago authority syncing one canonical AGENTS.md, pinned Skills, MCP servers, and auto-renewing OAuth bindings across all devices.',
-    components: [
-      {
-        name: 'OAuth Auto-Renewal & Switcher',
-        pct: '80%',
-        atoms: [
-          { title: 'Hourly <24h Codex refresh without model calls', weight: 'w3', evidence: 'git_path', ref: 'lyo-nodus-shared', ok: true },
-          { title: '7-day Codex allowance auto-activation scheduler', weight: 'w2', evidence: 'git_commit', ref: '8a42c19', ok: true },
-          { title: 'One-tap multi-device idle-lease credential swap', weight: 'w3', evidence: 'Orvia gpt-6.2-sol', ref: 'L88-142', ok: true },
-        ],
-      },
-      {
-        name: 'Zero-Duplication Rule Hub',
-        pct: '70%',
-        atoms: [
-          { title: 'Codex AGENTS.md + Claude @import + Gemini sync', weight: 'w2', evidence: 'git_path', ref: 'lyo-nodus-shared-sync', ok: true },
-          { title: 'AES-GCM encrypted MCP & Skill extension store', weight: 'w2', evidence: 'git_path', ref: 'extensions_store.py', ok: true },
-          { title: 'Per-device conflict diff resolver on iPhone', weight: 'w3', evidence: 'Orvia gpt-6.2-sol', ref: 'in execution', ok: false },
-        ],
-      },
-    ],
-    gate: { name: 'Credential Isolation Gate', status: 'Passed', pct: '100%' },
-  },
-  {
-    id: 'telemetry',
-    name: 'Events & Usage Ledger',
-    kind: 'Data',
-    pct: '74%',
-    ratioClass: 'r-74',
-    done: '64/86',
-    summary: 'Deterministic 96-unit extractive event pipeline and 28-column PostgreSQL financial ledger spanning Codex, Claude, Antigravity, and Orvia.',
-    components: [
-      {
-        name: 'Event Collector (fact-extract v4)',
-        pct: '82%',
-        atoms: [
-          { title: 'Zero-LLM 96-unit clause extraction across 3 tiers', weight: 'w3', evidence: 'git_path', ref: 'lyo-nodus-event', ok: true },
-          { title: 'Schema-5 immutable seq + LISTEN/NOTIFY live push', weight: 'w2', evidence: 'git_commit', ref: '93973af', ok: true },
-          { title: 'Turn Focus isolation + exact item deep-jump', weight: 'w2', evidence: 'Orvia gpt-6.2-sol', ref: 'EventHubFeature.swift', ok: true },
-        ],
-      },
-      {
-        name: 'Token Usage Financial Ledger',
-        pct: '67%',
-        atoms: [
-          { title: '28-column numeric(30,18) USD Postgres ledger', weight: 'w3', evidence: 'git_path', ref: 'lyo-nodus-token-usage', ok: true },
-          { title: 'Zstd NAS archive logical byte-offset replay', weight: 'w2', evidence: 'git_path', ref: 'lyo-nodus-archives', ok: true },
-          { title: 'Automated quarterly pricing-catalog backfill', weight: 'w3', evidence: 'git_tag', ref: 'in execution', ok: false },
-        ],
-      },
-    ],
-    gate: { name: 'Ledger Immutability Gate', status: 'Passed', pct: '100%' },
-  },
 ];
 
 function esc(value) {
@@ -203,221 +58,6 @@ function topBarNav() {
   </nav>`;
 }
 
-function renderHeatmapGrid(cells, mode) {
-  const items = cells.map((lv) => `<span class="sim-cell lv-${lv}"></span>`).join('');
-  return `<div class="sim-heatmap-grid sim-grid-${mode}" data-heat-grid="${mode}"${mode === 'all' ? '' : ' hidden'}>${items}</div>`;
-}
-
-function renderTokenModulePanels() {
-  const tabs = TOKEN_MODULES.map((mod, idx) =>
-    `<button type="button" class="tok-tab${idx === 0 ? ' is-active' : ''}" data-tok-tab="${mod.id}" aria-pressed="${idx === 0 ? 'true' : 'false'}">
-      <span class="tok-tab-dot tok-dot-${mod.id === 'telemetry' ? 'data' : 'mod'}"></span>
-      <span>${esc(mod.name)}</span>
-      <span class="tok-tab-pct">${esc(mod.pct)}</span>
-    </button>`
-  ).join('\n');
-
-  const panels = TOKEN_MODULES.map((mod, idx) => {
-    const comps = mod.components.map((comp) => {
-      const atoms = comp.atoms.map((atom) =>
-        `<li class="tok-atom${atom.ok ? ' is-done' : ''}">
-          <span class="tok-atom-mark" aria-hidden="true">${atom.ok ? '✓' : '○'}</span>
-          <div class="tok-atom-body">
-            <span class="tok-atom-title">${esc(atom.title)}</span>
-            <span class="tok-atom-meta">
-              <span class="tok-badge tok-badge-ev">${esc(atom.evidence)}</span>
-              <code>${esc(atom.ref)}</code>
-              <span class="tok-badge tok-badge-w">${esc(atom.weight)}</span>
-            </span>
-          </div>
-        </li>`
-      ).join('\n');
-
-      return `<div class="tok-comp">
-        <div class="tok-comp-head">
-          <span class="tok-comp-tag">Component</span>
-          <strong>${esc(comp.name)}</strong>
-          <span class="tok-comp-pct">${esc(comp.pct)}</span>
-        </div>
-        <ul class="tok-atom-list">
-          ${atoms}
-        </ul>
-      </div>`;
-    }).join('\n');
-
-    return `<div class="tok-panel${idx === 0 ? ' is-active' : ''}" data-tok-panel="${mod.id}"${idx === 0 ? '' : ' hidden'}>
-      <div class="tok-mod-head">
-        <div>
-          <span class="tok-mod-kind">${esc(mod.kind)} · ${esc(mod.done)} atoms</span>
-          <h4>${esc(mod.name)}</h4>
-        </div>
-        <span class="tok-mod-pct">${esc(mod.pct)}</span>
-      </div>
-      <p class="tok-mod-summary">${esc(mod.summary)}</p>
-      <div class="tok-comp-grid">
-        ${comps}
-      </div>
-      <div class="tok-gate-row">
-        <span class="tok-gate-dot" aria-hidden="true"></span>
-        <span class="tok-gate-label">Gate · ${esc(mod.gate.name)}</span>
-        <span class="tok-gate-status">${esc(mod.gate.status)}</span>
-      </div>
-    </div>`;
-  }).join('\n');
-
-  return `<div class="tok-shell" id="nodus-token-model">
-    <div class="tok-header">
-      <div>
-        <span class="tok-eyebrow">Tokenized Architecture Model</span>
-        <h3>Modules → Components → Atoms</h3>
-      </div>
-      <div class="tok-legend" aria-label="Hierarchy color legend">
-        <span><i class="tok-dot-i mod"></i>Module</span>
-        <span><i class="tok-dot-i comp"></i>Component</span>
-        <span><i class="tok-dot-i atom"></i>Atom</span>
-        <span><i class="tok-dot-i gate"></i>Gate</span>
-      </div>
-    </div>
-    <p class="tok-intro">Agents never self-certify progress. Every repository is decomposed into weighted Atoms verified strictly by Git object proofs and revision-pinned Orvia source audits.</p>
-    <div class="tok-tabs" role="tablist" aria-label="Inspect tokenized modules">
-      ${tabs}
-    </div>
-    ${panels}
-  </div>`;
-}
-
-function renderSimulatedProjectPhone() {
-  return `<div class="nodus-sim-phone" id="nodus-project-sim" aria-label="Simulated Nodus Project Hub showing 80% completion and 83% Git Pulse activity">
-    <div class="sim-screen">
-      <div class="sim-top-pills" aria-hidden="true">
-        <span class="sim-seg">Event</span>
-        <span class="sim-seg is-selected">Project</span>
-      </div>
-
-      <div class="sim-project-head">
-        <div class="sim-project-id">
-          <img src="/project-homepage/nodus/nodus-icon.webp" alt="Nodus app icon" width="28" height="28" loading="lazy" decoding="async">
-          <span class="sim-project-name">Nodus</span>
-        </div>
-        <span class="sim-git-sha">93973af</span>
-      </div>
-
-      <div class="sim-rings-stage">
-        <svg class="sim-rings-svg" viewBox="0 0 184 184" width="176" height="176" aria-hidden="true">
-          <defs>
-            <linearGradient id="ring-mod-g" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#5C6BFA"/>
-              <stop offset="100%" stop-color="#75A3FF"/>
-            </linearGradient>
-            <linearGradient id="ring-comp-g" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#B85CF2"/>
-              <stop offset="100%" stop-color="#F270E0"/>
-            </linearGradient>
-            <linearGradient id="ring-atom-g" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#FF9414"/>
-              <stop offset="100%" stop-color="#FFC233"/>
-            </linearGradient>
-          </defs>
-          <!-- Outer Ring: Modules 83% (r=80, C=502.65, offset=85.45) -->
-          <circle class="sim-track" data-ring-track="modules" cx="92" cy="92" r="80" stroke-width="13.5"/>
-          <circle class="sim-arc sim-arc-mod" data-ring-arc="modules" cx="92" cy="92" r="80" stroke="url(#ring-mod-g)" stroke-width="13.5" stroke-dasharray="502.65" stroke-dashoffset="85.45" transform="rotate(-90 92 92)"/>
-          <!-- Middle Ring: Components 79% (r=62.5, C=392.70, offset=82.47) -->
-          <circle class="sim-track" data-ring-track="components" cx="92" cy="92" r="62.5" stroke-width="13.5"/>
-          <circle class="sim-arc sim-arc-comp" data-ring-arc="components" cx="92" cy="92" r="62.5" stroke="url(#ring-comp-g)" stroke-width="13.5" stroke-dasharray="392.70" stroke-dashoffset="82.47" transform="rotate(-90 92 92)"/>
-          <!-- Inner Ring: Atoms 80% (r=45, C=282.74, offset=56.55) -->
-          <circle class="sim-track" data-ring-track="atoms" cx="92" cy="92" r="45" stroke-width="13.5"/>
-          <circle class="sim-arc sim-arc-atom" data-ring-arc="atoms" cx="92" cy="92" r="45" stroke="url(#ring-atom-g)" stroke-width="13.5" stroke-dasharray="282.74" stroke-dashoffset="56.55" transform="rotate(-90 92 92)"/>
-        </svg>
-        <div class="sim-rings-center">
-          <span class="sim-rings-pct" id="sim-rings-pct">80%</span>
-          <span class="sim-rings-label" id="sim-rings-label">Complete</span>
-        </div>
-      </div>
-
-      <div class="sim-metrics-row" role="group" aria-label="Spotlight completion ring">
-        <button type="button" class="sim-metric-btn" data-ring-focus="modules" data-pct="83%" data-label="Modules">
-          <span class="sim-dot sim-dot-mod"></span>
-          <span class="sim-m-name">Modules</span>
-          <strong>15/18</strong>
-        </button>
-        <button type="button" class="sim-metric-btn" data-ring-focus="components" data-pct="79%" data-label="Components">
-          <span class="sim-dot sim-dot-comp"></span>
-          <span class="sim-m-name">Components</span>
-          <strong>11/14</strong>
-        </button>
-        <button type="button" class="sim-metric-btn" data-ring-focus="atoms" data-pct="80%" data-label="Atoms">
-          <span class="sim-dot sim-dot-atom"></span>
-          <span class="sim-m-name">Atoms</span>
-          <strong>312/390</strong>
-        </button>
-      </div>
-
-      <hr class="sim-hairline">
-
-      <div class="sim-pulse-section">
-        <div class="sim-pulse-head">
-          <div class="sim-pulse-title">
-            <svg viewBox="0 0 18 18" width="16" height="16" aria-hidden="true">
-              <rect x="1" y="1" width="4.4" height="4.4" rx="1.2" fill="#5C6BFA"/>
-              <rect x="6.8" y="1" width="4.4" height="4.4" rx="1.2" fill="#5C6BFA"/>
-              <rect x="12.6" y="1" width="4.4" height="4.4" rx="1.2" fill="#5C6BFA"/>
-              <rect x="1" y="6.8" width="4.4" height="4.4" rx="1.2" fill="#5C6BFA"/>
-              <rect x="6.8" y="6.8" width="4.4" height="4.4" rx="1.2" fill="#5C6BFA"/>
-              <rect x="12.6" y="6.8" width="4.4" height="4.4" rx="1.2" fill="#5C6BFA"/>
-              <rect x="1" y="12.6" width="4.4" height="4.4" rx="1.2" fill="#5C6BFA"/>
-              <rect x="6.8" y="12.6" width="4.4" height="4.4" rx="1.2" fill="#5C6BFA"/>
-              <rect x="12.6" y="12.6" width="4.4" height="4.4" rx="1.2" fill="#5C6BFA"/>
-            </svg>
-            <span>Git Pulse</span>
-          </div>
-          <div class="sim-range-pills" role="group" aria-label="Git Pulse range">
-            <button type="button" class="sim-range-btn" data-heat-range="1m" data-commits="1,042" data-active="83% active · 25/30d">M</button>
-            <button type="button" class="sim-range-btn" data-heat-range="3m" data-commits="2,980" data-active="83% active · 70/84d">3M</button>
-            <button type="button" class="sim-range-btn is-active" data-heat-range="all" data-commits="4,820" data-active="83% active · 116/140d">All</button>
-          </div>
-        </div>
-
-        <div class="sim-pulse-stats">
-          <div>
-            <span class="sim-pulse-kicker">COMMITS</span>
-            <strong id="sim-pulse-commits">4,820</strong>
-          </div>
-          <div class="sim-pulse-right">
-            <span class="sim-pulse-active" id="sim-pulse-active">83% active · 116/140d</span>
-            <span class="sim-pulse-peak">Peak Nov 24</span>
-          </div>
-        </div>
-
-        ${renderHeatmapGrid(HEATMAP_ALL, 'all')}
-        ${renderHeatmapGrid(HEATMAP_3M, '3m')}
-        ${renderHeatmapGrid(HEATMAP_1M, '1m')}
-
-        <div class="sim-pulse-foot">
-          <span class="sim-pulse-axis">Jul → Now</span>
-          <span class="sim-pulse-legend">Less <i class="lv-0"></i><i class="lv-1"></i><i class="lv-2"></i><i class="lv-3"></i><i class="lv-4"></i><i class="lv-5"></i> More</span>
-        </div>
-      </div>
-
-      <hr class="sim-hairline">
-
-      <div class="sim-gates-mini">
-        <div class="sim-gates-head">
-          <span>Verification Gates</span>
-          <span class="sim-gates-count">4/5</span>
-        </div>
-        <div class="sim-gate-item">
-          <div class="sim-gate-meta"><span>Execution &amp; Sync Gate</span><span class="is-pass">Passed</span></div>
-          <div class="sim-gate-track"><span class="sim-gate-fill w-100"></span></div>
-        </div>
-        <div class="sim-gate-item">
-          <div class="sim-gate-meta"><span>Mobile Acceptance Gate</span><span>84%</span></div>
-          <div class="sim-gate-track"><span class="sim-gate-fill w-84"></span></div>
-        </div>
-      </div>
-    </div>
-  </div>`;
-}
-
 export function renderNodusDetail(project) {
   return `<!doctype html>
 <html lang="en">
@@ -433,7 +73,7 @@ export function renderNodusDetail(project) {
   <link rel="preload" href="/project-homepage/openai-sans-v2-semibold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/project-homepage/detail.css">
   <link rel="stylesheet" href="/project-homepage/nodus-detail.css">
-  <script type="module" src="/project-homepage/nodus-detail.mjs"></script>
+  <script type="module" src="/project-homepage/editorial-detail.mjs"></script>
 </head>
 <body class="nodus-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -580,70 +220,69 @@ export function renderNodusDetail(project) {
         <div class="nodus-gallery-track" data-diagram-track>
           <div id="ui-rail" data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="Nodus UI static and dynamic showcase">
             <div class="nodus-h-rail">
-              <div class="nodus-phone-bezel">
-                <video data-src="/project-homepage/nodus/demo-ui-motion.mp4" poster="/project-homepage/nodus/demo-ui-motion.webp" width="828" height="1800" muted loop playsinline preload="none" aria-label="Live interaction demo of Nodus conversation and discrete model and reasoning slider"></video>
-              </div>
-              <div class="nodus-phone-bezel">
-                <img src="/project-homepage/nodus/ui-sidebar.webp" alt="Nodus project sidebar showing Codex, Antigravity, and Claude threads grouped by project with active spinning orbs" width="660" height="1434" loading="lazy" decoding="async">
-              </div>
-              <div class="nodus-phone-bezel">
-                <img src="/project-homepage/nodus/ui-model-slider.webp" alt="Nodus Liquid Glass popover for selecting Gemini 4 Neon model tier and High reasoning effort" width="660" height="1434" loading="lazy" decoding="async">
-              </div>
-              <div class="nodus-phone-bezel">
-                <img src="/project-homepage/nodus/ui-context-menu.webp" alt="Nodus native context menu on a thread offering Info, Copy Deep Link, Rename, Fork, Move to Project, and Archive" width="660" height="1434" loading="lazy" decoding="async">
-              </div>
-              <div class="nodus-phone-bezel">
-                <img src="/project-homepage/nodus/ui-devices.webp" alt="Nodus Devices sheet showing Mac mini, MacBook Air, Oracle Chicago, and Win Desktop with concentric CPU, Memory, and Storage rings" width="660" height="1434" loading="lazy" decoding="async">
-              </div>
-              <div class="nodus-phone-bezel">
-                <img src="/project-homepage/nodus/ui-settings.webp" alt="Nodus Global Settings view showing Current Device, Lyo Account, Provider Settings, Provider Credentials, Events and Projects, Devices, Shared, Voice, and Module Health" width="660" height="1434" loading="lazy" decoding="async">
-              </div>
+              <figure class="nodus-ui-demo">
+                <div class="nodus-phone-bezel">
+                  <video data-src="/project-homepage/nodus/demo-ui-motion.mp4" poster="/project-homepage/nodus/demo-ui-motion.webp" width="828" height="1800" muted loop playsinline preload="none" aria-label="Live interaction demo of Nodus conversation and discrete model and reasoning slider"></video>
+                </div>
+                <figcaption>Fluid Liquid Glass transitions between transcript review and tactile effort controls.</figcaption>
+              </figure>
+              <figure class="nodus-ui-demo">
+                <div class="nodus-phone-bezel">
+                  <img src="/project-homepage/nodus/ui-sidebar.webp" alt="Nodus project sidebar showing Codex, Antigravity, and Claude threads grouped by project with active spinning orbs" width="660" height="1434" loading="lazy" decoding="async">
+                </div>
+                <figcaption>Codex, Antigravity, and Claude sessions grouped cleanly by project with live running orbs.</figcaption>
+              </figure>
+              <figure class="nodus-ui-demo">
+                <div class="nodus-phone-bezel">
+                  <img src="/project-homepage/nodus/ui-model-slider.webp" alt="Nodus Liquid Glass popover for selecting Gemini 4 Neon model tier and High reasoning effort" width="660" height="1434" loading="lazy" decoding="async">
+                </div>
+                <figcaption>Stepped tactile sliders for model family, reasoning depth, and speed tier right above the keyboard.</figcaption>
+              </figure>
+              <figure class="nodus-ui-demo">
+                <div class="nodus-phone-bezel">
+                  <img src="/project-homepage/nodus/ui-context-menu.webp" alt="Nodus native context menu on a thread offering Info, Copy Deep Link, Rename, Fork, Move to Project, and Archive" width="660" height="1434" loading="lazy" decoding="async">
+                </div>
+                <figcaption>Fork conversations natively, move across projects, or copy deep links straight from the sidebar.</figcaption>
+              </figure>
+              <figure class="nodus-ui-demo">
+                <div class="nodus-phone-bezel">
+                  <img src="/project-homepage/nodus/ui-devices.webp" alt="Nodus Devices sheet showing Mac mini, MacBook Air, Oracle Chicago, and Win Desktop with concentric CPU, Memory, and Storage rings" width="660" height="1434" loading="lazy" decoding="async">
+                </div>
+                <figcaption>Live CPU, Memory, and Storage rings alongside throughput, latency, and runtime versions across 4 nodes.</figcaption>
+              </figure>
+              <figure class="nodus-ui-demo">
+                <div class="nodus-phone-bezel">
+                  <img src="/project-homepage/nodus/ui-settings.webp" alt="Nodus Global Settings view showing Current Device, Lyo Account, Provider Settings, Provider Credentials, Events and Projects, Devices, Shared, Voice, and Module Health" width="660" height="1434" loading="lazy" decoding="async">
+                </div>
+                <figcaption>One control surface for auto-renewing credentials, Shared <code>AGENTS.md</code>, Voice, and Module Health.</figcaption>
+              </figure>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- 03: Original Event Stream & Tokenized Project Management -->
+      <!-- 03: Event Stream -->
       <section class="nodus-section nodus-band-tinted nodus-surface nodus-part" id="part-events-project" aria-labelledby="part-3-title">
         <div class="nodus-container">
           <div class="nodus-section-header">
             <div>
-              <p class="nodus-eyebrow">03 · Event Stream &amp; Tokenized Projects</p>
+              <p class="nodus-eyebrow">03 · Event Stream</p>
               <h2 id="part-3-title" class="nodus-section-title">Follow what every agent is doing—without reading raw code</h2>
             </div>
           </div>
         </div>
 
         <div class="nodus-gallery-track" data-diagram-track>
-          <div id="hub-rail" data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="Event Stream and Project Management interactive demos">
-            <div class="nodus-h-rail nodus-hub-rail">
-            <!-- Panel 1: Dynamic Event Stream Video -->
-            <article class="nodus-hub-card nodus-hub-card-phone">
+          <div id="hub-rail" data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="Event Hub demonstration">
+            <figure class="nodus-event-demo">
               <div class="nodus-phone-bezel">
                 <video data-src="/project-homepage/nodus/demo-events.mp4" poster="/project-homepage/nodus/demo-events.webp" width="828" height="1800" muted loop playsinline preload="none" aria-label="Live Nodus Event Hub stream showing 3-tier User, Agent, and Subagent progress across Auvren, Nodus, and Viarc with long-press Thread Focus"></video>
               </div>
-              <div class="nodus-tile-meta">
-                <span class="nodus-tile-badge">Dynamic · Event Stream</span>
+              <figcaption>
                 <h3>Refined 3-Tier Event Hub</h3>
                 <p>Filters out shell noise, tool calls, and diffs—showing clear progress milestones with long-press Turn Focus and direct deep-jumps into chat.</p>
-              </div>
-            </article>
-
-            <!-- Panel 2: Simulated Interactive Project UI (80% Complete + 83% Git Pulse) -->
-            <article class="nodus-hub-card nodus-hub-card-phone">
-              ${renderSimulatedProjectPhone()}
-              <div class="nodus-tile-meta">
-                <span class="nodus-tile-badge">Interactive · Project UI</span>
-                <h3>80% Completion · 83% Git Pulse</h3>
-                <p>Tap any metric dot to spotlight its ring, or switch <code>M / 3M / All</code> ranges on the 140-day Git activity heatmap.</p>
-              </div>
-            </article>
-
-            <!-- Panel 3: Tokenized Modules -> Components -> Atoms Decomposition Model -->
-            <article class="nodus-hub-card nodus-hub-card-model">
-              ${renderTokenModulePanels()}
-            </article>
-            </div>
+              </figcaption>
+            </figure>
           </div>
         </div>
       </section>

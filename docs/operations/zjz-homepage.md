@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.38.1
+Document version: 3.38.2
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -468,7 +468,7 @@ The `/projects/nodus/` (and `/project/nodus/`) detail document renders through
 `src/nodus-page.mjs` (called by `src/project-pages.mjs` for `slug === "nodus"`)
 with the shared base stylesheet `/project-homepage/detail.css`, dedicated
 `/project-homepage/nodus-detail.css`, and client module
-`/project-homepage/nodus-detail.mjs`.
+`/project-homepage/editorial-detail.mjs`.
 
 - **Chrome, Scroll & Visual System**: Reuse the exact Logos light editorial
   design language (`#ffffff` / `#f7f7f5` alternating surfaces, `OpenAI Sans`,
@@ -532,9 +532,8 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   Every Systems phone uses the opening sync screenshot’s frame: at most 23rem wide,
   82vw and the available viewport height, with a 660:1434 aspect ratio.
   Its five technical notes are set in reading-size type beside the capture. The
-  diagram follows the notes with a single gutter. The UI and Hub galleries use
-  the Story-style scroll track in both directions with direct swipe and keyboard
-  panning. Give the interactive Project Hub screen and the module explorer the same frame dimensions as the recordings. Display complete captures at their
+  diagram follows the notes with a single gutter. The UI gallery and the Event figure use the shared scroll track when their
+  content overflows, with wheel, swipe and keyboard panning. Display complete captures at their
   native aspect with one proportional corner mask. The UI and Event clips use
   fixed-camera captures (828 × 1800 at 30 fps), and each recording's WebP poster
   is taken from its opening frame. Apply one normalized continuous-corner clip
@@ -551,24 +550,15 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
      `P1 live`, `P2/P3 backfill`, 4-slot preemption), `Codex 1-item quantum`,
      `64–512 KiB` RTT-paced bulk window, and RFC 8785 JCS SHA-256 SQLite v20
      stop-and-wait commits.
-  2. **Part 02 — User Interface**: A media-only gallery with five equal gaps
-     (2.5–5rem) between its six screens,
+  2. **Part 02 — User Interface**: Each of the six screens has its original one-sentence caption beneath it.
+     Five equal, responsive gaps (5–10rem) separate the figures in the gallery,
      pairing a looping dynamic iPhone motion clip (`/project-homepage/nodus/demo-ui-motion.mp4`
      + `.webp`) with five crisp static iOS 27 captures (`/project-homepage/nodus/ui-sidebar.webp`,
      `ui-model-slider.webp`, `ui-context-menu.webp`, `ui-devices.webp`,
      `ui-settings.webp`).
-  3. **Part 03 — Original Event Stream & Tokenized Project Architecture**:
-     Horizontal three-panel showcase combining: (a) the looping dynamic Event
-     Hub stream demo (`/project-homepage/nodus/demo-events.mp4` + `.webp`,
-     96-unit model-free extractive facts across User/Agent/Subagent tiers),
-     (b) an interactive high-fidelity simulated iPhone Project Hub demo modeled
-     on `Concentric Telemetry` (`80%` overall completion across `#5C6BFA`
-     Modules / `#B85CF2` Components / `#FF9414` Atoms rings with clickable
-     metric dots, real `/project-homepage/nodus/nodus-icon.webp`, `83%` active-day
-     Git Pulse heatmap with interactive `M / 3M / All` ranges, and `#29C780`
-     Verification Gates), and (c) an interactive `Modules → Components → Atoms`
-     tokenized decomposition explorer linking modules, components, verifiable
-     atoms, Git/Orvia evidence verifiers, and delivery gates.
+  3. **Part 03 — Event Stream**: A single figure pairs the Event Hub recording
+     on the left with the “Refined 3-Tier Event Hub” heading and description on
+     the right. It fits on a wide screen and pans horizontally on narrow screens.
   4. **Part 04 — Remote Filesystem (`Files`)**: Looping iPhone recording
      (`/project-homepage/nodus/demo-files.mp4` + `.webp`) showcasing 61.8%
      golden-ratio Miller columns across physical Cores and Chicago cloud storage
