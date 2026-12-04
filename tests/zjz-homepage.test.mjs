@@ -181,12 +181,16 @@ test('homepage Index opens the readable master résumé and both route spellings
   assert.doesNotMatch(html, /<(?:img|svg|iframe|embed|object)\b/);
   assert.match(html, /<h1 class="name">.*Junze Zhou \(Lyo\)/);
   assert.equal([...html.matchAll(/<section class="sheet"/g)].length, 5);
-  assert.equal([...html.matchAll(/class="bullet"/g)].length, 85);
-  assert.equal([...html.matchAll(/class="line"/g)].length, 222);
+  const content = await readFile(new URL('../docs/operations/master-resume.xml', import.meta.url), 'utf8');
+  assert.equal([...html.matchAll(/class="bullet"/g)].length, [...content.matchAll(/<bullet>/g)].length);
+  assert.doesNotMatch(html, /quantitative market research|additional business &amp; quantitative research|\(in development\)/i);
+  assert.match(html, /Agentic Memory System[^<]*\(archived\)/);
+  assert.match(html, /formal artwork releases are pending/);
+  assert.match(html, /231 examples and 517 states/);
   assert.ok(html.includes('PROFESSIONAL EXPERIENCE (CONTINUED)'));
   assert.ok(html.includes('ENGINEERING PROJECTS — IDENTITY &amp; ACCESS'));
   assert.doesNotMatch(html, /class="(?:contents|masthead)"/);
-  for (const id of ['profile', 'skills', 'education', 'experience', 'research', 'projects']) {
+  for (const id of ['profile', 'skills', 'education', 'experience', 'projects']) {
     assert.ok(html.includes(`id="${id}"`));
   }
   const projectLinks = [...html.matchAll(/<a href="(https:\/\/lyo-zjz\.github\.io\/projects\/[^"]+)"/g)]
@@ -199,7 +203,7 @@ test('homepage Index opens the readable master résumé and both route spellings
   assert.equal(download.headers.get('content-type'), 'application/pdf');
   assert.match(download.headers.get('content-disposition'), /attachment/);
   assert.equal(createHash('sha256').update(Buffer.from(await download.arrayBuffer())).digest('hex'),
-    '7646d12d6369b9bee7237959e138191ded4507b31746be1f1778aa54d340a0b4');
+    '25b30e643feb1543162ed61d4860b50ea92fdf11580eaa829d320260ab230b36');
   assert.match(html, /master-resume\.css\?ui=[a-f0-9]{20}/);
   assert.equal((await fetchPage('/project-homepage/master-resume.css')).status, 200);
 });

@@ -1,124 +1,129 @@
-"""Typeset the résumé on its source baselines using the site's OpenAI Sans."""
-from dataclasses import dataclass
+"""Lay out the editable résumé once for the PDF and its HTML transcription."""
 from io import BytesIO
+from itertools import groupby
+import re
 
 import pymupdf as fitz
 from fontTools.ttLib import TTFont
 
 HOME = "https://lyo-zjz.github.io/"
-RIGHT_MARGIN = 570.25
+LEFT, RIGHT, LEADING = 41.85, 570.25, 15.0
+INK = fitz.sRGB_to_pdf(0x1B2127)
+BLUE = fitz.sRGB_to_pdf(0x1A2BC3)
+SHADE = fitz.sRGB_to_pdf(0xF1F2F2)
+SIZES = {"name":16, "identity":9, "heading":10.5, "role":10, "text":9, "details":9.25, "bullet":9.25}
 
 
-def public_url(uri):
-    if uri.startswith("https://zjz.one/"):
-        return HOME + uri.removeprefix("https://zjz.one/")
-    if uri == "https://vuelibre.com/logos/":
-        return HOME + "vuelibre/logos/"
-    if uri.startswith("https://github.com/"):
-        return uri
-    raise ValueError(f"Review publication destination: {uri}")
-
-
-@dataclass
-class Face:
-    resource: str
-    data: bytes
-    font: fitz.Font
-
-
-def load_face(public, weight):
-    source = TTFont(public / f"openai-sans-v2-{weight}.woff2", recalcTimestamp=False)
-    source.flavor = None
+def font_bytes(public, weight):
+    font = TTFont(public / f"openai-sans-v2-{weight}.woff2", recalcTimestamp=False)
+    font.flavor = None
     buffer = BytesIO()
-    source.save(buffer)
-    data = buffer.getvalue()
-    return Face("OpenAI" + weight.capitalize(), data, fitz.Font(fontbuffer=data))
+    font.save(buffer)
+    return buffer.getvalue()
 
 
-def runs(page, faces, projects):
-    heading = None
-    annotations = page.get_links()
-    for block in page.get_text("dict")["blocks"]:
-        for line in block.get("lines", []):
-            content = "".join(span["text"] for span in line["spans"])
-            if content.startswith("▌"):
-                heading = content.lstrip("▌ ").split(" | ")[0].strip()
-            if heading and "↗" in content:
-                span = line["spans"][0]
-                yield span["origin"], [("Project details ↗", faces["bold"], span["size"], span["color"], projects[heading])]
-                continue
-            spans = []
-            for span in line["spans"]:
-                original = span["text"]
-                text = {"JUNZE ZHOU (Lyo)": "Junze Zhou (Lyo)", "zjz.one": "lyo-zjz.github.io"}.get(original, original)
-                face = faces["bold" if span["flags"] & 16 else "regular"]
-                x, y = span["origin"]
-                rect = fitz.Rect(span["bbox"])
-                center = fitz.Point((rect.x0 + rect.x1) / 2, y - span["size"] * .3)
-                uri = next((public_url(a["uri"]) for a in annotations if a["from"].contains(center)), None)
-                spans.append((text, face, span["size"], span["color"], uri))
-            yield line["spans"][0]["origin"], spans
+def rich_text(element, bold=False, link=None):
+    if element.text:
+        yield element.text, bold, link
+    for child in element:
+        if child.tag not in {"b", "a"}:
+            raise ValueError(f"Unsupported inline element: {child.tag}")
+        yield from rich_text(child, bold or child.tag in {"b", "a"}, child.get("href", link))
+        if child.tail:
+            yield child.tail, bold, link
 
 
-def advance(text, face, size):
-    # The source's section marker is a graphical half block. The font has no
-    # such character; draw its ink in the allocated em and keep the text live.
-    return face.font.text_length(text.replace("▌", ""), fontsize=size) + text.count("▌") * size * .6
+def wrap(parts, fonts, size, first_width, next_width):
+    # A word may span a bold boundary, e.g. a plain comma after a bold phrase.
+    words, word = [], []
+    for text, bold, link in parts:
+        for token in re.findall(r"\s+|\S+", text):
+            if token.isspace():
+                if word:
+                    words.append(word)
+                    word = []
+            else:
+                word.append((token, bold, link))
+    if word:
+        words.append(word)
+    lines, line = [], []
+    used = 0
+    for word in words:
+        width = sum(fonts[b].text_length(t, fontsize=size) for t, b, _ in word)
+        space = fonts[line[-1][1]].text_length(" ", fontsize=size) if line else 0
+        limit = next_width if lines else first_width
+        if line and used + space + width > limit:
+            lines.append(line)
+            line, used = [], 0
+        if line:
+            _, previous_bold, previous_link = line[-1]
+            line.append((" ", previous_bold, previous_link if previous_link == word[0][2] else None))
+            used += space
+        line.extend(word)
+        used += width
+    if line:
+        lines.append(line)
+    return [[("".join(part[0] for part in group), bold, link)
+             for (bold, link), group in groupby(line, key=lambda part: part[1:])] for line in lines]
 
 
-def draw_background(page, dest):
-    for drawing in page.get_drawings():
-        if drawing["type"] == "f":
-            dest.draw_rect(drawing["rect"], color=None, fill=drawing["fill"])
-        elif drawing["type"] == "s" and len(drawing["items"]) == 1:
-            _, start, end = drawing["items"][0]
-            if drawing["color"][2] > drawing["color"][0] + .1:
-                continue  # Link underlines follow the new glyphs below.
-            dest.draw_line(start, end, color=drawing["color"], width=drawing["width"])
-        else:
-            raise ValueError("Review new source drawing type")
-
-
-def typeset(original, public, projects):
-    source = fitz.open(stream=original, filetype="pdf")
-    faces = {w: load_face(public, w) for w in ("regular", "bold")}
-    pages = [list(runs(page, faces, projects)) for page in source]
-    # A single point-size adjustment keeps body type consistent, preserves the
-    # original line breaks and avoids condensing individual glyphs or long rows.
-    body_fit = min([1.] + [(RIGHT_MARGIN - xy[0]) / sum(advance(t, f, s) for t, f, s, _, _ in line)
-                          for lines in pages for xy, line in lines if max(r[2] for r in line) <= 9.5])
+def typeset(source, public):
+    data = {bold: font_bytes(public, weight) for bold, weight in [(False,"regular"), (True,"bold")]}
+    fonts = {bold: fitz.Font(fontbuffer=buf) for bold, buf in data.items()}
     out = fitz.open()
-    out.set_metadata({"title": "Junze Zhou (Lyo) — Master Resume", "author": "Junze Zhou"})
-    for number, lines in enumerate(pages):
-        src = source[number]
-        dest = out.new_page(width=src.rect.width, height=src.rect.height)
-        draw_background(src, dest)
-        for face in faces.values():
-            dest.insert_font(fontname=face.resource, fontbuffer=face.data)
-        for (left, y), spans in lines:
-            scale = body_fit if max(r[2] for r in spans) <= 9.5 else 1.
-            width = sum(advance(t, f, s * scale) for t, f, s, _, _ in spans)
-            x = (src.rect.width - width) / 2 if number == 0 and y < 81 else left
-            if x + width > RIGHT_MARGIN + .05:
-                raise ValueError(f"Line exceeds margin on page {number+1}: {spans[0][0]}")
-            links = {}
-            for text, face, size, rgb, uri in spans:
-                size *= scale
-                color = fitz.sRGB_to_pdf(rgb)
-                if text.startswith("▌"):
-                    dest.draw_rect(fitz.Rect(x, y-size*.8, x+size*.29, y+size*.12), color=None, fill=color)
-                    x += size * .6
-                    text = text[1:]
-                if not text:
-                    continue
-                end = x + advance(text, face, size)
-                dest.insert_text((x, y), text, fontname=face.resource, fontsize=size, color=color)
-                if uri:
-                    rect = fitz.Rect(x, y-size*face.font.ascender, end, y-size*face.font.descender)
-                    links[uri] = links[uri] | rect if uri in links else rect
-                    if text.strip() != "↗":
-                        dest.draw_line((x,y+1),(end,y+1),color=color,width=.5)
-                x = end
-            for uri, rect in links.items():
-                dest.insert_link({"kind":fitz.LINK_URI,"from":rect,"uri":uri})
-    return out.tobytes(garbage=4, deflate=True, no_new_id=True)
+    out.set_metadata({"title":"Junze Zhou (Lyo) — Master Resume", "author":"Junze Zhou"})
+    projects = {}
+    for page_number, content in enumerate(source.findall("page"), 1):
+        page = out.new_page(width=612, height=792)
+        for bold, buf in data.items():
+            page.insert_font(fontname="OpenAIBold" if bold else "OpenAIRegular", fontbuffer=buf)
+        y, title = 0, ""
+        for element in content:
+            kind = element.tag
+            size = SIZES[kind]
+            parts = list(rich_text(element, kind in {"role", "heading", "name"}))
+            if kind == "role":
+                title = element.text.split(" | ")[0]
+            elif kind == "details":
+                url = HOME + "projects/" + element.attrib["project"] + "/"
+                if not title or title in projects:
+                    raise ValueError(f"Unexpected project link: {title}")
+                projects[title] = url
+                parts = [("Project details ↗", True, url)]
+            elif kind == "bullet":
+                parts.insert(0, ("• ", False, None))
+            first_x = LEFT + (6 if kind == "role" else 0)
+            next_x = LEFT + (8 if kind == "bullet" else 0)
+            lines = wrap(parts, fonts, size, RIGHT-first_x, RIGHT-next_x)
+            if not lines:
+                raise ValueError(f"Missing text in {kind}")
+            gap = {"bullet":2.5, "heading":6, "role":3}.get(kind, 0)
+            y = y + LEADING + gap if y else (48.9 if kind == "name" else 45.2)
+            bottom = y + (len(lines)-1)*LEADING
+            if bottom+3 > 761:
+                raise ValueError(f"Page {page_number} overflows at {bottom:.1f} pt: {element.text}")
+            if kind == "role":
+                page.draw_rect((LEFT, y-10, RIGHT, bottom+3), color=None, fill=SHADE)
+                page.draw_rect((LEFT, y-8, LEFT+2.9, y+1.2), color=None, fill=INK)
+            if kind == "heading":
+                page.draw_line((LEFT,y+2.7), (RIGHT,y+2.7), color=(.545,)*3, width=.6)
+            for i,line in enumerate(lines):
+                baseline = y + i*LEADING
+                x = next_x if i else first_x
+                if kind in {"name", "identity"}:
+                    width = sum(fonts[b].text_length(t,fontsize=size) for t,b,_ in line)
+                    x = (612-width)/2
+                for text,bold,link in line:
+                    font = fonts[bold]
+                    end = x + font.text_length(text, fontsize=size)
+                    if end > RIGHT+.05:
+                        raise ValueError(f"Line exceeds right margin: {text}")
+                    page.insert_text((x,baseline), text, fontname="OpenAIBold" if bold else "OpenAIRegular",
+                                     fontsize=size, color=BLUE if link else INK)
+                    if link:
+                        page.draw_line((x,baseline+1), (end,baseline+1), color=BLUE, width=.5)
+                        rect = fitz.Rect(x,baseline-size*font.ascender,end,baseline-size*font.descender)
+                        page.insert_link({"kind":fitz.LINK_URI,"from":rect,"uri":link})
+                    x = end
+            y = bottom
+    return out.tobytes(garbage=4, deflate=True, no_new_id=True), projects

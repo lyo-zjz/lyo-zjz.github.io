@@ -8,7 +8,6 @@ import pymupdf
 ANCHORS = {
     "PROFESSIONAL PROFILE": "profile", "TECHNICAL SKILLS": "skills",
     "EDUCATION": "education", "PROFESSIONAL EXPERIENCE": "experience",
-    "ADDITIONAL BUSINESS & QUANTITATIVE RESEARCH": "research",
     "ENGINEERING PROJECTS — AI INFRASTRUCTURE": "projects",
 }
 

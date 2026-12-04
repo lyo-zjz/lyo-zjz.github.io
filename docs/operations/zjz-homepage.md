@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.52.0
+Document version: 3.53.0
 
 ## GitHub Pages mirror
 
@@ -12,7 +12,11 @@ VueLibre Logos is mirrored at `/vuelibre/logos/`, including all published catalo
 
 Both spellings of `/master-resume/` serve one selectable HTML transcription of the published five-page Letter PDF. The PDF defines the order and typography, including the centered three-line identification block, ruled uppercase sections, shaded job/project titles, leading bars, indented bullets, bold runs and blue underlined project links under each technology line. On wide screens and in print, native HTML text and CSS decorations use the PDF’s page positions. Smaller screens reflow the same paragraphs at readable sizes. The download link sits outside the document.
 
-To update the edition from the original December 4 PDF, run `uv run --script docs/operations/render-master-resume.py /path/to/Lyo_Master_Resume.pdf`. It builds the OpenAI Sans PDF, HTML and the geometry stylesheet together. Eleven published projects have one specific GitHub Pages detail link each. Cloudflare Native Management App and Additional personal software experiments are plain text. For a fresh checkout, hydrate the PDF from its public asset URL and verify `docs/operations/master-resume.sha256`. Both the homepage origin and GitHub mirror serve the full edition.
+The edited content is maintained in `docs/operations/master-resume.xml`. Its five page groups reflect the PDF’s section order. The standalone quantitative market research entry has been retired. The education and business experience entries retain their quantitative coursework and work history. Body baselines in the desktop/print edition are 15 points apart. Narrow screens use 1.65 line height and a separate gap between bullets.
+
+Run `uv run --script docs/operations/render-master-resume.py` to typeset the editable source into the downloadable PDF and emit the HTML and stylesheet from the same edition. The generator checks the page margins and each project destination before publishing the files. Eleven published projects have one GitHub Pages detail link each. Cloudflare Native Management App and Additional personal software experiments remain plain text. Hydrate the release PDF from its public asset URL and verify `docs/operations/master-resume.sha256` when testing a fresh checkout.
+
+Project descriptions follow the eleven published case studies. Cards’ acquisition inventory and tokenized assembly are distinct from formal artwork release. Agentic Memory is archived. SwiftUI iOS separates visible inventory from published device-state evidence. The Cloudflare iOS entry is based on the app repository’s documented OAuth and native D1 scope. Both the homepage origin and GitHub mirror serve the same edition.
 
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
