@@ -34,7 +34,8 @@ const archiveGallery = ['microfiche.webp', 'templates.webp', 'study.webp', 'clas
   'saved-paper-files.mp4', 'saved-paper-files-1080p.mp4', 'saved-paper-files-1080p-av1.mp4']
   .map(name => ['/project-homepage/student-archives/' + name, name.endsWith('.mp4') ? 'video/mp4' : 'image/webp']);
 const blackHoleVideos = demoMedia('black-hole').filter(([path]) => path.endsWith('.mp4'));
-const homepageDemoMedia = ['student-archives', 'nodus', 'auvren', 'viarc', 'ios-ota'].flatMap(demoMedia);
+const otaPreview = demoMedia('ios-ota').map(([path, type]) => [path.replace('project-ios-ota', 'ios-ota/paired-control'), type]);
+const homepageDemoMedia = [...['student-archives', 'nodus', 'auvren', 'viarc'].flatMap(demoMedia), ...otaPreview];
 const ragDiagram = '/project-homepage/project-rag.svg';
 const ragPreviewDiagram = '/project-homepage/project-rag-preview.svg';
 const logosSystemMapPath = '/project-homepage/logos/system-architecture.html';
@@ -80,17 +81,17 @@ const auvrenDetailMedia = [
 const waveOne = [
   ['manitoba-student-archives', 'student-archives', 440, /Read school layout[\s\S]*Merge repeated students[\s\S]*Integrated CSV/],
   ['viarc', 'viarc', 860, /Private Mesh[\s\S]*Remote Control[\s\S]*Host-Backed Location/],
-  ['ios-ota', 'ios-ota', 860, /Remote Installation[\s\S]*Remote Control[\s\S]*Live Debugging/],
+  ['ios-ota', 'ios-ota', 940, /Remote Installation[\s\S]*Remote Control[\s\S]*Live Debugging/],
 ];
 const paperClassifierDiagram = '/project-homepage/project-paper-classifier-architecture.svg';
 const viarcRemoteMedia = ['.mp4', '-1080p.mp4', '-1080p-av1.mp4', '.webp'].map(ext =>
   ['/project-homepage/viarc/remote-control' + ext, ext === '.webp' ? 'image/webp' : 'video/mp4']);
-const otaRemoteMedia = ['.mp4', '-av1.mp4', '.webp'].map(ext =>
-  ['/project-homepage/ios-ota/instagram-remote-control' + ext, ext === '.webp' ? 'image/webp' : 'video/mp4']);
+const otaRemoteMedia = ['instagram-remote-control', 'calculator'].flatMap(name =>
+  ['.mp4', '-av1.mp4', '.webp'].map(ext => ['/project-homepage/ios-ota/' + name + ext, ext === '.webp' ? 'image/webp' : 'video/mp4']));
 const phoneFrameMedia = ['silver', 'aperture'].map(part =>
   ['/project-homepage/iphone-18-pro-max-' + part + '.webp', 'image/webp']);
 const waveOneAssets = [
-  ...viarcRemoteMedia, ...otaRemoteMedia, ...phoneFrameMedia,
+  ...viarcRemoteMedia, ...otaRemoteMedia, ...demoMedia('ios-ota'), ...phoneFrameMedia,
   ['/project-homepage/project-microfiche-architecture.svg', 'image/svg+xml'],
   ['/project-homepage/project-saved-paper-files-architecture.svg', 'image/svg+xml'],
   ...waveOne.map(([, name]) => [`/project-homepage/project-${name}-architecture.svg`, 'image/svg+xml']),
@@ -160,9 +161,9 @@ const directories = ['/projects/', '/projects', '/project/', '/project'];
 const details = [
   ['manitoba-student-archives', 'Manitoba Student Archives'],
   ['nodus', 'Nodus'],
+  ['ios-ota', 'iOS OTA'],
   ['auvren', 'Auvren'],
   ['viarc', 'Viarc'],
-  ['ios-ota', 'iOS OTA'],
   ['logos', 'Logos'],
   ['cartofolio', 'Cartofolio'],
   ['swiftui-ios', 'SwiftUI iOS'],
@@ -190,25 +191,37 @@ test('homepage Index opens the readable master résumé and both route spellings
   assert.doesNotMatch(visibleText, /additional systems|additional personal software experiments|200K-budget/i);
   for (const term of ['Rust', 'Kubernetes', 'Retrieval-augmented generation (RAG)', '800K budget',
     '2023 – 2024', '2025 – Present', '18,951 unique airport pairs']) assert.ok(visibleText.includes(term), term);
-  const nodus = visibleText.slice(visibleText.indexOf('Nodus |'), visibleText.indexOf('Agentic Memory System |'));
-  for (const term of ['per-turn synchronization', 'SHA-256 digests of canonical JSON', 'each block and its cursor together', 'journaled its outcome']) assert.ok(nodus.includes(term), term);
+  const nodus = visibleText.slice(visibleText.indexOf('Nodus |'), visibleText.indexOf('iOS OTA |'));
+  const nodusBullets = nodus.split('•').slice(1);
+  const nodusTopics = [/event stream.*user request.*subagent/, /modules, components and atoms.*acceptance evidence/,
+    /usage by request, account and device.*reasoning tokens.*estimated cost/, /write-ahead logs.*replay.*checkpoint/,
+    /whole native sessions.*canonical items.*replay/];
+  assert.equal(nodusBullets.length, nodusTopics.length);
+  nodusTopics.forEach((topic, index) => assert.match(nodusBullets[index], topic));
+  const ota = visibleText.slice(visibleText.indexOf('iOS OTA |'), visibleText.indexOf('Auvren |'));
+  for (const topic of [/RemotePairing.*bundle ID, version and build/, /experimental.*XCTest runner.*operator-selected gesture/,
+    /Calculator from Control Center/, /Photos picker.*XCTest attachment.*native MOV/, /Instruments.*process CPU.*device-wide/]) assert.match(ota, topic);
   const resumeLayout = await (await fetchPage('/project-homepage/master-resume-layout.css')).text();
   assert.match(resumeLayout, /--resume-link: #00eb5b;/);
   assert.match(visibleText, /Agentic Memory System[^•]*?\(archived\)/);
   assert.match(visibleText, /Roven[^•]*?\(in progress\)/);
-  assert.match([...html.matchAll(/<h3 class="role-title">([\s\S]*?)<\/h3>/g)].at(-1)[1], /Cloudflare iOS/);
+  const projects = html.slice(html.indexOf('id="projects"'));
+  const titles = [...projects.matchAll(/<h3 class="role-title">(.*?)<\/h3>/g)]
+    .map(([, title]) => title.replace(/<[^>]+>/g, '').split(' | ')[0]);
+  assert.deepEqual(titles, [...details.slice(1).map(([, name]) => name), 'Cloudflare iOS']);
   assert.match(html, /class="bullet-mark"/);
   assert.match(visibleText, /formal artwork releases are pending/);
   assert.match(visibleText, /231 examples and 517 states/);
   assert.ok(html.includes('PROFESSIONAL EXPERIENCE (CONTINUED)'));
-  assert.ok(html.includes('ENGINEERING PROJECTS — IDENTITY &amp; ACCESS'));
+  assert.deepEqual([...html.matchAll(/<strong>(ENGINEERING PROJECTS[^<]*)<\/strong>/g)].map(([, heading]) => heading),
+    ['ENGINEERING PROJECTS', 'ENGINEERING PROJECTS (CONTINUED)', 'ENGINEERING PROJECTS (CONTINUED)']);
   assert.doesNotMatch(html, /class="(?:contents|masthead)"/);
   for (const id of ['profile', 'skills', 'education', 'experience', 'projects']) {
     assert.ok(html.includes(`id="${id}"`));
   }
   const projectLinks = [...html.matchAll(/<a href="(https:\/\/lyo-zjz\.github\.io\/projects\/[^"]+)"/g)]
-    .map(match => match[1]).sort();
-  assert.deepEqual(projectLinks, details.map(([slug]) => `https://lyo-zjz.github.io/projects/${slug}/`).sort());
+    .map(match => match[1]);
+  assert.deepEqual(projectLinks, details.map(([slug]) => `https://lyo-zjz.github.io/projects/${slug}/`));
   assert.match(html, /master-resume-layout\.css\?ui=[a-f0-9]{20}/);
   assert.equal((await fetchPage('/project-homepage/master-resume-layout.css')).status, 200);
   assert.ok(html.includes(`href="${resumePDF}?v=${mediaVersions.get(resumePDF)}" download="Lyo_Master_Resume.pdf"`));
@@ -243,6 +256,8 @@ test('all Homepage paths serve the same document with synced project demos and s
     assert.match(csp, /frame-ancestors 'none'/);
     const html = await response.text();
     assert.match(html, /<title>Junze<\/title>/);
+    const featuredNames = [...html.matchAll(/<h3 class="project-name">(.*?)<\/h3>/g)].map(m => m[1].replace(/<[^>]+>/g,''));
+    assert.deepEqual(featuredNames, details.slice(0, 4).map(([,name]) => name));
     assert.match(html, /<h3 class="project-name">Manitoba <span>Student Archives<\/span><\/h3>/);
     assert.match(html, /<a href="#projects"><span class="top-bar-label">/);
     assert.match(html, new RegExp(`/project-homepage/style\\.css\\?ui=${revision}`));
@@ -304,8 +319,9 @@ test('Projects aliases deliver the full directory directly with synced demos', a
   assert.ok(canonical.includes('/project-homepage/project-nodus.mp4'));
   assert.ok(canonical.includes('/project-homepage/project-nodus.webp'));
   for (const [path] of demoMedia('auvren')) assert.ok(canonical.includes(path + '?v=' + mediaVersions.get(path)));
-  assert.ok(canonical.includes('/project-homepage/project-ios-ota.mp4'));
-  assert.ok(canonical.includes('/project-homepage/project-ios-ota.webp'));
+  for (const [path] of otaPreview) assert.ok(canonical.includes(path));
+  const rowNames = [...canonical.matchAll(/<h2 class="project-name">(.*?)<\/h2>/g)].map(m => m[1].replace(/<[^>]+>/g, ''));
+  assert.deepEqual(rowNames, details.map(([,name]) => name));
   for (const [slug] of details) assert.ok(canonical.includes(`href="/projects/${slug}/"`), slug);
 });
 
@@ -747,7 +763,7 @@ test('each project detail has both route prefixes, slash forms, and synced demo'
       assert.ok(regions.some(([, body]) => /<a(?: class="brand")? href="\/">Homepage<\/a>/.test(body)), slug + ' ' + section);
     }
     const phones = [...expected.matchAll(/<div class="phone-demo">\s*<(?:img|video)\b[^>]*>/g)];
-    assert.equal(phones.length, ({ nodus: 11, auvren: 3, viarc: 2, 'ios-ota': 1 })[slug] ?? 0, slug);
+    assert.equal(phones.length, ({ nodus: 11, auvren: 3, viarc: 2, 'ios-ota': 2 })[slug] ?? 0, slug);
     const portraitScreens = [...expected.matchAll(/<(?:img|video)\b[^>]*>/g)].filter(([tag]) => {
       const w = Number(tag.match(/\bwidth="(\d+)"/)?.[1]);
       const h = Number(tag.match(/\bheight="(\d+)"/)?.[1]);
@@ -953,13 +969,18 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
     assert.doesNotMatch(html, /data-lazy-videos|auvren-/);
     if (assetSlug === 'ios-ota') {
       const remote = html.match(/<section[^>]*aria-labelledby="system-1"[\s\S]*?<\/section>/)[0];
-      const recording = remote.match(/<div class="phone-demo">(<video\b[^>]*>)/)[1];
-      assert.match(recording, /muted loop playsinline preload="none"/);
-      assert.doesNotMatch(recording, /\ssrc=|\bcontrols\b|\bautoplay\b/);
+      assert.match(remote, /data-video-sequence/);
+      const recordings = [...remote.matchAll(/<div class="phone-demo">(<video\b[^>]*>)/g)].map(m => m[1]);
+      assert.equal(recordings.length, 2);
+      for (const [index, name] of ['instagram-remote-control', 'calculator'].entries()) {
+        assert.ok(recordings[index].includes('/ios-ota/' + name + '.mp4'));
+        assert.match(recordings[index], /muted playsinline preload="none"/);
+        assert.doesNotMatch(recordings[index], /\ssrc=|\bcontrols\b|\bautoplay\b|\bloop\b/);
+      }
       assert.match(remote, /id="spec-tab-1" aria-selected="true"/);
-      assert.doesNotMatch(video, /instagram-remote-control/);
+      assert.doesNotMatch(video, /instagram-remote-control|paired-control|calculator/);
       for (const [path, type] of otaRemoteMedia) {
-        assert.ok(recording.includes(path + '?v=' + mediaVersions.get(path)), path);
+        assert.ok(remote.includes(path + '?v=' + mediaVersions.get(path)), path);
         const media = await fetchPage(path, 'HEAD');
         assert.equal(media.status, 200);
         assert.equal(media.headers.get('content-type'), type);
@@ -996,7 +1017,7 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
     const topology = {
       'student-archives': [['source','clean'],['parser','exceptions'],['rules','merge'],['merge','docx'],['docx','csv']],
       viarc: [['viarc','packet'],['viarc','admit'],['viarc','map'],['host','keyframe'],['readback','map']],
-      'ios-ota': [['bundle','bridge'],['plan','bridge'],['request','bridge'],['bridge','validator'],['bridge','dispatch'],['bridge','instruments'],['phone','identity'],['phone','report'],['phone','stream']],
+      'ios-ota': [['bundle','bridge'],['plan','bridge'],['request','bridge'],['bridge','validator'],['bridge','dispatch'],['bridge','instruments'],['phone','identity'],['phone','observation'],['observation','operator'],['operator','next'],['next','runner'],['phone','picker'],['picker','movie'],['movie','attachment'],['attachment','macfile'],['phone','stream']],
     };
     for (const [from,to] of topology[assetSlug]) assert.ok(svg.includes(`data-from="${from}" data-to="${to}"`));
     const ids = [...svg.matchAll(/class="node" id="([^"]+)"/g)].map(match => match[1]);

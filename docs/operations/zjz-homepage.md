@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.54.2
+Document version: 3.55.0
 
 ## GitHub Pages mirror
 
@@ -8,9 +8,11 @@ The public delivery repository `lyo-zjz/lyo-zjz.github.io` serves the homepage, 
 
 VueLibre Logos is mirrored at `/vuelibre/logos/`, including all published catalogue rows, search, product SVGs and the embedded showcase. Mirror links and iframes stay on the Pages origin. External project and brand destinations remain external. The public repository contains the static delivery tree and its refresh workflow. GitHub Actions checks the public origins hourly and supports manual refresh; a failed build leaves the last deployment available. Publishing the mirror does not require access to the private homepage repository.
 
-## iOS OTA remote-control demo
+## iOS OTA paired-device workflows
 
-On the iOS OTA detail page, the Remote Control section pairs the signed XCTest workflow with a portrait recording from a paired iPhone. The recording starts on the Home Screen, opens the App Store, requests Instagram from its official listing, confirms the cellular download and finishes when the listing changes to Open. The recording demonstrates a prewritten signed XCTest workflow. The installation demo and the Projects directory use their own existing media. The remote-control recording uses the common phone housing, viewport-triggered playback and a WebP poster for reduced motion. Release assets are listed in `docs/operations/ios-ota-remote-control.sha256` and restored under `src/public/project-homepage/ios-ota/`.
+The homepage and Projects directory share a muted 16:9 studio loop. The original signed-build installation demo moves first while Calculator holds its opening frame. At the end of installation, the left phone holds its final frame while Calculator runs. Both screens use the silver iPhone housing. One composed video keeps the handoff frame-accurate in the card, enlarged viewer and detail page. The original install film retains all 288 frames at 30 fps. Static waits are cut only from the calculator capture; each calculator input and the final result remain readable. The 9.4-second portrait edit preserves the calculator result at 1320 × 2868. The directory loop is 19.0 seconds. Renditions and posters are listed in `ios-ota-remote-control.sha256`. Regenerate from the native calculator MOV with `uv run --script docs/operations/render-ios-ota-demo.py CAPTURE.mov OUTPUT.mp4`. Remote Installation retains the original film. The Remote Control section shows two separate portrait recordings in phone frames, Instagram followed by Calculator. The viewport-aware player advances on the active clip’s ended event and freezes the inactive phone. The existing Instagram recording keeps its original 22.8-second edit.
+
+The architecture and résumé distinguish the shipped macOS bridge and native device services from the additional signed tools used in the demonstrations. An installed build is verified from the phone. The experimental runner returns screenshots and accepts the next operator-selected gesture in one live session. The recording export uses a system-selected Photos item and an XCTest attachment. The diagram also shows signed installation with identity readback and the different scopes of Instruments samples.
 
 ## Master Resume
 
@@ -18,7 +20,7 @@ Both spellings of `/master-resume/` serve one selectable HTML transcription of t
 
 The versioned content lives in `docs/operations/master-resume.xml`. Its five Letter pages use OpenAI Sans with distinct sizes for the name, section headings, roles, supporting metadata and body text. Body lines, bullet groups, roles and sections have independent spacing. Bullets use hanging indents aligned to their first word. Neutral ink carries document text; all links use Auvren’s Trip Green (#00EB5B), including web navigation, contact destinations and project links. PDF link text and underlines use the same sRGB color. Mobile reflows the same semantic paragraphs with the corresponding hierarchy.
 
-Résumé dates follow the homepage Story’s year-level chronology. The PIXI role is dated 2022, AVIS spans 2023–2024, weekend IELTS teaching falls in 2023, and STEP and the independent AI infrastructure work begin in 2025. PIXI’s campaign budget is 800K; the source does not specify a currency. Skills distinguish languages, retrieval, infrastructure, application delivery, data and business automation. The Nodus entry leads with recovering active work across mobile disconnects, turn-level priority scheduling, verified cache commits, durable command outcomes and event and usage attribution. Cloudflare iOS closes the projects section and has no portfolio link. Roven is in progress; the memory experiment is archived and Cards’ formal artwork releases are pending.
+Résumé dates follow the homepage Story’s year-level chronology. The PIXI role is dated 2022, AVIS spans 2023–2024, weekend IELTS teaching falls in 2023, and STEP and the independent AI infrastructure work begin in 2025. PIXI’s campaign budget is 800K; the source does not specify a currency. Skills distinguish languages, retrieval, infrastructure, application delivery, data and business automation. Engineering Projects is a single ordered list across the remaining pages. It follows the Projects directory, with Manitoba Student Archives already covered under Experience and Cloudflare iOS last. Nodus describes the event stream, project decomposition, usage accounting, write-ahead journals and archived sessions with canonical items for replay and analysis. iOS OTA immediately follows Nodus on the homepage, in the directory and in the résumé. Cloudflare iOS closes the projects section and has no portfolio link. Roven is in progress; the memory experiment is archived and Cards’ formal artwork releases are pending.
 
 Run `uv run --script docs/operations/render-master-resume.py` to typeset the source into a downloadable PDF and matching HTML and CSS. Validate margins, five-page pagination, the eleven project destinations and the release digest. Hydrate the release PDF from its public asset URL and verify `docs/operations/master-resume.sha256` when testing a fresh checkout. Both the homepage origin and GitHub mirror serve the same edition.
 
@@ -193,7 +195,7 @@ Regenerate the Wave 1 diagrams with
 routed edges. Manitoba Student Archives presents three separate full-width figures: Black
 Hole, Microfiche, and Saved Paper Files. Each opens in the shared dialog.
 Only the paper-flow heading has a short note explaining why pages are split. The Viarc map branches from a single app into three
-subsystems. The OTA map shares one daemon and phone across three protocols.
+subsystems. The 2120 × 940 OTA map shares one daemon and one iPhone across installation, gesture feedback, recording export and diagnostics.
 
 Viarc’s Motivation introduces its four iPhone features: Tailnet, VPS proxy,
 remote control and location. Its three first-person bullets cover switching
@@ -924,7 +926,7 @@ with its opening rule and four divided rows. Set the lowercase heading “projec
 in OpenAI Sans Semibold without a section number. Projects uses light gray
 #F0F1F4 and #091423 ink.
 Use OpenAI Sans for the project names, subtitles and supplied descriptions.
-Feature Manitoba Student Archives, Nodus, Auvren and Viarc in that order.
+Feature Manitoba Student Archives, Nodus, iOS OTA and Auvren in that order.
 Keep each name at its expanded size throughout the fold at a given viewport.
 Use the reference’s uppercase Medium subtitle with 1.5 line height and normal
 tracking. Below 1024 px it is 14 px with 10 px top spacing. On desktop it
@@ -942,7 +944,7 @@ layout. The first lines remain readable as the last lines are cropped, and
 the same lines return on reverse scroll. Keep titles readable throughout.
 Keep the stack anchored under the bar while the projects fold. Each of the
 first three entries collapses to a full-width title strip, with its subtitle
-alongside. Hold all three strips through Viarc’s reading interval. When Viarc
+alongside. Hold all three strips through the fourth project’s reading interval. When that project
 folds, narrow the four entries into columns and raise the right entries beside
 their partners. The strips regain compact row height during this handoff.
 Reserve the first fifth of each subsequent project’s interval for reading.
@@ -956,9 +958,9 @@ Use whitespace alone between each mobile homepage project title and its demo.
 The four titles collect in one column below the bar and release with the list.
 Use native touch scrolling and reverse the fold on upward scroll. Exceptionally
 short desktop windows, reduced-motion and no-script layouts use natural flow.
-Below the four featured entries, place iOS OTA first and Logos second,
+Below the four featured entries, place Viarc first and Logos second,
 each with one 16:9 thumbnail, a plain-text heading and a corner link to its detail page. In the paired layout, read across the footer
-as iOS OTA, its image, Logos, its image, then “See more” at the far right.
+as Viarc, its image, Logos, its image, then “See more” at the far right.
 In the single-column and static layouts, each thumbnail occupies one third of
 the content width between the Projects gutters, with its name underneath.
 Use an ordinary link to https://zjz.one/projects/.
@@ -1003,8 +1005,8 @@ Starting at 1024 px, pin the featured rows at the lower edge of the top bar,
 including its safe-area offset. Release the compact pair of rows when the fourth fold
 completes. Keep the footer in document flow immediately below the two rows.
 Use a viewport of scroll for each project’s stage. Manitoba Student Archives and
-Auvren settle on the left.
-Nodus and Viarc narrow toward the right and rise beside their partners as
+iOS OTA settle on the left.
+Nodus and Auvren narrow toward the right and rise beside their partners as
 they clear the left cell. All movement follows scroll progress in either
 direction, easing into and out of each position. In the compact state the four
 projects form two equal-width columns separated by one shared inset. Each row
@@ -1040,9 +1042,9 @@ preparation:
 
 - `manitoba-student-archives` (`Manitoba Student Archives`)
 - `nodus` (`Nodus`)
+- `ios-ota` (`iOS OTA`)
 - `auvren` (`Auvren`)
 - `viarc` (`Viarc`)
-- `ios-ota` (`iOS OTA`)
 - `logos` (`Logos`)
 - `cartofolio` (`Cartofolio`)
 - `swiftui-ios` (`SwiftUI iOS`)
@@ -1067,7 +1069,7 @@ asset preparation. The resulting static HTML remains readable with JavaScript
 disabled.
 
 Publish the project list as readable HTML. The homepage and directory use the
-same project records. Keep the four featured projects first, followed by iOS OTA,
+same project records. Keep the four featured projects first, followed by Viarc,
 Logos, Cartofolio, SwiftUI iOS, Cards, Agentic Memory System (subtitle suffixed with
 `· Archived`), and Roven last. Render the supplied text and reserve one 16:9 media
 space per project. Use the homepage Projects colors, type, gutters and dividers without the fixed

@@ -192,41 +192,61 @@ async function viarc() {
 }
 
 async function ota() {
-  const {region,node,edge,save}=drawing('iOS OTA · one paired bridge for install, control and debugging');
-  region(690,36,1084,200,'Remote Installation');
-  region(690,310,1084,202,'Remote Control');
-  region(690,577,1084,206,'Live Debugging');
-  node('bundle',145,149,244,'Signed App Bundle');
-  node('plan',145,429,244,'Signed XCTest / Test Plan');
-  node('request',145,704,244,'Diagnostic Request');
-  node('bridge',460,429,314,'Paired macOS Bridge Daemon',['Owner-only Unix socket','Serialized queue','Persistent RemotePairing tunnel'],{height:138});
-  node('validator',843,149,231,'Bundle Validator');
-  node('install',1175,149,258,'AFC + InstallationProxy');
-  node('identity',1574,149,309,'Verified Identity Readback',['Bundle identifier · version · build']);
-  node('dispatch',843,429,232,'XCTest Dispatcher');
-  node('runner',1175,429,256,'Native XCTest Runner',['Tap · swipe · scroll']);
-  node('report',1574,429,309,'PNG Frames & JUnit Report');
-  node('instruments',817,704,219,'Instruments Client');
-  node('pid',1070,704,207,'PID Resolution');
-  node('stream',1340,704,252,'Bounded JSON Stream',['CPU · RAM · FPS · network']);
-  node('summary',1630,704,254,'Coverage & Drop Summary');
-  node('phone',1940,429,266,'Paired iPhone',['Verified device identity'],{height:116});
-  edge('bundle','bridge',{end:'t',via:[[460,149]]});edge('plan','bridge');edge('request','bridge',{end:'b',via:[[460,704]]});
-  edge('bridge','validator',{via:[[651,429],[651,149]]});edge('bridge','dispatch');
-  edge('bridge','instruments',{via:[[651,429],[651,704]]});
-  edge('validator','install');edge('dispatch','runner');edge('instruments','pid');edge('pid','stream');edge('stream','summary');
-  edge('install','phone',{start:'t',end:'t',endOffset:84,via:[[1175,93],[2024,93]],label:[1590,93,'install request']});
-  edge('phone','identity',{start:'t',end:'r',startOffset:20,via:[[1960,149]],dashed:true,label:[1818,149,'readback']});
-  edge('runner','phone',{start:'t',end:'t',endOffset:-60,via:[[1175,365],[1880,365]],label:[1550,365,'execute test']});
-  edge('phone','report',{start:'l',end:'r',dashed:true});
-  edge('pid','phone',{start:'t',end:'b',endOffset:-52,via:[[1070,637],[1888,637]],label:[1530,637,'subscribe to metric']});
-  edge('phone','stream',{start:'b',end:'b',startOffset:75,via:[[2015,750],[1340,750]],dashed:true,label:[1630,750,'device samples']});
+  const {region,node,edge,save}=drawing('iOS OTA · paired device services and live screen feedback', 940);
+  region(600,24,1100,166,'Remote Installation');
+  region(600,208,1100,306,'Remote Control');
+  region(600,544,1100,161,'Selected Recording Export');
+  region(600,735,1100,173,'Live Debugging');
+
+  node('bundle',132,125,224,'Signed app bundle');
+  node('plan',132,319,224,'Operator or agent',['Installed XCTest runner']);
+  node('request',132,843,224,'Diagnostic request');
+  node('bridge',409,319,252,'Paired macOS bridge',['Owner-only socket','RemotePairing over Tailscale'],{height:108});
+  node('phone',1920,365,262,'Paired iPhone',['System UI and device services'],{height:92});
+  node('macfile',1920,642,247,'Recording on the Mac',['Original MOV attachment']);
+
+  node('validator',766,125,238,'Validate signed build');
+  node('install',1130,125,252,'AFC + InstallationProxy');
+  node('identity',1500,125,286,'Verify installed identity',['Bundle ID · version · build']);
+  node('dispatch',766,319,238,'Dispatch XCTest');
+  node('runner',1130,319,252,'Signed UI runner',['Installed on the phone']);
+  node('gesture',1500,319,286,'Apply native input',['Tap · swipe · Home']);
+  node('observation',1500,448,286,'Capture current screen',['Full-frame PNG']);
+  node('operator',1130,448,252,'Inspect the new screen');
+  node('next',766,448,238,'Choose one gesture');
+  node('picker',766,642,238,'System Photos picker');
+  node('movie',1130,642,252,'Load selected recording');
+  node('attachment',1500,642,286,'Return XCTest attachment');
+  node('instruments',766,843,238,'Instruments services');
+  node('pid',1130,843,252,'Choose metric scope',['PID or whole device']);
+  node('stream',1500,843,286,'Bounded sample stream',['Coverage and dropped samples']);
+
+  edge('bundle','bridge',{end:'t',via:[[409,125]]});edge('plan','bridge');
+  edge('request','bridge',{end:'b',via:[[409,843]]});
+  edge('bridge','validator',{startOffset:-16,via:[[556,303],[556,125]]});edge('bridge','dispatch');
+  edge('bridge','instruments',{startOffset:16,via:[[550,335],[550,843]]});
+  edge('validator','install');
+  edge('install','phone',{start:'t',end:'t',via:[[1130,79],[1920,79]],label:[1452,79,'install request']});
+  edge('phone','identity',{start:'t',end:'r',startOffset:55,via:[[1975,125]],dashed:true,label:[1766,125,'readback']});
+  edge('dispatch','runner');edge('runner','gesture');
+  edge('gesture','phone',{endOffset:-18,via:[[1756,319],[1756,347]]});
+  edge('phone','observation',{start:'l',end:'r',startOffset:18,via:[[1775,383],[1775,448]],dashed:true});
+  edge('observation','operator',{start:'l',end:'r'});edge('operator','next',{start:'l',end:'r'});
+  edge('next','runner',{start:'t',end:'b',via:[[766,383],[1130,383]],label:[937,383,'runtime command']});
+  edge('phone','picker',{start:'b',end:'t',via:[[1920,591],[766,591]],label:[1432,591,'user-selected media']});
+  edge('picker','movie');edge('movie','attachment');edge('attachment','macfile',{dashed:true});
+  edge('instruments','pid');edge('pid','stream');
+  edge('phone','stream',{start:'r',end:'r',via:[[2085,365],[2085,843]],dashed:true,label:[1814,843,'device samples']});
   await save('ios-ota');
 }
 
-await blackHole();
-await paperClassifier();
-await microfiche();
-await savedPaperFiles();
-await viarc();
-await ota();
+if (process.argv[2] === 'ios-ota') {
+  await ota();
+} else {
+  await blackHole();
+  await paperClassifier();
+  await microfiche();
+  await savedPaperFiles();
+  await viarc();
+  await ota();
+}

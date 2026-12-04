@@ -56,23 +56,23 @@
     <bullet>Conducted audience and cross-platform market research and built <b>Power BI visualizations</b> to guide integrated WeChat, TikTok, RED and BiliBili marketing strategy.</bullet>
   </page>
   <page>
-    <heading>ENGINEERING PROJECTS — AI INFRASTRUCTURE</heading>
+    <heading>ENGINEERING PROJECTS</heading>
     <text>Independent engineering · 2025 – Present</text>
     <role>Nodus | Mobile Control Plane for Distributed Agent Workloads</role>
     <text>Swift · Python · Go · SQLite · MCP</text>
     <details project="nodus"/>
-    <bullet>Designed an iPhone control plane for agent jobs running on Mac, Windows and Linux. A job keeps running on its host when the phone disconnects; the user can rejoin the same thread.</bullet>
-    <bullet>Built <b>per-turn synchronization</b> that opens the latest exchange first. Live replies take priority over older history so long threads stay usable on a slow connection.</bullet>
-    <bullet>Verified incoming history against <b>SHA-256 digests of canonical JSON</b>. SQLite commits each block and its cursor together so interrupted transfers resume from verified data.</bullet>
-    <bullet>Gave each remote command a stable ID and journaled its outcome on the host. If a reply is lost, the phone checks the saved outcome before retrying.</bullet>
-    <bullet>Made subagent events traceable to their source threads and attributed token usage to individual requests, so users can identify which work incurred a cost.</bullet>
-    <role>Agentic Memory System | Multi-Tenant Retrieval &amp; Evaluation (archived)</role>
-    <text>MCP · OpenViking · SQLite · Retrieval evaluation</text>
-    <details project="rag"/>
-    <bullet>Built a scoped context pack across memory, knowledge and skills using three retrieval levels, asynchronous capture and six workers for review, promotion, indexing and audit.</bullet>
-    <bullet>Kept capture off the agent’s response path. Recorded recalls, selections and later corrections so audit and decay workers could revisit stale results.</bullet>
-    <bullet>Recorded <b>Top-3 recall above 90%</b> in the project retrospective. Archived the system after stale fixes made direct navigation of a modular Git repository more useful in practice.</bullet>
-    <heading>ENGINEERING PROJECTS — IDENTITY &amp; ACCESS</heading>
+    <bullet>Designed an iPhone <b>event stream</b> around daily engineering work. It threads each user request with agent replies and subagent updates so a tap opens the conversation at the turn that produced the event.</bullet>
+    <bullet>Broke projects into modules, components and <b>atoms</b> that each define one testable requirement. Recorded acceptance evidence for each atom, from source lines at a fixed Git revision to physical device checks.</bullet>
+    <bullet>Tracked Codex, Claude, Gemini and API usage by request, account and device. Reconciled input, cache, output and reasoning tokens, flagged missing measurements and estimated cost at the applicable model rates.</bullet>
+    <bullet>Gave event, usage and session-item collectors independent <b>write-ahead logs</b>. Each can keep recording offline and replay from its last confirmed checkpoint after a crash or lost connection.</bullet>
+    <bullet>Archived whole native sessions and indexed their prompts, tool calls, results and file edits as <b>canonical items</b>. Their source order lets researchers replay a run and identify gaps in the record.</bullet>
+    <role>iOS OTA | Remote Installation, Control &amp; Live Debugging</role>
+    <text>Go · RemotePairing · XCTest · Instruments</text>
+    <details project="ios-ota"/>
+    <bullet>Shipped a Go bridge that keeps Apple RemotePairing active as a paired iPhone moves from Wi-Fi to cellular. Verified each install by reading the bundle ID, version and build back from the phone.</bullet>
+    <bullet>Built an experimental, general-purpose signed XCTest runner. It shows the screen before and after each operator-selected gesture. Used it to open Calculator from Control Center and calculate a cone’s volume.</bullet>
+    <bullet>Exported the screen recording selected in the system Photos picker as an XCTest attachment, preserving the native MOV on the Mac.</bullet>
+    <bullet>Streamed live Instruments readings for process CPU and memory, device-wide frame rate and network activity. Reported the duration covered and how many samples were dropped.</bullet>
     <role>Auvren | Encrypted Credential Vault &amp; Agent Access</role>
     <text>Swift · JavaScript · SQLite · AES-256-GCM · MCP</text>
     <details project="auvren"/>
@@ -84,7 +84,7 @@
     <bullet>Built an experimental expense tracker with category and class breakdowns, spending ratings and a separate dining analysis.</bullet>
   </page>
   <page>
-    <heading>ENGINEERING PROJECTS — NETWORK &amp; DEPLOYMENT</heading>
+    <heading>ENGINEERING PROJECTS (CONTINUED)</heading>
     <role>Viarc | Private Networking, Remote Control &amp; Location</role>
     <text>Swift · Go · Tailscale · Headscale · Network Extension</text>
     <details project="viarc"/>
@@ -92,14 +92,6 @@
     <bullet>Gated tunnel readiness on IPv4/IPv6 routes, MTU and split DNS. Added device admission, permissions and system details to the mesh view.</bullet>
     <bullet>Built encrypted desktop streaming and demonstrated a portrait window workspace that waits for a fresh keyframe when switching displays.</bullet>
     <bullet>Routed location set and restore requests through a paired host, with device acknowledgement and independent Core Location readback.</bullet>
-    <role>iOS OTA | Remote Installation, Control &amp; Live Debugging</role>
-    <text>Go · RemotePairing · XCTest · Instruments</text>
-    <details project="ios-ota"/>
-    <bullet>Extended go-ios into a persistent paired macOS bridge. Serialized lifecycle requests on an owner-only socket and verified the installed bundle ID, version and build on the iPhone.</bullet>
-    <bullet>Dispatched signed XCTest methods and test plans for taps, swipes and scrolling. Returned per-case outcomes with PNG attachments and JUnit reports.</bullet>
-    <bullet>Collected process CPU and memory by PID and device-wide frame and network observations. Bounded each trace and reported elapsed coverage and dropped samples.</bullet>
-    <bullet>Open-sourced the bridge and documented pairing, Wi-Fi-to-cellular roaming and recovery for remote device workflows.</bullet>
-    <heading>ENGINEERING PROJECTS — AGENTIC DATA SYSTEMS</heading>
     <role>Logos | Official Brand Asset Catalogue &amp; Optical Rendering</role>
     <text>Python · JavaScript · PostgreSQL · SVG · S3-compatible storage</text>
     <details project="logos"/>
@@ -107,33 +99,39 @@
     <bullet>Wrote a deterministic SVG engine that fits artwork to five optical tiers. It measures outlines, area and convex hulls, then adjusts asymmetric marks around their visual center.</bullet>
     <bullet>Linked submitted artwork to its domain, brand, industry and category, and reviewed inheritance across related sites before publication.</bullet>
     <bullet>Published Circle, Squircle and Brand SVGs in a searchable public catalogue. Independent proof and human approval control which artwork goes live.</bullet>
-  </page>
-  <page>
-    <heading>ENGINEERING PROJECTS — NATIVE APPLICATIONS</heading>
-    <role>Cards | Issuer-Sourced Card Atlas &amp; Tokenized Artwork</role>
-    <text>PostgreSQL · SVG · Object storage · Artwork QA</text>
-    <details project="cards"/>
-    <bullet>Tracked issuer references and reviewed artwork for an inventory of <b>313 banks across 12 countries and regions</b>.</bullet>
-    <bullet>Reviewed colors and brand marks against issuer artwork; stored placement and stacking order on each card face.</bullet>
-    <bullet>Tokenized backgrounds and vector elements for reuse. Auvren stores the face ID; formal artwork releases are pending.</bullet>
     <role>Cartofolio | Hospitality &amp; Culture Atlas</role>
     <text>Swift · Spatial indexing · WGS84 / GCJ-02 · Web mapping</text>
     <details project="cartofolio"/>
     <bullet>Kept each venue’s source datum. Converted WGS84 coordinates for domestic GCJ-02 maps before placing the pin.</bullet>
     <bullet>Filtered hotels by chain and brand, preserved guide distinctions for dining, and ranked cultural sites by tier and score.</bullet>
     <bullet>Indexed venues by viewport and applied only the latest camera command. Published <b>Cartofolio Chinois</b>, a web explorer for all three collections.</bullet>
-    <role>Roven | Personal Footprints &amp; Travel Timeline (in progress)</role>
-    <text>Core Location · GPS sampling · Geospatial modeling</text>
-    <details project="roven"/>
-    <bullet>Designing an accuracy-filtered travel timeline for flights, rail journeys and everyday movement.</bullet>
-    <bullet>Implemented 3D flight arcs with heights based on great-circle distance and global route percentiles.</bullet>
-    <bullet>Calibrated the model on <b>18,951 unique airport pairs</b> and counted each pair once to avoid overweighting heavily served routes.</bullet>
     <role>SwiftUI iOS | Native SDK Handbook for Humans &amp; Agents</role>
     <text>SwiftUI · UIKit · MapKit · Swift Charts · Xcode 27</text>
     <details project="swiftui-ios"/>
     <bullet>Linked SDK declarations to compiled native examples and device captures. Indexed <b>8,358 SwiftUI and SwiftUICore declarations</b> for framework, design and agent lookup.</bullet>
     <bullet>Linked design and framework indexes to the same example IDs so agents can locate the renderer running on the phone.</bullet>
     <bullet>Published evidence for <b>231 examples and 517 states</b> from a visible inventory of 475 examples and 1,101 states.</bullet>
+  </page>
+  <page>
+    <heading>ENGINEERING PROJECTS (CONTINUED)</heading>
+    <role>Cards | Issuer-Sourced Card Atlas &amp; Tokenized Artwork</role>
+    <text>PostgreSQL · SVG · Object storage · Artwork QA</text>
+    <details project="cards"/>
+    <bullet>Tracked issuer references and reviewed artwork for an inventory of <b>313 banks across 12 countries and regions</b>.</bullet>
+    <bullet>Reviewed colors and brand marks against issuer artwork; stored placement and stacking order on each card face.</bullet>
+    <bullet>Tokenized backgrounds and vector elements for reuse. Auvren stores the face ID; formal artwork releases are pending.</bullet>
+    <role>Agentic Memory System | Multi-Tenant Retrieval &amp; Evaluation (archived)</role>
+    <text>MCP · OpenViking · SQLite · Retrieval evaluation</text>
+    <details project="rag"/>
+    <bullet>Built a scoped context pack across memory, knowledge and skills using three retrieval levels, asynchronous capture and six workers for review, promotion, indexing and audit.</bullet>
+    <bullet>Kept capture off the agent’s response path. Recorded recalls, selections and later corrections so audit and decay workers could revisit stale results.</bullet>
+    <bullet>Recorded <b>Top-3 recall above 90%</b> in the project retrospective. Archived the system after stale fixes made direct navigation of a modular Git repository more useful in practice.</bullet>
+    <role>Roven | Personal Footprints &amp; Travel Timeline (in progress)</role>
+    <text>Core Location · GPS sampling · Geospatial modeling</text>
+    <details project="roven"/>
+    <bullet>Designing an accuracy-filtered travel timeline for flights, rail journeys and everyday movement.</bullet>
+    <bullet>Implemented 3D flight arcs with heights based on great-circle distance and global route percentiles.</bullet>
+    <bullet>Calibrated the model on <b>18,951 unique airport pairs</b> and counted each pair once to avoid overweighting heavily served routes.</bullet>
     <role>Cloudflare iOS | Multi-Account iPhone Client</role>
     <text>Swift · Cloudflare APIs · OAuth</text>
     <bullet>Implemented multi-account OAuth with separate credentials, scopes and account selection for each login.</bullet>

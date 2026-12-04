@@ -84,10 +84,10 @@ def update(path, value):
 
 
 parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument('project', choices=['all', 'auvren'], nargs='?', default='all')
+parser.add_argument('project', choices=['all', 'auvren', 'ios-ota'], nargs='?', default='all')
 project = parser.parse_args().project
-svgs = [public/'project-auvren-arch.svg'] if project == 'auvren' else [*sorted(public.glob('project-*.svg')), public/'nodus/app-architecture.svg']
-viewers = [public/'auvren/system-architecture.html'] if project == 'auvren' else [public/'nodus/app-architecture.html', *public.glob('*/system-architecture.html')]
+svgs = [public/'project-ios-ota-architecture.svg'] if project == 'ios-ota' else [public/'project-auvren-arch.svg'] if project == 'auvren' else [*sorted(public.glob('project-*.svg')), public/'nodus/app-architecture.svg']
+viewers = [] if project == 'ios-ota' else [public/'auvren/system-architecture.html'] if project == 'auvren' else [public/'nodus/app-architecture.html', *public.glob('*/system-architecture.html')]
 
 for path in svgs:
     update(path, style_chart(path.read_text()))

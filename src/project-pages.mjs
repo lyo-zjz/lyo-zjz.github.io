@@ -35,6 +35,20 @@ const projects = [
     detail: "A mobile app for orchestrating multi-agent workloads across personal machines\u00A0– without sitting at a desktop. Supporting Gemini, Claude, and Codex. Nodus puts hardware-aware task dispatch in your hands: send GPU-heavy jobs to a Windows rig, route lighter tasks to a Mac, and keep persistent agents running in parallel. Wrapped in a minimalist interface, it combines a custom agent event stream with remote file control, project management, and live usage tracking."
   },
   {
+    name: "iOS OTA", slug: "ios-ota", homepage: "featured",
+    systemsVideo: {
+      src: "/project-homepage/project-ios-ota.mp4", poster: "/project-homepage/project-ios-ota.webp",
+      label: "A signed build installed on an iPhone over cellular"
+    },
+    previewVideo: {
+      src: "/project-homepage/ios-ota/paired-control.mp4", poster: "/project-homepage/ios-ota/paired-control.webp",
+      width: 1280, height: 720,
+      label: "Two paired iPhone demonstrations: a remote installation, then a live operator using Calculator"
+    },
+    subtitle: "Remote iPhone Installation, Control and Diagnostics",
+    detail: "A paired Mac can install a signed build on an iPhone over cellular and verify exactly what arrived. A signed runner can also send a full-screen observation back to an operator, apply the next gesture and return the result. Device diagnostics and selected recordings travel back over the same paired setup."
+  },
+  {
     name: "Auvren", slug: "auvren", homepage: "featured",
     previewVideo: {
       src: "/project-homepage/project-auvren.mp4",
@@ -47,7 +61,7 @@ const projects = [
     detail: "A personal vault for credentials and everyday spending. Auvren connects logins, API keys, wallets, cards, and bills. With your approval, an agent can use a stored credential to request an action without seeing the secret. The catalog covers 1,500 providers and 17,000 actions."
   },
   {
-    name: "Viarc", slug: "viarc", homepage: "featured",
+    name: "Viarc", slug: "viarc", homepage: "additional",
     systemsVideo: {
       src: "/project-homepage/viarc/remote-control.mp4",
       poster: "/project-homepage/viarc/remote-control.webp",
@@ -62,18 +76,6 @@ const projects = [
     },
     subtitle: "Sovereign network and remote control",
     detail: "The foundational networking layer beneath the personal AI infrastructure. Built on Tailscale, Viarc establishes a strictly isolated private mesh where only authorized devices and VPS nodes can communicate. Beyond secure transport, it integrates per-window remote control adapted specifically for mobile screens and virtual location via simulated Bluetooth broadcasts\u00A0– completing a self-contained personal infrastructure alongside Nodus and Auvren."
-  },
-  {
-    name: "iOS OTA", slug: "ios-ota", homepage: "additional",
-    previewVideo: {
-      src: "/project-homepage/project-ios-ota.mp4",
-      poster: "/project-homepage/project-ios-ota.webp",
-      width: 1280,
-      height: 720,
-      label: "iPhone on 5G+ installing a signed Nodus build remotely via iOS OTA"
-    },
-    subtitle: "Cross-Network iOS App Deployment Bridge",
-    detail: "A specialized deployment bridge built to break iOS development free from cables and local Wi-Fi. Normally, installing a signed iOS build requires a direct tether or the same LAN. By maintaining a persistent, authenticated Apple RemotePairing tunnel over Tailscale\u00A0– resilient even as an iPhone roams from Wi-Fi to 5G\u00A0– iOS OTA enables real-time remote installation and verified build readback anywhere, extending the mobile-first, desk-free workflow."
   },
   {
     name: "Logos", slug: "logos", homepage: "additional",

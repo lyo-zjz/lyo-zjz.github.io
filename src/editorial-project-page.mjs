@@ -11,16 +11,20 @@ const content = { ...waveOneContent, ...waveTwoContent };
 export const editorialSlugs = Object.keys(content);
 
 const diagramPath = ({ media, diagram }) => diagram ?? `/project-homepage/project-${media}-architecture.svg`;
+function controlMedia(file) {
+  const stem = '/project-homepage/ios-ota/' + file;
+  return { src: stem + '.mp4', av1: stem + '-av1.mp4', poster: stem + '.webp' };
+}
 export const editorialMediaPaths = Object.values(content)
   .flatMap(entry => [
     ...(entry.diagrams?.map(figure => figure.src) ?? [diagramPath(entry)]),
     ...(entry.icon ? [entry.icon] : []),
-    ...Object.values(entry.remoteControlDemo ?? {}),
+    ...(entry.remoteControlDemos ?? []).flatMap(demo => Object.values(controlMedia(demo.file))),
   ]).concat(studentArchiveMediaPaths, viarcMediaPaths);
 
 export function renderEditorialDetail(project, video) {
   const entry = content[project.slug];
-  const specifications = entry.remoteControlDemo ? renderRemoteControl : renderSpecs;
+  const specifications = entry.remoteControlDemos ? renderRemoteControl : renderSpecs;
   const width = entry.diagramWidth ?? 2120;
   const height = entry.diagramHeight ?? 860;
   const figures = entry.diagrams ?? [{
@@ -106,7 +110,7 @@ export function renderEditorialDetail(project, video) {
           ${hasHighlights ? `<div class="editorial-highlights">${entry.highlights.map(([name, body]) =>
             `<article><h3>${name}</h3><p>${body}</p></article>`).join('')}</div>` : ''}
         </div>
-        ${hasDemo ? recording(video, project.previewVideo.poster,
+        ${hasDemo ? recording(video, project.systemsVideo?.poster ?? project.previewVideo.poster,
           project.systemsVideo?.label ?? project.name + ' recorded demo', project.systemsVideo?.loop !== false) : ''}
       </section>`;
       }).join('')}
@@ -122,14 +126,15 @@ export function renderEditorialDetail(project, video) {
 }
 
 function renderRemoteControl(entry) {
-  const { src, av1, poster } = entry.remoteControlDemo;
-  return `<div class="ota-control-spread">
-    <figure>
-      <div class="phone-demo"><video data-src="${src}" data-av1="${av1}" poster="${poster}" width="1100" height="2390" muted loop playsinline preload="none" aria-label="Remote App Store control on a paired iPhone"></video></div>
-      <figcaption>From the Home Screen, a signed XCTest opens the App Store, confirms the cellular download, and waits for Instagram to show Open.</figcaption>
-    </figure>
-    ${renderSpecs(entry, 1)}
-  </div>`;
+  return `<div class="ota-control-spread" data-video-sequence>
+    ${entry.remoteControlDemos.map(demo => {
+      const { src, av1, poster } = controlMedia(demo.file);
+      return `<figure>
+        <div class="phone-demo"><video data-src="${src}" data-av1="${av1}" poster="${poster}" width="${demo.width}" height="${demo.height}" muted playsinline preload="none" aria-label="${demo.label} on a paired iPhone"></video></div>
+        <figcaption><strong>${demo.label}</strong>${demo.caption}</figcaption>
+      </figure>`;
+    }).join('')}
+  </div>${renderSpecs(entry, 1)}`;
 }
 
 function renderSpecs(entry, selected = 0) {

@@ -10,7 +10,7 @@ from resume_typography import LINK_INK
 ANCHORS = {
     "PROFESSIONAL PROFILE": "profile", "TECHNICAL SKILLS": "skills",
     "EDUCATION": "education", "PROFESSIONAL EXPERIENCE": "experience",
-    "ENGINEERING PROJECTS — AI INFRASTRUCTURE": "projects",
+    "ENGINEERING PROJECTS": "projects",
 }
 
 

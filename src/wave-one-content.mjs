@@ -53,103 +53,41 @@ export const waveOneContent = {
   },
   'ios-ota': {
     media: 'ios-ota',
-    remoteControlDemo: {
-      src: '/project-homepage/ios-ota/instagram-remote-control.mp4',
-      av1: '/project-homepage/ios-ota/instagram-remote-control-av1.mp4',
-      poster: '/project-homepage/ios-ota/instagram-remote-control.webp',
-    },
-    motives: [
-      "A signed build on the Mac still needs proof of the version installed on the phone.",
-      "A successful installation says little about a real tap, swipe or scroll.",
-      "Process memory, CPU samples and device-wide frame events have different scopes and coverage."
+    diagramHeight: 940,
+    remoteControlDemos: [
+      { file: 'instagram-remote-control', width: 1100, height: 2390, label: 'App Store', caption: 'A signed test searches for Instagram, confirms the cellular download and waits for Open.' },
+      { file: 'calculator', width: 1100, height: 2390, label: 'Calculator', caption: 'An operator opens Calculator from Control Center and chooses each key from the latest screen to calculate a cone’s volume.' },
     ],
-    thesis: "Use one verified device session, then ask each device service for evidence specific to its operation.",
-    diagramGuide: "Three inputs converge on the macOS bridge. Follow the solid requests to the paired phone and the dashed replies back to installation receipts, XCTest artifacts and diagnostic summaries.",
+    motives: [
+      'A phone on cellular still needs to receive development builds. The Mac needs to know which build the phone installed.',
+      'A prerecorded test can repeat a known path. Exploring an unfamiliar screen requires seeing the result before choosing another gesture.',
+      'A screenshot can confirm a UI change. Diagnosing a slow app also requires samples from the right process or device service.',
+    ],
+    thesis: 'Keep one paired connection and use the iPhone itself to verify each outcome.',
+    lead: 'Install signed builds, operate a real iPhone one screen at a time, and bring device evidence back to the Mac over a paired connection.',
+    overview: 'Keep a roaming iPhone within reach of its build host',
+    architecture: 'One paired bridge, four paths through the device',
+    diagramGuide: 'The paired Mac starts installation, XCTest and Instruments services. Follow the screen and gesture loop in Remote Control or the selected recording back to the Mac.',
     notes: [
-      [
-        "One session owner",
-        "A per-user daemon owns RemotePairing and serializes app lifecycle operations."
-      ],
-      [
-        "Control evidence",
-        "Signed XCTest methods generate per-case outcomes and can attach original PNG frames."
-      ],
-      [
-        "Metric scope",
-        "CPU and footprint are tied to a PID. FPS and network observations describe the device."
-      ]
+      ['Pair once', 'The Mac owns the authenticated RemotePairing tunnel over Tailscale. Local clients share its owner-only socket.'],
+      ['Observe, then act', 'The bridge starts a signed runner. In the interactive experiment, full-screen PNGs and individual commands pass between the runner and the operator during that session.'],
+      ['Bring evidence back', 'InstallationProxy returns installed identity. A separate signed tool uses the system Photos picker to export one selected recording as an XCTest attachment.'],
+    ],
+    systems: [
+      ['Remote installation', 'Verify the build on the phone', 'The bridge stages a signed app with AFC, installs it through InstallationProxy and reads back the bundle ID, version and build.'],
+      ['Remote control', 'Choose the next gesture from the current screen', 'The first recording follows a scripted download. In the second, the operator sees the current iPhone screen and chooses each action during the same signed session.'],
+      ['Live debugging', 'Measure the process and the device separately', 'Instruments reports process CPU and memory by PID. Frame and network events describe the whole device.'],
     ],
     specs: [
-      [
-        [
-          "Admission",
-          "An owner-only Unix socket accepts CLI requests for the configured device."
-        ],
-        [
-          "Installation",
-          "Stage the signed output and invoke InstallationProxy."
-        ],
-        [
-          "Acceptance",
-          "Read back the requested bundle identifier, version and build."
-        ]
-      ],
-      [
-        [
-          "Selection",
-          "Run individual methods, an installed test bundle or an Xcode-generated plan."
-        ],
-        [
-          "Input ownership",
-          "The native XCTest runner executes scoped taps, swipes and scrolls."
-        ],
-        [
-          "Artifacts",
-          "Collect case outcomes, original PNG attachments and JSON or JUnit reports."
-        ]
-      ],
-      [
-        [
-          "Process observations",
-          "Resolve the bundle to a running PID on the same Instruments connection."
-        ],
-        [
-          "Device observations",
-          "FPS and network events have device scope."
-        ],
-        [
-          "Coverage",
-          "Bounded JSON lines carry observations. The summary includes sample count, elapsed coverage and drops."
-        ]
-      ]
+      [['Transport', 'The paired Mac reaches the iPhone over Tailscale, including on cellular.'], ['Install', 'Validate and stage the signed bundle, then invoke InstallationProxy.'], ['Readback', 'Match the installed identifier, version and build against the requested bundle.']],
+      [['Observe', 'A generic signed runner returns the whole screen as a PNG.'], ['Act', 'The operator chooses one input at runtime. The runner uses the current app or SpringBoard as its coordinate reference, then returns a fresh observation.'], ['Export', 'Select the native MOV using the system Photos picker and return it to the Mac through a signed XCTest attachment.']],
+      [['Process scope', 'Resolve the running app to a PID to sample its CPU and physical memory.'], ['Device scope', 'Frame and network events cover the device.'], ['Coverage', 'A bounded trace reports observed samples, elapsed coverage and dropped events.']],
     ],
     highlights: [
-      [
-        "Device-side identity",
-        "Readback distinguishes the installed build from the one requested."
-      ],
-      [
-        "Scoped interaction",
-        "A signed test run owns the gestures it executes."
-      ],
-      [
-        "Warm-up handling",
-        "An initial process observation can report memory before a usable CPU sample."
-      ],
-      [
-        "Independent service lifetime",
-        "Closing a sampling stream preserves the outer paired session."
-      ]
-    ],
-
-    lead: 'Install signed iOS builds, exercise real UI interactions, and collect live diagnostics through one paired macOS bridge.',
-    overview: 'A persistent bridge for install, control and debugging',
-    intro: 'Xcode builds and signs the app. A small Go daemon on the Mac owns the paired session and serializes operations against one configured iPhone. The CLI submits scoped requests through an owner-only local socket.',
-    architecture: 'Three workflows through one verified device session',
-    systems: [
-      ['Remote installation', 'Check the identity the phone actually reports', 'The bridge validates the signed app bundle, stages it over the device file service, and invokes InstallationProxy. It reports success only after readback matches the requested bundle identifier, version and build. The daemon owns verified RemotePairing, the encrypted tunnel, and remote service discovery.'],
-      ['Remote control', 'Run signed XCTest interactions on the paired phone', 'The controller runs selected methods, an installed test bundle, or an Xcode test plan. Signed UI tests exercise taps, swipes and scrolling. XCTest attachments and native Instruments screenshots capture the result. Test control is scoped to the signed run, with explicit completion and per-case outcomes.'],
-      ['Live debugging', 'Inspect the running app or sample device metrics', 'The Instruments client resolves the bundle to a running process and streams CPU and physical memory observations for that PID. FPS and network observations have device scope. The collector records observed coverage and drops, and treats a missing sample as missing. Closing the diagnostic service leaves the paired connection available.'],
+      ['Identity after install', 'The receipt identifies the build the phone actually installed.'],
+      ['Visible control outcomes', 'Fresh screen captures show what each gesture changed during an interactive session.'],
+      ['Process attribution', 'Memory and CPU samples belong to the selected process. System-wide counters retain their device scope.'],
+      ['Recording return', 'The iPhone’s native screen recording can be selected on the device and inspected on the Mac at its original resolution.'],
     ],
     closing: 'An install receipt proves installed identity, a test report records what ran, and a trace records what the device actually reported.',
   },
