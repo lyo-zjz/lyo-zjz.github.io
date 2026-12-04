@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.56.0
+Document version: 3.56.1
 
 ## GitHub Pages mirror
 
@@ -13,6 +13,8 @@ VueLibre Logos is mirrored at `/vuelibre/logos/`, including all published catalo
 The China edition explains how the map brings hotel groups and restaurant guides together. Its architecture follows the evidence for coordinate cross-checks and conversion, hotel media classification and resort tiers. The Systems tab is replaced by Demo with access to the full Hotels, Dining and Culture explorer. The GitHub Pages edition links to the explorer under `/vuelibre/cartofolio/chinois/` on its own origin.
 
 ## iOS OTA paired-device workflows
+
+The homepage, Projects directory and detail introduction describe one stable remote channel to a paired iPhone for installing, testing and debugging apps. The demo explains how an agent can use that channel to operate iOS apps autonomously, choosing each action from the screen it receives.
 
 The homepage and Projects directory share a muted 16:9 studio loop. The original signed-build installation demo moves first while Calculator holds its opening frame. At the end of installation, the left phone holds its final frame while the camera moves into Calculator, follows the entry and settles on the result. Both screens use the silver iPhone housing. One composed video keeps the handoff frame-accurate in the card, enlarged viewer and detail page. The original install film retains all 288 frames at 30 fps. Static waits are cut only from the calculator capture; each calculator input and the final result remain readable. The 9.4-second portrait edit preserves the calculator result at 1320 × 2868. The directory loop is 19.0 seconds. Renditions and posters are listed in `ios-ota-remote-control.sha256`. Regenerate from the native calculator MOV with `uv run --script docs/operations/render-ios-ota-demo.py CAPTURE.mov OUTPUT.mp4`. Remote Installation retains the original film. Detail pages omit text-only technical-specification tabs. The iOS OTA Demo shows only demonstrated workflows, with alternating media/text rows, a separate closing statement and the author’s mobile-first, bidirectional distributed-computing insight. Live debugging remains an underlying capability in the architecture. The Remote Control section shows two large portrait recordings in alternating left/right rows, Instagram followed by Calculator. A clip plays when it is in view, and the calculator camera follows its playhead. The viewport-aware player advances on the active clip’s ended event and freezes the inactive phone. The existing Instagram recording keeps its original 22.8-second edit.
 

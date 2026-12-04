@@ -1,4 +1,5 @@
 import { projectPhilosophy } from './project-philosophy.mjs';
+import { waveOneContent } from './wave-one-content.mjs';
 import { renderEditorialDetail, editorialMediaPaths, editorialSlugs } from './editorial-project-page.mjs';
 import { auvrenMediaPaths, renderAuvrenDetail } from './auvren-page.mjs';
 import { logosCatalogMediaPaths, logosSystemMap, logosWorkflowDiagram, renderLogosDetail } from './logos-page.mjs';
@@ -43,10 +44,10 @@ const projects = [
     previewVideo: {
       src: "/project-homepage/ios-ota/paired-control.mp4", poster: "/project-homepage/ios-ota/paired-control.webp",
       width: 1280, height: 720,
-      label: "Two paired iPhone demonstrations: a remote installation, then a live operator using Calculator"
+      label: "A remote app installation followed by an agent calculating the volume of a cone on the iPhone"
     },
-    subtitle: "Remote iPhone Installation, Control and Diagnostics",
-    detail: "A paired Mac can install a signed build on an iPhone over cellular and verify exactly what arrived. A signed runner can also send a full-screen observation back to an operator, apply the next gesture and return the result. Device diagnostics and selected recordings travel back over the same paired setup."
+    subtitle: "A Remote Channel for iOS",
+    detail: waveOneContent["ios-ota"].lead
   },
   {
     name: "Auvren", slug: "auvren", homepage: "featured",

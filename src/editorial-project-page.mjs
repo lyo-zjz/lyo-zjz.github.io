@@ -144,6 +144,6 @@ function renderOTADemos(entry, project, video) {
         <figcaption><h3>${demo.label}</h3><p>${demo.caption}</p></figcaption></figure>`;
       }).join('')}
     </div>
-    <p class="editorial-container ota-demo-summary">These are just two examples. The same approach can extend to a much wider range of tasks.</p>
+    <p class="editorial-container ota-demo-summary">These are just two examples. An agent can use the same screen-by-screen feedback to find its way through other iOS apps.</p>
   </section>`;
 }
