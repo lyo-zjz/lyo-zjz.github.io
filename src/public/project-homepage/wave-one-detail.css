@@ -416,7 +416,6 @@ html:has(.editorial-page) {
 .editorial-editorial-grid:has(+ .wave-one-demo) { margin-bottom: clamp(2rem, 4vw, 3rem); }
 
 .editorial-insight strong { font-weight: 700; }
-.editorial-insight strong > span { display: block; margin-bottom: 0.35em; }
 
 .archives-spread {
   --spread-gap: clamp(1.5rem, 3vw, 3.5rem);

@@ -688,9 +688,13 @@ test('each project detail has both route prefixes, slash forms, and synced demo'
     if (floatingBar) assert.doesNotMatch(floatingBar, /href="\/projects?\/?"/, slug);
     const closing = expected.slice(expected.indexOf('id="philosophy"'), expected.indexOf('</main>'));
     assert.equal((expected.match(/id="philosophy"/g) || []).length, 1, slug);
-    assert.match(closing, /<h2 id="philosophy-title">My Philosophy<\/h2>\s*<p>[\s\S]+?<\/p>\s*<\/div>\s*<\/section>\s*$/, slug);
+    assert.match(closing, /<h2 id="philosophy-title">My Insight<\/h2>\s*<p>[\s\S]+?<\/p>\s*<\/div>\s*<\/section>\s*$/, slug);
     assert.doesNotMatch(closing, /<section\b|eyebrow|philosophy-tags|<span\b/, slug);
-    assert.doesNotMatch(expected, /Engineering Philosophy|<!-- detail-/);
+    assert.equal((expected.match(/>My Insight</g) || []).length, 1, slug);
+    assert.doesNotMatch(expected, />Personal insight<|>My Philosophy<|>Philosophy<|Engineering Philosophy|<!-- detail-/i);
+    if (floatingBar?.includes('href="#philosophy"')) {
+      assert.match(floatingBar, /href="#philosophy"><span class="top-bar-label"><span>Insight<\/span>/);
+    }
     assert.match(expected, new RegExp(`/project-homepage/detail\\.css\\?ui=${revision}`));
     assert.doesNotMatch(expected, /\/logos\/fonts\//);
     if (slug === 'logos') assert.ok(expected.includes('src="https://vuelibre.com/logos/"'));
@@ -808,7 +812,7 @@ test('project diagrams ship OpenAI Sans and natural-width labels', async () => {
   assert.deepEqual(['files', 'drive', 'archives'].map(id => nodes.get(id).label), ['Files System', 'Cloud Drive', 'Session Archive']);
 });
 
-test('Nodus closes Systems with My Philosophy and serves the standalone app map', async () => {
+test('Nodus closes Systems with My Insight and serves the standalone app map', async () => {
   for (const alias of ['/projects/nodus/', '/project/nodus']) {
     const html = await (await fetchPage(alias)).text();
     assert.doesNotMatch(html, /Inside the Nodus app|id="app-architecture"|nodus\/app-architecture\.(svg|html)/);
@@ -882,7 +886,7 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
       assert.match(overview, /01 · Background[\s\S]+Black Hole \(1989–1994\)[\s\S]+Microfiche \(1955–1969\)[\s\S]+Saved Paper Files \(1969–1989\)/);
       assert.match(overview, /more than 300 distinct layouts/);
     }
-    for (const label of [assetSlug === 'student-archives' ? '01 · Background' : '01 · Motivation', '02 · System Architecture', 'My Philosophy']) assert.ok(html.includes(label));
+    for (const label of [assetSlug === 'student-archives' ? '01 · Background' : '01 · Motivation', '02 · System Architecture', 'My Insight']) assert.ok(html.includes(label));
     assert.equal((html.match(/role="tab"/g) || []).length, assetSlug === 'ios-ota' ? 3 : 0);
     assert.equal((html.match(/role="tabpanel"/g) || []).length, assetSlug === 'ios-ota' ? 3 : 0);
     assert.equal((html.match(/<article>/g) || []).length, assetSlug === 'ios-ota' ? 4 : 0);
@@ -925,7 +929,7 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
       assert.match(video, /Template 3 CSV/);
       const blackHole = html.match(/<section[^>]*aria-labelledby="system-0"[\s\S]*?<\/section>/)[0];
       assert.deepEqual([...blackHole.matchAll(/<li><strong>([^<]+)<\/strong>/g)].map(match => match[1]), ['Birth dates.', 'Spaces and zeros.', 'Course codes.']);
-      assert.match(blackHole, /<strong><span>Personal insight<\/span> My department[^<]+The Power Platform Integration lately imported those files without reprocessing\.<\/strong>/);
+      assert.match(blackHole, /<strong>My department[^<]+The Power Platform Integration lately imported those files without reprocessing\.<\/strong>/);
       assert.match(blackHole, /manual review[\s\S]*Word transcripts[\s\S]*CSV for each school[\s\S]*Power Platform[\s\S]*without reprocessing[\s\S]*<video/);
       const micro = html.match(/<section[^>]*aria-labelledby="system-1"[\s\S]*?<\/section>/)[0];
       const paper = html.match(/<section[^>]*aria-labelledby="system-2"[\s\S]*?<\/section>/)[0];
@@ -936,9 +940,9 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
       assert.doesNotMatch(micro, /<video|delicate crop|film frame/i);
       assert.match(paper, /width="1486" height="1340" alt="[^"]*third row partially visible/);
       assert.doesNotMatch(paper, /18 learned layouts visible together/);
-      assert.match(paper, /<video[^>]+saved-paper-files\.mp4[^>]+muted loop playsinline preload="none"[^>]*>[\s\S]*How the classifier recognizes a form[\s\S]*<details>[\s\S]*Personal insight[\s\S]*Hugging Face/);
+      assert.match(paper, /<video[^>]+saved-paper-files\.mp4[^>]+muted loop playsinline preload="none"[^>]*>[\s\S]*How the classifier recognizes a form[\s\S]*<details>[\s\S]*<strong>I wanted to use an open-source OCR model from Hugging Face/);
       assert.match(paper, /4,230 values[\s\S]*1\.30[\s\S]*1\.15[\s\S]*0\.06[\s\S]*medoids/);
-      assert.match(html.match(/id="philosophy"[\s\S]*?<\/section>/)[0], /My Philosophy[\s\S]*senior leadership[\s\S]*my best to carry out the tasks[\s\S]*room to improve[\s\S]*real production environment[\s\S]*targeted fixes[\s\S]*automate as much[\s\S]*cost, speed, and quality/);
+      assert.match(html.match(/id="philosophy"[\s\S]*?<\/section>/)[0], /My Insight[\s\S]*senior leadership[\s\S]*my best to carry out the tasks[\s\S]*room to improve[\s\S]*real production environment[\s\S]*targeted fixes[\s\S]*automate as much[\s\S]*cost, speed, and quality/);
       const classifier = await fetchPage(paperClassifierDiagram);
       assert.equal(classifier.status, 200);
       const algorithm = await classifier.text();
@@ -1002,7 +1006,7 @@ for (const [slug, sectionCount] of [['cartofolio',3], ['swiftui-ios',3], ['cards
     assert.equal((html.match(/role="tab"/g) || []).length, sectionCount);
     assert.equal((html.match(/role="tabpanel"/g) || []).length, sectionCount);
     assert.equal((html.match(/<article>/g) || []).length, 4);
-    assert.match(html, /01 · Motivation[\s\S]*02 · System Architecture[\s\S]*My Philosophy/);
+    assert.match(html, /01 · Motivation[\s\S]*02 · System Architecture[\s\S]*My Insight/);
     const diagramPath = slug === 'rag' ? ragDiagram : `/project-homepage/project-${slug}-architecture.svg`;
     assert.ok(html.includes(diagramPath + '?v=' + mediaVersions.get(diagramPath)));
     const diagram = await fetchPage(diagramPath);

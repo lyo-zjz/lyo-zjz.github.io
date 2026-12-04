@@ -33,7 +33,7 @@ export function renderStudentArchiveSystems(project, video) {
           <li><strong>Spaces and zeros.</strong> Extra spaces shifted fields, and stray zeros obscured grades. I corrected each pattern in the parser.</li>
           <li><strong>Course codes.</strong> Four-digit codes sometimes appeared in the wrong field. I handled known patterns and flagged the rest for manual review.</li>
         </ul>
-        <p class="editorial-thesis editorial-insight"><strong><span>Personal insight</span> My department originally needed only Word transcripts for student records requests. I also created a CSV for each school so other teams could reuse the data. The Power Platform Integration lately imported those files without reprocessing.</strong></p>
+        <p class="editorial-thesis editorial-insight"><strong>My department originally needed only Word transcripts for student records requests. I also created a CSV for each school so other teams could reuse the data. The Power Platform Integration lately imported those files without reprocessing.</strong></p>
       </div>
       ${recording(video, project.previewVideo.poster, project.systemsVideo.label, project.systemsVideo.loop)}
     </div>
@@ -80,7 +80,7 @@ export function renderStudentArchiveSystems(project, video) {
           <p>For larger groups, the script chooses five examples. It starts near the group center, adds the pages farthest from those already chosen, then refines the representatives using medoids. I can name a new template, add examples to one I know or dismiss the group. Return Low Confidence puts uncertain pages back in the source folder for another pass.</p>
         </details>
       </div>
-      <p class="editorial-thesis editorial-insight"><strong><span>Personal insight</span> I wanted to use an open-source OCR model from Hugging Face. Running it locally would keep confidential student records on our machines and save a Document Intelligence charge on every page. I could have grouped the forms broadly and let OCR read them. When that proposal wasn’t adopted, I wrote a rule-based classifier that compares ink patterns and edges. Each example I added took more memory, and when two forms differed by only a few boxes, their scores could get close enough to need a second look.</strong></p>
+      <p class="editorial-thesis editorial-insight"><strong>I wanted to use an open-source OCR model from Hugging Face. Running it locally would keep confidential student records on our machines and save a Document Intelligence charge on every page. I could have grouped the forms broadly and let OCR read them. When that proposal wasn’t adopted, I wrote a rule-based classifier that compares ink patterns and edges. Each example I added took more memory, and when two forms differed by only a few boxes, their scores could get close enough to need a second look.</strong></p>
     </div>
   </section>`;
 }

@@ -1,12 +1,12 @@
 # ZJZ Homepage
 
-Document version: 3.45.3
+Document version: 3.46.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
-All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and project-specific prose. This section has no eyebrow or tag list. On Nodus it follows Systems. On Logos it follows the live catalog link.
+All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Insight” heading and project-specific prose. The existing section anchor is `#philosophy`. Personal notes in the Black Hole and Saved Paper Files sections retain their text and formatting without an inline label. On Nodus it follows Systems. On Logos it follows the live catalog link.
 
 On project details the breadcrumb and footer link to the Projects directory.
-The shared floating bar links to Overview, Architecture, Systems and Philosophy.
+The shared floating bar links to Overview, Architecture, Systems and Insight.
 The homepage’s Projects tab scrolls to its local section. Logos has its own
 section links and a Live catalog link. The public project name on the homepage,
 in the directory and on the detail page is Manitoba Student Archives.
@@ -91,7 +91,7 @@ grouping) and the rule-based implementation that shipped. The original
 Windows classifier renders each page at a standard size, extracts ink/edge features
 and compares normalized sample vectors by cosine distance. More learned
 samples increase the resident feature set. Nearly identical layouts can leave
-too little separation between the top two matches. The closing My Philosophy section follows the author’s first-person account of
+too little separation between the top two matches. The closing My Insight section follows the author’s first-person account of
 leadership decisions, the work assigned, and the room for improvement. It
 describes finding effective workflows in production, writing targeted fixes
 for specific cases, and balancing cost, speed, and quality.
@@ -185,7 +185,7 @@ naming its streaming components. Systems has two sections: Private Mesh shows
 one static figure with IMG_1442.PNG (mesh) on the left, IMG_1583.PNG (device
 details) on the right and one caption. Remote Control shows only the moving
 phone with full-screen and single-window control. Location stays in the architecture diagram.
-My Philosophy connects the four use cases, explains screen control as a backup
+My Insight connects the four use cases, explains screen control as a backup
 for Nodus, and describes Viarc as the network foundation for the other projects.
 
 Source references for editorial review:
@@ -252,7 +252,7 @@ project's `/projects/{slug}/` detail page so demos stay synchronized
 except on the Manitoba Student Archives detail page, which has two workflow-specific recordings.
 Beside the Black Hole video, three bullets pair historical input problems with
 their decoding rules: birth-date order, spacing and zeros, and four-digit course
-codes with manual review. The bold first-person note, headed “Personal insight”, explains the requested Word
+codes with manual review. The bold first-person note explains the requested Word
 transcripts, the additional per-school CSVs and their later use by the Power
 Platform team without reprocessing.
 That section uses a separate 17-second, 510-frame Black Hole master with its
@@ -452,7 +452,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   ratios from the Logos asset-pipeline tier module. List the numeric targets
   only in the hero’s Golden-Ratio Ladder. The scale illustration and taxonomy
   rows carry no numeric tier captions. The other two illustrations cover the
-  silhouette and the visual center of asymmetric marks. My Philosophy describes
+  silhouette and the visual center of asymmetric marks. My Insight describes
   the author's preference for order and consistency in favicon presentation. Its
   paragraph is two modular type steps (1.125²) above the standard responsive
   project philosophy body size.
@@ -501,7 +501,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   `isImmutableStatic` (`src/ui-assets.mjs`) for content-hashed caching of
   `/project-homepage/nodus/app-icon.png`, and register `.nodus-surface` and
   Nodus editorial headings in `bar-backdrop.mjs`. Expose five balanced
-  navigation anchors (`Overview`, `Architecture`, `Systems`, `Philosophy`,
+  navigation anchors (`Overview`, `Architecture`, `Systems`, `Insight`,
   `Projects`).
 - **Hero, App Icon & Pure Motivation (`#overview`)**: Pair the `Nodus` hero title
   directly with the high-resolution `512×512` Apple Icon Composer PNG
@@ -600,7 +600,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
      the 28-column append-only financial ledger, `Pulse` heatmap, 25-model
      breakdown, per-event `Detail` cost rows with thread drilldown, and live
      provider `Account` quotas.
-- **My Philosophy** follows the fifth Systems demo directly. Its three paragraphs cover personal use, the Microsoft aside, and the design principle. The author describes
+- **My Insight** follows the fifth Systems demo directly. Its three paragraphs cover personal use, the Microsoft aside, and the design principle. The author describes
   Nodus as his core project and says that since building it he spends 80% of his
   phone time using it. He explains his differences with similar apps, including
   a personal aside about the complexity of Microsoft Power Platform and Azure
@@ -618,7 +618,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
 - **Chrome, Scroll & Visual System**: Share the exact Nodus and Logos light
   editorial design system (`#ffffff` / `#f7f7f5` alternating bands, `OpenAI Sans`,
   pure full-width Liquid Glass floating `<nav class="top-bar">` with four section links
-  `Overview`, `Architecture`, `Systems`, and `Philosophy`, plus the `Homepage`
+  `Overview`, `Architecture`, `Systems`, and `Insight`, plus the `Homepage`
   breadcrumb and footer, and `Lenis` smooth scrolling with `scroll-behavior:
   auto`). Admit `/project-homepage/detail-auvren.html` to `img-src 'self' data:`
   in `src/handler.mjs` and register `.auvren-surface` and `.auvren-arch-stage` in
@@ -665,7 +665,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
      pointer can hover to enlarge an individual node. The sample expenditure
      doughnut and dining pie follow in their original workbook colors. Their
      diameter ratio is 1 to 0.618; Coffee and Beverage contribute to Food only.
-- **My Philosophy (`#philosophy`)** closes the page with the author’s reasons for
+- **My Insight (`#philosophy`)** closes the page with the author’s reasons for
   building Auvren: everyday credential and expense management, automating manual
   bookkeeping, access for authorized agents, and the value of a useful tool even
   when its commercial prospects are modest.

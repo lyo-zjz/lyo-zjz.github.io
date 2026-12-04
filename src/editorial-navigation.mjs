@@ -9,7 +9,7 @@ export function topBarNav() {
     </div>
     <div class="top-bar-group">
       ${link('#systems', 'Systems')}
-      ${link('#philosophy', 'Philosophy')}
+      ${link('#philosophy', 'Insight')}
     </div>
   </nav>`;
 }
