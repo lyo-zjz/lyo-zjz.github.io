@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.4","method":"native-adaptive-lettermark-svg-1","rankId":8533,"sourceId":"72bfffa89ad448f2d6150d31cb916809db4a610e8949aacb8aa7204c1dcae394","generationId":"f140d1614c75c6705afcd304ea5d6cefa8d2026d873e1137025eafc0dea8cfbb","generatedAt":"2026-11-20T00:00:55.751Z","sourceSlot":"symbol.lettermark","surface":"circle","sourceSha256":"d6d13fa474d114d8646a63eeeb71cb3041021fdabb50b8d2a9d45f16d05db943","optionsSha256":"e22401ce2a66968b411868bfd0d7fdedf4a945e3165202b49bfa9395af27d777","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(10.062969886 0 0 10.062969886 107.556405763 103.163321002)"><svg x="0" y="0" width="80" height="80" viewBox="0 0 80 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="native-fit-clip-path">
+      <rect id="native-fit-Rechteck_1" data-name="Rechteck 1" width="80" height="80" />
+    </clipPath>
+  </defs>
+  <g id="native-fit-nw-wortmarke-logo" clip-path="url(#native-fit-clip-path)">
+    <g id="native-fit-NW-Logo_Short-Logo" clip-path="url(#native-fit-clip-path)">
+      <g id="native-fit-Gruppe_1" data-name="Gruppe 1">
+        <rect x="2.602" y="2.649" width="75.2" height="75.2" rx="37.6" fill="#fff" opacity="0.5" />
+        <g id="native-fit-Gruppe_1959" data-name="Gruppe 1959" transform="translate(2.602 2.649)">
+          <g id="native-fit-Symbols_Atoms_Logo_Logo-Icon" data-name="Symbols/Atoms/Logo/Logo-Icon" transform="translate(0 0)">
+            <path id="native-fit-path3389" d="M-80.739-66.235a37.58,37.58,0,0,1-32.107,18.022,37.433,37.433,0,0,1-22.623-7.563Zm-69.707-19.579a37.6,37.6,0,0,1,37.6-37.6,37.484,37.484,0,0,1,26.767,11.195l-3.484,1.025-3.5,20.36-3.26-18.375-7.453,2.19-3.262,20.292-3.5-18.306-8.618,2.534-4.363,1.29v19.34L-131.2-98.94l-8.62,2.544v34.251l4.893-1.443v-21.9l8.62,19.359,7.457-2.2v-32.754l6.458,30.842,6.757-1.986,3.727-23.224,3.725,21.033,6.756-1.986,6.8-34.255a37.461,37.461,0,0,1,9.379,24.846,37.737,37.737,0,0,1-1.121,9.152l-62.251,18.23a37.493,37.493,0,0,1-11.829-27.38" transform="translate(150.446 123.414)" fill="#d1050c" fill-rule="evenodd" />
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg></g></g></svg>

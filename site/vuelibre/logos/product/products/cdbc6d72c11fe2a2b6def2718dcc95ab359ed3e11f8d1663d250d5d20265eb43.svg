@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"e0601e76739144a3d5156ce3c744b9d9250c197852d2ddb2b166afaee83f5a5f","sourceSha256":"52d845d2bd8875782c9d095a74085f3c98e03802b2aa7522e95342be239b9995","sourcePngSha256":"0da1e4c2889703d5189760fea9e234a85aa26a50435b30704e47e0d07191baca","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(1.890847107 0 0 1.890847107 283.2075 181.226756198)"><svg x="0" y="0" width="242" height="350" viewBox="0 0 242 350" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .block-i-outline { fill:#13294B; }
+    .block-i-fill { fill:#FF5F05; }
+  </style>
+  <path class="block-i-outline" d="M242 94V0H0v94h54v162H0v94h242v-94h-54V94zm-54 175h41v68H13v-68h41q12-1 13-13V94q-1-12-13-13H13V13h216v68h-41q-12 1-13 13v162q1 12 13 13" />
+  <path class="block-i-fill" d="M188 81h41V13H13v68h41q12 1 13 13v162q-1 12-13 13H13v68h216v-68h-41q-12-1-13-13V94q1-12 13-13" />
+</svg></g></g></svg>

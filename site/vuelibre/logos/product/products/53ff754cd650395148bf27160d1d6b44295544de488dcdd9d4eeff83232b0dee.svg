@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.4","generatedAt":"2026-11-20T10:59:32.678Z","generationId":"d83c19510d4e5a5e154320b0113532dbbee78caa9c70f1934d9c26f28e27c6f6","method":"native-pictorial-svg-1","optionsSha256":"1d87a03246639f8692584e17fe5c0fab9d04c6a77cef55185d80a371d43a5316","protocol":"workspace-svg-only-v1","rankId":186465,"sourceId":"5be06e0aa81db706075e527a82a437d6cc538c478a92819f2e64e38a5a7f25ae","sourceSha256":"3f8a3aff825b6ffb40f6a96cc93b6d7f311283a0de6fca69a134fe53f4d92932","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(0.659259259 0 0 0.659259259 227.203690949 227.25)"><svg x="0" y="0" width="863.9997" height="864" viewBox="0 0 863.9997 864" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-Layer_1" data-name="Layer 1">
+  
+    <polygon id="native-fit-fullLogo" points="345.5993 864 345.5993 682.7618 194.3992 179.8969 194.3992 0 0 0 0 179.8969 151.2 682.7618 151.2 864 345.5993 864" />
+  
+  
+    <polygon id="native-fit-fullLogo-2" data-name="fullLogo" points="863.9997 864 863.9997 682.7618 712.7997 179.8969 712.7997 0 518.4005 0 518.4005 179.8969 669.6005 682.7618 669.6005 864 863.9997 864" />
+  
+</svg></g></g></svg>

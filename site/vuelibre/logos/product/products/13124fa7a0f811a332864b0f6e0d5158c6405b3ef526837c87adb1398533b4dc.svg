@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"d72650d88c3fbcca753d0c2cb0dd2735596071d118d56f95360543bf44366e08","sourceSha256":"90623ddfa90fe926660f82ff5249d4577bed4b44835cd9c06394b26c1436b575","acceptedPngSha256":"2c89fd63c51d153c718a17e8922ab08abe958fcad9fe23593d8ca470b5f2290e","manufactureRunId":"a7b9d615be33bc0662e8cdf22530f3868f2752c4209db2df0219d022a3d4eba2"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="rgb(50.19607843%,0.00000000%,100.00000000%)"/><g transform="matrix(28.492209162 0 0 28.492209162 227.077908384 227.077908384)"><svg x="-1.6" y="-1.6" width="23.2" height="23.2" viewBox="-1.6 -1.6 23.2 23.2" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none"><path style="fill: rgb(100.00000000%,100.00000000%,100.00000000%);" d="M19.9579 0L0 0.0421078L0.0421014 20L20 19.9579L19.9579 0ZM15.5 15.5H4.5V4.5H15.5V15.5Z" fill="url(#fg-paint0_linear_1486_14382)" />
+
+<defs>
+<linearGradient id="fg-paint0_linear_1486_14382" x1="10" y1="0" x2="10" y2="20" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8E09FF" />
+<stop offset="1" stop-color="#7B04DF" />
+</linearGradient>
+</defs>
+</svg></g></g></svg>

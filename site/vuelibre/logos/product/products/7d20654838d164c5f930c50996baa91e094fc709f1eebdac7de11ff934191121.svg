@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"f218769d38fd0efd09e4205519706c9785ed54baed143770abfa98b76fea9b63","sourceSha256":"f5a255db44295d2c80499d24469a56cb88776acbbd406a99035059aaf9b249a2","acceptedPngSha256":"5add341a9df6b8e1ddb4d0258c7dd0b9f1c050f6f9545a757035345811223685","manufactureRunId":"3d10c71a668a511e1d3ce90f8f97b3e252a9d2256b23d1def5143d16b45b8c93"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(2.562024781 0 0 2.562024781 195.843000454 196.122396712)"><svg x="0" y="0" width="250" height="250" viewBox="0 0 250 250" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    
+    <defs>
+        <radialGradient cx="6.58451236%" cy="50%" fx="6.58451236%" fy="50%" r="276.661654%" gradientTransform="translate(0.065845,0.500000),scale(0.300199,1.000000),scale(1.000000,1.520808),translate(-0.065845,-0.500000)" id="fg-radialGradient-1">
+            <stop stop-color="#CB45FE" offset="0%" />
+            <stop stop-color="#415EFF" offset="100%" />
+            <stop stop-color="#415EFF" offset="100%" />
+        </radialGradient>
+        <radialGradient cx="7.5170335%" cy="50%" fx="7.5170335%" fy="50%" r="243.822241%" gradientTransform="translate(0.075170,0.500000),scale(0.427784,1.000000),rotate(1.575503),scale(1.000000,3.226581),translate(-0.075170,-0.500000)" id="fg-radialGradient-2">
+            <stop stop-color="#FE559C" offset="0%" />
+            <stop stop-color="#D957AF" offset="24.7809333%" />
+            <stop stop-color="#415EFF" offset="100%" />
+            <stop stop-color="#415EFF" offset="100%" />
+        </radialGradient>
+        <radialGradient cx="6.58451236%" cy="50%" fx="6.58451236%" fy="50%" r="128.014386%" gradientTransform="translate(0.065845,0.500000),scale(1.000000,0.993492),scale(1.000000,0.865003),translate(-0.065845,-0.500000)" id="fg-radialGradient-3">
+            <stop stop-color="#FE6A55" offset="0%" />
+            <stop stop-color="#FE6A55" offset="56.0618553%" />
+            <stop stop-color="#415EFF" offset="100%" />
+            <stop stop-color="#415EFF" offset="100%" />
+        </radialGradient>
+    </defs>
+    <g id="fg-Artboard" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="fg-logos/@logo-color-icon" transform="translate(5.000000, 1.000000)">
+            <g id="fg-Group-2-Copy">
+                <rect id="fg-Rectangle" fill="url(#fg-radialGradient-1)" x="-1.27897692e-13" y="9.84101689e-13" width="237.611049" height="71.3306454" rx="35.6653227" />
+                <rect id="fg-Rectangle-Copy-15" fill="url(#fg-radialGradient-2)" x="2.13162821e-13" y="88.1143267" width="166.744596" height="71.3306454" rx="35.6653227" />
+                <ellipse id="fg-Oval" fill="url(#fg-radialGradient-3)" cx="35.4332266" cy="211.893976" rx="35.4332266" ry="35.6653227" />
+            </g>
+            <g id="fg-Group-2-Copy">
+                <rect id="fg-Rectangle" fill="url(#fg-radialGradient-1)" x="-1.27897692e-13" y="9.84101689e-13" width="237.611049" height="71.3306454" rx="35.6653227" />
+                <rect id="fg-Rectangle-Copy-15" fill="url(#fg-radialGradient-2)" x="2.13162821e-13" y="88.1143267" width="166.744596" height="71.3306454" rx="35.6653227" />
+                <ellipse id="fg-Oval" fill="url(#fg-radialGradient-3)" cx="35.4332266" cy="211.893976" rx="35.4332266" ry="35.6653227" />
+            </g>
+        </g>
+    </g>
+</svg></g></g></svg>

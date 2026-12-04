@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.4","generatedAt":"2026-11-20T10:57:51.422Z","generationId":"7f91defd9e6ce1e914566de37b55de493dd16c8db8cd56f6085ba53d2059ecd3","method":"native-pictorial-svg-1","optionsSha256":"0a48358dc91e9ea5161a4417c16e2f343bbb647f2a0d17fe20fe95670dffa2ed","protocol":"workspace-svg-only-v1","rankId":61810,"sourceId":"586cc3124ddf3a7df1a877c25b71db5b7d568337aed3cbde7f5bf43361a366d9","sourceSha256":"722cce795201b53072b1a558f953569ca0a8b2907727225529239975075ab7d8","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(3.531821137 0 0 3.531821137 261.736382485 133.342323078)"><svg x="0" y="0" width="142" height="215" viewBox="0 0 142 215" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:7;">
+    <g transform="matrix(1,0,0,1,-1259.52,-529.088)">
+        <g id="native-fit-Ethereum">
+            <g id="native-fit-Bottom">
+                <g id="native-fit-Purple2" transform="matrix(1.08181,0,0,-1.03277,-108.829,1366.48)">
+                    <path d="M1394.74,693.463L1330.36,604.024L1330.36,654.238L1394.74,693.463Z" style="fill:rgb(78.4313725490%,69.8039215686%,96.0784313725%);stroke:rgb(20.3921568627%,25.4901960784%,75.2941176471%);stroke-width:2.27px;" />
+                </g>
+                <g id="native-fit-Yellow2" transform="matrix(-1.08181,0,0,-1.03277,2769.57,1366.48)">
+                    <path d="M1394.74,693.463L1330.36,604.024L1330.36,654.238L1394.74,693.463Z" style="fill:rgb(93.3333333333%,79.6078431373%,75.2941176471%);stroke:rgb(20.3921568627%,25.4901960784%,75.2941176471%);stroke-width:2.27px;" />
+                </g>
+            </g>
+            <g id="native-fit-Top">
+                <g id="native-fit-Blue1" transform="matrix(-1,0,0,1,2659.32,-0.0263692)">
+                    <path d="M1398.61,639.614L1328.95,608.641L1328.95,679.249L1398.61,639.614Z" style="fill:rgb(52.9411764706%,66.2745098039%,94.1176470588%);stroke:rgb(20.3921568627%,25.4901960784%,75.2941176471%);stroke-width:2.4px;" />
+                </g>
+                <g id="native-fit-Purple1" transform="matrix(1,0,0,1,1.41643,-0.0263692)">
+                    <path d="M1398.61,639.614L1328.95,608.641L1328.95,679.249L1398.61,639.614Z" style="fill:rgb(79.2156862745%,70.1960784314%,96.0784313725%);stroke:rgb(20.3921568627%,25.4901960784%,75.2941176471%);stroke-width:2.4px;" />
+                </g>
+                <g id="native-fit-Yellow1" transform="matrix(-1.08181,0,0,1.03277,2769.57,-93.5314)">
+                    <path d="M1394.74,709.855L1330.36,604.024L1330.36,679.865L1394.74,709.855Z" style="fill:rgb(93.3333333333%,79.6078431373%,75.2941176471%);stroke:rgb(20.3921568627%,25.4901960784%,75.2941176471%);stroke-width:2.27px;" />
+                </g>
+                <g id="native-fit-Green1" transform="matrix(1.08181,0,0,1.03277,-108.829,-93.5314)">
+                    <path d="M1394.74,709.855L1330.36,604.024L1330.36,679.865L1394.74,709.855Z" style="fill:rgb(72.1568627451%,98.4313725490%,96.4705882353%);stroke:rgb(20.3921568627%,25.4901960784%,75.2941176471%);stroke-width:2.27px;" />
+                </g>
+            </g>
+        </g>
+    </g>
+</svg></g></g></svg>

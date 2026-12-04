@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"e1e9e6b44a6f49d9f06ff8dde57174690ae0a41bf7bce595975d4e15e15fcc10","sourceSha256":"70139fd8a7bb542926b76975073b560e0bd966b14f48ab47858b7c0f2f85639b","acceptedPngSha256":"1a7fefcdc2e0a35bdf104866caecb90f3cd42a8b07d295cfe1f10da8e656d2d2","manufactureRunId":"167f3cfb5d56aabb80f1168f9633f629285d96faa79a4c0594b9686509cceaa6","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(8.456038499 0 0 8.456038499 133.212982178 173.758460029)"><svg x="0" y="0" width="90" height="80" viewBox="0 0 90 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="6.4" r="6.4" fill="#00a0f0" />
+              <circle cx="57.6" cy="6.4" r="6.4" fill="#00a0f0" />
+              <circle cx="19.2" cy="22.4" r="6.4" fill="#00a0f0" />
+              <circle cx="70.4" cy="22.4" r="6.4" fill="#00a0f0" />
+              <circle cx="44.8" cy="73.6" r="6.4" fill="#00a0f0" />
+              <circle cx="57.6" cy="38.4" r="6.4" fill="#00a0f0" />
+              <circle cx="44.8" cy="22.4" r="6.4" fill="#eee" />
+              <circle cx="19.2" cy="54.4" r="6.4" fill="#eee" />
+              <circle cx="44.8" cy="54.4" r="6.4" fill="#eee" />
+              <circle cx="70.4" cy="54.4" r="6.4" fill="#eee" />
+              <circle cx="32" cy="38.4" r="6.4" fill="#eee" />
+              <circle cx="6.4" cy="38.4" r="6.4" fill="#eee" />
+              <circle cx="83.2" cy="38.4" r="6.4" fill="#eee" />
+            </svg></g></g></svg>

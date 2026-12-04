@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.3","generatedAt":"2026-11-15T21:19:35.558Z","generationId":"384e86eb5e073781ad2b2d89bdc421d465a4a0548c6208389b0985675f6bd7b9","method":"native-contained-svg-1","optionsSha256":"fcd4737f82e2e398020bacb61532da6c93710c580b008073e6b969507d0399c6","protocol":"workspace-svg-only-v1","rankId":3806,"sourceId":"f45f86c4ce85b8620515ab973e0e641bd863b47413f02cceaa2f1035676e58d3","sourceSha256":"266d94603788a96ca8b24439b7270f8ef7dadced5ad3b997b593c16303bb34f7","sourceSlot":"variant.contained-large","surface":"circle","vectorGeometry":{"converted":[],"retained":[{"id":"contained-fg-mask0_1852_30919","reason":"masked container requires group compositing"}]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z" /></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(33.780732675 0 0 33.780732675 57.227169054 72.851770903)"><svg x="-1.694077201" y="-2.156607188" width="30.313137665" height="30.313137665" viewBox="-1.694077201 -2.156607188 30.313137665 30.313137665" preserveAspectRatio="none"><rect x="-2" y="-3" width="31" height="32" fill="#006CFF" /></svg></g><g transform="matrix(44.298534007 0 0 44.298534007 -74.433433425 -61.314037301)"><svg x="-1.694077201" y="-2.156607188" width="30.313137665" height="30.313137665" viewBox="-1.694077201 -2.156607188 30.313137665 30.313137665" preserveAspectRatio="none" fill="none">
+<g clip-path="url(#contained-fg-clip0_1852_30919)">
+<mask mask-type="luminance" id="contained-fg-mask0_1852_30919" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="156" height="26">
+<path d="M156 0H0V26H156V0Z" fill="white" />
+</mask>
+<g mask="url(#contained-fg-mask0_1852_30919)">
+<path d="M15.9167 13.1912C15.8221 13.008 15.8168 12.8886 15.9167 12.6941L19.8761 6.15587C20.0741 5.81176 19.8365 5.3147 19.3614 5.3147H10.5716C10.3736 5.3147 10.2056 5.40849 10.0964 5.58234L5.66191 12.6559C5.55608 12.8308 5.55996 13.0549 5.66191 13.2294L10.0964 20.3029C10.194 20.4772 10.3565 20.5706 10.5716 20.5706H19.3614C19.7969 20.5706 20.0741 20.1118 19.8761 19.7294L15.9167 13.1912ZM17.8568 6.76764L14.9665 11.5471L12.0761 6.76764H17.8568ZM7.24567 13L10.6507 7.49411L13.9766 13L10.6507 18.5059L7.24567 13ZM12.1157 19.2323L15.0061 14.4529L17.8964 19.2323H12.1157Z" fill="white" />
+
+
+
+
+
+
+
+
+
+
+
+
+</g>
+</g>
+<defs>
+<clipPath id="contained-fg-clip0_1852_30919">
+<rect width="156" height="26" fill="white" />
+</clipPath>
+</defs>
+</svg></g></g></svg>

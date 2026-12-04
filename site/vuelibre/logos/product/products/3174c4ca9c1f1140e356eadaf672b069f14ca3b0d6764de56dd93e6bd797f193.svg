@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"f4900ed734ed7e4ae7362fbdef1d2429cc823edc8049c4d76f716a269aed9a8d","sourceSha256":"9ab86bd82e14b4abc789191723af9612b8593617457e329268c5455713eba6e9","sourcePngSha256":"34a0931357b0adf3d0d72052ea8067d4b62edb2ebca2dc9c3449cc1fdb94ac01","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(23.689055131 0 0 23.689055131 229.231338429 229.231338429)"><svg x="-1" y="-1" width="26" height="26" viewBox="-1 -1 26 26" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    
+    <defs />
+    <g id="fg-Index" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="fg-logo_workmark" fill-rule="nonzero">
+            
+            <polygon id="fg-Logo" fill="#8050BF" points="4.0461603 0 0 0 0 4.0461603 0 24 10.4892992 24 15.2228284 19.2664708 15.1850608 19.2312211 10.4892992 14.5354595 10.4892992 19.2312211 4.76877885 19.2312211 4.76877885 10.4892992 4.76877885 8.81493915 4.76877885 4.76877885 8.81493915 4.76877885 10.4892992 4.76877885 19.2312211 4.76877885 19.2312211 10.4892992 14.5354595 10.4892992 19.2312211 15.1850608 19.2664708 15.2228284 24 10.4892992 24 0" />
+        </g>
+    </g>
+</svg></g></g></svg>

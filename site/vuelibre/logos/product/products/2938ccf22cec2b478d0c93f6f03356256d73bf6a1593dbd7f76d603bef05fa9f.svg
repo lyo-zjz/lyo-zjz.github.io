@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"9b8a694796676a717d17afb3a3713374c7f179ab8421e4cc770f1518f7c7ed96","sourceSha256":"7c97df1b7575f02e8de7aa9fde13019958cd3fc8d4690ba08489de20860cafa9","sourcePngSha256":"ff494844a8f4886e1c33657da7bfcf4fda4edb66bfb3bfcee72ddd0472c6d2d8","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(2.7511116 0 0 2.7511116 122.11052961 403.946677199)"><svg x="-1" y="-2" width="286" height="83" viewBox="-1 -2 286 83" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" style="enable-background:new 0 0 490.1 79.4;">
+<style type="text/css">
+	.st0{fill-rule:evenodd;clip-rule:evenodd;fill:#F03228;}
+</style>
+<g id="fg-B.T.">
+	<g>
+		<g>
+			<g>
+				<g>
+					<g>
+						<path class="st0" d="M254.1,68.8c-18,0-22.5-5.9-22.5-18.8c0-4.1,0-40.5,0-40.5C256.9,14.6,264,45,264,45h7.9V0L147.1,0v45&#10;&#09;&#09;&#09;&#09;&#09;&#09;&#09;h7.9c0,0,7.2-30.5,32.4-35.6c0,0,0,36.4,0,40.5c0,12.8-4.2,18.8-22.5,18.8v9.3h89.2L254.1,68.8z" />
+					</g>
+				</g>
+				
+					<rect x="138" y="64.6" transform="matrix(0.7071 -0.7071 0.7071 0.7071 -7.8038 122.587)" class="st0" width="12.2" height="12.2" />
+				
+					<rect x="268.7" y="64.6" transform="matrix(0.7071 -0.7071 0.7071 0.7071 30.4874 215.0301)" class="st0" width="12.2" height="12.2" />
+			</g>
+			<path class="st0" d="M91.2,39.2v-3.7c23,0,34-3.7,34-17.3C125.2,4,114.6,0,88.4,0H0v9.2c0,0,4.8,0,7,0c5.8,0,9.1,2.7,9.1,10.3&#10;&#09;&#09;&#09;&#09;c0,1.1,0,37.6,0,38.9c0,7.7-3.1,10.3-9.3,10.3c-3.3,0-6.7,0-6.7,0V78c0,0,82,0,88.6,0c19.9,0,37.4-1,37.4-19.9&#10;&#09;&#09;&#09;&#09;C126,45.5,117.5,39.2,91.2,39.2z M57.7,10.1h12.9c3.3,0,10.9,0.7,10.9,11.1s-7.6,11.1-10.9,11.1c-7.9,0-12.9,0-12.9,0V10.1z&#10;&#09;&#09;&#09;&#09; M70.5,68c-9.1,0-12.8,0-12.8,0V42.4h12.8c3.8,0,12.5,0.8,12.5,12.8C83,67.1,74.3,68,70.5,68z" />
+		</g>
+	</g>
+</g>
+<g id="fg-Altid_med_dig">
+	<g>
+		
+	</g>
+</g>
+</svg></g></g></svg>

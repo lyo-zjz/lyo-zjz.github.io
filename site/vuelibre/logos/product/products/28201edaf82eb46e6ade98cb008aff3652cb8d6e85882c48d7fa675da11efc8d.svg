@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"357ce3646d4346f785b7a4827a19c015b6cd41f8c73b6b0afb3c4c67d04a85ba","sourceSha256":"89d2f152a649184f6adb9d86b8fd1e6456f1ae028711bd8e965476eced938ea8","sourcePngSha256":"b0443ee9c924b1c6d45fd0af54ae4633eb28f90bf4202396548270c75ebb18ab","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="rgb(90,35,185)"/><g transform="matrix(6.333041062 0 0 6.333041062 255.960891629 44.722173182)"><svg x="-8.350625" y="25.79390625" width="101.03328125" height="101.03328125" viewBox="-8.350625 25.79390625 101.03328125 101.03328125" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs>
+<clipPath id="fg-clip-0">
+<path clip-rule="nonzero" d="M 0 32 L 85 32 L 85 119.855469 L 0 119.855469 Z M 0 32 " />
+</clipPath>
+<clipPath id="fg-clip-1">
+<path clip-rule="nonzero" d="M 307 32 L 379.191406 32 L 379.191406 119.855469 L 307 119.855469 Z M 307 32 " />
+</clipPath>
+<clipPath id="fg-clip-2">
+<path clip-rule="nonzero" d="M 69 0.144531 L 121 0.144531 L 121 101 L 69 101 Z M 69 0.144531 " />
+</clipPath>
+</defs>
+<g clip-path="url(#fg-clip-0)">
+<path style="fill:rgb(100.0000000000%,100.0000000000%,100.0000000000%);" fill-rule="nonzero" fill="rgb(35.293579%, 13.725281%, 72.549438%)" fill-opacity="1" d="M 68.496094 32.761719 L 57.339844 32.761719 C 52.882812 32.761719 49.75 34.289062 47.183594 37.710938 L 35.167969 53.855469 L 23.523438 37.707031 C 20.960938 34.289062 17.828125 32.761719 13.367188 32.761719 L 2.21875 32.761719 L 26.164062 65.222656 L 0.734375 99.554688 L 0 100.550781 L 10.628906 100.550781 C 15.085938 100.550781 18.21875 99.023438 20.78125 95.601562 L 35.148438 76.578125 L 62.761719 114.898438 C 65.160156 118.28125 68.386719 119.859375 72.925781 119.859375 L 84.332031 119.859375 L 44.285156 65.222656 Z M 68.496094 32.761719 " />
+</g>
+<g clip-path="url(#fg-clip-1)">
+
+</g>
+
+<g clip-path="url(#fg-clip-2)">
+
+</g>
+
+
+
+</svg></g></g></svg>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Turning four decades of student records into structured data for transcripts and an archive portal.">
+  <title>Junze - Projects - Manitoba Student Archives</title>
+  <link rel="canonical" href="https://lyo-zjz.github.io/projects/manitoba-student-archives/">
+  <link rel="icon" href="/project-homepage/favicon.svg?ui=670d323b81723abcae6d" type="image/svg+xml">
+  <link rel="preload" href="/project-homepage/openai-sans-v2-medium.woff2?v=eedca9d3e2e3" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/project-homepage/openai-sans-v2-semibold.woff2?v=fee91812b249" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/project-homepage/detail.css?ui=670d323b81723abcae6d">
+  <link rel="stylesheet" href="/project-homepage/wave-one-detail.css?ui=670d323b81723abcae6d">
+  <script type="module" src="/project-homepage/wave-one-detail.mjs?ui=670d323b81723abcae6d"></script>
+  <meta name="zjz-homepage-ui-revision" content="670d323b81723abcae6d">
+</head>
+<body class="editorial-page wave-one-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="top-bar" aria-label="Sections">
+    <div class="top-bar-glass-mask" aria-hidden="true"><div class="top-bar-glass"></div></div>
+    <div class="top-bar-group">
+      <a href="#overview"><span class="top-bar-label"><span>Overview</span><span aria-hidden="true">Overview</span></span></a>
+      <a href="#architecture"><span class="top-bar-label"><span>Architecture</span><span aria-hidden="true">Architecture</span></span></a>
+    </div>
+    <div class="top-bar-group">
+      <a href="#systems"><span class="top-bar-label"><span>Systems</span><span aria-hidden="true">Systems</span></span></a>
+      <a href="#philosophy"><span class="top-bar-label"><span>Insight</span><span aria-hidden="true">Insight</span></span></a>
+    </div>
+  </nav>
+  <main id="main">
+    <section class="editorial-hero editorial-surface" aria-labelledby="project-name">
+      <div class="editorial-container">
+        <nav class="editorial-breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Homepage</a><span aria-hidden="true">/</span>
+          <a href="/projects/">Projects</a><span aria-hidden="true">/</span>
+          <span aria-current="page">Manitoba Student Archives</span>
+        </nav>
+        <div class="editorial-title-lockup">
+          
+          <h1 id="project-name">Manitoba Student Archives</h1>
+        </div>
+        <p class="editorial-hero-lead">Turning four decades of student records into structured data for transcripts and an archive portal.</p>
+        <div class="editorial-hero-actions">
+          <a class="editorial-btn editorial-btn-primary" href="#architecture">Inspect architecture <span aria-hidden="true">↓</span></a>
+          <a class="editorial-btn editorial-btn-secondary" href="#systems">Explore systems <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="editorial-section editorial-band-tinted editorial-surface" id="overview" aria-labelledby="overview-title">
+      <div class="editorial-container editorial-editorial-grid">
+        <div><p class="editorial-eyebrow">01 · Background</p><h2 class="editorial-section-title" id="overview-title">Three formats across four decades</h2></div>
+        <div class="editorial-editorial-body">
+          <p class="editorial-overview-copy">I decoded Black Hole records directly and preprocessed the two scanned collections for OCR. Since the data platform and portal both ran on Power Platform, I used Power Automate to send classified scans to Document Intelligence and deliver the extracted records to the portal.</p>
+            <p class="editorial-overview-copy"><strong>Black Hole (1989–1994)</strong> · Most records were DAT files, and layouts varied by school. I identified the recurring field patterns and wrote decoders to extract the student and course data needed for transcripts.</p><p class="editorial-overview-copy"><strong>Microfiche (1955–1969)</strong> · When the film was scanned again, some frames overlapped, obscuring grades and making OCR unreliable. I isolated the affected pages and cropped them before extraction.</p><p class="editorial-overview-copy"><strong>Saved Paper Files (1969–1989)</strong> · Paper forms varied by school and district, and Document Intelligence struggled to read them consistently. I proposed using a local OCR model. When that proposal went no further, I built a rule-based classifier and identified more than 300 distinct layouts.</p></div>
+      </div>
+    </section>
+    <section class="editorial-section editorial-surface" id="architecture" aria-labelledby="architecture-title">
+      <div class="editorial-container editorial-section-header">
+        <h2 class="editorial-eyebrow" id="architecture-title">02 · System Architecture</h2>
+      </div>
+      <div class="editorial-container editorial-figure-heading"><h3 class="editorial-section-title">Black Hole</h3></div>
+      <div data-diagram-track>
+    <div data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="Black Hole">
+      <img class="flowchart-image" src="/project-homepage/project-student-archives-architecture.svg?v=4c89e4ef5662" width="2120" height="440"
+        alt="Decode school-specific records, normalize fields, group by name and birth date, review unparsed lines, and export transcripts or validated CSV." draggable="false" decoding="async">
+    </div>
+  </div><div class="editorial-container editorial-figure-heading"><h3 class="editorial-section-title">Microfiche</h3></div>
+      <div data-diagram-track>
+    <div data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="Microfiche">
+      <img class="flowchart-image" src="/project-homepage/project-microfiche-architecture.svg?v=06128d2b111f" width="2120" height="500"
+        alt="Sample page widths, exclude scan margins, flag pages above 1.03 times baseline, crop, review and send the batch to OCR." draggable="false" decoding="async">
+    </div>
+  </div><div class="editorial-container editorial-figure-heading"><h3 class="editorial-section-title">Saved Paper Files</h3><p class="editorial-section-desc">Layouts varied even within one school, so each page was classified separately.</p></div>
+      <div data-diagram-track>
+    <div data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="Saved Paper Files">
+      <img class="flowchart-image" src="/project-homepage/project-saved-paper-files-architecture.svg?v=288ceabf7455" width="2120" height="750"
+        alt="Split files into pages and seed common templates. Review clusters of five unfamiliar pages for study. Return low-confidence pages to source for rescanning, file matches and hold unknown pages." draggable="false" decoding="async">
+    </div>
+  </div>
+      
+    </section>
+    <div id="systems" class="editorial-parts-root">
+      <section class="editorial-section editorial-surface editorial-band-tinted" aria-labelledby="system-0">
+    <div class="archives-spread archives-split">
+      <div class="archives-copy">
+        <p class="editorial-eyebrow">01 · Systems</p><h2 class="editorial-section-title" id="system-0">Black Hole</h2>
+        <ul class="editorial-bullets">
+          <li><strong>Birth dates.</strong> Day, month and year changed places. I used each school’s layout to read the date consistently.</li>
+          <li><strong>Spaces and zeros.</strong> Extra spaces shifted fields, and stray zeros obscured grades. I corrected each pattern in the parser.</li>
+          <li><strong>Course codes.</strong> Four-digit codes sometimes appeared in the wrong field. I handled known patterns and flagged the rest for manual review.</li>
+        </ul>
+        <p class="editorial-thesis editorial-insight"><strong>My department originally needed only Word transcripts for student records requests. I also created a CSV for each school so other teams could reuse the data. The Power Platform Integration lately imported those files without reprocessing.</strong></p>
+      </div>
+      <div class="wave-one-demo"><video data-src="/project-homepage/project-black-hole.mp4?v=65727893062e" data-hd="/project-homepage/project-black-hole-1080p.mp4?v=702522781768" data-av1="/project-homepage/project-black-hole-1080p-av1.mp4?v=a43ff23a4309"
+    poster="/project-homepage/project-student-archives.webp?v=b8ed1a5cd8e4" width="1280" height="720" muted playsinline preload="none" aria-label="Black Hole decodes student records and finishes on the Template 3 CSV table"></video></div>
+    </div>
+  </section>
+  <section class="editorial-section editorial-surface" aria-labelledby="system-1">
+    <div class="archives-spread archives-split archives-reverse">
+      <div class="archives-copy">
+        <p class="editorial-eyebrow">02 · Microfiche</p><h2 class="editorial-section-title" id="system-1">Find the overlaps before OCR</h2>
+        <ul class="editorial-bullets">
+          <li><strong>Detect.</strong> Measure the image inside the dark borders. Flag scans wider than 1.03 times the batch baseline.</li>
+          <li><strong>Isolate.</strong> Pull flagged pages into a separate batch and keep their original page numbers.</li>
+          <li><strong>Crop.</strong> Adjust the crop in the preview and check that no grades were cut off before sending the batch to OCR.</li>
+        </ul>
+      </div>
+      <div class="archives-shot">
+    <img src="/project-homepage/student-archives/microfiche.webp?v=2b2b1b2dd0f9" loading="lazy" decoding="async" width="1386" height="932" alt="Full Windows Microfiche window on the Overlap tab. The source and results are empty and progress is at zero.">
+  </div>
+    </div>
+  </section>
+  <section class="editorial-section editorial-surface editorial-band-tinted" aria-labelledby="system-2">
+    <div class="archives-spread archives-paper">
+      <header><p class="editorial-eyebrow">03 · Systems</p><h2 class="editorial-section-title" id="system-2">Saved Paper Files</h2>
+        <p class="editorial-section-desc">Even one school used several forms. I split each file into pages and matched them against known layouts. When the script found five similar unfamiliar pages, it put them in Study for me to review.</p>
+      </header>
+      <div class="archives-gallery"><figure><div class="archives-shot">
+    <img src="/project-homepage/student-archives/templates.webp?v=65ae3540a5d2" loading="lazy" decoding="async" width="1486" height="1340" alt="Full Windows application window on Template, with two rows of five forms and a third row partially visible.">
+  </div>
+        <figcaption><strong>Templates</strong> The scrollable library holds the layouts I’ve already studied.</figcaption></figure><figure><div class="archives-shot">
+    <img src="/project-homepage/student-archives/study.webp?v=5d5f0758b3f7" loading="lazy" decoding="async" width="1486" height="1072" alt="Full Windows Study window with learned templates on the left and suggested page groups on the right.">
+  </div>
+        <figcaption><strong>Study</strong> Five groups of unfamiliar pages. I can study a group or dismiss it.</figcaption></figure><figure><div class="archives-shot">
+    <img src="/project-homepage/student-archives/classify.webp?v=1bed75622018" loading="lazy" decoding="async" width="1486" height="1072" alt="Full Windows Classify window with its navigation, destination folders, match margins and distances.">
+  </div>
+        <figcaption><strong>Classify</strong> Each page has a destination and a match score. I can send uncertain pages back for another pass.</figcaption></figure></div>
+      <div class="wave-one-demo"><video data-src="/project-homepage/student-archives/saved-paper-files.mp4?v=e35c7cc488c4" data-hd="/project-homepage/student-archives/saved-paper-files-1080p.mp4?v=ea2e9342bde0" data-av1="/project-homepage/student-archives/saved-paper-files-1080p-av1.mp4?v=b2e6ced21a85"
+    poster="/project-homepage/student-archives/recording.webp?v=7acfcd82cf82" width="1280" height="720" muted loop playsinline preload="none" aria-label="Saved Paper Files template study and classification on Windows"></video></div>
+      <div class="archives-algorithm" aria-labelledby="classifier-title">
+        <h3 class="editorial-section-title" id="classifier-title">How the classifier recognizes a form</h3>
+        <p class="editorial-section-desc">Handwriting changes from student to student. The printed lines, columns and boxes tell me which form I’m looking at. The classifier measures that layout before OCR reads a word.</p>
+        <div data-diagram-track>
+    <div data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="Page classifier workflow">
+      <img class="flowchart-image" src="/project-homepage/project-paper-classifier-architecture.svg?v=d8f5f134c635" width="2120" height="648"
+        alt="Each page is scaled to a standard size before its fingerprint is compared with learned examples. The match margin determines filing. Groups of unfamiliar pages can return to the library after human study." draggable="false" decoding="async">
+    </div>
+  </div>
+        <details><summary>Build the page fingerprint</summary>
+          <p>Classify streams the folder in batches of 64. It renders the first page of each split PDF on a standard-size canvas, preserving its proportions. A 32 × 45 grid records average ink density and a thresholded ink mask. A 24 × 34 grid records edges. Row and column profiles capture where headings, rules and tables sit.</p>
+          <p>Eight measurements describe the page and its largest embedded image, the ink’s center, its bounding box and its density. The classifier repeats those measurements 36 times to give them weight. It mean-centers the resulting 4,230 values and scales the vector to unit length.</p>
+        </details>
+        <details><summary>Rank the matches and file the page</summary>
+          <p>Each template gets the distance of its closest studied example. With normalized vectors, cosine distance is one minus their dot product, floored at zero. The classifier ranks templates by increasing distance and breaks ties by name. Its margin is the runner-up distance divided by the best distance, with a floor of 0.000001 on the denominator.</p>
+          <p>A margin of 1.30 or above is high confidence. From 1.15 up to 1.30, the match is medium confidence. Both go to the named template folder. A closer contest goes to the best candidate’s low-confidence folder. A page without a usable candidate goes to unknown. The app requires a template library to start. With just one eligible template, the runner-up distance is infinite.</p>
+          <p>After moving the PDF, the app appends a CSV receipt with its filename, accepted template, nearest candidate, confidence band and score, margin and both distances. The score is one minus the best-to-runner-up distance ratio, bounded between zero and one.</p>
+        </details>
+        <details><summary>Discover unfamiliar forms and rescan</summary>
+          <p>A rejected page also enters discovery if its nearest known example is at least 0.06 away. It joins an existing Study candidate first, then a pending group, if any member is within 0.06. Otherwise it starts a new group. Five similar pages make a group visible in Study.</p>
+          <p>For larger groups, the script chooses five examples. It starts near the group center, adds the pages farthest from those already chosen, then refines the representatives using medoids. I can name a new template, add examples to one I know or dismiss the group. Return Low Confidence puts uncertain pages back in the source folder for another pass.</p>
+        </details>
+      </div>
+      <p class="editorial-thesis editorial-insight"><strong>I wanted to use an open-source OCR model from Hugging Face. Running it locally would keep confidential student records on our machines and save a Document Intelligence charge on every page. I could have grouped the forms broadly and let OCR read them. When that proposal wasn’t adopted, I wrote a rule-based classifier that compares ink patterns and edges. Each example I added took more memory, and when two forms differed by only a few boxes, their scores could get close enough to need a second look.</strong></p>
+    </div>
+  </section>
+    </div>
+    <section class="project-philosophy editorial-surface" id="philosophy" aria-labelledby="philosophy-title">
+    <div class="project-philosophy-inner">
+      <h2 id="philosophy-title">My Insight</h2>
+      <p>Some decisions on this project rested with senior leadership, and I don’t think the overall workflow was ideal. I did my best to carry out the tasks they set for me, and I still see a lot of room to improve the process. One of my strengths is finding the most effective workflow in a real production environment. I write targeted fixes for specific cases so I can automate as much of the work as possible. My ultimate goal is to improve efficiency, and I’m always looking for the right balance between cost, speed, and quality.</p>
+    </div>
+  </section>
+  </main>
+  <footer class="footer editorial-footer">
+    <a class="brand" href="/">Homepage</a>
+    <div class="editorial-footer-links"><a class="nav-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a></div>
+  </footer>
+</body>
+</html>

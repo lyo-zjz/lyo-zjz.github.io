@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"5e086735fbb292d5805e1164416f36d6c19970a3908bd7e49f23c1db91772eed","sourceSha256":"4c4731dd691b42e6214a508593a1e50759f2785641966653896c296543879e16","sourcePngSha256":"98c607cd011acfdb78a68e47871b2c49f40c985c23f75d41783369b1acfd74cd","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(2.638091456 0 0 2.638091456 163.002488872 207.933460075)"><svg x="0" y="0" width="264.58333" height="230.52009" viewBox="0 0 264.58333 230.52009" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-svg32608">
+  <defs id="fg-defs32602">
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath49125">
+      <path d="M 692.697,746 H 866.43 v 54.294 H 692.697 Z" id="fg-path49127" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath49101">
+      <path d="m 706.23,757.475 h 145.453 v 33.224 H 706.23 Z" id="fg-path49103" />
+    </clipPath>
+  </defs>
+  <g id="fg-layer1" transform="translate(0,-66.479907)">
+    <path class="st0" d="M 0,117.17839 C 0,89.452648 22.972809,66.479805 50.698606,66.479805 c 27.725796,0 50.698604,22.972843 50.698604,50.698585 0,27.72583 -22.972808,50.69859 -50.698604,50.69859 C 22.972809,167.87698 0,144.90422 0,117.17839" id="fg-path31" style="fill:#e30613;stroke-width:7.92165661" />
+    <path class="st1" d="m 50.698606,296.99999 c -7.12949,0 -12.674648,-6.33734 -12.674648,-13.46678 V 200.3558 c 0,-7.92162 5.545158,-13.46678 12.674648,-13.46678 80.008734,0 86.346064,-108.526704 201.210084,-108.526704 6.33733,0 12.67464,6.337345 12.67464,13.466868 v 82.385146 c 0,7.9217 -5.54516,13.46687 -12.67464,13.46687 -78.42441,0.79251 -83.1774,109.31879 -201.210084,109.31879" id="fg-path33" style="fill:#164194;stroke-width:7.92165661" />
+  </g>
+</svg></g></g></svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.4","method":"native-adaptive-lettermark-svg-1","rankId":5607,"sourceId":"d3fcc0aa5e1b1c5b6c0a6c508e16121d9a6dc08efc896ae8c5dcb8ea0f9eccd4","generationId":"e84aa43a3cdf017ad1fa955931dff2e87900f726afaa911d5538d93e247084f0","generatedAt":"2026-11-20T08:40:37.620Z","sourceSlot":"symbol.lettermark","surface":"circle","sourceSha256":"731c35fd94057231f67465f651e578e06c93b8d454bd9acd9b8cd7551972dc67","optionsSha256":"4c885dbc96a84292cdcfdb875c868b91463fb3ac5b0dc3bceff77a7fc9b53078","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(5.922398595 0 0 5.922398595 -520.411981816 186.714477209)"><svg x="119.560768127" y="11.599996567" width="109.513954163" height="86.800003052" viewBox="119.560768127 11.599996567 109.513954163 86.800003052" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-_レイヤー_2">
+  
+  <defs>
+    <style>
+      .st0 {
+        fill:#169dad;
+      }
+    </style>
+  </defs>
+  
+  
+  
+  <path class="st0" d="M182.3,97.4c-.2,0-.5-.2-.6-.4l-18.6-33.7c0-.2-.3-.2-.4,0l-18.4,33.7c0,.2-.4.4-.6.4h-22.9c-.2,0-.3-.2-.2-.3l28.4-44c.2-.2.2-.5,0-.7l-25.2-39.5c-.2-.2,0-.3.2-.3h23.7c.2,0,.5.2.6.4l16.2,30.3c0,.2.3.2.4,0l16.6-30.3c0-.2.4-.4.6-.4h21.9c.2,0,.3.2.2.3l-25.5,39.5c-.2.2-.2.5,0,.7l28.2,44c.2.2,0,.3-.2.3h-24.4Z" />
+  
+  <path class="st0" d="M209.2,39.8c0,3,1.4,3.4,3,.9l15.1-23.5c1.7-2.6.5-4.6-2.6-4.6h-10.1c-3,0-5.5,2.5-5.5,5.5v21.7Z" />
+</svg></g></g></svg>

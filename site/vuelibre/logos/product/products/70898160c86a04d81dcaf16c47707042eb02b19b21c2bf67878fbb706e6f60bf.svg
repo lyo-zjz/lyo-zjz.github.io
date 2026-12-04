@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"e5d0ce0881e598de75e756ee6d8539409fde3a8828edf9338d0f04e7f5357143","sourceSha256":"a8de80978ec409ff2afb3ad254ecec6e0bb5e1bf76b37db28f53fc73a328440c","acceptedPngSha256":"db06147f361209107810cf2f90f4e86c1cd6dd4733e65143983c7c9e587bfb61","manufactureRunId":"70ef7e78af1cfebfaaef6538b1d1cb2aaebb8129586adc3ca50501f74d4d667d"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="rgb(255,170,85)"/><g transform="matrix(6.02315585 0 0 6.02315585 -50.662130983 -48.677006501)"><svg x="0" y="0" width="186" height="186" viewBox="0 0 186 186" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><svg width="186" height="186" viewBox="0 0 186 186" fill="none">
+<g clip-path="url(#clip0_67_234)">
+<path d="M141.317 50H75.1962C71.4996 50 68.5055 53.0258 68.5055 56.7616V71.333C68.5055 75.0689 65.5114 78.0947 61.8148 78.0947H45.6902C41.9936 78.0947 38.9995 81.1206 38.9995 84.8564V129.238C38.9995 132.974 41.9936 136 45.6902 136H112.004C115.7 136 118.694 132.974 118.694 129.238V114.667C118.694 110.931 121.688 107.905 125.385 107.905H141.309C145.005 107.905 148 104.879 148 101.144V56.7616C148 53.0258 145.005 50 141.309 50H141.317ZM116.185 104.524C116.185 106.392 114.688 107.905 112.84 107.905H74.1592C72.3109 107.905 70.8138 106.392 70.8138 104.524V81.4671C70.8138 79.5992 72.3109 78.0863 74.1592 78.0863H112.84C114.688 78.0863 116.185 79.5992 116.185 81.4671V104.524Z" fill="#312E56" />
+</g>
+<defs>
+<clipPath id="fg-SvgjsClipPath1005">
+<rect width="186" height="186" fill="white" />
+</clipPath>
+</defs>
+</svg><style> :root { filter: none; } 
+
+</style></svg></g></g></svg>

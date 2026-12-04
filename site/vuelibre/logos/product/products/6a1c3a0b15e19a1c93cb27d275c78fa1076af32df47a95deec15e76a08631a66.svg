@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"0763e279d62c2522c645fd5bc16ad242552e2b3f3b8b856dbab7aa3b9235e380","sourceSha256":"117f37b769bb7273a56e23c50490ccc5af39febff300daa0bd1ed47c48c1fe32","acceptedPngSha256":"4fbce1a8e9d3327cb7c13fd6cc4ffb7218f3f2744b53f43243ef0d62f703244b","manufactureRunId":"f454a45c3e3b59650702c892678657100766e9a39d05943c0c206705d17e4105","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(20.850148517 0 0 20.850148517 72.246850284 6.071146245)"><svg x="-3.46505207" y="-0.29118" width="49.11236" height="49.11236" viewBox="-3.46505207 -0.29118 49.11236 49.11236" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><rect x="-3.4650520703125025" y="-0.29118000000000066" width="49.11236" height="49.11236" fill="#1060C1" /></svg></g><g transform="matrix(15.657042858 0 0 15.657042858 183.213971036 83.020520006)"><svg x="-3.46505207" y="-0.29118" width="49.11236" height="49.11236" viewBox="-3.46505207 -0.29118 49.11236 49.11236" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Layer_1" style="enable-background:new 0 0 227.94 48.53;">
+<style type="text/css">
+	.st0{fill:#1060C1;}
+</style>
+<g>
+	<g>
+		</g>
+	<path class="st0" d="M24.29,6.6V3.12c0-1.74-1.43-3.12-3.16-3.12S18,1.43,18,3.12v3.43C7.84,8.07,0,16.8,0,27.36   C0,38.95,9.45,48.4,21.03,48.4s21.03-9.45,21.03-21.03C42.02,16.89,34.31,8.2,24.29,6.6z M21.03,44.56c-9.49,0-17.2-7.71-17.2-17.2   c0-8.42,6.11-15.46,14.17-16.89v3.74c0,1.02,0.49,1.96,1.25,2.54v3.16h-7.09c-0.8,0-1.56,0.4-2.01,1.11   c-0.4,0.71-0.45,1.56-0.04,2.27l8.96,17.07c0.4,0.76,1.2,1.25,2.05,1.25c0.89,0,1.65-0.49,2.05-1.25l8.96-17.07   c0.36-0.71,0.36-1.6-0.09-2.27c-0.4-0.67-1.16-1.11-1.96-1.11h-7.09v-3.16c0.8-0.58,1.29-1.52,1.29-2.54v-3.74   c7.93,1.56,13.9,8.56,13.9,16.89C38.19,36.85,30.48,44.56,21.03,44.56z" style="fill:#FFFFFF !important;fill-opacity:1 !important;" />
+</g>
+</svg></g></g></svg>

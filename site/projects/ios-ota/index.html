@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Install signed iOS builds, exercise real UI interactions, and collect live diagnostics through one paired macOS bridge.">
+  <title>Junze - Projects - iOS OTA</title>
+  <link rel="canonical" href="https://lyo-zjz.github.io/projects/ios-ota/">
+  <link rel="icon" href="/project-homepage/favicon.svg?ui=670d323b81723abcae6d" type="image/svg+xml">
+  <link rel="preload" href="/project-homepage/openai-sans-v2-medium.woff2?v=eedca9d3e2e3" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/project-homepage/openai-sans-v2-semibold.woff2?v=fee91812b249" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/project-homepage/detail.css?ui=670d323b81723abcae6d">
+  <link rel="stylesheet" href="/project-homepage/wave-one-detail.css?ui=670d323b81723abcae6d">
+  <script type="module" src="/project-homepage/wave-one-detail.mjs?ui=670d323b81723abcae6d"></script>
+  <meta name="zjz-homepage-ui-revision" content="670d323b81723abcae6d">
+</head>
+<body class="editorial-page wave-one-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="top-bar" aria-label="Sections">
+    <div class="top-bar-glass-mask" aria-hidden="true"><div class="top-bar-glass"></div></div>
+    <div class="top-bar-group">
+      <a href="#overview"><span class="top-bar-label"><span>Overview</span><span aria-hidden="true">Overview</span></span></a>
+      <a href="#architecture"><span class="top-bar-label"><span>Architecture</span><span aria-hidden="true">Architecture</span></span></a>
+    </div>
+    <div class="top-bar-group">
+      <a href="#systems"><span class="top-bar-label"><span>Systems</span><span aria-hidden="true">Systems</span></span></a>
+      <a href="#philosophy"><span class="top-bar-label"><span>Insight</span><span aria-hidden="true">Insight</span></span></a>
+    </div>
+  </nav>
+  <main id="main">
+    <section class="editorial-hero editorial-surface" aria-labelledby="project-name">
+      <div class="editorial-container">
+        <nav class="editorial-breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Homepage</a><span aria-hidden="true">/</span>
+          <a href="/projects/">Projects</a><span aria-hidden="true">/</span>
+          <span aria-current="page">iOS OTA</span>
+        </nav>
+        <div class="editorial-title-lockup">
+          
+          <h1 id="project-name">iOS OTA</h1>
+        </div>
+        <p class="editorial-hero-lead">Install signed iOS builds, exercise real UI interactions, and collect live diagnostics through one paired macOS bridge.</p>
+        <div class="editorial-hero-actions">
+          <a class="editorial-btn editorial-btn-primary" href="#architecture">Inspect architecture <span aria-hidden="true">↓</span></a>
+          <a class="editorial-btn editorial-btn-secondary" href="#systems">Explore systems <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="editorial-section editorial-band-tinted editorial-surface" id="overview" aria-labelledby="overview-title">
+      <div class="editorial-container editorial-editorial-grid">
+        <div><p class="editorial-eyebrow">01 · Motivation</p><h2 class="editorial-section-title" id="overview-title">A persistent bridge for install, control and debugging</h2></div>
+        <div class="editorial-editorial-body">
+          <ul class="editorial-bullets"><li>A signed build on the Mac still needs proof of the version installed on the phone.</li><li>A successful installation says little about a real tap, swipe or scroll.</li><li>Process memory, CPU samples and device-wide frame events have different scopes and coverage.</li></ul>
+          <p class="editorial-thesis"><strong>Use one verified device session, then ask each device service for evidence specific to its operation.</strong></p></div>
+      </div>
+    </section>
+    <section class="editorial-section editorial-surface" id="architecture" aria-labelledby="architecture-title">
+      <div class="editorial-container editorial-section-header">
+        <div><p class="editorial-eyebrow">02 · System Architecture</p><h2 class="editorial-section-title" id="architecture-title">Three workflows through one verified device session</h2></div>
+      </div>
+      
+      <div data-diagram-track>
+    <div data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="iOS OTA architecture">
+      <img class="flowchart-image" src="/project-homepage/project-ios-ota-architecture.svg?v=0db72caba32a" width="2120" height="860"
+        alt="Three inputs converge on the macOS bridge. Follow the solid requests to the paired phone and the dashed replies back to installation receipts, XCTest artifacts and diagnostic summaries." draggable="false" decoding="async">
+    </div>
+  </div>
+      <div class="editorial-container"><div class="editorial-arch-footnotes">
+        <div><strong>One session owner</strong><p>A per-user daemon owns RemotePairing and serializes app lifecycle operations.</p></div><div><strong>Control evidence</strong><p>Signed XCTest methods generate per-case outcomes and can attach original PNG frames.</p></div><div><strong>Metric scope</strong><p>CPU and footprint are tied to a PID. FPS and network observations describe the device.</p></div>
+      </div></div>
+    </section>
+    <div id="systems" class="editorial-parts-root">
+      
+      <section class="editorial-section editorial-surface editorial-band-tinted" aria-labelledby="system-0">
+        <div class="editorial-container">
+          <div class="editorial-section-header">
+            <div>
+              <p class="editorial-eyebrow">01 · Remote installation</p>
+              <h2 class="editorial-section-title" id="system-0">Check the identity the phone actually reports</h2>
+            </div>
+          </div>
+          
+          
+          
+        </div>
+        <div class="wave-one-demo"><video data-src="/project-homepage/project-ios-ota.mp4?v=2ac3340dc6df" data-hd="/project-homepage/project-ios-ota-1080p.mp4?v=24ac37ffac90" data-av1="/project-homepage/project-ios-ota-1080p-av1.mp4?v=434485f931b8"
+    poster="/project-homepage/project-ios-ota.webp?v=4b28e17e80c5" width="1280" height="720" muted loop playsinline preload="none" aria-label="iOS OTA recorded demo"></video></div>
+      </section>
+      <section class="editorial-section editorial-surface" aria-labelledby="system-1">
+        <div class="editorial-container">
+          <div class="editorial-section-header">
+            <div>
+              <p class="editorial-eyebrow">02 · Remote control</p>
+              <h2 class="editorial-section-title" id="system-1">Run signed XCTest interactions on the paired phone</h2>
+            </div>
+          </div>
+          
+          <div class="editorial-specs">
+    <div role="tablist" aria-label="Technical specifications" class="editorial-tablist">
+      <button role="tab" type="button" id="spec-tab-0" aria-selected="true" tabindex="0" aria-controls="spec-panel-0">Remote installation</button><button role="tab" type="button" id="spec-tab-1" aria-selected="false" tabindex="-1" aria-controls="spec-panel-1">Remote control</button><button role="tab" type="button" id="spec-tab-2" aria-selected="false" tabindex="-1" aria-controls="spec-panel-2">Live debugging</button>
+    </div>
+    <div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-0" aria-labelledby="spec-tab-0" >
+      <dl><div><dt>Admission</dt><dd>An owner-only Unix socket accepts CLI requests for the configured device.</dd></div><div><dt>Installation</dt><dd>Stage the signed output and invoke InstallationProxy.</dd></div><div><dt>Acceptance</dt><dd>Read back the requested bundle identifier, version and build.</dd></div></dl>
+    </div><div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-1" aria-labelledby="spec-tab-1" hidden>
+      <dl><div><dt>Selection</dt><dd>Run individual methods, an installed test bundle or an Xcode-generated plan.</dd></div><div><dt>Input ownership</dt><dd>The native XCTest runner executes scoped taps, swipes and scrolls.</dd></div><div><dt>Artifacts</dt><dd>Collect case outcomes, original PNG attachments and JSON or JUnit reports.</dd></div></dl>
+    </div><div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-2" aria-labelledby="spec-tab-2" hidden>
+      <dl><div><dt>Process observations</dt><dd>Resolve the bundle to a running PID on the same Instruments connection.</dd></div><div><dt>Device observations</dt><dd>FPS and network events have device scope.</dd></div><div><dt>Coverage</dt><dd>Bounded JSON lines carry observations. The summary includes sample count, elapsed coverage and drops.</dd></div></dl>
+    </div>
+  </div>
+          
+        </div>
+        
+      </section>
+      <section class="editorial-section editorial-surface editorial-band-tinted" aria-labelledby="system-2">
+        <div class="editorial-container">
+          <div class="editorial-section-header">
+            <div>
+              <p class="editorial-eyebrow">03 · Live debugging</p>
+              <h2 class="editorial-section-title" id="system-2">Inspect the running app or sample device metrics</h2>
+            </div>
+          </div>
+          
+          
+          <div class="editorial-highlights"><article><h3>Device-side identity</h3><p>Readback distinguishes the installed build from the one requested.</p></article><article><h3>Scoped interaction</h3><p>A signed test run owns the gestures it executes.</p></article><article><h3>Warm-up handling</h3><p>An initial process observation can report memory before a usable CPU sample.</p></article><article><h3>Independent service lifetime</h3><p>Closing a sampling stream preserves the outer paired session.</p></article></div>
+        </div>
+        
+      </section>
+    </div>
+    <section class="project-philosophy editorial-surface" id="philosophy" aria-labelledby="philosophy-title">
+    <div class="project-philosophy-inner">
+      <h2 id="philosophy-title">My Insight</h2>
+      <p>An install receipt proves installed identity, a test report records what ran, and a trace records what the device actually reported.</p>
+    </div>
+  </section>
+  </main>
+  <footer class="footer editorial-footer">
+    <a class="brand" href="/">Homepage</a>
+    <div class="editorial-footer-links"><a class="nav-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a></div>
+  </footer>
+</body>
+</html>

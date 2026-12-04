@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"ee172318c4110c4d6daa5c79376f2bad8d06775e360588095680c15e761ee419","sourceSha256":"cd8eb10965b81e1d29a0579546831704b50c38cd0099695823dafdc89b46c85a","acceptedPngSha256":"dcda8c7acb09d2e3a58cfd207585a955ca7b5e08ef132666d9c71df717512f5d","manufactureRunId":"c12e8ae0d6b45f3ab461344260f83eb3c0b41bcb83511100aea2a40a86a09354","vectorGeometry":{"converted":[],"retained":[{"id":"fg-mask-2","reason":"object-bounding-box mask"},{"id":"fg-mask-4","reason":"object-bounding-box mask"}]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z" /></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(15.083871673 0 0 15.083871673 -1442.438653149 130.013539712)"><svg x="100.469173584" y="-3.732274857" width="58.204490356" height="58.112880402" viewBox="100.469173584 -3.732274857 58.204490356 58.112880402" preserveAspectRatio="none">
+    <defs>
+        <polygon id="fg-path-1" points="0 0.403908599 233.725973 0.403908599 233.725973 50.4885748 0 50.4885748" />
+        <polyline id="fg-path-3" points="0 0.403908599 233.725973 0.403908599 233.725973 50.4885748 0 50.4885748" />
+    </defs>
+    <g id="fg-Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="fg-Artboard" transform="translate(-709.000000, -24.000000)">
+            <g id="fg-haber7-logo" transform="translate(709.000000, 23.000000)">
+                <g id="fg-Group-3">
+                    <g id="fg-Fill-1-Clipped">
+                        <mask id="fg-mask-2" fill="white">
+                            <use xlink:href="#fg-path-1" />
+                        </mask>
+                        <g id="fg-path-1" />
+                        
+                    </g>
+                </g>
+                
+                
+                
+                
+                
+                
+                
+                <g id="fg-Group-20" transform="translate(0.000000, 0.877747)">
+                    <g id="fg-Fill-18-Clipped">
+                        <mask id="fg-mask-4" fill="white">
+                            <use xlink:href="#fg-path-3" />
+                        </mask>
+                        <g id="fg-path-3" />
+                        <path d="M129.570946,0.404084211 C115.715683,0.404084211 104.483243,11.6169381 104.483243,25.4464174 C104.483243,39.2767746 115.715683,50.4887504 129.570946,50.4887504 C143.427089,50.4887504 154.659529,39.2767746 154.659529,25.4464174 C154.659529,11.6169381 143.427089,0.404084211 129.570946,0.404084211" id="fg-Fill-18" fill="#DA2027" fill-rule="nonzero" mask="url(#fg-mask-4)" />
+                    </g>
+                </g>
+                <path d="M142.659068,16.6283023 L142.658188,16.6296195 C135.765744,23.4890412 131.501402,32.9786982 131.501402,43.4614434 C131.501402,43.6950079 131.504041,43.9272553 131.508,44.1590638 L131.501402,44.1766249 L128.529778,44.1766249 L124.19638,44.1766249 L124.1955,44.1766249 L124.149316,44.175747 C124.117647,43.5439811 124.130402,42.906508 124.149316,42.2677178 C124.443135,32.0347812 128.247835,23.2598669 134.535485,16.4983492 L116.951177,16.4983492 L116.951177,9.82639377 L142.659068,9.82639377 L142.659068,16.6283023 Z" id="fg-Fill-21" fill="#FEFEFE" fill-rule="nonzero" />
+            </g>
+        </g>
+    </g>
+</svg></g></g></svg>

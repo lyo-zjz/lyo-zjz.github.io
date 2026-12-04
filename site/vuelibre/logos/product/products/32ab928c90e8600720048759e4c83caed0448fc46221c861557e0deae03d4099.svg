@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"ec0e3c02689c96307aa7a7453d3437cd575e9dcc28d3b171c85ff120e4d01e54","sourceSha256":"79c1fd0c54b59b70ad2cecc3d35271f84ba645f5acdda5e8fa4826a847bd2d35","sourcePngSha256":"d94582dd91e2ba0d04c40641687f8c3667ef9eb8ae833e94648f35bdf5d20f46","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(6.703632268 0 0 6.703632268 163.152534686 235.116835431)"><svg x="0" y="0" width="105" height="94" viewBox="0 0 105 94" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    
+    <defs />
+    <g id="fg-Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="fg-supergraphic-delta-mark-nav-XXL-1440+">
+            <g id="fg-supergraphic-delta-mark" transform="translate(67.000000, 24.000000) rotate(57.000000) translate(-67.000000, -24.000000) translate(12.000000, -20.000000)">
+                <polygon id="fg-Fill-3" fill="#CF0A2C" transform="translate(65.664531, 76.352262) scale(-1, 1) translate(-65.664531, -76.352262) " points="53.446124 78.5343477 65.1391195 86.4415504 77.8829375 87.7045246 77.3290615 65 75.7961978 65.2124034" />
+                <polygon id="fg-Path" fill="#CF0A2C" transform="translate(59.935231, 29.057928) scale(-1, 1) translate(-59.935231, -29.057928) " points="64.6413006 1 48 46.9817041 71.8704625 57.1158553" />
+                <polygon id="fg-Path" fill="#8B2332" points="54.8676308 53.9482429 105.707149 78.4769761 54.8676308 0.00143191671" />
+                <polygon id="fg-Path" fill="#8B2332" points="54.8676308 87.8508235 109.736691 87.8508235 54.8676308 64.6160224" />
+                <polygon id="fg-Fill-2" fill="#CF0A2C" points="54.8676308 -0.000130174246 4.01772094 78.4767157 54.8676308 53.9479826" />
+                <polygon id="fg-Fill-3" fill="#CF0A2C" points="1.63424829e-13 87.8510839 54.8677607 87.8510839 54.8677607 64.6162827" />
+            </g>
+        </g>
+    </g>
+</svg></g></g></svg>

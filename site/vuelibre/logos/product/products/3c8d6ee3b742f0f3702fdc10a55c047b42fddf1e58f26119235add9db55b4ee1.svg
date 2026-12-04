@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.0","generatedAt":"2026-11-11T08:08:50.460Z","generationId":"4a517807a44749979eaaf88a5132ddf483cddac617ed468840b9f00f11f1cc76","method":"native-svg-final-output-fit-1","optionsSha256":"2c6d3d6388ab37b1c4b6371eee52e83dd13a29c991debbeeeefb063e26929e21","protocol":"workspace-svg-only-v1","rankId":637,"sourceId":"c7e6d05114a4b18ae5657052174976cac731989f9acaa6fa910d7d453740a254","sourceSha256":"6ce4dc0eb4f59339e2e83ff0d929c612aedc3330641d2573775c30867f19e3b6","sourceSlot":"emblem","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(4.283645931 0 0 4.283645931 208.584746937 147.067673168)"><svg x="0" y="0" width="143" height="170.08" viewBox="0 0 143 170.08" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-Ebene_1" data-name="Ebene 1">
+  <defs>
+    <style>
+      .cls-1 {
+        fill:#008bd0;
+      }
+
+      .cls-2 {
+        fill:#fff;
+      }
+    </style>
+  </defs>
+  <g>
+    
+    <path class="cls-1" d="M138.57,11.74A22.84,22.84,0,0,0,119.36,0H23.2A23.27,23.27,0,0,0,3,11.74,22.62,22.62,0,0,0,0,23v74.9a22.84,22.84,0,0,0,3,11.39A23.07,23.07,0,0,0,23,121l56.34.1,40,31.53,19.21,15.13,3,2.37V23.23a23.05,23.05,0,0,0-3-11.49" transform="translate(0 0)" />
+    <path class="cls-2" d="M124.35,127.37V22.17a8.14,8.14,0,0,0-5-7.53,8.24,8.24,0,0,0-3.1-.61H105a7.13,7.13,0,0,0-6,3.22C97.12,20,80.45,44.89,73.65,55.05h0l-.09.15c-.13.2-.27.32-.39.5a3.14,3.14,0,0,1-4.77,0l-.4-.53-.08-.13h0L42.59,17.25a7.14,7.14,0,0,0-6-3.22H24.5a7.3,7.3,0,0,0-7.3,7.3V98.8a8.57,8.57,0,0,0,8.36,8.56l0,0h4.75l0,0a7.77,7.77,0,0,0,1-.08,7.12,7.12,0,0,0,3.55-1.34,8.54,8.54,0,0,0,3.83-7.14V53.2h0a.78.78,0,0,1,.79-.78.89.89,0,0,1,.68.34L68.38,93h0a3.14,3.14,0,0,0,5.17.32l.22-.32,28.33-40.34a.62.62,0,0,1,.45-.19.73.73,0,0,1,.72.58v62.88a3.15,3.15,0,0,0,.91,2.21l.56.45,14.55,11.61.19.16s0,0,0,0a3.2,3.2,0,0,0,1.71.5,3.14,3.14,0,0,0,3.13-2.89,2.48,2.48,0,0,0,0-.27,2.3,2.3,0,0,0,0-.26" transform="translate(0 0)" />
+    
+  </g>
+</svg></g></g></svg>

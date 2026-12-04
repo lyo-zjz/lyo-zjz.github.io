@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"02feb7299d14799f7caa8f8ffc7a3f4de2f86a8615f1456ae1e575192f28db92","sourceSha256":"7316990808222936e8d2611a116faa1de70f2da22ccb708b73ab4770749739f2","sourcePngSha256":"e83bc5f91b9f8e4c118d8107726280cd67a4b7646b43b8607e3214ef415e6b85","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(4.635008017 0 0 4.635008017 137.537702303 -413.588164515)"><svg x="-1" y="147" width="163.58" height="94.89" viewBox="-1 147 163.58 94.89" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Calque_1" class="icon-logo">
+  <defs>
+    <style>
+      .cls-1 {
+        fill:#c6c6c6;
+      }
+
+      .cls-1, .cls-2 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill:#008bd2;
+      }
+    </style>
+  </defs>
+  
+  
+  
+  
+  
+  <polygon class="cls-1" points="0 239.65 136.42 239.65 68.21 148.14 0 239.65" />
+  <polyline class="cls-2" points="161.58 240.03 111.15 172.37 60.72 240.03" />
+</svg></g></g></svg>

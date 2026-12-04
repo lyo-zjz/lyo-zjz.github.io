@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4681" height="1303" viewBox="0 0 4681 1303"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.6","method":"native-brand-rectangle-svg-1","rankId":1351576,"sourceId":"2a8bc3e0bf153cac01fefe1412b73552d6f49b8eb2401b20fb0e496789741a29","generationId":"2b0fd1052191689d2fd1e282f22c274d53e69a8698d3a9095de8b8d10fab03fd","generatedAt":"2026-12-01T21:47:06.383Z","sourceSlot":"lockup.horizontal","surface":"rectangle","sourceSha256":"47980f106584ab7263871ea573816f53a6824ceabd29de31b99d90d81916c2ee","optionsSha256":"e58f3a2d6013966ef022f9d3fd73568d49e1a4ab36ba212ad3d143da6f63abe5","field":{"colour":"#090B0C","evidence":"Official CSS https://beeapi.ai/assets/index-DQzOumKi.css carries --background:#090b0c on the landing stylesheet. SHA 7e743a616bc12e2f3526be4e997088f02f08e55fc7aa422f05ef6a5671d0764b","sourceSha256":"47980f106584ab7263871ea573816f53a6824ceabd29de31b99d90d81916c2ee","foregroundSvgSha256":"427f6f107151626312a295cbca020ac2190ede45d93aac87d65bc839dff6e29a","foregroundReceiptSha256":"f1b0bc9431f121b3b6c4d7f270d3d6111c7e92239470f12feb6e8e467e2cae67","measurementLayer":"foreground"},"vectorGeometry":{"converted":[],"retained":[]}}</metadata><rect width="4681" height="1303" fill="#090B0C"/><g transform="matrix(1 0 0 1 0 0)"><svg x="0" y="0" width="4681" height="1303" viewBox="0 0 4681 1303" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><g transform="matrix(48.709786087 0 0 48.709786087 -196.620801941 -137.75026393)"><svg x="0" y="0" width="107.71875" height="32.40625" viewBox="0 0 107.71875 32.40625" preserveAspectRatio="none">
+  <g transform="translate(0 0.1875)">
+    <path d="M16 5.5 L25.09 10.75 L25.09 21.25 L16 26.5 L6.91 21.25 L6.91 10.75 Z" fill="#F5B301" />
+  </g>
+  <g transform="matrix(21.6,0,0,-21.6,31.824375,24)" fill="#F5B301">
+    <g>
+      <path transform="matrix(.00048828127,0,0,-.00048828127,0,0)" d="M120 0H759C1067 0 1258-158 1258-411V-413C1258-602 1113-744 912-759V-765C1071-786 1191-921 1191-1079V-1081C1191-1303 1020-1443 748-1443H120V0ZM670-1219C811-1219 894-1153 894-1038V-1036C894-911 803-840 633-840H422V-1219H670ZM669-635C854-635 950-564 950-432V-430C950-296 855-225 682-225H422V-635H669Z" />
+    </g>
+  </g>
+  <g transform="matrix(21.6,0,0,-21.6,44.668783,24)" fill="#F5B301">
+    <g>
+      <path transform="matrix(.00048828127,0,0,-.00048828127,0,0)" d="M583 22C889 22 1037-159 1070-317L1073-328H805L803-322C782-262 709-196 589-196 440-196 347-296 344-467H1082V-557C1082-881 885-1094 571-1094 257-1094 56-876 56-535V-534C56-191 255 22 583 22ZM576-876C697-876 784-799 802-651H347C366-796 456-876 576-876Z" />
+    </g>
+  </g>
+  <g transform="matrix(21.6,0,0,-21.6,55.688585,24)" fill="#F5B301">
+    <g>
+      <path transform="matrix(.00048828127,0,0,-.00048828127,0,0)" d="M583 22C889 22 1037-159 1070-317L1073-328H805L803-322C782-262 709-196 589-196 440-196 347-296 344-467H1082V-557C1082-881 885-1094 571-1094 257-1094 56-876 56-535V-534C56-191 255 22 583 22ZM576-876C697-876 784-799 802-651H347C366-796 456-876 576-876Z" />
+    </g>
+  </g>
+  <g transform="matrix(21.6,0,0,-21.6,66.444724,24)" fill="#F5B301">
+    <g>
+      <path transform="matrix(.00048828127,0,0,-.00048828127,0,0)" d="M28 0H345L454-350H964L1073 0H1390L887-1443H532L28 0ZM706-1163H712L894-576H524L706-1163Z" />
+    </g>
+  </g>
+  <g transform="matrix(21.6,0,0,-21.6,80.428195,24)" fill="#F5B301">
+    <g>
+      <path transform="matrix(.00048828127,0,0,-.00048828127,0,0)" d="M120 0H422V-455H700C1004-455 1207-651 1207-948V-950C1207-1247 1004-1443 700-1443H120V0ZM626-1204C799-1204 901-1113 901-949V-947C901-783 799-691 626-691H422V-1204H626Z" />
+    </g>
+  </g>
+  <g transform="matrix(21.6,0,0,-21.6,92.797995,24)" fill="#F5B301">
+    <g>
+      <path transform="matrix(.00048828127,0,0,-.00048828127,0,0)" d="M120 0H422V-1443H120V0Z" />
+    </g>
+  </g>
+</svg></g></svg></g></svg>

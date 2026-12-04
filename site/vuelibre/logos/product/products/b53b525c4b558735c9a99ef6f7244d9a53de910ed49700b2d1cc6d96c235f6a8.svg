@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"4956e6b83ce31f358512a9333599a86dc8617b47a796da32ba40d43f601802c0","sourceSha256":"4b5b420936b1f78412ee924ba45ce5c71d6313c3da37079c477170aff5f71468","sourcePngSha256":"8f34b110b82341371b7958a7bac80bba03df9140b9b3047bdeddab8c20c821dc","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(6.930231536 0 0 6.930231536 166.821223278 217.236786179)"><svg x="-1" y="-12.314999" width="106.809998" height="106.809998" viewBox="-1 -12.314999 106.809998 106.809998" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Layer_1" data-name="Layer 1"><defs>
+    <style>
+      .cls-1 {
+        fill:#007ac2;
+        stroke:#007ac2;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        stroke-miterlimit: 3.86;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5 {
+        fill-rule: evenodd;
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill:#ffd520;
+        stroke:#ffd520;
+      }
+
+      .cls-3 {
+        fill:#e03a3e;
+        stroke:#e03a3e;
+      }
+
+      .cls-4 {
+        fill:#009c7d;
+        stroke:#009c7d;
+      }
+
+      .cls-5 {
+        fill:#fff;
+      }
+    </style>
+  </defs><g>
+    <polygon class="cls-4" points="41.27 22.44 44.06 0 61.86 17.18 41.27 22.44 41.27 22.44" />
+    <polygon class="cls-1" points="45.39 47.33 48.67 28.54 104.81 14.44 61.72 43.33 80.58 76.5 45.39 47.33 45.39 47.33" />
+    <polygon class="cls-3" points="26.81 38.78 0 21.04 40.36 29.24 38.61 42.98 7.96 77.97 26.81 38.78 26.81 38.78" />
+    <polygon class="cls-2" points="18.57 69.77 45.52 52.87 81.41 82.18 44.27 63.74 18.57 69.77 18.57 69.77" />
+  </g></svg></g></g></svg>

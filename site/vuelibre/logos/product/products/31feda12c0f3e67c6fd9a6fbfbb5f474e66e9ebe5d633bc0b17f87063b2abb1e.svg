@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3142" height="1303" viewBox="0 0 3142 1303"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"4bba3778a5d643e7271cb36dcff0909844bf00494b7f7241bc28d224367cd6a1","sourceSha256":"b5b9e4754646041700af4453b2ca8f61324008bfa9ee4794b444eb4508ccf7b6","sourcePngSha256":"a314ac07d7fbe0757f649b16ced67f9132796ab5abedd068185ca51c9cb513b1","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><rect width="3142" height="1303" fill="#1767CE"/><g transform="matrix(2.357401725 0 0 2.357401725 -362.717978148 -341.639009557)"><svg x="-131.318398438" y="-132.928398452" width="1904.116777344" height="1115.866777344" viewBox="-131.318398438 -132.928398452 1904.116777344 1115.866777344" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Slab_core_blue_600" data-name="Slab core blue 600">
+  <defs>
+    <style>
+      .cls-1 {
+        fill:#1767ce;
+      }
+
+      .cls-1, .cls-2 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill:#fff;
+      }
+    </style>
+  </defs>
+  
+  <path class="cls-2" d="M212.78,212.79h149.09v425.49h-149.09V212.79ZM638.12,638.29h149.15V212.79h-149.15v425.49ZM974.26,638.29h149.16V212.79h-149.16v425.49ZM880.76,203.95c-46.51,0-84.14,37.99-84.14,84.82s37.63,84.82,84.14,84.82,84.21-38.01,84.21-84.82-37.73-84.82-84.21-84.82ZM1309.88,445.35c-8.87-15.18-9.35-24.5-.77-39.07l118.21-193.49h-163.93s-98.61,160.95-112.01,183.36c-13.4,22.33-12.87,36.28.55,59.22,13.41,22.96,111.46,182.91,111.46,182.91h163.93s-116.05-190.58-117.44-192.94ZM548.94,281.03c-7.61-38.89-41.73-68.23-82.61-68.23h-95.77l96.15,425.49h162.25l-80.01-357.26Z" />
+</svg></g></svg>

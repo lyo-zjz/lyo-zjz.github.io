@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"768c86adb8ab329bea11abf35395e7442600b777673367818830c47e4c20e49b","sourceSha256":"70e1ac4fca5cab3f8fe42d7c3e037dc808aa7230c7b353a41f13d22d3e36d150","acceptedPngSha256":"727a8eb82d2116617fb8fdfa318763d6d4660d8c0eb37ca6b9e692cd251c708b","manufactureRunId":"5d9ed1acb80870a7ef51d0a1d10f6e7ac3200863554982fd4493556c5c9fdb83","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="rgb(100.00000000%,50.58823529%,43.92156863%)"/><g transform="matrix(5.324997953 0 0 5.324997953 -20.999795344 -22.339882336)"><svg x="0" y="0" width="200" height="200" viewBox="0 0 200 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+<g clip-path="url(#fg-clip0_1307_213)">
+<path d="M100 138.744C129.819 138.744 154 114.563 154 84.7441C154 54.9253 129.819 30.7441 100 30.7441C70.1812 30.7441 46 54.9253 46 84.7441C46 114.563 70.1812 138.744 100 138.744Z" fill="#010110" />
+<path d="M100 170.14C120.38 170.14 136.904 166.662 136.904 162.396C136.904 158.13 120.39 154.653 100 154.653C79.6096 154.653 63.0964 158.13 63.0964 162.396C63.0964 166.662 79.6096 170.14 100 170.14Z" fill="#010110" />
+</g>
+<defs>
+<clipPath id="fg-clip0_1307_213">
+<rect width="108" height="139.396" fill="white" transform="translate(46 30.7441)" />
+</clipPath>
+</defs>
+</svg></g></g></svg>

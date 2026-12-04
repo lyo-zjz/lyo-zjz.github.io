@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"dc0d807c80f3b7d41d37c2b9f0d04a4ce2fdc94448792d7ef7b649bd47b4a24e","sourceSha256":"4b861479d55f66c4d706ea5d07e4ac76c6fcd53403dad751474872eb39a744b0","acceptedPngSha256":"95540f9dc5f1a51bfa65394f7b905322a7c429fa39118dfd24295f30ab73a492","manufactureRunId":"04dcd1512dfc05db2371fa5560e466ada7abff8421a932e414e98e50ddae55a5","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(42.144856425 0 0 42.144856425 228.749288014 136.94229194)"><svg x="0" y="0" width="13.5" height="18" viewBox="0 0 13.5 18" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Layer_1">
+  
+  <defs>
+    <style>
+      .st0 {
+        fill: none;
+      }
+
+      .st1 {
+        fill: #6b4fe8;
+      }
+
+      .st2 {
+        clip-path: url(#fg-clippath);
+      }
+    </style>
+    <clipPath id="fg-clippath">
+      <rect class="st0" width="50.71" height="17.74" />
+    </clipPath>
+  </defs>
+  <g class="st2">
+    <g>
+      
+      
+      
+      
+      
+      
+      
+      
+      <path class="st1" d="M5.18,10.38l2.36.49c1.47.3,2.03.82,2.03,1.73,0,1.24-.98,1.83-2.73,1.83-1.87,0-2.85-.66-3.01-2.01h-1.35c.28,2.34,2.01,3.19,4.34,3.19s4.11-.89,4.11-3.07c0-1.8-1.19-2.53-3.01-2.9l-2.48-.52c-2.59-.54-3.71-1.83-3.71-3.96C1.73,2.7,3.36,1.15,6.66,1.15c2.59,0,4.37,1.08,4.98,3.09l-.47.56c.05.22.09.44.12.66h1.91C12.94,2.21,10.7-.02,6.66-.02,3.01-.02.38,1.67.38,5.16c0,3.07,1.85,4.61,4.81,5.22" />
+      
+      <path class="st1" d="M8.66,7.41l-2.55-.52c-1.4-.28-1.91-.87-1.91-1.83,0-1.08.91-1.73,2.45-1.73s2.55.73,2.71,2.13h1.35c-.21-2.32-1.99-3.3-4.06-3.3s-3.81.89-3.81,2.97c0,1.69,1.07,2.6,2.97,3l2.48.51c2.48.51,3.76,1.59,3.76,3.77,0,2.58-1.94,4.19-5.3,4.19-2.55,0-4.48-1.01-5.16-2.97l.47-.56c-.05-.22-.09-.43-.12-.66H0c.16,3.47,2.78,5.36,6.75,5.36s6.66-1.85,6.66-5.39c0-2.88-1.8-4.4-4.74-4.99" />
+      
+      
+      
+    </g>
+  </g>
+</svg></g></g></svg>

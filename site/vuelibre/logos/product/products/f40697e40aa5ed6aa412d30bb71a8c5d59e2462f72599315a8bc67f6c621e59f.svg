@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.4","method":"native-adaptive-pictorial-svg-1","rankId":6683,"sourceId":"0c1adb97189b181411440392ba06ab59013b9849a9201e383e1de711eabbd8cb","generationId":"c65025b0c5314b198a7c0c4020f9ea07e2011cb2cfea5deab88f95772ca9af3f","generatedAt":"2026-11-20T08:47:39.413Z","sourceSlot":"symbol.pictorial","surface":"circle","sourceSha256":"3c22a452cec25fab699193e87ce3e2054b6d199a6196d61d187644d6354918b4","optionsSha256":"2a3bbf159bdeeb83816008e5b29cc32b7327ca2b3a1b3b92e770ed86b1e00f19","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(4.933997099 0 0 4.933997099 65.200366856 -391.994465898)"><svg x="13.603957176" y="106.262672424" width="153.890594482" height="153.890594482" viewBox="13.603957176 106.262672424 153.890594482 153.890594482" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <g id="native-fit-svgRoot" style="" transform="matrix(0.857328, 0, 0, 0.857328, 2.123097, 12.510586)">
+    <g transform="matrix(2.154011, 0, 0, -2.154011, -31.968775, 398.726898)" id="native-fit-g7">
+      
+      
+      
+      
+      
+      
+      
+      <g id="native-fit-q8" class="">
+        <clipPath id="native-fit-clp15" clip-rule="evenodd">
+          <path d="M -266.6,173.9 L 308.8,173.9 L 308.8,-410 L -266.6,-410 L -266.6,173.9 z" id="native-fit-path102" />
+        </clipPath>
+        <g clip-path="url(#native-fit-clp15)" id="native-fit-g104">
+          <clipPath id="native-fit-clp16" clip-rule="nonzero">
+            <path d="M -832.5,164.4 L 300.5,164.4 L 300.5,-401.6 L -832.5,-401.6 L -832.5,164.4 z" id="native-fit-path107" />
+          </clipPath>
+          <g clip-path="url(#native-fit-clp16)" id="native-fit-g109">
+            <path d="M 63.6,133.8 C 47.87,133.8 21.75,124.3 21.75,92.21 C 21.75,69.06 40.15,51.55 63.6,51.55 C 86.16,51.55 103.7,69.65 103.7,92.21 C 103.7,114.8 85.56,133.8 63.6,133.8" class="ps02 ps11" id="native-fit-path111" style="fill:#ee3120;fill-rule:nonzero;stroke:none;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+      </g>
+      <g id="native-fit-q9" class="">
+        <clipPath id="native-fit-clp17" clip-rule="evenodd">
+          <path d="M -266.6,173.9 L 308.8,173.9 L 308.8,-410 L -266.6,-410 L -266.6,173.9 z" id="native-fit-path115" />
+        </clipPath>
+        <g clip-path="url(#native-fit-clp17)" id="native-fit-g117">
+          <clipPath id="native-fit-clp18" clip-rule="nonzero">
+            <path d="M -832.5,164.4 L 300.5,164.4 L 300.5,-401.6 L -832.5,-401.6 L -832.5,164.4 z" id="native-fit-path120" />
+          </clipPath>
+          <g clip-path="url(#native-fit-clp18)" id="native-fit-g122">
+            <path d="M 73.34,68.83 C 81.16,68.83 87.51,75.18 87.51,83.01 C 87.51,90.85 81.16,97.19 73.34,97.19 C 65.5,97.19 59.15,90.85 59.15,83.01 C 59.15,75.18 65.5,68.83 73.34,68.83" class="ps03 ps11" id="native-fit-path124" style="fill:#cccccc;fill-rule:nonzero;stroke:none;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+      </g>
+      <g id="native-fit-q10" class="">
+        <clipPath id="native-fit-clp19" clip-rule="evenodd">
+          <path d="M -266.6,173.9 L 308.8,173.9 L 308.8,-410 L -266.6,-410 L -266.6,173.9 z" id="native-fit-path128" />
+        </clipPath>
+        <g clip-path="url(#native-fit-clp19)" id="native-fit-g130">
+          <clipPath id="native-fit-clp20" clip-rule="nonzero">
+            <path d="M -832.5,164.4 L 300.5,164.4 L 300.5,-401.6 L -832.5,-401.6 L -832.5,164.4 z" id="native-fit-path133" />
+          </clipPath>
+          <g clip-path="url(#native-fit-clp20)" id="native-fit-g135">
+            <path d="M 51.5,92.4 C 57.3,92.4 61.99,97.1 61.99,102.9 C 61.99,108.7 57.3,113.4 51.5,113.4 C 45.71,113.4 41.01,108.7 41.01,102.9 C 41.01,97.1 45.71,92.4 51.5,92.4" class="ps03 ps11" id="native-fit-path137" style="fill:#cccccc;fill-rule:nonzero;stroke:none;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+      </g>
+      <g id="native-fit-q11" class="">
+        <clipPath id="native-fit-clp21" clip-rule="evenodd">
+          <path d="M -266.6,173.9 L 308.8,173.9 L 308.8,-410 L -266.6,-410 L -266.6,173.9 z" id="native-fit-path141" />
+        </clipPath>
+        <g clip-path="url(#native-fit-clp21)" id="native-fit-g143">
+          <clipPath id="native-fit-clp22" clip-rule="nonzero">
+            <path d="M -832.5,164.4 L 300.5,164.4 L 300.5,-401.6 L -832.5,-401.6 L -832.5,164.4 z" id="native-fit-path146" />
+          </clipPath>
+          <g clip-path="url(#native-fit-clp22)" id="native-fit-g148">
+            <path d="M 48.6,92.46 C 54.4,92.46 59.09,97.15 59.09,102.9 C 59.09,108.7 54.4,113.4 48.6,113.4 C 42.81,113.4 38.11,108.7 38.11,102.9 C 38.11,97.15 42.81,92.46 48.6,92.46" class="ps04 ps11" id="native-fit-path150" style="fill:#fbc707;fill-rule:nonzero;stroke:none;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+      </g>
+      <g id="native-fit-q12" class="">
+        <clipPath id="native-fit-clp23" clip-rule="evenodd">
+          <path d="M -266.6,173.9 L 308.8,173.9 L 308.8,-410 L -266.6,-410 L -266.6,173.9 z" id="native-fit-path154" />
+        </clipPath>
+        <g clip-path="url(#native-fit-clp23)" id="native-fit-g156">
+          <clipPath id="native-fit-clp24" clip-rule="nonzero">
+            <path d="M -832.5,164.4 L 300.5,164.4 L 300.5,-401.6 L -832.5,-401.6 L -832.5,164.4 z" id="native-fit-path159" />
+          </clipPath>
+          <g clip-path="url(#native-fit-clp24)" id="native-fit-g161">
+            <path d="M 69.85,69.58 C 77.68,69.58 84.03,75.93 84.03,83.76 C 84.03,91.59 77.68,97.94 69.85,97.94 C 62.02,97.94 55.67,91.59 55.67,83.76 C 55.67,75.93 62.02,69.58 69.85,69.58" class="ps01 ps11" id="native-fit-path163" style="fill:#27439f;fill-rule:nonzero;stroke:none;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+      </g>
+      
+    </g>
+  </g>
+</svg></g></g></svg>

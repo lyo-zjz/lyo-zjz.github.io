@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"234dcfecca1ccfd2867cecd6a6561482ca162c039d614549fa8f1dfe602b1f3e","sourceSha256":"7a2ee2f8c0c665b2894e49d4286e798a9abace7706db6988eb5c8cea65f4ff9c","sourcePngSha256":"358cd565d9f9f0415d78d6670e7419065d85fca8e87f3c35ba6d7ff78cf3f42d","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(27.318148952 0 0 27.318148952 195.624500068 186.182212581)"><svg x="0" y="0" width="24" height="24" viewBox="0 0 24 24" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Layer_1">
+  <defs>
+    <style>
+      .st1 {
+        fill:#FFF;
+      }
+      
+        .st1 {
+          fill:#0D004D;
+        }
+      
+    </style>
+  </defs>
+  <path class="st1" d="M9.2,0H1v24h4.1v-8.7h4.1c4.8,0,8-3.3,8-7.7S13.9,0,9.2,0ZM8.6,11.5h-3.5V3.9h3.5c2.8,0,4.3,1.5,4.3,3.8s-1.5,3.8-4.3,3.8Z" />
+  <path class="st1" d="M20.2,1.6s.3,2.2.3,6-.3,6-.3,6c1.5-1.6,2.4-3.7,2.4-6s-.9-4.5-2.4-6h0Z" />
+  <path class="st1" d="M20,5.6c-.3-1.2-.9-2.3-1.7-3.3-.7-.8-1.5-1.5-2.5-2,.9,1.5,1.5,4.2,1.5,7.3s-.6,5.9-1.5,7.3c0,0,0,0,0,0,.5-.3,1-.7,1.5-1,1.6-1.5,2.6-3.3,2.9-5.3,0-.3,0-.7,0-1.1,0-.7,0-1.4-.2-2.1Z" />
+</svg></g></g></svg>

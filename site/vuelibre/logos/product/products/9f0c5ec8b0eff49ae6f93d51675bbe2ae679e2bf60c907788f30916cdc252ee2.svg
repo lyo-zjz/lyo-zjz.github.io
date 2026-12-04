@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1542" height="1303" viewBox="0 0 1542 1303"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"46de0414f7228ed296d355f78098a17dc63d2383453799d20bad3364693d8a22","sourceSha256":"ba437eab0185ec61a07146a27abca91951d3e1c27538f25e2dfbb4f47ed9a874","sourcePngSha256":"f880f860ab67bd70fbf25e6501af391637eee955a0f844b564c43b61b38bced9","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><g transform="matrix(5.656796472 0 0 5.656796472 138.729193307 125.657122954)"><svg x="0" y="0" width="226.8" height="187.4" viewBox="0 0 226.8 187.4" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Layer_1">
+  
+  <defs>
+    <style>
+      .st0 {
+        fill:#b4b4bf;
+      }
+
+      .st1 {
+        fill:url(#fg-linear-gradient);
+      }
+    </style>
+    <linearGradient id="fg-linear-gradient" x1="142.1" y1="108.7" x2="220.3" y2="63.1" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1abed4" />
+      <stop offset="0" stop-color="#2abdb6" />
+      <stop offset="0" stop-color="#40bd8e" />
+      <stop offset="0" stop-color="#52bc6f" />
+      <stop offset="0" stop-color="#5ebc58" />
+      <stop offset="0" stop-color="#66bc4b" />
+      <stop offset=".1" stop-color="#69bc47" />
+      <stop offset=".1" stop-color="#76b843" />
+      <stop offset=".2" stop-color="#99ae3a" />
+      <stop offset=".3" stop-color="#d29e2b" />
+      <stop offset=".4" stop-color="#f89422" />
+      <stop offset=".7" stop-color="#f89024" />
+      <stop offset="1" stop-color="#ef3f58" />
+      <stop offset="1" stop-color="#ec2b8d" />
+    </linearGradient>
+  </defs>
+  <polygon class="st0" points="101.9 2.4 3.5 2.4 3.5 6.6 3.5 8.7 92.2 8.7 0 183.4 30.9 183.4 129.3 183.4 129.3 179.2 129.3 177.1 40.6 177.1 132.8 2.4 101.9 2.4" />
+  <path class="st1" d="M146.5,25.1l-11.1,70.2h8c8.7-19,36.3-26,54.1-15.2,17.5,10.3,21.1,36.6,12.6,54-13.1,30.1-64.2,23.4-68.8-9.3h-8.6c5.9,44.1,75.1,49.7,87.5,6.9,17-49.8-39.5-86.7-75.3-49l8.4-49.8h60.2v-7.6h-67.1Z" />
+</svg></g></svg>

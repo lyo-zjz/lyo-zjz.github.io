@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.1","generatedAt":"2026-11-14T06:40:25.676Z","generationId":"51737e4db8e9dde66e9dced913a28fb0a717da7efff7002d78678ce1deb242e4","method":"native-contained-svg-1","optionsSha256":"0e97e9ee88c97d9ece82ba0b87e8c24943124de8c61b0d123b9397bc6cb271c5","protocol":"workspace-svg-only-v1","rankId":3945,"sourceId":"5fbed8814df680560c1f9c47eec3f3e5248a07832fc290da2a8ee7fb63ceeef4","sourceSha256":"dacc5bc219f24ae191937a88ffc7ba221799a9bc3d790cc6885d051af654f806","sourceSlot":"variant.contained","surface":"circle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(43.279797126 0 0 53.866386113 0 0)"><svg x="0" y="0" width="23.66" height="19.01" viewBox="0 0 23.66 19.01" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><rect x="0.0" y="0.0" width="23.66" height="19.01" fill="#e40000" /></svg></g><g transform="matrix(27.888363036 0 0 27.888363036 184.803787393 246.729981328)"><svg x="0" y="0" width="23.66" height="19.01" viewBox="0 0 23.66 19.01" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="contained-fg-Components">
+  
+  <defs>
+    <style>
+      .st0 {
+        fill:#fff;
+      }
+
+      .st1 {
+        fill:#101010;
+      }
+    </style>
+  </defs>
+  <polygon class="st0" points="22.94 16.92 22.93 16.92 19.34 17.06 18.39 7.01 17.44 8.42 12.99 15.04 5.91 7 6.07 9.28 6.62 17.54 6.61 17.54 2.73 17.7 1.7 .35 1.7 .33 5.19 .46 12.54 8.97 12.72 9.17 18.26 1 18.29 .96 18.3 .94 21.32 1.05 22.94 16.92" />
+  <polygon class="st1" points="6.62 17.54 5.64 18.53 1.74 18.68 .72 1.32 1.7 .33 2.73 17.7 6.62 17.54" />
+  <polygon class="st1" points="12.99 15.04 12.02 16.03 6.07 9.28 5.91 7 12.99 15.04" />
+  <polygon class="st1" points="22.94 16.92 21.96 17.9 18.36 18.04 17.44 8.42 18.39 7.01 19.34 17.06 22.94 16.92" />
+  <polygon class="st1" points="18.3 .94 17.32 1.93 12.54 8.97 12.72 9.17 18.3 .94" />
+</svg></g></g></svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"c159533ddf88f6f5b64ee556a7d58b64ec2b990d0706c05c38e9fb85b2847dd0","sourceSha256":"78b9c76618527db2d76763a62cf50a41d830c49ab07669ef40211ad3da0f11cc","sourcePngSha256":"dd95c46fda64bb7fd7271ca546a9abf59da52a2556ef062332e07138af8104e7","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":["fg-mask0_2024_54"],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z" /></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="rgb(19,19,23)" /><g transform="matrix(18.517316628 0 0 18.517316628 -1830.940553416 168.153667444)"><svg x="105.04" y="1.04" width="42.92" height="37.92" viewBox="105.04 1.04 42.92 37.92" preserveAspectRatio="none" fill="none"><g clip-path="url(#fg-clip0_2024_54)">
+<clipPath id="fg-mask0_2024_54" clipPathUnits="userSpaceOnUse"><path d="M145.0 4.0V36.0H108.0V4.0Z" clip-rule="nonzero" /></clipPath><g clip-path="url(#fg-mask0_2024_54)">
+<path d="M108 4L115.12 16.31H120.81L116.54 8.93H127.93L119.39 23.7L122.24 28.62L136.46 4H108Z" fill="#3CECD6" />
+<path d="M136.46 8.93H142.15L126.5 36L123.65 31.08L136.46 8.93Z" fill="#3CECD6" />
+<path d="M145 4L142.15 8.92L139.31 4H145Z" fill="#3CECD6" />
+</g>
+</g>
+<defs>
+<clipPath id="fg-clip0_2024_54">
+<rect width="145" height="32" fill="white" transform="translate(0 4)" />
+</clipPath>
+</defs>
+</svg></g></g></svg>

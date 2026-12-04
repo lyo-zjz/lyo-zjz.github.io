@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"060e433ef32f41b20a8080febd88e33b04162b79994d39e2c2e5467d8d927455","sourceSha256":"820548692834de15e35c589c32a5694d44e245f80c18f81fad2960f6c2049984","acceptedPngSha256":"eafa101a08b2ad2d74c4f7cb49b875f45d5e01f5fb3bb8d3fdf7843c76279a4f","manufactureRunId":"adaecccffd39b4dd3885b5bf68c4fb7bc6a603d59afdb4f1c9b14a1b42d751b8"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(19.265130072 0 0 19.265130072 220.63505925 104.869151315)"><svg x="-7.704483871" y="-3.146960144" width="45.630922089" height="45.630922089" viewBox="-7.704483871 -3.146960144 45.630922089 45.630922089" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <linearGradient id="fg-linear-gradient" x1="0.347" y1="0.14" x2="0.92" y2="1.28" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffa02f" />
+      <stop offset="1" stop-color="#e00034" />
+    </linearGradient>
+    <linearGradient id="fg-linear-gradient-2" x1="0.693" y1="0.933" x2="0.204" y2="-0.443" xlink:href="#fg-linear-gradient" />
+  </defs>
+  <g id="fg-pepper-logo-lighttheme" transform="translate(10860.691 833.51)">
+    <g id="fg-Group_14711" data-name="Group 14711" transform="translate(-10860.691 -833.51)">
+      <path id="fg-Path_18261" data-name="Path 18261" d="M15.323,1.562A4.8,4.8,0,0,1,15.6,0C13.162,1.445,8.089,5.116,8.089,10.708c0,9.184,7.139,9.785,7.139,15.129,0,2.257-1.642,3.491-3.807,3.491-3.567,0-7.865-5.4-5.234-12.336,0,0-6.186,2.824-6.186,8.96C0,33.73,6.765,39.337,15.11,39.337s15.111-6.3,15.111-14.081c0-11.89-11.24-16.77-13.942-20.827a4.821,4.821,0,0,1-.955-2.867Z" transform="translate(0)" fill-rule="evenodd" fill="url(#fg-linear-gradient)" />
+      <path id="fg-Path_18262" data-name="Path 18262" d="M.765,64.411C3.547,70.435,12,72.24,16.129,68.339c3.392-3.2,1.285-7.942-1.974-11.833A5.52,5.52,0,0,1,15.4,59.958c0,2.237-1.662,3.461-3.855,3.461-3.611,0-7.963-5.357-5.3-12.227,0,0-4.888,2.188-6.027,6.893Q.117,59.423,0,60.76a12.16,12.16,0,0,0,.765,3.65Z" transform="translate(0.026 -34.268)" fill-rule="evenodd" fill="url(#fg-linear-gradient-2)" />
+    </g>
+    <g id="fg-Group_15539" data-name="Group 15539" transform="translate(0 -2.084)">
+      
+      
+    </g>
+  </g>
+</svg></g></g></svg>

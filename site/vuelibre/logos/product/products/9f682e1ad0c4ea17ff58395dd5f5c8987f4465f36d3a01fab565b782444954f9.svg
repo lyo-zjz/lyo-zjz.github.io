@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.6","method":"native-adaptive-pictorial-svg-1","rankId":142025,"sourceId":"ec758dcc5778f86f964f5d3ec0083351bdb55faaa0013946288e1c8d18ccec63","generationId":"8e81fcc016407f0e579c97501f46ecd62fe817aa61149f06523efccb42073367","generatedAt":"2026-11-22T03:35:12.926Z","sourceSlot":"symbol.pictorial","surface":"circle","sourceSha256":"542d629ddcd99496b20c422df4d29f0fc8c42fb5f80fe5614e95f6af3b986e63","optionsSha256":"c9b0012fcbb097e80e8e780940b82d73e2be345a2ad17bad989cb31de8d61c93","vectorGeometry":{"converted":[],"retained":[{"id":"native-fit-path-1-inside-1_26_810","reason":"object-bounding-box mask"}]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z" /></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(47.617503082 0 0 47.617503082 -330.927350391 -354.669823698)"><svg x="9.699503365" y="9.6996035" width="16.600993271" height="16.600993271" viewBox="9.699503365 9.6996035 16.600993271 16.600993271" preserveAspectRatio="none" fill="none"><mask id="native-fit-path-1-inside-1_26_810" fill="white">
+<path d="M0 10C0 4.47715 4.47715 0 10 0H26C31.5228 0 36 4.47715 36 10V26C36 31.5228 31.5228 36 26 36H10C4.47715 36 0 31.5228 0 26V10Z" />
+</mask>
+
+
+<g clip-path="url(#native-fit-clip0_26_810)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M12 10.8445H16.835V25.1557H16.5127V22.9009H14.2563V20.6461H16.5127V18.3912H14.2563V20.6461H12V10.8445ZM12 22.9009V25.1557H14.2563V22.9009H12ZM16.8396 25.1557C20.7942 25.1557 24 21.952 24 18C24 14.0482 20.7942 10.8445 16.8396 10.8445H16.835V25.1557H16.8396Z" fill="url(#native-fit-paint0_linear_26_810)" />
+</g>
+<defs>
+<linearGradient id="native-fit-paint0_linear_26_810" x1="12" y1="10.8445" x2="21.3852" y2="24.4253" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00F7FF" />
+<stop offset="1" stop-color="#0165FF" />
+</linearGradient>
+<clipPath id="native-fit-clip0_26_810">
+<rect width="12" height="15" fill="white" transform="translate(12 10.5)" />
+</clipPath>
+</defs>
+</svg></g></g></svg>

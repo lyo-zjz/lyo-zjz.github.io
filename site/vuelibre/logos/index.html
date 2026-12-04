@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f2f2f2">
+  <title>VueLibre Logos</title>
+  <link rel="icon" href="/vuelibre/logos/favicon.svg?ui=fdcae2c6bbf2d248ddfc" type="image/svg+xml">
+  <link rel="preload" href="/vuelibre/logos/fonts/openai-sans-v2-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/vuelibre/logos/demo/style.css?ui=fdcae2c6bbf2d248ddfc">
+  <link rel="stylesheet" href="/vuelibre/logos/glasswork/material.css?ui=fdcae2c6bbf2d248ddfc">
+  <link rel="stylesheet" href="/vuelibre/logos/demo/glass-bar.css?ui=fdcae2c6bbf2d248ddfc">
+  <script type="module" src="/vuelibre/logos/demo/app.mjs?ui=fdcae2c6bbf2d248ddfc"></script>
+  <meta name="vuelibre-ui-revision" content="fdcae2c6bbf2d248ddfc">
+</head>
+<body>
+  <main>
+    <header class="intro">
+      <h1>An SVG logo generation platform powered by proprietary rendering algorithms and agentic automation workflows.</h1>
+    </header>
+    <section class="showcase" aria-label="Logo catalogue">
+      <div class="catalogue">
+        <ol class="brands" aria-label="Brands"></ol>
+        <div class="load-state" role="status"><span>Loading…</span><button type="button" hidden>Retry</button></div>
+        <div class="load-trigger" aria-hidden="true"></div>
+      </div>
+      <aside class="preview" aria-label="Logo preview" hidden>
+        <div class="artwork" id="demo-artwork">
+          <div class="favicon-row">
+            <div class="favicon-frame" data-surface="circle">
+              <object class="product circle" type="image/svg+xml" tabindex="-1" width="1024" height="1024"></object>
+            </div>
+            <div class="favicon-frame" data-surface="roundSquare">
+              <object class="product square" type="image/svg+xml" tabindex="-1" width="1024" height="1024"></object>
+            </div>
+          </div>
+          <div class="brand-row"><object class="product brand" type="image/svg+xml" tabindex="-1"></object></div>
+        </div>
+        <div class="caption">
+          <span class="rank"></span>
+          <span class="industry"></span>
+          <span class="category"></span>
+          <span class="url">URL: <a class="domain" target="_blank" rel="noopener noreferrer"></a></span>
+        </div>
+      </aside>
+    </section>
+  </main>
+  <nav id="demoGlassBar" data-material="native" data-material-version="1.26" class="demo-glass-bar glass-material" aria-label="Catalogue search">
+    <form id="searchForm" class="glass-search" role="search">
+      <button id="searchToggle" class="glass-search-toggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="searchField"><svg class="search-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9.75" cy="9.75" r="7.75"/><path d="M15.4 15.4 21.6 21.6"/></svg></button>
+      <div id="searchField" class="glass-search-field" inert>
+        <input id="search" name="q" type="search" aria-label="Search logos" autocomplete="off" enterkeyhint="search" tabindex="-1">
+      </div>
+    </form>
+  </nav>
+</body>
+</html>

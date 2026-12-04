@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"ab1b1db440ca3ab27ce81261e0783c7433fd0678a05e16dbbc47c1db6267a546","sourceSha256":"5e6b41eebba4ed37ad0ecb33a58a91a5e9c12f6f3484ce99a9333a262ba69a7a","sourcePngSha256":"8a7099a4807542b5ffa73df9bcb31d8c751b9afefd27120b0dd1523e6eb17a10","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(3.22663084 0 0 3.22663084 155.087657787 256.764750798)"><svg x="0" y="0" width="214" height="158" viewBox="0 0 214 158" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Ebene_1" data-name="Ebene 1">
+  <defs>
+    <style>
+      .cls-1 {
+        fill:#e2021b;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="M214,28.9h-51.5l-6.8,19h24.4l-16.2,27.2h-17.7l-6.8,18.9h13.2l-28.2,47.4h74l7.3-18.9h-46.1l16.5-28.5h21l7.2-18.9h-17.3l26.8-46.2h0ZM110.6,141.3L159.5,1.7h-36.1l-58.6,73.4h-31.8l-14.9,18.9h31.7L0,156.2h27.5c0,.1,49.8-62.2,49.8-62.2h25.6l-17,47.3h24.8,0ZM123.9,35.6l-14.2,39.5h-17.3l31.5-39.5h0Z" />
+</svg></g></g></svg>

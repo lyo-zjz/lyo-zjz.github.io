@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.0","generatedAt":"2026-11-11T21:26:59.991Z","generationId":"67d622c4117edee561017318dde59bbf7e63be891be98baa6ae0e27c87c9d288","method":"native-lettermark-svg-1","optionsSha256":"e22401ce2a66968b411868bfd0d7fdedf4a945e3165202b49bfa9395af27d777","protocol":"workspace-svg-only-v1","rankId":1636,"sourceId":"e2f7b271e5d2c57408407fe65c38ae6b753b2876c284f3ce7a799782ae0acbca","sourceSha256":"9de2c0b311a3628863ff8f6c7794152498e1cb72f313c5f50f30a3378995d3f6","sourceSlot":"symbol.lettermark","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(7.842990265 0 0 7.842990265 218.025684484 238.401315154)"><svg x="-1" y="-3" width="76" height="76" viewBox="-1 -3 76 76" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <g id="native-fit-m-logo-m" fill-rule="evenodd" fill="none">
+  <g id="native-fit-DESKTOP-HOME-EMOJI-FAIXA" fill="#C32417" transform="translate(-1492 -9485)">
+  <g id="native-fit-Rodapé" transform="translate(0 9464)">
+  <polygon id="native-fit-Path" points="1491 21 1567 21 1567 91 1552 91 1552 35.789 1537 35.789 1537 90.507 1522 90.507 1522 35.789 1507 35.789 1507 90.507 1492 90.507 1492 21" />
+  </g>
+  </g>
+  </g>
+</svg></g></g></svg>

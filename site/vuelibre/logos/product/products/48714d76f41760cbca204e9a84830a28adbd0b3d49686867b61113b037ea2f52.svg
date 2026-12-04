@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.0","generatedAt":"2026-11-11T22:01:36.263Z","generationId":"30ee383633a419f1454c3198c8e9e97aa35091f86deace82a40fff9f7a5a979a","method":"native-pictorial-svg-1","optionsSha256":"e9a78f8d03d1ecbf8b0899f7f2e2d9e4d253e4a8ba7172ab16c34416c14cdc5f","protocol":"workspace-svg-only-v1","rankId":1527,"sourceId":"f9a7ecf915d97467351fbb942583d40799974708cda1572d71d05cc47826afc0","sourceSha256":"0c588650796bdded3dc7b567b0e30059b2d43d2d6556420a261616d94d98ca73","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(7.095628415 0 0 7.095628415 174.039027536 254.381211341)"><svg x="0" y="0" width="91.5" height="82.04" viewBox="0 0 91.5 82.04" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-レイヤー_1">
+<style type="text/css">
+	.st0{fill:#404041;}
+	.st1{fill:#F39518;}
+</style>
+<g>
+	<g>
+		<path class="st1" d="M34.2,41.1c0,6.5,5.3,11.7,11.7,11.7c6.5,0,11.7-5.3,11.7-11.8c0-6.5-5.3-11.7-11.7-11.7    C39.5,29.4,34.2,34.6,34.2,41.1z" />
+		<path class="st1" d="M91.5,80.9V23.2C91.5,10.4,81.1,0,68.4,0H23.2C10.4,0,0,10.4,0,23.2v26.2c0,12.7,10.4,23.2,23.2,23.2h2.4    c-8.3-7.8-11.9-17.9-11.9-31.2c0-15.8,11.5-32.6,32.8-32.6c17.5,0,31.8,14.3,31.8,31.8c0,12.6-3.6,18.9-10.6,18.9    c-4.8,0-7.3-3-8.6-6.6c-3.2,3.7-8,6-13.2,6c-9.8,0-17.7-8-17.7-17.7c0-9.8,8-17.7,17.7-17.7c9.8,0,17.7,7.9,17.7,17.7    c0,12.5,3.1,12.4,4.1,12.4c4,0,4.6-8.1,4.6-13c0-14.2-11.6-25.8-25.8-25.8c-17.4,0-26.9,13.7-26.9,26.6c0,13,3.3,23.3,15.7,31.2    h43.1L89,81.5C90.1,82.5,91.5,82,91.5,80.9z" />
+	</g>
+</g>
+</svg></g></g></svg>

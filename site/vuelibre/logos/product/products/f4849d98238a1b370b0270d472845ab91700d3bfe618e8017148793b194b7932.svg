@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"2a6e7a3f9e1b70e2ae04fdcefea6366a478b65ff8fa9dd60d29ee159cf63af6d","sourceSha256":"e71ed046b6d530a88a75af8b18656da2dc6b3e056212f9c0cb821a1b31f20a9f","acceptedPngSha256":"b60ecdf26be0014461f35d3f622d6dddda12cc0a997db1ac8ccb491a3c82fde5","manufactureRunId":"0ce6281eb3261c1d03d2af3db8d02ad1c0b94c54a182afd71d7fec549f3d89f4"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(2.539842262 0 0 2.539842262 161.574449444 183.090394944)"><svg x="-23.083421332" y="-37.854395916" width="334.708817139" height="334.708817139" viewBox="-23.083421332 -37.854395916 334.708817139 334.708817139" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="fg-svg65">
+  <defs id="fg-defs69">
+    <filter style="color-interpolation-filters:sRGB" id="fg-filter1012" x="-4.0589297e-05" width="1.0000812" y="-0.00028294488" height="1.0005659">
+      <feGaussianBlur stdDeviation="0.007318099" result="fbSourceGraphic" id="fg-feGaussianBlur1004" />
+      <feGaussianBlur stdDeviation="0.01" in="SourceGraphic" result="result1" id="fg-feGaussianBlur1006" />
+      <feComposite in2="result1" operator="arithmetic" in="fbSourceGraphic" k2="0.5" k3="0.5" result="result2" id="fg-feComposite1008" k1="0" k4="0" />
+      <feBlend in2="fbSourceGraphic" mode="normal" result="result3" id="fg-feBlend1010" />
+    </filter>
+    <filter style="color-interpolation-filters:sRGB" id="fg-filter1012-3" x="-0.044610988" width="1.089222" y="-0.41756484" height="1.8351297">
+      <feGaussianBlur stdDeviation="11.64243" result="fbSourceGraphic" id="fg-feGaussianBlur1004-2" />
+      <feGaussianBlur stdDeviation="0.01" in="SourceGraphic" result="result1" id="fg-feGaussianBlur1006-0" />
+      <feComposite in2="result1" operator="arithmetic" in="fbSourceGraphic" k2="0.5" k3="0.5" result="result2" id="fg-feComposite1008-6" k1="0" k4="0" />
+      <feBlend in2="fbSourceGraphic" mode="normal" result="fbSourceGraphic" id="fg-feBlend1010-7" />
+      <feColorMatrix result="fbSourceGraphicAlpha" in="fbSourceGraphic" values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 1 0" id="fg-feColorMatrix1461" />
+      <feColorMatrix id="fg-feColorMatrix1463" in="fbSourceGraphic" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -0.2125 -0.7154 -0.0721 1 0 " result="colormatrix" />
+      <feComposite in2="colormatrix" id="fg-feComposite1465" in="fbSourceGraphic" operator="arithmetic" k2="1" k3="2.06587" k4="0" result="composite" k1="0" />
+      <feGaussianBlur id="fg-feGaussianBlur1467" stdDeviation="7.37159 0.01" result="blur1" />
+      <feGaussianBlur id="fg-feGaussianBlur1469" in="composite" stdDeviation="0.01 13.8953" result="blur2" />
+      <feBlend in2="blur1" id="fg-feBlend1471" in="blur2" mode="screen" result="blend" />
+    </filter>
+    <linearGradient xlink:href="#fg-gradient3" id="fg-linearGradient295" gradientUnits="userSpaceOnUse" x1="0.23565701" y1="1.03371" x2="0.596798" y2="0.051317099" />
+    <linearGradient gradientUnits="userSpaceOnUse" x1="0.23565701" y1="1.03371" x2="0.596798" y2="0.051317099" id="fg-gradient3">
+      <stop offset="1e-07" stop-color="#61ba09" stop-opacity="1" id="fg-stop14" />
+      <stop offset="1" stop-color="#b5ff25" stop-opacity="1" id="fg-stop16" />
+    </linearGradient>
+    <linearGradient id="fg-SVGID_1_" gradientUnits="userSpaceOnUse" x1="52.1721" y1="12.9052" x2="52.1721" y2="107.8962">
+      <stop offset="0" style="stop-color:#F9B93B" id="fg-stop405" />
+      <stop offset="1" style="stop-color:#FA7535" id="fg-stop407" />
+    </linearGradient>
+    <linearGradient id="fg-SVGID_2_" gradientUnits="userSpaceOnUse" x1="76.904999" y1="659.89001" x2="76.904999" y2="780.55872" gradientTransform="translate(0,-659.89)">
+      <stop offset="0" style="stop-color:#53C4FE" id="fg-stop412" />
+      <stop offset="1" style="stop-color:#0D84F4" id="fg-stop414" />
+    </linearGradient>
+    <linearGradient id="fg-SVGID_3_" gradientUnits="userSpaceOnUse" x1="62.335201" y1="673.99323" x2="62.335201" y2="766.5932" gradientTransform="translate(0,-659.89)">
+      <stop offset="0" style="stop-color:#AEF922" id="fg-stop419" />
+      <stop offset="1" style="stop-color:#62BB0D" id="fg-stop421" />
+    </linearGradient>
+    <linearGradient id="fg-SVGID_4_" gradientUnits="userSpaceOnUse" x1="58.866001" y1="698.57538" x2="58.866001" y2="741.86401" gradientTransform="translate(0,-659.89)">
+      <stop offset="0" style="stop-color:#FFFFFF" id="fg-stop426" />
+      <stop offset="0.6" style="stop-color:#FFFFFF" id="fg-stop428" />
+      <stop offset="1" style="stop-color:#E5F6D2" id="fg-stop430" />
+    </linearGradient>
+    <linearGradient xlink:href="#fg-gradient3" id="fg-linearGradient971" gradientUnits="userSpaceOnUse" x1="0.23565701" y1="1.03371" x2="0.596798" y2="0.051317099" />
+    <linearGradient xlink:href="#fg-gradient3" id="fg-linearGradient973" gradientUnits="userSpaceOnUse" x1="0.23565701" y1="1.03371" x2="0.596798" y2="0.051317099" />
+  </defs>
+  <g id="fg-g161" transform="matrix(1.5060884,0,0,1.505814,633.12063,99.517529)" style="display:inline">
+    <g fill="url(#fg-gradient3)" stroke="none" transform="matrix(0.68038985,0,0,0.67716536,-179.83285,-4.3284638)" id="fg-g72" style="fill:url(#fg-linearGradient295)">
+      <g id="fg-g435" transform="matrix(2.1096673,0,0,2.1049384,-963.84728,-559.45196)" style="fill:url(#fg-linearGradient973)">
+        <linearGradient id="fg-linearGradient1431" gradientUnits="userSpaceOnUse" x1="52.1721" y1="12.9052" x2="52.1721" y2="107.8962" style="fill:url(#fg-linearGradient295)">
+          <stop offset="0" style="stop-color:#F9B93B;fill:url(#fg-linearGradient295)" id="fg-stop1427" />
+          <stop offset="1" style="stop-color:#FA7535;fill:url(#fg-linearGradient295)" id="fg-stop1429" />
+        </linearGradient>
+        <linearGradient id="fg-linearGradient1437" gradientUnits="userSpaceOnUse" x1="76.904999" y1="659.89001" x2="76.904999" y2="780.55872" gradientTransform="translate(0,-659.89)" style="fill:url(#fg-linearGradient295)">
+          <stop offset="0" style="stop-color:#53C4FE;fill:url(#fg-linearGradient295)" id="fg-stop1433" />
+          <stop offset="1" style="stop-color:#0D84F4;fill:url(#fg-linearGradient295)" id="fg-stop1435" />
+        </linearGradient>
+        <linearGradient id="fg-linearGradient1443" gradientUnits="userSpaceOnUse" x1="62.335201" y1="673.99323" x2="62.335201" y2="766.5932" gradientTransform="translate(0,-659.89)" style="fill:url(#fg-linearGradient295)">
+          <stop offset="0" style="stop-color:#AEF922;fill:url(#fg-linearGradient295)" id="fg-stop1439" />
+          <stop offset="1" style="stop-color:#62BB0D;fill:url(#fg-linearGradient295)" id="fg-stop1441" />
+        </linearGradient>
+        <linearGradient id="fg-linearGradient1451" gradientUnits="userSpaceOnUse" x1="58.866001" y1="698.57538" x2="58.866001" y2="741.86401" gradientTransform="translate(0,-659.89)" style="fill:url(#fg-linearGradient295)">
+          <stop offset="0" style="stop-color:#FFFFFF;fill:url(#fg-linearGradient295)" id="fg-stop1445" />
+          <stop offset="0.6" style="stop-color:#FFFFFF;fill:url(#fg-linearGradient295)" id="fg-stop1447" />
+          <stop offset="1" style="stop-color:#E5F6D2;fill:url(#fg-linearGradient295)" id="fg-stop1449" />
+        </linearGradient>
+        <g id="fg-g1350" transform="translate(289.29488,222.45512)" style="fill:url(#fg-linearGradient971)">
+          <path class="st1" d="M 98.7,50.6 C 88.2,42.1 75.8,35.5 62.8,29.2 50.6,23.1 37.7,18.1 24.5,14.1 c 0,0 0,0 0,0.1 C 24.1,14.1 23.8,14 23.4,13.8 14.9,11.2 7.4,14.2 4,23.4 -0.2,34.9 0,47.8 0,60.4 0,73 -0.1,85.7 3.9,97.2 c 3.7,10.6 10.9,12.2 19.4,9.6 0.2,-0.1 0.7,-0.2 1.1,-0.4 0,0.1 0,0.2 0,0.3 13.4,-4.1 26.5,-9.3 39.1,-15.6 12.7,-6.3 24.9,-13 35.3,-21.3 7.8,-6.2 7,-13.4 -0.1,-19.2 z" id="fg-path410" style="fill:url(#fg-SVGID_1_);stroke:none" />
+          <path class="st2" d="M 127.4,72.3 C 136,63.3 135,55 127.3,47.9 116,37.3 102.6,28.7 88.6,20.6 75,12.7 60.6,6.2 45.8,0.9 37.4,-2 28.3,2.3 25.3,10.7 c -0.3,0.8 -0.5,1.6 -0.6,2.4 -5.8,31.2 -5.8,63.2 -0.1,94.4 1.6,8.7 10,14.5 18.7,12.9 0.8,-0.2 1.7,-0.4 2.5,-0.7 15.1,-5.4 29.6,-12.2 43.4,-20.3 13.8,-7.9 27.5,-16 38.2,-27.1 z" id="fg-path417" style="fill:url(#fg-SVGID_2_);stroke:none" />
+          <path class="st3" d="m 24.5,14.1 c -5.5,30.6 -5.6,62 -0.1,92.6 13.4,-4.1 26.5,-9.3 39.1,-15.6 12.7,-6.3 24.9,-13 35.3,-21.3 7.8,-6.2 7,-13.4 -0.1,-19.2 C 88.2,42.1 75.8,35.5 62.8,29.2 50.6,23.1 37.7,18.1 24.5,14.1 Z" id="fg-path424" style="fill:url(#fg-SVGID_3_);stroke:none" />
+          <path class="st4" d="m 79.4,58.1 c 0,0 -4.2,-3.9 -18.1,-11 -13.7,-7 -19.4,-8.2 -19.4,-8.2 -2,-0.6 -3.2,0 -3.7,2.3 0,0 -1.3,1.9 -1.3,19.1 0,17.2 1.3,19.3 1.3,19.3 0.4,2.1 1.4,2.8 3.7,2.3 0,0 3.9,-0.6 19.4,-8.4 15.5,-7.8 18.1,-10.8 18.1,-10.8 1.7,-1.7 2.1,-2.8 0,-4.6 z" id="fg-path433" style="fill:url(#fg-SVGID_4_);stroke:none" />
+        </g>
+      </g>
+    </g>
+    <g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(5.3957246,0,0,5.3701532,-184.63001,-32.818641)" id="fg-g92" style="fill:#000000">
+      
+    </g>
+    <g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(5.3957246,0,0,5.3701532,-184.63001,-32.818641)" id="fg-g98" style="fill:#000000">
+      
+    </g>
+    <g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(5.3957246,0,0,5.3701532,-184.63001,-32.818641)" id="fg-g104" style="fill:#000000">
+      
+    </g>
+    <g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(5.3957246,0,0,5.3701532,-184.63001,-32.818641)" id="fg-g110" style="fill:#000000">
+      
+    </g>
+  </g>
+</svg></g></g></svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"d67b8279eb577b777f4d794521f3ed74cdabef1ef45f45c00edccc7dcb786617","sourceSha256":"5704997a7f7aa7ff09ff9ece55fb0b3bbc8bad208db81b7975eb9a41dfc1c600","acceptedPngSha256":"fc3766930839cdd52c14f1a4ade3b450cebf9c6d9d32600c695ffffb7c3e3b84","manufactureRunId":"97055564232dfc29a815bbd3baf29ea0a7892ff78e0bc955c6ca2b1b745e08ad","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(0.713667563 0 0 0.713667563 -35.196061994 -35.561438003)"><svg x="0" y="0" width="1536" height="1536" viewBox="0 0 1536 1536" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    
+    <g id="fg-App-Icon" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="fg-Page-1" transform="translate(303.000000, 247.000000)">
+            <polygon id="fg-Fill-2" fill="#FFFFFF" points="201 799 723 799 723 241 201 241" />
+            <polygon id="fg-Fill-3" fill="#000000" points="223.805823 799 78 799 78 109 701 109 701 241.699334 541.935274 241.699334 541.935274 427.468565 382.870548 427.468565 382.870548 241.699334 223.805823 241.699334" />
+            <polygon id="fg-Fill-4" fill="#ED1C24" points="702.194177 241 848 241 848 931 225 931 225 798.300666 384.064726 798.300666 384.064726 570.935541 543.129452 570.935541 543.129452 798.300666 702.194177 798.300666" />
+        </g>
+    </g>
+</svg></g></g></svg>

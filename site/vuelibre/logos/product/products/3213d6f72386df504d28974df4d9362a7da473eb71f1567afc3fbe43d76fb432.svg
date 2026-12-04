@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.4","method":"native-canvas-crop","rankId":16178,"sourceId":"860ae6e6d25f0b432e2b2e326f4f0655af9e7e1901737fb4a275e789b58e0c0e","generationId":"30410f9986f64c75a9763599a27181d3c328f80ef581485d99511164c9ffeaad","generatedAt":"2026-11-20T09:49:32.245Z","sourceSlot":"symbol.pictorial","surface":"circle","sourceSha256":"b049804867272482c3463ccd547d5f83d94f1aa79c868c37876a06fdeb8a1892","optionsSha256":"f6fc484cd9ffd1964946223118c12fbe7ed3bf1c7f709d193b52a41d0d6968ca","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(64 0 0 64 0 0)"><svg x="0" y="0" width="16" height="16" viewBox="0 0 16 16" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .a {fill:#c8102e;}
+      .b {fill:#f1be48;}
+    </style>
+  </defs>
+  <rect class="a" width="8" height="16" />
+  <rect class="b" x="8" width="8" height="16" />
+</svg></g></g></svg>

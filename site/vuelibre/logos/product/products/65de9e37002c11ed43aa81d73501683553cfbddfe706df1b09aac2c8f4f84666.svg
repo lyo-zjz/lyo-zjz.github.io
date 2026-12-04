@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.4","generatedAt":"2026-11-19T01:24:03.219Z","generationId":"4fda00264b134b569495d3d4bcc61226df3a273b06dc25cf8e76c251655a574e","method":"native-pictorial-svg-1","optionsSha256":"5b9834d4252533ca52dcdd37543d158d15ea72181fccc07f1ffb4b53639238d5","protocol":"workspace-svg-only-v1","rankId":5980,"sourceId":"a19896965b884f32063843fcd979c18ab9b131370fc0a53f06b6135c2742137c","sourceSha256":"543225d72657d1d48614d207a99459afe7bf2ef71d11e6c72bc420309c86b296","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(10.075413864 0 0 10.075413864 171.206863925 140.708160353)"><svg x="-7.565600586" y="-5.505599973" width="82.731199646" height="82.731199646" viewBox="-7.565600586 -5.505599973 82.731199646 82.731199646" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-Layer_1" style="enable-background:new 0 0 303.59 71.52;">
+<style type="text/css">
+	.st0{fill-rule:evenodd;clip-rule:evenodd;fill:#F68841;}
+	.st1{fill-rule:evenodd;clip-rule:evenodd;fill:#212121;}
+	.st2{fill:#F68841;}
+	.st3{fill:#212121;}
+</style>
+<g>
+	<polygon class="st0" points="34.71,31.45 46.82,23.57 46.82,39.59 34.71,47.47  " />
+	<polygon class="st0" points="21.62,21.89 33.84,13.88 46.06,21.89 33.8,29.87  " />
+	<polygon class="st0" points="20.87,39.59 20.87,23.58 32.88,31.45 32.88,47.47  " />
+	<path class="st1" d="M33.8,71.52c-4.69,0-9.23-0.94-13.48-2.79c-3.75-1.64-7.15-3.92-10.11-6.8c-3.56-3.47-6.35-7.75-8.08-12.37   C0.72,45.79,0,41.8,0,37.72V9.9l19.04,12.48v17.7c0,0.31,0.15,0.59,0.41,0.76l13.84,9.07c0.09,0.05,0.15,0.09,0.22,0.11l0.09,0.02   c0.09,0.02,0.13,0.03,0.17,0.03c0.12-0.01,0.21-0.02,0.29-0.04c0.08-0.02,0.13-0.05,0.19-0.08l13.97-9.09   c0.26-0.17,0.41-0.46,0.41-0.77v-17.7L67.6,9.97v27.75c0,4.05-0.71,8.02-2.11,11.8c-1.74,4.66-4.54,8.95-8.1,12.41   c-2.92,2.85-6.29,5.12-10.02,6.76C43.07,70.56,38.51,71.52,33.8,71.52" />
+	<polygon class="st1" points="0.75,8.21 12.97,0.2 32.17,12.79 19.96,20.8  " />
+	<polygon class="st1" points="35.51,12.79 54.62,0.28 66.84,8.28 47.73,20.8  " />
+	
+	
+	
+	
+	
+	
+	
+	
+</g>
+</svg></g></g></svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.4","generatedAt":"2026-11-20T09:21:03.465Z","generationId":"aa4065f7bc40aa3be91e75bf9bb6b9e608b77f7caee5268469a8d8e09c4ee718","method":"native-contained-svg-1","optionsSha256":"7f89f5cc66a9ac87b1e5612fdabaef2b592325f940950f5539a3ebbf3ccecec8","protocol":"workspace-svg-only-v1","rankId":7086,"sourceId":"2e598da07e156d98b70c2f10fd75db1eae9972379e4460cbcfc147828524528c","sourceSha256":"e5f87e7c9b4aadf3c90ee73d3f00409dd5d7994e91037ba3dabbc15b7584f874","sourceSlot":"variant.contained-large","surface":"circle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(3.403467833 0 0 2.937046273 81.835702683 70.620689655)"><svg x="-24.044799805" y="-24.044799805" width="300.869598389" height="348.649597168" viewBox="-24.044799805 -24.044799805 300.869598389 348.649597168" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="contained-bg-Layer_1"><rect x="-24.0447998046875" y="-24.0447998046875" width="300.8695983886719" height="348.64959716796875" fill="#121212" /></svg></g><g transform="matrix(2.049529431 0 0 2.049529431 251.849582797 203.959219647)"><svg x="-24.044799805" y="-24.044799805" width="300.869598389" height="348.649597168" viewBox="-24.044799805 -24.044799805 300.869598389 348.649597168" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="contained-fg-Layer_1">
+  
+  <defs>
+    <style>
+      .st0 {
+        fill:#ec2427;
+      }
+    </style>
+  </defs>
+  <rect class="st0" y="87.07" width="42.12" height="42.14" />
+  <rect class="st0" y=".02" width="42.12" height="42.12" />
+  <rect class="st0" y="174.2" width="42.12" height="42.08" />
+  <rect class="st0" y="258.44" width="42.12" height="42.12" />
+  <polygon class="st0" points="182.57 126.41 146.06 126.41 146.06 0 78.63 0 78.63 300.56 146.06 300.56 146.06 185.38 182.57 185.38 182.57 300.56 252.78 300.56 252.78 0 182.57 0 182.57 126.41" />
+</svg></g></g></svg>

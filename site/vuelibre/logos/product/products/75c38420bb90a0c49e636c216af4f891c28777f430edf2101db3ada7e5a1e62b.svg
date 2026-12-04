@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"0eb95ad1d3fec0e4cda668437e781b084a2b325e0d11955c224cdcdf20b11aaa","sourceSha256":"f53441a84512756ef0cbe2ac15e8da32949d6553d1bb234847943c546057d99e","sourcePngSha256":"c50bd803ee3a473c04127deff196ad302ba9df8436d55ee5baac04c5f3c6b55c","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(14.166589823 0 0 14.166589823 -2362.355317371 127.754078075)"><svg x="177.2" y="-0.1" width="51.5" height="54.5" viewBox="177.2 -0.1 51.5 54.5" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <defs>
+    <style>
+      .st0 {
+        fill:#00338d;
+      }
+
+      .st1 {
+        fill:#fae61a;
+      }
+
+      .st2, .st3, .st4, .st5 {
+        isolation: isolate;
+      }
+
+      .st3 {
+        fill:url(#fg-Degradado_sin_nombre_2);
+      }
+
+      .st3, .st4, .st5 {
+        mix-blend-mode: multiply;
+      }
+
+      .st4 {
+        fill:url(#fg-Degradado_sin_nombre);
+      }
+
+      .st6 {
+        fill:#009fda;
+      }
+
+      .st5 {
+        fill:url(#fg-Degradado_sin_nombre_3);
+      }
+    </style>
+    <linearGradient id="fg-Degradado_sin_nombre" data-name="Degradado sin nombre" x1="207.7" y1="64.8" x2="210.93" y2="47.3" gradientTransform="translate(0 90) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc5a6" />
+      <stop offset="1" stop-color="#ff5800" />
+    </linearGradient>
+    <linearGradient id="fg-Degradado_sin_nombre_2" data-name="Degradado sin nombre 2" x1="211.94" y1="53.21" x2="201.8" y2="87.66" gradientTransform="translate(0 90) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f2f5f9" />
+      <stop offset="1" stop-color="#00338d" />
+    </linearGradient>
+    <linearGradient id="fg-Degradado_sin_nombre_3" data-name="Degradado sin nombre 3" x1="205.92" y1="42.7" x2="179.32" y2="57.8" gradientTransform="translate(0 90) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd5bf" />
+      <stop offset="1" stop-color="#ff5800" />
+    </linearGradient>
+  </defs>
+  <g class="st2">
+    <g id="fg-Capa_1">
+      <path class="st1" d="M221.7,15.85c.69,6.42-5.1,12.81-14.58,17.42-1.41,9.08-7.04,16.77-14.82,21,20.16-.75,36.18-12.6,36.18-27.11,0-8.7-5.76-16.44-14.7-21.4,4.6,2.64,7.48,6.1,7.92,10.1Z" />
+      <path class="st4" d="M221.7,15.85c.69,6.42-5.1,12.81-14.58,17.42-1.41,9.08-7.04,16.77-14.82,21,20.16-.75,36.18-12.6,36.18-27.11,0-8.7-5.76-16.44-14.7-21.4,4.6,2.64,7.48,6.1,7.92,10.1Z" />
+      <path class="st6" d="M221.7,15.85c-.42-4-3.31-7.46-7.92-10.1-.88-.49-1.78-.95-2.72-1.38-5.99-2.76-13.13-4.37-20.8-4.37-1.67,0-3.31.08-4.91.23h-.05c-.09,0-.16.08-.16.17,0,.08.06.15.14.17,12.72,3.08,22.18,14.53,22.18,28.2,0,1.53-.12,3.03-.35,4.5,9.49-4.61,15.27-10.99,14.58-17.42h0Z" />
+      <path class="st3" d="M221.7,15.85c-.42-4-3.31-7.46-7.92-10.1-.88-.49-1.78-.95-2.72-1.38-5.99-2.76-13.13-4.37-20.8-4.37-1.67,0-3.31.08-4.91.23h-.05c-.09,0-.16.08-.16.17,0,.08.06.15.14.17,12.72,3.08,22.18,14.53,22.18,28.2,0,1.53-.12,3.03-.35,4.5,9.49-4.61,15.27-10.99,14.58-17.42h0Z" />
+      <path class="st1" d="M183.61,39.67c-2.02.22-5.63.4-5.97.42-.41.02-.46.43-.02.49,4.1.53,12.45,4.27,14.69,13.69,7.78-4.23,13.4-11.92,14.82-21-6.42,3.12-14.55,5.44-23.51,6.4Z" />
+      <path class="st5" d="M183.61,39.67c-2.02.22-5.63.4-5.97.42-.41.02-.46.43-.02.49,4.1.53,12.45,4.27,14.69,13.69,7.78-4.23,13.4-11.92,14.82-21-6.42,3.12-14.55,5.44-23.51,6.4Z" />
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+    </g>
+  </g>
+</svg></g></g></svg>

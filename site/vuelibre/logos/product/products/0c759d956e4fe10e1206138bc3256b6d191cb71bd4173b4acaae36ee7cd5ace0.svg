@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.3","generatedAt":"2026-11-17T17:41:04.774Z","generationId":"791ba82e7137796f52da3f38df392094189528fc27c7990fcb7f7711224bb419","method":"native-contained-svg-1","optionsSha256":"e0828827f65ff880a209756d2e195d181b3335ec9e358265416dbc5c1926a64f","protocol":"workspace-svg-only-v1","rankId":4591,"sourceId":"548f98b5a8676be4f3f264288bc5a57ad9289a9f3270c4d1a26717b0cab472f3","sourceSha256":"a404e983f9e918c1a0b8f2aa60cb893b83b2fb7516ce4bb7460ce4d6b02265a7","sourceSlot":"variant.contained-large","surface":"circle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(32 0 0 32 0 0)"><svg x="0" y="0" width="32" height="32" viewBox="0 0 32 32" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+<rect width="32" height="32" fill="url(#contained-bg-paint0_linear_934_2238)" />
+<g filter="url(#contained-bg-filter0_d_934_2238)">
+
+</g>
+<defs>
+<filter id="contained-bg-filter0_d_934_2238" x="3.19976" y="1.60001" width="25.4242" height="29.18" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix" />
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+<feOffset dy="0.177778" />
+<feGaussianBlur stdDeviation="0.888889" />
+<feComposite in2="hardAlpha" operator="out" />
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.16 0" />
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_934_2238" />
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_934_2238" result="shape" />
+</filter>
+<linearGradient id="contained-bg-paint0_linear_934_2238" x1="-0.78125" y1="32.7187" x2="32.9062" y2="-4.18031e-06" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E4002B" />
+<stop offset="1" stop-color="#8800B2" />
+</linearGradient>
+</defs>
+</svg></g><g transform="matrix(28.819983268 0 0 28.819983268 52.664860483 46.441206886)"><svg x="0" y="0" width="32" height="32" viewBox="0 0 32 32" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+
+<g filter="url(#contained-fg-filter0_d_934_2238)">
+<path d="M9.02012 28.4016C8.43535 27.8231 8.45435 26.8765 9.05601 26.3148C12.6047 23.0037 17.2534 22.1517 23.8885 23.6348V11.7134C23.8885 11.421 23.7365 11.1497 23.4874 10.9982L16.1704 6.50063C15.8938 6.33023 15.5434 6.33444 15.2689 6.50904L8.31924 10.9751C8.07857 11.1307 7.93291 11.3958 7.93291 11.6819V20.4351C11.2283 18.1001 15.6278 17.3554 20.2511 17.7341C21.0554 17.7993 21.655 18.504 21.5832 19.3055V19.337C21.5072 20.1364 20.7937 20.7191 19.9936 20.6413C15.1824 20.1869 11.6231 21.3082 8.3889 23.7778C6.99347 24.8423 4.97949 23.8725 4.97949 22.1202V10.9919C4.97949 10.1336 5.41649 9.33423 6.14059 8.87143L14.3401 3.60391C15.1613 3.0759 16.2126 3.06538 17.0423 3.57656L25.6428 8.86091C26.3902 9.32161 26.8462 10.1336 26.8462 11.0087V24.1376C26.8462 25.7637 25.3241 26.9648 23.7344 26.5946C18.6214 25.3976 13.9263 25.6795 11.0278 28.4353C10.4662 28.9696 9.57322 28.9486 9.02223 28.4037L9.02012 28.4016Z" fill="white" />
+</g>
+<defs>
+<filter id="contained-fg-filter0_d_934_2238" x="3.19976" y="1.60001" width="25.4242" height="29.18" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix" />
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+<feOffset dy="0.177778" />
+<feGaussianBlur stdDeviation="0.888889" />
+<feComposite in2="hardAlpha" operator="out" />
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.16 0" />
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_934_2238" />
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_934_2238" result="shape" />
+</filter>
+<linearGradient id="contained-fg-paint0_linear_934_2238" x1="-0.78125" y1="32.7187" x2="32.9062" y2="-4.18031e-06" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E4002B" />
+<stop offset="1" stop-color="#8800B2" />
+</linearGradient>
+</defs>
+</svg></g></g></svg>

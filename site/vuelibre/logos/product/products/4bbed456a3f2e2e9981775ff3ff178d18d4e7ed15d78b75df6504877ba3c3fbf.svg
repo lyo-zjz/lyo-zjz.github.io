@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.551","operation":"native-svg-preview-delivery","sourceAssetId":"b7a12fbd37aa621a52f83d941ea2152a854eeacff66571b1756f66c02cee36ab","sourceSha256":"62af8b01ae6814cf9681cda271fa8e21928450aca1da15685d600f119595f00a","sourcePngSha256":"7e7664b6745adc83378c24e9d3eb7689276e6c984a311f04d42f543fbcfbcd2a","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(11.850457576 0 0 11.850457576 203.138103018 239.064475747)"><svg x="-1" y="-1" width="54" height="48" viewBox="-1 -1 54 48" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><style type="text/css">
+	.st0{fill:#8CC13F;}
+	.st1{fill:#E1097F;}
+	.st2{fill:#8D2680;}
+	.st3{fill:#00A098;}
+	.st4{fill:#383877;}
+	.st5{fill:#F05B26;}
+</style>
+<g><polygon class="st0" points="12,4 12,0 0,0 0,4 0,20 4,20 4,12 8,12 8,8 4,8 4,4  " />
+	<g>
+		<rect x="20" class="st1" width="8" height="4" />
+		<polygon class="st1" points="28,4 28,8 24,8 24,12 28,12 28,16 24,16 24,20 28,20 32,20 32,16 32,4   " />
+		<rect x="20" y="12" class="st1" width="4" height="4" />
+	</g>
+	<g>
+		<polygon class="st2" points="44,4 40,4 40,8 40,20 44,20 44,8 48,8 48,4   " />
+		<rect x="48" y="8" class="st2" width="4" height="12" />
+	</g>
+	</g><g transform="translate(-58 26)"><polygon class="st3" points="72,8 72,4 68,4 68,0 64,0 64,4 60,4 60,8 64,8 64,16 64,20 68,20 72,20 72,16 68,16 68,8  " />
+	<g>
+		<rect x="80" class="st4" width="4" height="4" />
+		<polygon class="st4" points="84,16 84,8 80,8 80,20 84,20 88,20 88,16   " />
+	</g>
+	<g>
+		<rect x="96" class="st5" width="8" height="4" />
+		<polygon class="st5" points="104,4 104,8 100,8 100,12 104,12 104,16 100,16 100,20 104,20 108,20 108,4   " />
+		<rect x="96" y="12" class="st5" width="4" height="4" />
+	</g>
+</g></svg></g></g></svg>

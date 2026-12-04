@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.0","generatedAt":"2026-11-12T00:38:58.582Z","generationId":"c7e3114185faffc2592621288279f1394ab02a17b413cc7e88b75dc12f8a350f","method":"native-contained-svg-1","optionsSha256":"999c16aed7808de16ffea9dff0144dbe7a21cfb8ca44c7960adfef886317b4e0","protocol":"workspace-svg-only-v1","rankId":1215,"sourceId":"ac8e0d3d7bf4eeecd0a14e40cbe35bdbe2bbda5a0d91ada01223bd4939008208","sourceSha256":"86b039eb9043bbbbb05972a45f180f682332f134b8212a7e6626fad72114c6de","sourceSlot":"variant.contained","surface":"circle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(28.366024192 0 0 28.366024192 195.368868325 85.986074334)"><svg x="-6.887425146" y="-3.031305119" width="36.099525018" height="36.099525018" viewBox="-6.887425146 -3.031305119 36.099525018 36.099525018" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><rect x="-6.887425146389006" y="-3.0313051187872873" width="36.099525018310544" height="36.099525018310544" fill="#d71920" /></svg></g><g transform="matrix(22.840802399 0 0 22.840802399 287.216497275 182.978551341)"><svg x="-6.887425146" y="-3.031305119" width="36.099525018" height="36.099525018" viewBox="-6.887425146 -3.031305119 36.099525018 36.099525018" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+<g clip-path="url(#contained-fg-clip0_2354_5514)">
+
+
+
+
+
+
+
+<path d="M5.08359 30H0.296875V0.0369148H12.0114C17.5364 0.0369148 22.0278 4.5283 22.0278 10.0533C22.0278 15.5783 17.5364 20.0697 12.0114 20.0697H5.08359V30ZM5.08359 15.7014H12.0114C15.1246 15.7014 17.6472 13.1788 17.6472 10.0656C17.6472 6.95242 15.1246 4.42986 12.0114 4.42986H5.08359V15.7014Z" fill="#fff" style="fill:rgb(100.0000000000%,100.0000000000%,100.0000000000%);" />
+</g>
+<defs>
+<clipPath id="contained-fg-clip0_2354_5514">
+<rect width="165.406" height="30" fill="white" transform="translate(0.296875)" />
+</clipPath>
+</defs>
+</svg></g></g></svg>

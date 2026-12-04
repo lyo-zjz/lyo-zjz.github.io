@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"42e3b5e8768d0f488776c948324adf7c7d47217e19ff9c33720193a306df2202","sourceSha256":"4298e87fc2023399a61681b4b124213d7345bd0d32b2ada70e3c940bc0e1ab68","sourcePngSha256":"c4589b5e884b9494653c93669ffe85604f274da63924ad7c9456e149f8ecf747","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(4.312969873 0 0 4.312969873 126.333679258 126.833679258)"><svg x="0" y="0" width="178" height="178" viewBox="0 0 178 178" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Layer_1" style="enable-background:new 0 0 178 178;">
+<style type="text/css">
+	.st0{fill:url(#fg-SVGID_1_);}
+	.st1{fill:none;}
+	.st2{fill:#FFFFFF;}
+</style>
+<linearGradient id="fg-SVGID_1_" gradientUnits="userSpaceOnUse" x1="89.3" y1="-665.5" x2="89.3" y2="-841" gradientTransform="matrix(1 0 0 -1 0 -664)">
+	<stop offset="0" style="stop-color:#081692" />
+	<stop offset="1" style="stop-color:#1E043C" />
+</linearGradient>
+<path class="st0" d="M13.3,45.4v87.7l76,43.9l76-43.9V45.4l-76-43.9L13.3,45.4z" />
+<linearGradient id="fg-SVGID_00000074416843976246602410000012172435211881845694_" gradientUnits="userSpaceOnUse" x1="89.3" y1="-665.5" x2="89.3" y2="-841.1" gradientTransform="matrix(1 0 0 -1 0 -664)">
+	<stop offset="0" style="stop-color:#1284F7" />
+	<stop offset="1" style="stop-color:#0A20C9" />
+</linearGradient>
+<path style="fill:url(#fg-SVGID_00000074416843976246602410000012172435211881845694_);" d="M89.3,29.2l52,30v60l-52,30l-52-30v-60  L89.3,29.2 M89.3,1.5l-76,43.9v87.8l76,43.9l76-43.9V45.4L89.3,1.5z" />
+<path class="st2" d="M104.1,97.2l-14.9,8.5l-14.9-8.5v-17l14.9-8.5l14.9,8.5h18.2V69.7l-33-19l-33,19v38.1l33,19l33-19V97.2H104.1z" />
+</svg></g></g></svg>

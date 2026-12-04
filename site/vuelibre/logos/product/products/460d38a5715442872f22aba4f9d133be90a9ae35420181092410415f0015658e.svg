@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.0","generatedAt":"2026-11-09T10:49:04.758Z","generationId":"a914b0580a8cc7267451e1e57729010a637c7206da9987ef232ab929dee1b7c0","method":"native-contained-svg-1","optionsSha256":"99cf4a2ea9cbf0cf2cd230bdf9bcde1059e4d193a5acbe84671220007f9ee11c","protocol":"workspace-svg-only-v1","rankId":244,"sourceId":"d5ad2e1dbe53c0558e2e470fd38822ca23e562a5bb0e7e88c23b657b67dfa92e","sourceSha256":"443dfca4ba3a28c9c5b9b77e371737be3f45a599f1d0580b2cb56a360b856b00","sourceSlot":"variant.contained","surface":"circle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(6.525534979 0 0 6.530279067 0 0)"><svg x="0" y="0" width="156.922" height="156.808" viewBox="0 0 156.922 156.808" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<clipPath id="contained-bg-clip-0">
+<path clip-rule="nonzero" d="M 0.0585938 0 L 156.785156 0 L 156.785156 156.617188 L 0.0585938 156.617188 Z M 0.0585938 0 " />
+</clipPath>
+</defs>
+<g>
+<rect fill-rule="nonzero" fill="rgb(0%, 9.799194%, 20.799255%)" fill-opacity="1" x="0" y="0" width="156.922" height="156.808" />
+</g>
+</svg></g><g transform="matrix(7.760776259 0 0 7.760776259 -78.290087379 -91.47260906)"><svg x="0" y="0" width="156.922" height="156.808" viewBox="0 0 156.922 156.808" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<clipPath id="contained-fg-clip-0">
+<path clip-rule="nonzero" d="M 0.0585938 0 L 156.785156 0 L 156.785156 156.617188 L 0.0585938 156.617188 Z M 0.0585938 0 " />
+</clipPath>
+</defs>
+<g clip-path="url(#contained-fg-clip-0)">
+</g>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 84.609375 95.90625 C 84.609375 102.96875 88.171875 105.410156 93.847656 105.410156 L 101.902344 105.410156 L 101.902344 123.359375 L 86.65625 123.359375 C 72.929688 123.359375 62.703125 116.296875 62.703125 99.402344 L 62.703125 72.347656 L 50.230469 72.347656 L 50.230469 57.699219 C 63.953125 54.136719 69.695312 42.324219 70.355469 32.09375 L 84.609375 32.09375 L 84.609375 55.324219 L 101.238281 55.324219 L 101.238281 72.347656 L 84.609375 72.347656 L 84.609375 95.90625 " />
+</svg></g></g></svg>

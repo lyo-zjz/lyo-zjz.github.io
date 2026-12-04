@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.6","method":"native-canvas-crop","rankId":27196,"sourceId":"0649ca147e45f473f8d751689bfa31cf8d26f154452ea9764295454be538ea10","generationId":"f532fec8a2565e955c28e3ca6d785dfa6d2883c9aefe8adfdac4046891910532","generatedAt":"2026-11-22T03:36:33.331Z","sourceSlot":"variant.contained","surface":"circle","sourceSha256":"67e7225fe0fdfd8eb7e0f8ae348eea551e40f6a9770b6bb91e25b1eba12a1179","optionsSha256":"8c9fe86f087fb4f94f09e85e8700568bf3d90a0237a9e69601c5e51e89dc5d77","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(3.920367534 0 0 3.920367534 0 0)"><svg x="0" y="0" width="261.2" height="261.2" viewBox="0 0 261.2 261.2" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" class="uol-logo--inline" id="Online" style="enable-background:new 0 0 1923 261.2;">
+<rect width="261.2" height="261.2" fill="#fff" /><style type="text/css">
+
+</style>
+<g id="Online_00000020373721803601593220000010652832729662727574_">
+	<g>
+		<polygon class="st0" points="142,168.4 146.6,168.4 146.6,126.8 156.8,126.8 156.8,119.2 142,119.2" />
+		<polygon class="st0" points="162.4,168.4 167,168.4 167,126.8 177.2,126.8 177.2,119.2 162.4,119.2" />
+		<polygon class="st0" points="169,83.4 173.2,83.4 173.2,79.6 166.4,79.6 166.4,91 169,91" />
+		<polygon class="st0" points="157,83.4 161.2,83.4 161.2,79.6 154.4,79.6 154.4,91 157,91" />
+		<polygon class="st0" points="182.8,168.4 187.4,168.4 187.4,126.8 197.6,126.8 197.6,119.2 182.8,119.2" />
+		<path class="st0" d="M184.2,206.3c0-8.4-6.6-14.2-14.4-14.2s-14.4,5.8-14.4,14.2c0,8.4,6.6,14.2,14.4,14.2    S184.2,214.7,184.2,206.3z M160.8,206.3c0-5.4,4.2-9,9-9s9,3.6,9,9c0,5.4-4.2,9-9,9S160.8,211.7,160.8,206.3z" />
+		<polygon class="st0" points="137.2,112.2 202.4,112.2 205.2,108 134.4,108" />
+		<path class="st0" d="M0,0.1v261h114.2V192H142v69.1h4.6v-77.7H193v77.7h4.6V192h27.8v69.1H261V0.1H0z M169.6,30.1h0.4l26.8,16.4    h-54L169.6,30.1z M142.4,49.7h54.8l2.8,19.8h-60.4L142.4,49.7z M219.6,187.4h-22v-8.6H142v8.6h-22v-19.2h3.8v-62.8h6V72.8h80v32.6    h6v62.8h3.8V187.4z" />
+		<polygon class="st0" points="181,83.4 185.2,83.4 185.2,79.6 178.4,79.6 178.4,91 181,91" />
+	</g>
+</g>
+</svg></g></g></svg>

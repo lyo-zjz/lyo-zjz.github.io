@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="A native client for private networking, encrypted desktop streaming, and host-backed iPhone location control.">
+  <title>Junze - Projects - Viarc</title>
+  <link rel="canonical" href="https://lyo-zjz.github.io/projects/viarc/">
+  <link rel="icon" href="/project-homepage/favicon.svg?ui=670d323b81723abcae6d" type="image/svg+xml">
+  <link rel="preload" href="/project-homepage/openai-sans-v2-medium.woff2?v=eedca9d3e2e3" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/project-homepage/openai-sans-v2-semibold.woff2?v=fee91812b249" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/project-homepage/detail.css?ui=670d323b81723abcae6d">
+  <link rel="stylesheet" href="/project-homepage/wave-one-detail.css?ui=670d323b81723abcae6d">
+  <script type="module" src="/project-homepage/wave-one-detail.mjs?ui=670d323b81723abcae6d"></script>
+  <meta name="zjz-homepage-ui-revision" content="670d323b81723abcae6d">
+</head>
+<body class="editorial-page wave-one-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="top-bar" aria-label="Sections">
+    <div class="top-bar-glass-mask" aria-hidden="true"><div class="top-bar-glass"></div></div>
+    <div class="top-bar-group">
+      <a href="#overview"><span class="top-bar-label"><span>Overview</span><span aria-hidden="true">Overview</span></span></a>
+      <a href="#architecture"><span class="top-bar-label"><span>Architecture</span><span aria-hidden="true">Architecture</span></span></a>
+    </div>
+    <div class="top-bar-group">
+      <a href="#systems"><span class="top-bar-label"><span>Systems</span><span aria-hidden="true">Systems</span></span></a>
+      <a href="#philosophy"><span class="top-bar-label"><span>Insight</span><span aria-hidden="true">Insight</span></span></a>
+    </div>
+  </nav>
+  <main id="main">
+    <section class="editorial-hero editorial-surface" aria-labelledby="project-name">
+      <div class="editorial-container">
+        <nav class="editorial-breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Homepage</a><span aria-hidden="true">/</span>
+          <a href="/projects/">Projects</a><span aria-hidden="true">/</span>
+          <span aria-current="page">Viarc</span>
+        </nav>
+        <div class="editorial-title-lockup">
+          <img class="editorial-hero-icon" src="/project-homepage/viarc/app-icon.png?v=35bde1c87a2b" alt="" width="512" height="512">
+          <h1 id="project-name">Viarc</h1>
+        </div>
+        <p class="editorial-hero-lead">A native client for private networking, encrypted desktop streaming, and host-backed iPhone location control.</p>
+        <div class="editorial-hero-actions">
+          <a class="editorial-btn editorial-btn-primary" href="#architecture">Inspect architecture <span aria-hidden="true">↓</span></a>
+          <a class="editorial-btn editorial-btn-secondary" href="#systems">Explore systems <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="editorial-section editorial-band-tinted editorial-surface" id="overview" aria-labelledby="overview-title">
+      <div class="editorial-container editorial-editorial-grid">
+        <div><p class="editorial-eyebrow">01 · Motivation</p><h2 class="editorial-section-title" id="overview-title">One app for my private network, VPS proxy, remote control, and location</h2></div>
+        <div class="editorial-editorial-body">
+          <ul class="editorial-bullets"><li>I could find an app for each of these jobs, but none that brought all four together. I reach for them in the same situations. On my phone, switching apps breaks my focus just when I need to pay attention to the work.</li><li>Nodus already lets me run tasks across my machines. Remote screen control is my backup. If a task gets stuck and I can’t fix it through Nodus, I can open a terminal on the remote machine from my iPhone and fix it by hand.</li><li>Few of the iOS remote-control apps I tried felt designed for a phone, and some required a paid plan. I wanted a free option I could host myself, with a desktop window I could comfortably read and control on a small screen.</li></ul>
+          <p class="editorial-thesis"><strong>I also wanted to decide which devices could join. Viarc uses Headscale to coordinate connections between enrolled remote devices. The Tailnet tab gives me access to the official Tailscale network.</strong></p></div>
+      </div>
+    </section>
+    <section class="editorial-section editorial-surface" id="architecture" aria-labelledby="architecture-title">
+      <div class="editorial-container editorial-section-header">
+        <div><p class="editorial-eyebrow">02 · System Architecture</p><h2 class="editorial-section-title" id="architecture-title">Private networking, desktop streaming and location</h2></div>
+      </div>
+      
+      <div data-diagram-track>
+    <div data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="Viarc architecture">
+      <img class="flowchart-image" src="/project-homepage/project-viarc-architecture.svg?v=235fb1538c3f" width="2120" height="860"
+        alt="Start at the Viarc app and follow the three independent branches. The dashed window path identifies the demo revision. The location loop returns a device observation to the map." draggable="false" decoding="async">
+    </div>
+  </div>
+      <div class="editorial-container"><div class="editorial-arch-footnotes">
+        <div><strong>Mesh readiness</strong><p>Routes, addresses, MTU and split DNS must be applied before the provider reports ready.</p></div><div><strong>Window switching</strong><p>The demo workspace waits for a fresh video keyframe after changing the host capture display.</p></div><div><strong>Location evidence</strong><p>Set and Restore express intent. A device reply confirms application and Core Location supplies a separate observation.</p></div>
+      </div></div>
+    </section>
+    <div id="systems" class="editorial-parts-root">
+      <section id="private-mesh" class="editorial-section editorial-band-tinted editorial-surface" aria-labelledby="system-0">
+    <div class="editorial-container">
+      <div class="editorial-section-header">
+        <div><p class="editorial-eyebrow">01</p><h2 class="editorial-section-title" id="system-0">Private Mesh</h2></div>
+      </div>
+      <figure class="viarc-mesh-gallery">
+        <div class="phone-demo">
+          <img src="/project-homepage/viarc/private-mesh.webp?v=46f7c8594400" alt="Private mesh switched on, with five connected devices in the device list" width="1320" height="2868" loading="lazy" decoding="async">
+        </div><div class="phone-demo">
+          <img src="/project-homepage/viarc/device-details.webp?v=29a564138aa5" alt="iPhone device details showing the system version, CPU cores, memory, and storage" width="1320" height="2868" loading="lazy" decoding="async">
+        </div>
+        <figcaption>Turn on your private mesh to connect devices, manage access, and view their system details.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="remote-control" class="editorial-section editorial-surface" aria-labelledby="system-1">
+    <div class="editorial-container editorial-section-header">
+      <div><p class="editorial-eyebrow">02</p><h2 class="editorial-section-title" id="system-1">Remote Control</h2></div>
+    </div>
+    <div class="wave-one-demo"><video data-src="/project-homepage/viarc/remote-control.mp4?v=ea2e15786079" data-hd="/project-homepage/viarc/remote-control-1080p.mp4?v=5f06521e8367" data-av1="/project-homepage/viarc/remote-control-1080p-av1.mp4?v=978bbe8cef81"
+    poster="/project-homepage/viarc/remote-control.webp?v=f95c2fe432de" width="1280" height="720" muted loop playsinline preload="none" aria-label="Remote control from iPhone in full-screen and single-window modes"></video></div>
+  </section>
+    </div>
+    <section class="project-philosophy editorial-surface" id="philosophy" aria-labelledby="philosophy-title">
+    <div class="project-philosophy-inner">
+      <h2 id="philosophy-title">My Insight</h2>
+      <p>I see a lot of overlap in when I use a private network, a VPS, remote control, and virtual location. I couldn’t find a single app that brought all four together. The functions were scattered across different apps, and I wanted to build one that combined them. My projects fit together, too. Viarc’s remote control is my backup for Nodus. Together, my projects form a complete system, and Viarc is the network foundation for all of them.</p>
+    </div>
+  </section>
+  </main>
+  <footer class="footer editorial-footer">
+    <a class="brand" href="/">Homepage</a>
+    <div class="editorial-footer-links"><a class="nav-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a></div>
+  </footer>
+</body>
+</html>

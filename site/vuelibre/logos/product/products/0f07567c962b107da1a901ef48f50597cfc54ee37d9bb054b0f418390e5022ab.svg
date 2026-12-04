@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"5e75fa0962a57ab2b30311bd4d7a48c1ed4124f80840eea70f7c566b5b75057c","sourceSha256":"3cb7581dd202ee749e280fe54dbd5d01e17f5056761e2d9eea2b01ad1dcd99ae","sourcePngSha256":"bbddb8b0c056046d748dc67db9888b75d944756b5c5e97d89305911ef5f59aa9","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(17.135738135 0 0 17.135738135 143.321660129 138.324079878)"><svg x="-1" y="-0.999958038" width="44.971984863" height="45.671909332" viewBox="-1 -0.999958038 44.971984863 45.671909332" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="fg-linear-gradient" x1="0.198" y1="0.428" x2="1.359" y2="0.072" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#102d69" />
+      <stop offset="0.365" stop-color="#102b66" />
+      <stop offset="0.601" stop-color="#10265d" />
+      <stop offset="0.801" stop-color="#111d4e" />
+      <stop offset="0.979" stop-color="#111139" />
+      <stop offset="1" stop-color="#121037" />
+    </linearGradient><linearGradient id="fg-linear-gradient-2" x1="0.313" y1="0.268" x2="1.313" y2="0.268" gradientUnits="objectBoundingBox">
+      <stop offset="0.004" stop-color="#b10e10" />
+      <stop offset="0.034" stop-color="#b91c0e" />
+      <stop offset="0.103" stop-color="#c9360a" />
+      <stop offset="0.183" stop-color="#d64c07" />
+      <stop offset="0.276" stop-color="#e05d05" />
+      <stop offset="0.391" stop-color="#e76904" />
+      <stop offset="0.552" stop-color="#eb7003" />
+      <stop offset="1" stop-color="#ed7203" />
+    </linearGradient></defs><g id="fg-Group_969" data-name="Group 969" transform="translate(0 0)">
+    <path id="fg-Path_699" data-name="Path 699" d="M39.732,50.438v.307l-3.52,0h-8.52V64.077h5.295a2.458,2.458,0,0,1,2.676,2.761H24.93V47.984H36.973V39.195h0V38.7h0V35.909c4.033-.16,8.59-.827,12.7.368A7.759,7.759,0,0,1,53.329,38.4a11.981,11.981,0,0,1,.472,1.136c.865,1.305.628,3.74.374,5.433l-1.187-1a4.232,4.232,0,0,0-3.4-5.338,27.773,27.773,0,0,0-9.794-.169c0,4.226-.063,7.713-.063,11.978Z" transform="translate(-24.93 -35.579)" fill-rule="evenodd" fill="url(#fg-linear-gradient)" />
+    <path id="fg-Path_700" data-name="Path 700" d="M113.515,120.876v-.3h12.149V107.315h-4.229c-3.2,0-5.147.464-5.147-2.759l9.374,0h1.506l1.257,0v18.777H116.272l0,2.316,0,6.47h0l0,.489h0l0,2.795c-4.029.16-8.218.829-12.329-.367s-5.544-3.929-5.05-7.21l1.314-2.149c-1.684,7.826,8.633,7.261,13.324,6.642,0-4.224-.018-7.176-.019-11.441Z" transform="translate(-85.453 -92.062)" fill-rule="evenodd" fill="url(#fg-linear-gradient-2)" />
+    <path id="fg-Path_701" data-name="Path 701" d="M96.907,71.583c4.008-4.989,9.257-8.849,11.815-14.842a9.8,9.8,0,0,0,.657-6.422c-.109-.373,3.2,3.774,1.047,9.821-3.257,9.19-9.679,12.955-13.91,20.04a9.774,9.774,0,0,0-1.146,7.6,14.188,14.188,0,0,1,1.536-16.192Z" transform="translate(-81.132 -47.636)" fill="#ed7203" />
+  </g></svg></g></g></svg>

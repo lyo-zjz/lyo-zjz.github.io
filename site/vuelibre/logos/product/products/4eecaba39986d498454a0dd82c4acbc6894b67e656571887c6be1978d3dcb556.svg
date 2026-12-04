@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"8d05804b92c9f5b2dcfc865a3bf5cc4f854788a5b3b67898772b75e9f7797633","sourceSha256":"88621763a82361df0d70ee3df99ddfd0f269be96739b6b46eb7ce8d0f3b8c70c","acceptedPngSha256":"f4054b500044d74005edfdc6ba58ae3bd5baee704b3b7c871fda5025a64a6d90","manufactureRunId":"da8eebb153d6940d0b449ec3c7bbf49d5451750e4989870e308aaba214c7d5ee","vectorGeometry":{"converted":[],"retained":[{"id":"fg-woxahnpnsb","reason":"object-bounding-box mask"},{"id":"fg-yjewq3upte","reason":"object-bounding-box mask"}]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z" /></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(23.702384018 0 0 23.702384018 186.476450657 134.38685571)"><svg x="-2.463484375" y="-0.192" width="32.384" height="32.384" viewBox="-2.463484375 -0.192 32.384 32.384" preserveAspectRatio="none">
+    <defs>
+        <path id="fg-jxsltin4qa" d="M0 0L7.399 0 7.399 16.324 0 16.324z" />
+        <path id="fg-ttojdb46hc" d="M13.727 0c-.18 0-.361.038-.498.114L.694 6.945l14.042 8.175c.13.07.23.24.23.392l-.001 11.925c0 .15-.107.322-.238.392l-.756.42c-.063.033-.142.05-.226.05h-.015c-.09.003-.175-.015-.24-.05l-.759-.42c-.129-.069-.234-.242-.234-.392v-10.63c-.007-.078-.064-.173-.126-.209L0 9.397v14.105c0 .316.222.705.495.865l12.741 7.514c.135.079.312.119.49.119h.005c.18 0 .36-.038.495-.119l12.743-7.514c.272-.161.494-.549.493-.865V9.397l-8.384 4.884c-.13.076-.332.07-.458-.008l-.743-.442c-.06-.037-.116-.097-.158-.17l-.008-.012c-.047-.077-.074-.16-.077-.234l-.019-.866c-.005-.146.091-.324.22-.4l8.933-5.204L14.234.114C14.096.037 13.914 0 13.732 0h-.005z" />
+        <linearGradient id="fg-tvtpcgj64d" x1="13.531%" x2="50.822%" y1="84.866%" y2="48.404%">
+            <stop offset="0%" stop-color="#A80034" />
+            <stop offset="100%" stop-color="#DB0031" />
+        </linearGradient>
+    </defs>
+    <g fill="none" fill-rule="evenodd">
+        <g>
+            <g>
+                <g>
+                    <g transform="translate(-38.000000, -17.000000) translate(38.000000, 17.000000) translate(36.261762, 6.945250) translate(21.614842, 0.912260)">
+                        <mask id="fg-woxahnpnsb" fill="#fff">
+                            <use xlink:href="#fg-jxsltin4qa" />
+                        </mask>
+                        </g>
+                </g>
+                <g transform="translate(-38.000000, -17.000000) translate(38.000000, 17.000000)">
+                    <mask id="fg-yjewq3upte" fill="#fff">
+                        <use xlink:href="#fg-ttojdb46hc" />
+                    </mask>
+                    <path fill="url(#fg-tvtpcgj64d)" d="M13.727 0c-.18 0-.361.038-.498.114L.694 6.945l14.042 8.175c.13.07.23.24.23.392l-.001 11.925c0 .15-.107.322-.238.392l-.756.42c-.063.033-.142.05-.226.05h-.015c-.09.003-.175-.015-.24-.05l-.759-.42c-.129-.069-.234-.242-.234-.392v-10.63c-.007-.078-.064-.173-.126-.209L0 9.397v14.105c0 .316.222.705.495.865l12.741 7.514c.135.079.312.119.49.119h.005c.18 0 .36-.038.495-.119l12.743-7.514c.272-.161.494-.549.493-.865V9.397l-8.384 4.884c-.13.076-.332.07-.458-.008l-.743-.442c-.06-.037-.116-.097-.158-.17l-.008-.012c-.047-.077-.074-.16-.077-.234l-.019-.866c-.005-.146.091-.324.22-.4l8.933-5.204L14.234.114C14.096.037 13.914 0 13.732 0h-.005z" mask="url(#fg-yjewq3upte)" />
+                </g>
+            </g>
+        </g>
+    </g>
+</svg></g></g></svg>

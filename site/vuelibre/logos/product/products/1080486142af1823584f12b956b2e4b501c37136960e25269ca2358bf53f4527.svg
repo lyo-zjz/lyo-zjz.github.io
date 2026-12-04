@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"49af8f922e60f0767a9ec606897eda93b8613a10359c77badd0b526bb662e9c6","sourceSha256":"f0a35da2cbed405421fd0f78f93f327fff4d508e977fe66f4ef3c28cad54c9e9","sourcePngSha256":"4113b0107bffcbd76fd44a86ef700b67b09c66275c5d466e193c376ca257e7d6","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="rgb(204,0,0)"/><g transform="matrix(7.192083328 0 0 7.192083328 -2.54355667 26.041235192)"><svg x="27.459391937" y="20.194400177" width="94.331208496" height="94.331208496" viewBox="27.459391937 20.194400177 94.331208496 94.331208496" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Ebene_1" style="enable-background:new 0 0 380.12 139.74;"><style type="text/css">
+	.st0{fill:#CC0000;}
+	.st1{fill:#FFFFFF;}
+</style>
+
+<g>
+	<path class="st1" d="M80.11,108.01l-17.08-20.8l-0.62-0.31v21.11H40.99V26.7h21.42v47.16l0.62-0.31l3.52-4.35l12.63-14.9h27.63   L82.28,79.66l25.98,28.36H80.11" />
+	
+	
+</g>
+</svg></g></g></svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.5","method":"native-pictorial-svg-1","rankId":7356,"sourceId":"a436897753e41fea59bd6cfeb320e2197e3a31e350c41078abfa0e4cb579193f","sourceSlot":"symbol.pictorial","sourceSha256":"ce9ccb803886ba094a58efca8c5f39b939496c7e38d88efb0702860617818fcb","generationId":"d264bf994e7f56d481ffada9dd435ba27fd6a4ce2cda2f87ee52b291f3987348","generatedAt":"2026-11-20T23:55:58.551Z","surface":"circle","optionsSha256":"1d87a03246639f8692584e17fe5c0fab9d04c6a77cef55185d80a371d43a5316","foregroundCentreSha256":"ef89aedb4b560b4b3c514cdaac6a13e18b54d9e0aaf41e69a84142b18900a8bf","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(2.998604938 0 0 2.998604938 -709.755832578 -448.690919771)"><svg x="0" y="0" width="864" height="648" viewBox="0 0 864 648" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="pointed-fg-Layer_1" style="enable-background:new 0 0 864 648;">
+<style type="text/css">
+	.st0{fill:#0202EA;}
+	.st1{fill:#626366;}
+</style>
+<g>
+	<path class="st0" d="M463.7,306.2c2.5,2.5,5.7,3.7,9,3.7s6.5-1.2,9-3.7l45.3-45.3c4.9-4.9,4.9-13,0-17.9c-4.9-4.9-13-4.9-17.9,0   l-45.3,45.3C458.7,293.3,458.7,301.3,463.7,306.2z" />
+	<path class="st0" d="M504.6,327.8c-4.8-4.8-12.4-4.9-17.4-0.5L422,392.6c-3.7,3.7-9.6,3.7-13.3,0c-3.7-3.7-3.7-9.6,0-13.3L432,356   l0-0.1l24.3-24.3c4.9-4.9,4.9-13,0-17.9c-4.9-4.9-13-4.9-17.9,0l-14.2,14.2l0,0l-2.3,2.3c-3.7,3.7-9.6,3.7-13.2,0   c-3.6-3.7-3.6-9.6,0-13.2l9.7-9.7l0,0l46.7-46.7c4.9-4.9,4.9-13,0-17.9c-4.9-4.9-13-4.9-17.9,0l-27.4,27.4   c-2.5,2.4-5.7,3.7-8.9,3.7c-3.1,0-6.1-1.1-8.5-3.3l-26.1-26.1c-22.2-22.2-58.4-22.2-80.7,0c-10.8,10.8-16.7,25.1-16.7,40.3   c0,15.2,5.9,29.6,16.7,40.3l105.7,105.7c0.1,0.1,0.2,0.2,0.3,0.4c2.5,2.5,5.7,3.7,9,3.7c3.2,0,6.5-1.2,9-3.7l85.1-85.1   C509.6,340.8,509.6,332.8,504.6,327.8z" />
+	<circle class="st0" cx="519.4" cy="310" r="12.6" />
+</g>
+<g>
+	<g>
+		
+	</g>
+</g>
+<g>
+</g>
+<g>
+</g>
+<g>
+</g>
+<g>
+</g>
+<g>
+</g>
+<g>
+</g>
+</svg></g></g></svg>

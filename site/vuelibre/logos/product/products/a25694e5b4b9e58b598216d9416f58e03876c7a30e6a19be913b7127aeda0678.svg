@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"40d91c1d9ef5b493a53de6e46d2879fbe81d19a5be2957fc7d97e82b0a66e9ff","sourceSha256":"0c1c2ff6affbe6e98ea5237bf7a91a47adca1fc0fab0ed76351a011c9499cebf","sourcePngSha256":"0bb879f2b87a59c6c4aed518359b2f86e7af8a65773027e6bc6eef496dc3747e","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(9.420394974 0 0 9.420394974 181.786175906 147.30012204)"><svg x="-1" y="-1" width="72" height="82.4" viewBox="-1 -1 72 82.4" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-BabyCenter_logo" style="enable-background:new 0 0 506.2 80.4;"><style type="text/css">
+	.st0{fill:#02467C;}
+	.st1{fill:#F2B100;}
+	.st2{fill:#FF6540;}
+	.st3{fill:#00CE9D;}
+</style><g id="fg-tree">
+	<path class="st1" d="M52.7,46.2C47.6,47.7,42,44.1,42,44.1s2.7-6.1,7.8-7.7c5.1-1.5,10.7,2.1,10.7,2.1S57.8,44.7,52.7,46.2z" />
+	<path class="st2" d="M47.7,29.2c-0.9,5.3-6.7,8.7-6.7,8.7s-4.3-5.1-3.4-10.4s6.7-8.7,6.7-8.7S48.6,24,47.7,29.2z" />
+	<path class="st0" d="M47,50.1c-1.2-0.9-2.6-0.7-3.8,0.8c-1.9,2.5-3.4,4.3-4.6,5.9v-5.4c0,0,0,0,0-0.1C38.7,47,38,37.9,32.4,32   C24.8,24,11,24.8,11,24.8s-1.5,13.8,6.1,21.8c4.7,5,12.3,7.2,16.6,7.2c0,14.1,0,7.8,0,23.7c0,1.8,1,2.8,2.4,2.9   c1.5,0,2.5-1.1,2.5-2.9V65l8.5-10.9C48.3,52.5,48.2,51.1,47,50.1L47,50.1z" />
+	<path class="st3" d="M26.8,69c-0.2,0-0.4,0-0.6-0.1C10.8,64.9,0,50.9,0,35C0,15.7,15.7,0,35,0s35,15.7,35,35   c0,15.1-9.6,28.5-24,33.2c-1.3,0.4-2.7-0.3-3.2-1.6c-0.4-1.3,0.3-2.7,1.6-3.2C56.7,59.3,65,47.9,65,34.9c0-16.6-13.5-30-30-30   S5,18.4,5,34.9C5,48.6,14.2,60.5,27.4,64c1.3,0.3,2.1,1.7,1.8,3.1C29,68.3,27.9,69,26.8,69L26.8,69z" />
+</g></svg></g></g></svg>

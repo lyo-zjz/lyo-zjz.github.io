@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.0","generatedAt":"2026-11-11T14:38:49.450Z","generationId":"716f6850314d619cac2c2f6f6fd09bafdfa9b99c4983261823b5bbc4f697ed19","method":"native-contained-svg-1","optionsSha256":"0fdfe71f6567c8557d4ad8a6bf41d9f32081ed0cf7e2bcb8dc3ac435c28b6a19","protocol":"workspace-svg-only-v1","rankId":883,"sourceId":"f740e9b01c60f6b79a186036faff5a6caa62f23777934d49ef91e3e6ee06d9f7","sourceSha256":"4c25428b4afc58c06ce5f3e9f1e8b4fd6ca4890fc0ee63dfcf88e14826ff83ef","sourceSlot":"variant.contained-large","surface":"circle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(2 0 0 2 0 0)"><svg x="0" y="0" width="512" height="512" viewBox="0 0 512 512" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><rect width="512" height="512" fill="#FCF1E4" /></svg></g><g transform="matrix(13.663988658 0 0 13.663988658 223.397184823 139.068118177)"><svg x="0" y="0" width="42.3" height="52.9" viewBox="0 0 42.3 52.9" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="contained-fg-Layer_1" style="enable-background:new 0 0 42.3 52.9;">
+<style type="text/css">
+	.st0{fill:#0AAD0A;}
+	.st1{fill:#FF7009;}
+	.st2{fill:none;}
+</style>
+<g>
+	<g>
+		<path class="st0" d="M36.4,8.6c-2.3,0-4,1-5.5,3.2l-4.4,6.4V0H15.9v18.2l-4.4-6.4C9.9,9.6,8.2,8.6,5.9,8.6C2.4,8.6,0,11.2,0,14.4    c0,2.7,1.3,4.5,4,6.3l17.1,11l17.1-11c2.7-1.8,4-3.5,4-6.3C42.3,11.2,39.9,8.6,36.4,8.6z" />
+		<path class="st1" d="M21.1,34.4c10.2,0,18.5,7.6,18.5,18.5h-37C2.6,42,11,34.4,21.1,34.4z" />
+	</g>
+	<g>
+		<g>
+			<g>
+				<path class="st0" d="M36.4,8.6c-2.3,0-4,1-5.5,3.2l-4.4,6.4V0H15.9v18.2l-4.4-6.4C9.9,9.6,8.2,8.6,5.9,8.6      C2.4,8.6,0,11.2,0,14.4c0,2.7,1.3,4.5,4,6.3l17.1,11l17.1-11c2.7-1.8,4-3.5,4-6.3C42.3,11.2,39.9,8.6,36.4,8.6z" />
+				<path class="st2" d="M21.1,34.4c10.2,0,18.5,7.6,18.5,18.5h-37C2.6,42,11,34.4,21.1,34.4z" />
+			</g>
+		</g>
+	</g>
+</g>
+</svg></g></g></svg>

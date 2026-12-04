@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"8bdb6c2fa4a337446b8fae725cf4ed3b2c775ac2ff2ccc438ceed31234fe48a6","sourceSha256":"a9c63bf5872db3c836e3adec65b6540e75d6c0085cc780b9df4a6251e8e3da3f","sourcePngSha256":"a969bdadf906b57267e1ba91a80d6bdc568605407cc4a79bf32f6b2b58b92f37","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(15.1223102 0 0 15.1223102 -731.426049003 -1557.553831326)"><svg x="59" y="120" width="47" height="33" viewBox="59 120 47 33" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Layer_1">
+  
+  <defs>
+    <style>
+      .st0 {
+        fill:#0c1233;
+      }
+
+      .st1 {
+        fill:#eb0037;
+      }
+
+      .st2 {
+        fill:#f6f5f4;
+      }
+    </style>
+  </defs>
+  <g id="fg-Layer_2-2">
+    <g id="fg-Logos">
+      <g id="fg-AutotraderLogo-RGB-Colour">
+        <path class="st0" d="M 60.16,151.75 L 83.6,151.75 C 88.53,151.75 93.11,148.91 94.89999999999999,144.38 L 96.88999999999999,139.29999999999998 L 70.25999999999999,139.29999999999998 C 67.32,139.29999999999998 64.63999999999999,141.14 63.489999999999995,143.82999999999998 L 60.16,151.73999999999998 L 60.16,151.75" />
+        <path class="st1" d="M67.43,134.28h26.82c2.89,0,5.47-1.69,6.62-4.38l3.43-8.01h-23.49c-4.88,0-9.21,2.99-11.2,7.47,0,0-2.19,4.93-2.19,4.93Z" />
+      </g>
+    </g>
+  </g>
+</svg></g></g></svg>

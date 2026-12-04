@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.3","generatedAt":"2026-11-17T17:27:35.895Z","generationId":"5355824d13b217664be20c824dbd86e3dad9e1ab1da96f0e393fa9c6b0a4c5f7","method":"native-pictorial-svg-1","optionsSha256":"892b8d3024daa768ce7ec963ac3b262f05c9197adae3028293f41f2c1290a034","protocol":"workspace-svg-only-v1","rankId":5853,"sourceId":"c2441f442729c44d5eb45a1be54f6d6708af8bfee14d2bc518d5b55af2529781","sourceSha256":"9be18a1369c0d393040d5d2d6e1e376f31a9bd2bee2bf55282473a9df6476181","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(21.098265004 0 0 21.098265004 181.840285737 181.840285737)"><svg x="-2.503999939" y="-2.503999939" width="36.307999115" height="36.307999115" viewBox="-2.503999939 -2.503999939 36.307999115 36.307999115" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-British_Council_logo" style="enable-background:new 0 0 108.3 31.3;">
+<style type="text/css">
+	.st0{fill:#23085A;}
+</style>
+<circle class="st0" cx="23.9" cy="7.4" r="7.4" />
+<circle class="st0" cx="7.4" cy="7.4" r="7.4" />
+<circle class="st0" cx="23.9" cy="23.9" r="7.4" />
+<circle class="st0" cx="7.4" cy="23.9" r="7.4" />
+</svg></g></g></svg>

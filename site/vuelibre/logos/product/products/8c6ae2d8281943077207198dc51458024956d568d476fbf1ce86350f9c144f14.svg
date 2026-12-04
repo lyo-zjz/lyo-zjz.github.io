@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"ac363283664e4a4deeefdc1ec936c78004fe2be6d8dec7c8f2d65bf28f304854","sourceSha256":"be93ac6d6c7eedca8775ae64ad77becc27c1c5fb07448fc222523e1bb435c282","acceptedPngSha256":"caf5765831ddd97535673f8110bc181bb2b868bd3f7cb8272cce84f8382207e4","manufactureRunId":"739473363a12fbfc87528b403c1b145a9071116f86fa0f0e44ddec8fb85ce54d","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(1.80125 0 0 1.80125 167 351.375)"><svg x="0" y="0" width="400" height="200" viewBox="0 0 400 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Layer_1">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #0070F2;
+      }
+    </style>
+  </defs>
+  <polygon class="cls-1" points="400 0 0 0 0 200 200 200 400 0" />
+</svg></g></g></svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.6","method":"native-pictorial-svg-1","rankId":16616,"sourceId":"f3dc5cd9881dfbb767f16592486b658de30f0e987cf7faecf236cee5d019fd55","sourceSlot":"symbol.pictorial","sourceSha256":"c1ca149776aad722308d9e180a72aa77863846cfc4c408801c273800777ae334","generationId":"bbd6cdce0cc923aad6f7a6279b98b306bad8a3f655c2a42031c706c8cb8f4612","generatedAt":"2026-11-23T04:48:20.557Z","surface":"circle","optionsSha256":"48e5b7846281151ab94aaf7c490c4708a6080cb94cc5641fd7f0818a503eea46","foregroundCentreSha256":"e1526a4aff0cbd6369a3eebca748b6d4642b8215490d7abbd62bce43e4510607","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(7.954491935 0 0 7.954491935 234.022958965 -162.180179425)"><svg x="0" y="42.29" width="84.8" height="84.93" viewBox="0 42.29 84.8 84.93" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .st1 {
+        fill:#009ee2;
+      }
+    </style>
+  </defs>
+  <polygon class="st1" points="0 127.22 84.8 84.75 0 42.29 0 127.22" />
+</svg></g></g></svg>

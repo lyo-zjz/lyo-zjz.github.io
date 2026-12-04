@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"989bda4b3b296d7e8c6d1c0234159a453615a99d99f4d15800ef07f3276ce214","sourceSha256":"4af1a9b5c518967fe78a7800aca873a2d74679735fcdfe50bce768317608e43f","acceptedPngSha256":"b1f7f4824f399276620497e8a72bb2ba63c202c16a4a9d7db3abbb4be9c3229e","manufactureRunId":"893ccdd5a415eb0b41bf5247b1c8b710e6995cd749fa42c33c389571b889cf03","vectorGeometry":{"converted":[],"retained":[{"id":"fg-fg-accepted-paper-cutout","reason":"stylesheet requires explicit computed paint"}]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z" /></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(2.449608579 0 0 2.449608579 -999.212370716 -318.579715999)"><svg x="441.26116333" y="191.0012146" width="351.317547607" height="322.887615967" viewBox="441.26116333 191.0012146 351.317547607 322.887615967" preserveAspectRatio="none" id="fg-fg-Layer_1" data-name="Layer 1"><defs><mask mask-type="luminance" id="fg-fg-accepted-paper-cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024" style="mask-type:luminance"><rect width="1024" height="1024" fill="white" /><path fill="black" d="M658.19,338.45v-101.48l98.28,101.48h-98.28Z" /></mask></defs><g mask="url(#fg-fg-accepted-paper-cutout)">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e4332e;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        fill-rule: evenodd;
+      }
+
+      .cls-2, .cls-4 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  
+  <path class="cls-1" d="M659.49,223.36c-16.98,8.46-29.73,22.73-39.03,38.9-14.96-25.97-38.74-47.03-74.76-47.03s-80.21,31.58-80.21,84.92,43.64,79.61,65.26,94.06c23.11,15.44,62.53,43.51,89.71,95.45,27.19-51.94,66.61-80.01,89.72-95.45,16.24-10.87,44.93-28.03,58.17-58.82l-108.86-112.03Z" />
+  
+  
+  
+  
+  
+</g></svg></g></g></svg>

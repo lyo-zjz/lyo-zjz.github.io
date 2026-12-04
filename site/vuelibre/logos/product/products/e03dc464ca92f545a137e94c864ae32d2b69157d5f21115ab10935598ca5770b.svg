@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"87e51c8799c835745378060853f992ac1ae5b0cd1444016f4cafd14a72ea15e7","sourceSha256":"bad76d58afd394a0088b6b06c03611041d505dca0b4fc4834892281b5c6116f3","sourcePngSha256":"d86e63687b3ebac7be41855c2d9550852e36114bf1cafd10b6168a3a34eed257","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(1.000408831 0 0 1.000408831 1.791598528 24.816332788)"><svg x="0" y="0" width="1024" height="1024" viewBox="0 0 1024 1024" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="fg-delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z" /></clipPath></defs><g transform="matrix(8.142610842 0 0 8.142610842 166.661136919 143.902093926)"><svg x="-6.741599121" y="-6.741599181" width="97.753187256" height="88.483198242" viewBox="-6.741599121 -6.741599181 97.753187256 88.483198242" preserveAspectRatio="none" id="fg-fg-_图层_2" data-name="图层 2">
+  <defs>
+    <style>
+      .cls-1 {
+        fill-rule: evenodd;
+      }
+
+      .cls-1, .cls-2 {
+        fill:#1c2633;
+      }
+
+      .cls-3 {
+        fill:#00dcff;
+      }
+
+      .cls-4 {
+        fill:#006aff;
+      }
+    </style>
+  </defs>
+  <g id="fg-fg-_图层_4" data-name="图层 4">
+    <g>
+      <g>
+        
+        <g>
+          
+          
+        </g>
+        <g>
+          
+          
+          
+        </g>
+        <g>
+          
+          
+          
+          
+        </g>
+      </g>
+      <g>
+        <path class="cls-3" d="M34.82,28.93l-14.97,46.07h32.16l-14.97-46.07c-.35-1.08-1.88-1.08-2.23,0Z" />
+        <path class="cls-3" d="M12.83,42.36c-.35-1.08-1.88-1.08-2.23,0L0,75h9.42l7.01-21.57-3.59-11.06Z" />
+        <path class="cls-4" d="M29.52,20c-.35-1.08-1.88-1.08-2.23,0l-17.87,55h10.43l13.77-42.37-4.1-12.63Z" />
+        <path class="cls-3" d="M71.73,36.43c-.35-1.08-1.88-1.08-2.23,0l-3.55,10.94,8.98,27.63h9.34l-12.53-38.57Z" />
+        <path class="cls-4" d="M50.82.81c-.35-1.08-1.88-1.08-2.23,0l-10.34,31.82,13.77,42.37h22.9L50.82.81Z" />
+      </g>
+    </g>
+  </g>
+</svg></g></svg></g></g></svg>

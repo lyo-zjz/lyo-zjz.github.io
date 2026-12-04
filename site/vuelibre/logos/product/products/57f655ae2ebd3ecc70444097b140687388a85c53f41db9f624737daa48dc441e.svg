@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"c88d99db91aefe9edaa2b28c23ea701c0b9f13e299b4f368c1e52d5b312180b3","sourceSha256":"af6fcd6edc2b60e63baa7871b689ee097b78ef067f03823ff93077718a17cc46","acceptedPngSha256":"8b29ed278aebf75266922b50ea6cae1d0b670d91c45fd7b06170e4b7967f2592","manufactureRunId":"cbf83009b75eb569500e4bd3315a85b41da953db46186730f7a0563427e197d0","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="rgb(5.88235294%,8.23529412%,7.45098039%)"/><g transform="matrix(4.572074497 0 0 4.572074497 -73.22553558 -104.621662719)"><svg x="0" y="0" width="256" height="256" viewBox="0 0 256 256" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <path d="M128 50L198 150L128 126L58 150Z" fill="url(#fg-goldFav)" />
+  <rect x="108" y="138" width="40" height="78" rx="20" fill="url(#fg-goldFav)" />
+  <defs>
+    <linearGradient id="fg-goldFav" x1="128" y1="50" x2="128" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2DBA1" />
+      <stop offset="0.5" stop-color="#D7AC5E" />
+      <stop offset="1" stop-color="#A4731F" />
+    </linearGradient>
+  </defs>
+</svg></g></g></svg>

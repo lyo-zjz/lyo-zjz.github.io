@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"a44b154f36817409f4aa9c98fddf287dd31e37e18c16d4ba2017719d0ba73e4f","sourceSha256":"3d1ff772c17d5819a431e352ff28c562d89f307330b05b384274d046c1fe87b6","acceptedPngSha256":"cf037558424923ce8a411d49bb1adf1303822ae4664c6c3f1dfabfcfef2b5766","manufactureRunId":"780ba2ec2d7c980f9e5a6834e0084c29c1233a5429f8872cba44f5acbf6634a5","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(17.26310806 0 0 17.26310806 218.527162978 218.527162978)"><svg x="0" y="0" width="34" height="34" viewBox="0 0 34 34" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+<g clip-path="url(#fg-clip0_3157_20887)">
+<path d="M0.5 0.5V33.5H8.94545V15.5189H15.4206L0.5 0.5Z" fill="currentColor" />
+<path d="M25.0542 0.5V18.4811H18.5791L33.4996 33.5V0.5H25.0542Z" fill="currentColor" />
+</g>
+<defs>
+<clipPath id="fg-clip0_3157_20887">
+<rect width="33" height="33" fill="currentColor" transform="translate(0.5 0.5)" />
+</clipPath>
+</defs>
+</svg></g></g></svg>

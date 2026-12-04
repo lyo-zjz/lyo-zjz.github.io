@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1669" height="1303" viewBox="0 0 1669 1303"><metadata>{"exportVersion":"1","sourceAssetId":"959874e3d263e4449442797827f5af08fb45855f2fbfe6002a5fea63b2c64da4","sourceSha256":"2c0295cbbc17f35ce001853583680ac0317c150367386b32de87fc75620d0fa7","acceptedPngSha256":"c8a5d751677b5830df8386f8961fc5f1110f78cdde4accb38b4f005c7642f1f5","manufactureRunId":"bef47c301fce4e0ebee85589e479b83bec5871d60ffdc75731d2e37e0da3323b"}</metadata><g transform="matrix(1.896332273 0 0 1.896332273 139.013185185 138.990286229)"><svg x="0" y="0" width="732.98" height="540" viewBox="0 0 732.98 540" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Layer_2" data-name="Layer 2">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e6007e;
+      }
+
+      .cls-1, .cls-2 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: #050703;
+      }
+    </style>
+  </defs>
+  <g id="fg-Logo">
+    <g>
+      <rect class="cls-1" y="130.91" width="109.83" height="109.83" />
+      <g>
+        <path class="cls-2" d="m427.39,430.17h298.37v109.83h-298.37v-109.83Zm134.49-250.67c33.85,0,61.27,27.42,61.27,61.27s-27.42,61.27-61.27,61.27h-134.49v109.83h134.49c72.76,0,135.07-45.65,159.75-109.83,7.34-19.04,11.35-39.69,11.35-61.27,0-94.34-76.75-171.1-171.1-171.1s-171.1,76.75-171.1,171.1h109.83c0-33.85,27.42-61.27,61.27-61.27Z" />
+        <path class="cls-2" d="m237.99,430.17h171.1v109.83h-109.83c-94.49,0-171.1-76.61-171.1-171.1V0h109.83v130.94h128.14v109.83h-128.14v189.4Z" />
+      </g>
+    </g>
+  </g>
+</svg></g></svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.0","generatedAt":"2026-11-13T01:18:07.618Z","generationId":"bf5d67e6c5bf686f3254ab77b6c012f0d1e313ac84509ecb3d7b56383c14622c","method":"native-contained-svg-1","optionsSha256":"e5fe69ec0de5f38b2b453aea3b1d64f6d10ccf303a283c0da135402c27c5305c","protocol":"workspace-svg-only-v1","rankId":3108,"sourceId":"2783cbad17ffb54009429a55c7b58d2e4b23cc910e9229a7df5f7bffc9aa4b81","sourceSha256":"d0408731091ea3432dd33fcff1c07b08040280370dfdc9a5bfc2c19ceefa9b73","sourceSlot":"variant.contained-large","surface":"circle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(22.754544798 0 0 22.754544798 51.482142415 -56.88634572)"><svg x="-2.262499332" y="2.499999285" width="45.001998901" height="45.001998901" viewBox="-2.262499332 2.499999285 45.001998901 45.001998901" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><rect x="-2.2624993324279785" y="2.4999992847442627" width="45.00199890136719" height="45.00199890136719" fill="#2D7B75" /></svg></g><g transform="matrix(15.634878796 0 0 15.634878796 195.385041121 119.492683856)"><svg x="-2.262499332" y="2.499999285" width="45.001998901" height="45.001998901" viewBox="-2.262499332 2.499999285 45.001998901 45.001998901" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="#FFFFFF">
+  
+  <g>
+    <g id="contained-fg-Layer_1">
+      <g id="contained-fg-Layer_1-2" data-name="Layer_1">
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <path d="M13.438,20.301l2-12c.1-.4-.2-.8-.6-.9l-7.5-1.3s-.1,0-.1.1l-2.1,12.4,8.3,1.7Z" fill="#FFFFFF" />
+        <path d="M4.938,20.301L.638,45.502s0,.1.1.1l7.5,1.4c.4,0,.7-.3.8-.7l4.2-24.601s-8.3-1.4-8.3-1.4Z" fill="#FFFFFF" />
+        <path d="M39.839,45.402l-3.4-29.901-6.4.8.6,4.8,2.9-.3.3,2.2-2.9.3,2.7,23.601,5.7-.7c.2,0,.5-.4.5-.8Z" fill="#FFFFFF" />
+        <path d="M15.338,36.701l11.9.2v-1.6h-11.9s0,1.4,0,1.4Z" fill="#FFFFFF" />
+        <path d="M27.239,39.801v-1.6h-11.9v1.5l11.9.1Z" fill="#FFFFFF" />
+        <path d="M27.239,46.902v-5.5l-11.9-.4v5.9h11.9Z" fill="#FFFFFF" />
+        <path d="M27.239,3v31.001h-11.9l.1-30.701s11.8-.3,11.8-.3Z" fill="#FFFFFF" />
+        
+      </g>
+    </g>
+  </g>
+</svg></g></g></svg>

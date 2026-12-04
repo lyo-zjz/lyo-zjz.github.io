@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.3","generatedAt":"2026-11-16T07:27:40.386Z","generationId":"25fb36600562977d59be788cb535011c6eb21f572c7ff68e89dd45fec864a571","method":"native-pictorial-svg-1","optionsSha256":"1d87a03246639f8692584e17fe5c0fab9d04c6a77cef55185d80a371d43a5316","protocol":"workspace-svg-only-v1","rankId":4645,"sourceId":"c61407e4825980806b7f7bba371b37a0e691c038b44d6dee10cd55d98e7f6e80","sourceSha256":"ee54edbebd63477baf3f1ca8a8258aa656e16333299bf2597b6fd1450f34304a","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(4.274870517 0 0 4.274870517 63.751860701 67.667796509)"><svg x="0" y="0" width="210.5" height="207.3" viewBox="0 0 210.5 207.3" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-Isolation_Mode" style="enable-background:new 0 0 210.5 207.3;">
+<style type="text/css">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:#2186C8;}
+	.st2{fill:#159F49;}
+	.st3{fill:#E1382B;}
+</style>
+<path class="st1" d="M189.6,78.1l-76,89.2l-1.6,1.9l-7,8.2l-12.1,14.1c3.9,0.5,8,0.8,12,0.8c18.2,0,35.2-5.5,49.3-15  c3.7-2.5,7.2-5.2,10.4-8.2c0.7-0.6,1.4-1.2,2-1.9c0.4-0.4,0.8-0.8,1.2-1.2c2.1-2.1,4.1-4.4,6-6.7c12.2-15.2,19.6-34.5,19.6-55.5  C193.5,95,192.1,86.3,189.6,78.1z" />
+<path class="st2" d="M92.2,169.2l1.6-1.9l89.3-104.8c-4.4-8.2-10-15.7-16.7-22.1c-3-2.9-6.3-5.6-9.7-8.1c-0.9-0.7-1.9-1.4-2.9-2  c-5.4-3.6-11.2-6.6-17.3-8.9l-7.6,8.9l-1.7,2l-6.9,8.1l-92,108c2.3,3.9,4.9,7.6,7.7,11.1c1.8,2.2,3.7,4.4,5.8,6.5  c0.5,0.5,0.9,1,1.4,1.4c0.7,0.6,1.3,1.3,2,1.9c3.3,3,6.8,5.8,10.5,8.2c6.4,4.3,13.3,7.7,20.7,10.3l8.7-10.3L92.2,169.2z" />
+<path class="st3" d="M56,30.2c-1,0.6-1.9,1.3-2.9,2c-3.4,2.5-6.7,5.2-9.7,8.1c-16.6,16.1-27,38.6-27,63.6c0,10.3,1.8,20.1,5,29.3  l79.2-92.9l6.9-8.1l1.7-2l11.4-13.3c-5.1-0.9-10.3-1.4-15.7-1.4C86.9,15.5,70.1,20.9,56,30.2z" />
+</svg></g></g></svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.0","generatedAt":"2026-11-12T11:23:52.511Z","generationId":"77400efb17e4238f92a373382eba255752122aea3c486b556114b4e9adbe1381","method":"native-contained-svg-1","optionsSha256":"1f47c57311ac16f387c1e467b6b47413a94f9d190f687032b66d2264cecc3fbb","protocol":"workspace-svg-only-v1","rankId":2419,"sourceId":"bc61a0fffd0093b421b2aaea7774f002efab53e953df3d2649f29889a341b6b0","sourceSha256":"7898fa4244e7b7ca1dc03f9d0081e509caf78e445cff43b8d9af8c82cba88f63","sourceSlot":"variant.contained-large","surface":"circle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(23.778962893 0 0 23.778962893 -3295.000674943 -428.737531103)"><svg x="138.567888336" y="18.030119019" width="43.063274231" height="43.063274231" viewBox="138.567888336 18.030119019 43.063274231 43.063274231" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><rect x="138.56788833618162" y="18.030119018554686" width="43.063274230957035" height="43.063274230957035" fill="#2D1A47" />
+
+ <g>
+  <g id="contained-bg-svg_1">
+   <g id="contained-bg-truist-logo" fill="none" fill-rule="evenodd">
+    <g id="contained-bg-global/truist-logo--purple" fill="#2E1A47">
+     
+    </g>
+   </g>
+  </g>
+ </g>
+</svg></g><g transform="matrix(15.315421057 0 0 15.315421057 -1940.012431315 -93.925740935)"><svg x="138.567888336" y="18.030119019" width="43.063274231" height="43.063274231" viewBox="138.567888336 18.030119019 43.063274231 43.063274231" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+
+ <g>
+  <g id="contained-fg-svg_1">
+   <g id="contained-fg-truist-logo" fill="none" fill-rule="evenodd">
+    <g id="contained-fg-global/truist-logo--purple" fill="#2E1A47">
+     <path style="fill:rgb(100.0000000000%,100.0000000000%,100.0000000000%);" d="M175.53958 55.00203l0,-13.63735l-9.42459,0l0,6.75808l-3.60586,0l0,-17.12201l3.60586,0l0,6.75807l9.42459,0l0,-13.63735l-30.88012,0l0,13.63735l9.42502,0l0,-6.75807l3.60587,0l0,17.12201l-3.60587,0l0,-6.75808l-9.42502,0l0,13.63735l30.88012,0z M141.53798129882813 54.72931941894531l0,-30.33513c0,-2.1211 1.27309,-3.39419 3.39419,-3.39419l30.3347,0c2.12153,0 3.39419,1.27309 3.39419,3.39419l0,30.33513c0,2.1211 -1.27266,3.39419 -3.39419,3.39419l-30.3347,0c-2.1211,0 -3.39419,-1.27309 -3.39419,-3.39419z" id="contained-fg-tru_lg_hrz_rgb_pos" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg></g></g></svg>

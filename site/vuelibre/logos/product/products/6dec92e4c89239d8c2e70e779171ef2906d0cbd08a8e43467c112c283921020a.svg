@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.0","generatedAt":"2026-11-13T18:32:14.900Z","generationId":"0dd8554cf773fd45af595edca007fa4305214b8b905f2537bf95b740145c5540","method":"native-contained-svg-1","optionsSha256":"29b055c3625d5849f0ab76f26cb07edbc5ea04b556fcf9d2c0f64f38a98176d8","protocol":"workspace-svg-only-v1","rankId":3563,"sourceId":"22cb92c99d62e622881dd51178a3ce40246a3ec63002fe899d783793cb9a6a74","sourceSha256":"761e2e0164f7211558bc6f618343f8843e4c5077bbb13a0caa79f438918f8e5c","sourceSlot":"variant.contained","surface":"circle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(10.210443144 0 0 10.210443144 -935.12610683 -935.12610683)"><svg x="91.585261641" y="91.585261641" width="100.289476719" height="100.289476719" viewBox="91.585261641 91.585261641 100.289476719 100.289476719" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><rect x="91.58526164062499" y="91.58526164062499" width="100.28947671875" height="100.28947671875" fill="#FF5A64" /></svg></g><g transform="matrix(7.367762951 0 0 7.367762951 -541.033441744 -561.445751963)"><svg x="91.585261641" y="91.585261641" width="100.289476719" height="100.289476719" viewBox="91.585261641 91.585261641 100.289476719 100.289476719" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="contained-fg-design">
+  <defs>
+    <style>
+      .cls-1 {
+        fill:#111;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="M142.38,191.27c-12.93,0-26.13-5.17-35.05-16.56l14.1-15.65c5.82,7.76,13.71,11.51,20.95,11.51,6.86,0,10.48-3.88,12.03-8.41-4.14-5.04-21.86-16.17-41.91-23.67v-20.95c19.01-7.24,36.35-16.17,49.8-25.35l11.64,17.85c-9.44,6.47-20.44,12.68-33.24,18.24,15.39,6.34,35.44,18.37,35.44,35.05,0,14.23-11.77,27.94-33.76,27.94Z" style=";fill:#FFFFFF !important;fill-opacity:1 !important;" />
+</svg></g></g></svg>

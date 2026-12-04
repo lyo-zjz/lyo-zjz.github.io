@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.0","generatedAt":"2026-11-12T19:07:55.816Z","generationId":"ea704b498d3d9e857c3ebfca803b955e679a671a9724bdb7bb411d54309a49ac","method":"native-pictorial-svg-1","optionsSha256":"1d87a03246639f8692584e17fe5c0fab9d04c6a77cef55185d80a371d43a5316","protocol":"workspace-svg-only-v1","rankId":1980,"sourceId":"75ef8f3e43f3583588da8a6c470496804cd6261fddedef9bf0cf30b014e62d25","sourceSha256":"c0a0cb114e45c942ffcf6caa1f39e59dba5d238e13d94c2b39ab86c6a71de43d","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(2.115614329 0 0 2.115614329 186.398378378 152)"><svg x="0" y="0" width="307.417" height="340.306" viewBox="0 0 307.417 340.306" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-圖層_1" enable-background="new 0 0 307.417 340.306">
+<g>
+	<ellipse fill="#939499" cx="164.042" cy="321.306" rx="111.375" ry="19" />
+	<path fill="#75B6DF" d="M63.667,94.056c-28,89.5,49.5,157.25,116.75,157.25c68.893,0,127-54.25,127-123   c0-40.309-18.5-77.25-54.25-94.75c52,81.5-13.5,158.5-84,158.5C147.417,192.056,78.917,182.306,63.667,94.056z" />
+	<path fill="#75B6DF" d="M110.792,39.806c-51.125,44.75-20.625,139,60.625,139c57.5,0,94-56.75,82-102.5c-5.75,25-33.5,56.5-74,56.5   C136.417,132.806,94.667,91.306,110.792,39.806z" />
+	<path fill="#E56D74" d="M127.417,10.806c46.417-27.5,111.75,0.5,111.75,50c0,38.167-36.833,62.333-76.75,60.5   c18.917-8.833,35.5-23.5,35.5-53C197.917,35.64,169,8.806,127.417,10.806z" />
+	<path fill="#75B6DF" d="M119.833,24.14c-58.167,28.5-73.5,77.167-73.5,113.5c0,43,24,90.334,76,113.666   C32.833,251.306,0,179.14,0,141.973C0,65.806,70.333,20.306,119.833,24.14z" />
+</g>
+</svg></g></g></svg>

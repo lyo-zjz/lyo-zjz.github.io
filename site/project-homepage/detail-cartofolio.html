@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Explore hotels, dining and cultural landmarks through one map that understands where each coordinate came from.">
+  <title>Junze - Projects - Cartofolio</title>
+  <link rel="canonical" href="https://lyo-zjz.github.io/projects/cartofolio/">
+  <link rel="icon" href="/project-homepage/favicon.svg?ui=670d323b81723abcae6d" type="image/svg+xml">
+  <link rel="preload" href="/project-homepage/openai-sans-v2-medium.woff2?v=eedca9d3e2e3" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/project-homepage/openai-sans-v2-semibold.woff2?v=fee91812b249" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/project-homepage/detail.css?ui=670d323b81723abcae6d">
+  <link rel="stylesheet" href="/project-homepage/wave-one-detail.css?ui=670d323b81723abcae6d">
+  <script type="module" src="/project-homepage/wave-one-detail.mjs?ui=670d323b81723abcae6d"></script>
+  <meta name="zjz-homepage-ui-revision" content="670d323b81723abcae6d">
+</head>
+<body class="editorial-page wave-one-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="top-bar" aria-label="Sections">
+    <div class="top-bar-glass-mask" aria-hidden="true"><div class="top-bar-glass"></div></div>
+    <div class="top-bar-group">
+      <a href="#overview"><span class="top-bar-label"><span>Overview</span><span aria-hidden="true">Overview</span></span></a>
+      <a href="#architecture"><span class="top-bar-label"><span>Architecture</span><span aria-hidden="true">Architecture</span></span></a>
+    </div>
+    <div class="top-bar-group">
+      <a href="#systems"><span class="top-bar-label"><span>Systems</span><span aria-hidden="true">Systems</span></span></a>
+      <a href="#philosophy"><span class="top-bar-label"><span>Insight</span><span aria-hidden="true">Insight</span></span></a>
+    </div>
+  </nav>
+  <main id="main">
+    <section class="editorial-hero editorial-surface" aria-labelledby="project-name">
+      <div class="editorial-container">
+        <nav class="editorial-breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Homepage</a><span aria-hidden="true">/</span>
+          <a href="/projects/">Projects</a><span aria-hidden="true">/</span>
+          <span aria-current="page">Cartofolio</span>
+        </nav>
+        <div class="editorial-title-lockup">
+          <img class="editorial-hero-icon" src="/project-homepage/cartofolio/app-icon.png?v=a079ab216690" alt="" width="512" height="512">
+          <h1 id="project-name">Cartofolio</h1>
+        </div>
+        <p class="editorial-hero-lead">Explore hotels, dining and cultural landmarks through one map that understands where each coordinate came from.</p>
+        <div class="editorial-hero-actions">
+          <a class="editorial-btn editorial-btn-primary" href="#architecture">Inspect architecture <span aria-hidden="true">↓</span></a>
+          <a class="editorial-btn editorial-btn-secondary" href="#systems">Explore systems <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="editorial-section editorial-band-tinted editorial-surface" id="overview" aria-labelledby="overview-title">
+      <div class="editorial-container editorial-editorial-grid">
+        <div><p class="editorial-eyebrow">01 · Motivation</p><h2 class="editorial-section-title" id="overview-title">A good address can still produce a misplaced pin</h2></div>
+        <div class="editorial-editorial-body">
+          <ul class="editorial-bullets"><li>A latitude and longitude need a coordinate system. Mixing domestic map coordinates with GPS shifts the point on the map.</li><li>A hotel brand, a restaurant distinction and a cultural tier describe different kinds of evidence.</li><li>Rebuilding an entire venue list during a pan interrupts the interaction that brought the user to the map.</li></ul>
+          <p class="editorial-thesis"><strong>Keep the source datum, guide distinction and camera intent with the data until the map can use them.</strong></p></div>
+      </div>
+    </section>
+    <section class="editorial-section editorial-surface" id="architecture" aria-labelledby="architecture-title">
+      <div class="editorial-container editorial-section-header">
+        <div><p class="editorial-eyebrow">02 · System Architecture</p><h2 class="editorial-section-title" id="architecture-title">Three collections share one spatial query path</h2></div>
+      </div>
+      
+      <div data-diagram-track>
+    <div data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="Cartofolio architecture">
+      <img class="flowchart-image" src="/project-homepage/project-cartofolio-architecture.svg?v=01773ddc9d5a" width="2120" height="860"
+        alt="Follow a collection from a published snapshot to its resident index. Provider coordinates and user input meet at the map, where the latest valid camera request wins." draggable="false" decoding="async">
+    </div>
+  </div>
+      <div class="editorial-container"><div class="editorial-arch-footnotes">
+        <div><strong>Datum policy</strong><p>Core Location supplies WGS84. The domestic map uses GCJ-02. Invalid or unsupported projections yield no coordinate.</p></div><div><strong>Ranking policy</strong><p>Hotels use chain and brand filters, dining retains guide distinctions, and culture combines tier order with rank score.</p></div><div><strong>Interaction cost</strong><p>Viewport queries use a spatial index. Only the latest derived result is applied to the interface.</p></div>
+      </div></div>
+    </section>
+    <div id="systems" class="editorial-parts-root">
+      
+      <section class="editorial-section editorial-surface editorial-band-tinted" aria-labelledby="system-0">
+        <div class="editorial-container">
+          <div class="editorial-section-header">
+            <div>
+              <p class="editorial-eyebrow">01 · Coordinates</p>
+              <h2 class="editorial-section-title" id="system-0">Project for the selected map provider</h2>
+            </div>
+          </div>
+          
+          
+          
+        </div>
+        <div class="wave-one-demo"><video data-src="/project-homepage/project-cartofolio.mp4?v=6f7875d80b3a" data-hd="/project-homepage/project-cartofolio-1080p.mp4?v=f73c751997a8" data-av1="/project-homepage/project-cartofolio-1080p-av1.mp4?v=5bd816fd08bd"
+    poster="/project-homepage/project-cartofolio.webp?v=b88d9bc8d824" width="1280" height="720" muted loop playsinline preload="none" aria-label="Cartofolio recorded demo"></video></div>
+      </section>
+      <section class="editorial-section editorial-surface" aria-labelledby="system-1">
+        <div class="editorial-container">
+          <div class="editorial-section-header">
+            <div>
+              <p class="editorial-eyebrow">02 · Collections</p>
+              <h2 class="editorial-section-title" id="system-1">Give each collection its own ordering</h2>
+            </div>
+          </div>
+          
+          <div class="editorial-specs">
+    <div role="tablist" aria-label="Technical specifications" class="editorial-tablist">
+      <button role="tab" type="button" id="spec-tab-0" aria-selected="true" tabindex="0" aria-controls="spec-panel-0">Coordinates</button><button role="tab" type="button" id="spec-tab-1" aria-selected="false" tabindex="-1" aria-controls="spec-panel-1">Collections</button><button role="tab" type="button" id="spec-tab-2" aria-selected="false" tabindex="-1" aria-controls="spec-panel-2">Interaction</button>
+    </div>
+    <div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-0" aria-labelledby="spec-tab-0" >
+      <dl><div><dt>Source</dt><dd>Core Location uses WGS84. Domestic location fixes carry GCJ-02.</dd></div><div><dt>Projection</dt><dd>WGS84 → GCJ-02 uses the map SDK’s GPS conversion.</dd></div><div><dt>Invalid input</dt><dd>The projection returns no result.</dd></div></dl>
+    </div><div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-1" aria-labelledby="spec-tab-1" hidden>
+      <dl><div><dt>Hotels</dt><dd>Brand and chain selections participate in the filter signature.</dd></div><div><dt>Dining</dt><dd>Guide membership and its level remain distinct.</dd></div><div><dt>Culture</dt><dd>Lower tier-rank values sort first, then higher rank scores.</dd></div></dl>
+    </div><div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-2" aria-labelledby="spec-tab-2" hidden>
+      <dl><div><dt>Viewport</dt><dd>Use the resident spatial index for visible places.</dd></div><div><dt>Selection</dt><dd>Commit a reference coordinate after choosing a search result.</dd></div><div><dt>Camera</dt><dd>Replay only the latest pending command after activation.</dd></div></dl>
+    </div>
+  </div>
+          
+        </div>
+        
+      </section>
+      <section class="editorial-section editorial-surface editorial-band-tinted" aria-labelledby="system-2">
+        <div class="editorial-container">
+          <div class="editorial-section-header">
+            <div>
+              <p class="editorial-eyebrow">03 · Interaction</p>
+              <h2 class="editorial-section-title" id="system-2">Keep map work bounded while the camera moves</h2>
+            </div>
+          </div>
+          
+          
+          <div class="editorial-highlights"><article><h3>Source-aware position</h3><p>The same coordinate stays unchanged on a map using its own datum.</p></article><article><h3>Guide fidelity</h3><p>Restaurant awards retain their issuing guide.</p></article><article><h3>Resident indexes</h3><p>Snapshot decoding is shared across subsequent viewport reads.</p></article><article><h3>Gesture priority</h3><p>A user gesture can cancel a superseded camera animation.</p></article></div>
+        </div>
+        
+      </section>
+    </div>
+    <section class="project-philosophy editorial-surface" id="philosophy" aria-labelledby="philosophy-title">
+    <div class="project-philosophy-inner">
+      <h2 id="philosophy-title">My Insight</h2>
+      <p>Index the collection once, preserve the meaning of its rankings, and let the latest interaction decide what appears.</p>
+    </div>
+  </section>
+  </main>
+  <footer class="footer editorial-footer">
+    <a class="brand" href="/">Homepage</a>
+    <div class="editorial-footer-links"><a class="nav-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a></div>
+  </footer>
+</body>
+</html>

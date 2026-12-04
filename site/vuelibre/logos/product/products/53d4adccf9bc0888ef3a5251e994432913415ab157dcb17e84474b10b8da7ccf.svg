@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"0551b8dfce6817e8af066fa92f9a407f512532f7ec799f56faee82a77bdbfb1b","sourceSha256":"943fe3098e0204d24fcfe73ea557abfe74b7d3a005a4695df21de183a638b6c0","sourcePngSha256":"275883912b12762a2b5bdc17fcbbf90b09a25c044771d1024bcb09cc8154955a","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(22.027219897 0 0 22.027219897 149.558605914 149.539864146)"><svg x="-0.165004997" y="-0.165004997" width="33.283909378" height="33.331009445" viewBox="-0.165004997 -0.165004997 33.283909378 33.331009445" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+<g clip-path="url(#fg-clip0_54318_61538)">
+
+
+
+
+
+
+
+
+<path d="M16.4763 11.3534L2.35156 5.85254L4.66708 11.6014L16.4763 16.5106L28.2854 11.6014L30.601 5.85254L16.4763 11.3534Z" fill="#2F96FF" />
+<path d="M26.8292 4.16859L16.4751 0L6.12109 4.16859L9.10647 6.24393L16.4751 3.53364L23.8438 6.24393L26.8292 4.16859Z" fill="#2F96FF" />
+<path d="M16.4778 21.0818L7.53516 17.0576L9.01841 21.3293L16.4768 24.6213L23.9344 21.3297L25.4209 17.1962L16.4778 21.0818Z" fill="#2F96FF" />
+<path d="M16.4719 29.7976L11.7783 27.5332L10.5859 30.4936L16.4717 33.001L22.3691 30.4936L21.1768 27.5332L16.4719 29.7976Z" fill="#2F96FF" />
+<path d="M32.9539 16.0929L30.928 11.207L28.8439 14.4596L29.5305 16.0965L25.8947 25.4578L23.6523 26.5712L24.8389 29.5172L28.2862 28.0905L32.9539 16.0929Z" fill="#2F96FF" />
+<path d="M0 16.0908L2.02569 11.0615L4.10534 14.4545L3.55615 16.0906L7.05919 25.4568L9.30068 26.5698L8.11555 29.5121L4.39391 28.0906L0 16.0908Z" fill="#2F96FF" />
+</g>
+<defs>
+<clipPath id="fg-clip0_54318_61538">
+<rect width="145" height="33" fill="white" />
+</clipPath>
+</defs>
+</svg></g></g></svg>

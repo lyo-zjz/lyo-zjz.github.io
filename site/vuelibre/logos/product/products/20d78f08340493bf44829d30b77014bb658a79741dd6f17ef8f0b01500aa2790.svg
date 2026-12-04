@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"6a691fdb0643db68a69f2e35ad8264e6c96120c16d29b18a590d3c1dd387c2c9","sourceSha256":"dc13f79019d9378a61677186a412161099f903b3bc9653b81253203df217ef19","acceptedPngSha256":"33978fe3e32946388ab369d47228dde0877970649329828e9e6ff0b4dd749b60","manufactureRunId":"29eac9c9b851606bc45cd0c6e5a84908ef659fae0efaed07d3696ce2bbe73b7d"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(10.065827158 0 0 10.065827158 226.544026459 228.550527583)"><svg x="-4.535440063" y="-4.709941483" width="65.76388092" height="65.76388092" viewBox="-4.535440063 -4.709941483 65.76388092 65.76388092" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="fg-clip-path">
+      <rect width="341.162" height="57.955" transform="translate(0 0)" fill="none" />
+    </clipPath>
+  </defs>
+  <g transform="translate(0 0)">
+    
+    
+    
+    
+    <g>
+      <g clip-path="url(#fg-clip-path)">
+        
+        
+        
+        
+        
+        <path d="M56.647,18.972H37.8l-.009,18.421H18.91l.01-18.421H0V0H56.647Z" fill="#004098" />
+        <rect width="18.828" height="18.828" transform="translate(37.865 37.516)" fill="#e6002d" />
+      </g>
+    </g>
+  </g>
+</svg></g></g></svg>

@@ -1,0 +1,433 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"d0c8063edc995e0970921638589f2910403d1c660d425e8dc094a99686d2b3bf","sourceSha256":"93966f1098f9091c80071e61fe74f00dc4fc4cadab9c25061dd50f2b351b4336","sourcePngSha256":"4e33ebb5c01620cd06f439bd7ec51f2b6ef90b1627becdcc7437e9c43383d442","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(30.342400361 0 0 30.342400361 -7958.479971503 -3539.203762224)"><svg x="264.847937012" y="119.201048279" width="28.630419922" height="28.630419922" viewBox="264.847937012 119.201048279 28.630419922 28.630419922" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Layer_1" data-name="Layer 1">
+  <defs>
+    <style>
+      .cls-1 {
+        fill:none;
+      }
+
+      .cls-2 {
+        fill:#5bba47;
+      }
+
+      .cls-3 {
+        fill:#0054a6;
+      }
+
+      .cls-4 {
+        fill:#0c100c;
+      }
+
+      .cls-5 {
+        fill:#ea7424;
+      }
+
+      .cls-6 {
+        fill:#231f20;
+      }
+
+      .cls-7 {
+        fill:#29a1db;
+      }
+
+      .cls-8 {
+        fill:#1255a6;
+      }
+
+      .cls-9 {
+        fill:#0d8576;
+      }
+
+      .cls-10 {
+        fill:#1c174a;
+      }
+
+      .cls-11 {
+        fill:#dc1f26;
+      }
+
+      .cls-12 {
+        fill:#ed1c24;
+      }
+
+      .cls-13 {
+        fill:#f57e20;
+      }
+
+      .cls-14 {
+        clip-path:url(#fg-clippath-17);
+      }
+
+      .cls-15 {
+        clip-path:url(#fg-clippath-19);
+      }
+
+      .cls-16 {
+        clip-path:url(#fg-clippath-11);
+      }
+
+      .cls-17 {
+        clip-path:url(#fg-clippath-16);
+      }
+
+      .cls-18 {
+        clip-path:url(#fg-clippath-18);
+      }
+
+      .cls-19 {
+        clip-path:url(#fg-clippath-10);
+      }
+
+      .cls-20 {
+        clip-path:url(#fg-clippath-15);
+      }
+
+      .cls-21 {
+        clip-path:url(#fg-clippath-13);
+      }
+
+      .cls-22 {
+        clip-path:url(#fg-clippath-14);
+      }
+
+      .cls-23 {
+        clip-path:url(#fg-clippath-12);
+      }
+
+      .cls-24 {
+        clip-path:url(#fg-clippath-1);
+      }
+
+      .cls-25 {
+        clip-path:url(#fg-clippath-3);
+      }
+
+      .cls-26 {
+        clip-path:url(#fg-clippath-4);
+      }
+
+      .cls-27 {
+        clip-path:url(#fg-clippath-2);
+      }
+
+      .cls-28 {
+        clip-path:url(#fg-clippath-7);
+      }
+
+      .cls-29 {
+        clip-path:url(#fg-clippath-6);
+      }
+
+      .cls-30 {
+        clip-path:url(#fg-clippath-9);
+      }
+
+      .cls-31 {
+        clip-path:url(#fg-clippath-8);
+      }
+
+      .cls-32 {
+        clip-path:url(#fg-clippath-5);
+      }
+
+      .cls-33 {
+        fill:#0b713a;
+      }
+
+      .cls-34 {
+        fill:#00ae4d;
+      }
+
+      .cls-35 {
+        fill:#1657a4;
+      }
+
+      .cls-36 {
+        fill:#15477c;
+      }
+
+      .cls-37 {
+        fill:#f16464;
+      }
+
+      .cls-38 {
+        fill:#0066a3;
+      }
+
+      .cls-39 {
+        fill:#ef4066;
+      }
+
+      .cls-40 {
+        clip-path:url(#fg-clippath);
+      }
+
+      .cls-41 {
+        fill:#dc2327;
+      }
+    </style>
+    <clipPath id="fg-clippath">
+      <rect class="cls-1" x="9.78" y="23.35" width="576.47" height="257.55" />
+    </clipPath>
+    <clipPath id="fg-clippath-1">
+      <rect class="cls-1" x="9.78" y="23.35" width="576.47" height="257.55" />
+    </clipPath>
+    <clipPath id="fg-clippath-2">
+      <rect class="cls-1" x="9.78" y="23.35" width="576.47" height="257.55" />
+    </clipPath>
+    <clipPath id="fg-clippath-3">
+      <rect class="cls-1" x="9.78" y="23.35" width="576.47" height="257.55" />
+    </clipPath>
+    <clipPath id="fg-clippath-4">
+      <rect class="cls-1" x="9.78" y="23.35" width="576.47" height="257.55" />
+    </clipPath>
+    <clipPath id="fg-clippath-5">
+      <rect class="cls-1" x="9.78" y="23.35" width="576.47" height="257.55" />
+    </clipPath>
+    <clipPath id="fg-clippath-6">
+      <rect class="cls-1" x="9.78" y="23.35" width="576.47" height="257.55" />
+    </clipPath>
+    <clipPath id="fg-clippath-7">
+      <rect class="cls-1" x="9.78" y="23.35" width="576.47" height="257.55" />
+    </clipPath>
+    <clipPath id="fg-clippath-8">
+      <rect class="cls-1" x="9.78" y="23.35" width="576.47" height="257.55" />
+    </clipPath>
+    <clipPath id="fg-clippath-9">
+      <rect class="cls-1" x="9.78" y="23.35" width="576.47" height="257.55" />
+    </clipPath>
+    <clipPath id="fg-clippath-10">
+      <rect class="cls-1" x="9.78" y="23.35" width="576.47" height="257.55" />
+    </clipPath>
+    <clipPath id="fg-clippath-11">
+      <rect class="cls-1" x="9.78" y="23.35" width="576.47" height="257.55" />
+    </clipPath>
+    <clipPath id="fg-clippath-12">
+      <rect class="cls-1" x="9.78" y="23.35" width="576.47" height="257.55" />
+    </clipPath>
+    <clipPath id="fg-clippath-13">
+      <rect class="cls-1" x="9.78" y="23.35" width="576.47" height="257.55" />
+    </clipPath>
+    <clipPath id="fg-clippath-14">
+      <rect class="cls-1" x="9.78" y="23.35" width="576.47" height="257.55" />
+    </clipPath>
+    <clipPath id="fg-clippath-15">
+      <rect class="cls-1" x="9.78" y="23.35" width="576.47" height="257.55" />
+    </clipPath>
+    <clipPath id="fg-clippath-16">
+      <rect class="cls-1" x="9.78" y="23.35" width="576.47" height="257.55" />
+    </clipPath>
+    <clipPath id="fg-clippath-17">
+      <rect class="cls-1" x="9.78" y="23.35" width="576.47" height="257.55" />
+    </clipPath>
+    <clipPath id="fg-clippath-18">
+      <rect class="cls-1" x="9.78" y="23.35" width="576.47" height="257.55" />
+    </clipPath>
+    <clipPath id="fg-clippath-19">
+      <rect class="cls-1" x="9.78" y="23.35" width="576.47" height="257.55" />
+    </clipPath>
+  </defs>
+  <g class="cls-40">
+    
+    
+    
+    
+    
+    <path class="cls-13" d="M270.3,126.7l8.17,2.27c.16.04.37-.03.47-.16l2.98-4.12c.1-.14.06-.33-.08-.43l-4.23-2.85c-.14-.09-.36-.09-.5,0l-6.87,5.02c-.14.1-.11.23.05.27" />
+    <path class="cls-13" d="M283.62,122.95l.38,8.52c0,.17.14.35.3.4l4.82,1.58c.16.05.33-.05.38-.21l1.39-4.93c.04-.16-.03-.38-.16-.47l-6.86-5.03c-.14-.1-.25-.04-.24.13" />
+    <path class="cls-13" d="M291.28,134.54l-7.93,3c-.16.06-.28.24-.28.41v5.1c0,.17.14.31.31.3l5.09-.19c.17,0,.34-.14.39-.3l2.63-8.13c.05-.16-.04-.25-.2-.19" />
+    <path class="cls-13" d="M282.7,145.46l-5.28-6.67c-.1-.13-.32-.2-.48-.15l-4.82,1.57c-.16.06-.25.23-.19.39l1.75,4.81c.06.16.24.28.41.28h8.49c.17,0,.22-.11.12-.24" />
+    <path class="cls-13" d="M269.46,140.58l-2.62-8.13c-.05-.16.01-.38.14-.48l4-3.17c.13-.1.33-.08.43.06l2.97,4.13c.1.13.1.36,0,.5l-4.67,7.12c-.1.14-.22.12-.27-.04" />
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </g>
+  
+  <g class="cls-24">
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </g>
+  
+  <g class="cls-27">
+    
+    
+    
+    
+    
+    
+    
+    
+  </g>
+  <g class="cls-25">
+    
+    
+    
+    
+    
+    
+    
+  </g>
+  
+  
+  <g class="cls-26">
+    
+  </g>
+  
+  
+  <g class="cls-32">
+    
+    
+    
+    
+    
+  </g>
+  
+  
+  <g class="cls-29">
+    
+  </g>
+  
+  
+  <g class="cls-28">
+    
+    
+  </g>
+  
+  <g class="cls-31">
+    
+  </g>
+  
+  <g class="cls-30">
+    
+    
+    
+  </g>
+  
+  
+  <g class="cls-19">
+    
+  </g>
+  
+  
+  <g class="cls-16">
+    
+    
+  </g>
+  
+  
+  
+  
+  <g class="cls-23">
+    
+    
+  </g>
+  
+  
+  <g class="cls-21">
+    
+    
+  </g>
+  
+  
+  
+  
+  
+  
+  
+  
+  <g class="cls-22">
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </g>
+  
+  <g class="cls-20">
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </g>
+  
+  <g class="cls-17">
+    
+    
+    
+  </g>
+  
+  <g class="cls-14">
+    
+  </g>
+  
+  <g class="cls-18">
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </g>
+  
+  <g class="cls-15">
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </g>
+</svg></g></g></svg>

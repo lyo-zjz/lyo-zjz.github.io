@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.2","generatedAt":"2026-11-15T04:39:35.278Z","generationId":"a8c20e436f276c31338a02a1a33470992f21bd392e20ece41e8784fc4106c0ce","method":"native-svg-final-output-fit-1","optionsSha256":"01906899e560e568365b1c5cb8f50206bbb9742d5e2551fda04417943c1a9873","protocol":"workspace-svg-only-v1","rankId":4211,"sourceId":"d3498116a55d8c7061f322fe2c7f58587d614e3c658647719a8efb98225e8c3b","sourceSha256":"36615886bca2a5ac5b72481c48431290a7f11ac76fa7bf1dff6e1a490cef1bf8","sourceSlot":"emblem","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(251.854166667 0 0 251.854166667 8.322916667 260.125)"><svg x="0.5" y="0" width="3" height="2" viewBox="0.5 0 3 2" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<circle r="9" fill="#001c4b" />
+<path d="M0,1H4" stroke="#fff" />
+<path d="M2,1H4" stroke="#d2002f" />
+</svg></g></g></svg>

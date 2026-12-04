@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"0e114a30cc71da6511695c4785cebcc9c73f3b3e1fe55c444cb3be03b3dcc15a","sourceSha256":"90eeacd2b6d5bc698f5e14edf6039f3872da49feb0441873a491f67a05f072e2","sourcePngSha256":"26744877bb81b36cf7fb2b5ab242358126e09ecd73052b25a212a55d88f465fb","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="rgb(51,95,255)"/><g transform="matrix(1.810635538 0 0 1.810635538 48.477302205 48.477302205)"><svg x="0" y="0" width="512" height="512" viewBox="0 0 512 512" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Roblox_-_Icon_x2C__2025" style="enable-background:new 0 0 512 512;">
+<style type="text/css">
+	.st0{fill:#335FFF;}
+	.st1{fill:#FFFFFF;}
+</style>
+<g id="fg-Player">
+	<path id="fg-O_Blck" class="st1" d="M144.8,63.3L63.3,366.7l303.9,82l81.5-303.4l-152-41L144.8,63.3z M224.9,202l84.8,23.3L287.1,310   l-84.8-23.3L224.9,202z" />
+</g>
+</svg></g></g></svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.0","generatedAt":"2026-11-10T05:43:52.545Z","generationId":"113e2be735ca9134dd5ae5ecc2716aefffb32c5cf2830f63a027c9611dd926e7","method":"native-pictorial-svg-1","optionsSha256":"1d87a03246639f8692584e17fe5c0fab9d04c6a77cef55185d80a371d43a5316","protocol":"workspace-svg-only-v1","rankId":303,"sourceId":"c7ad6f968f44d9c3c72f5cfa84dbac380d624d5089749a4ff81ccb31bfdb3e90","sourceSha256":"c453ef75ed34b174adced970d4df16e5c94a77b9329406791978d0795a8fa5ff","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(30.275370582 0 0 30.275370582 209.258824855 209.258824855)"><svg x="0" y="0" width="20" height="20" viewBox="0 0 20 20" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    
+    <defs />
+    <g id="native-fit-Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="native-fit-2_1440" transform="translate(-30.000000, -127.000000)">
+            <g id="native-fit-Group-Copy-2" transform="translate(30.000000, 127.000000)">
+                <polygon id="native-fit-Fill-1" fill="#92CFAE" points="0 0 0 18.4466019 18.4466019 0" />
+                <polygon id="native-fit-Fill-2" fill="#2A8288" points="1.55339806 20 20 20 20 1.55339806" />
+            </g>
+        </g>
+    </g>
+</svg></g></g></svg>

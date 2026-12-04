@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"feba4c7749d4193b005a9bfed3d099532c2ad82ceb48cd30ed3a69a79110ac04","sourceSha256":"25ba4ed6c7b643978c3d61f232fba2f6f2f762eee94c8f3f162431d77c933697","sourcePngSha256":"dcb4618667b73578b377565b18e6d32aff4afbdee9807a2673f3b156dd00270e","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":["fg-mask0_11_15121"],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z" /></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(10.035062654 0 0 10.035062654 145.667619166 270.133677529)"><svg x="0" y="0" width="76" height="45" viewBox="0 0 76 45" preserveAspectRatio="none" fill="none">
+<g clip-path="url(#fg-clip0_11_15121)">
+<g clip-path="url(#fg-clip1_11_15121)">
+<g clip-path="url(#fg-clip2_11_15121)">
+<clipPath id="fg-mask0_11_15121" clipPathUnits="userSpaceOnUse"><path d="M75.09529876708984 4.046510219573975V43.9536018371582H0.9047849774360657V4.046510219573975Z" clip-rule="nonzero" /></clipPath><g clip-path="url(#fg-mask0_11_15121)">
+<path d="M74.3742 35.6535L60.1446 8.15784C58.9172 5.71706 56.4026 4.04651 53.4835 4.04651H53.4764C50.5609 4.04651 48.0427 5.71706 46.8153 8.15784L36.799 27.5117C35.6806 25.5211 33.8975 23.9596 31.7451 23.1155C34.1472 21.3781 35.7122 18.5469 35.7122 15.3535C35.7122 11.6502 33.6091 8.44624 30.5353 6.85657C27.8271 5.43219 24.7357 4.62681 21.458 4.62681H6.47567C3.3948 4.62681 0.904785 7.11682 0.904785 10.1907V38.0732C0.904785 41.147 3.3948 43.637 6.47567 43.637H22.6783C25.8014 43.637 28.7733 42.9899 31.4708 41.8363L32.4977 41.3405C32.554 41.3123 32.6103 41.2842 32.6665 41.2561C33.6407 42.8704 35.4028 43.9571 37.4321 43.9571C39.6864 43.9571 41.6277 42.6207 42.5035 40.6898C42.9396 39.6698 43.9243 38.9489 45.0849 38.8926H61.8715C63.0356 38.9489 64.0168 39.6698 64.4529 40.6898C65.3252 42.6207 67.27 43.9571 69.5243 43.9571C72.6017 43.9571 75.0917 41.46 75.0917 38.3968C75.0917 37.398 74.835 36.4624 74.3707 35.657" fill="#101E37" />
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="fg-clip0_11_15121">
+<rect width="76" height="41" fill="white" transform="translate(0 3.5)" />
+</clipPath>
+<clipPath id="fg-clip1_11_15121">
+<rect width="76" height="41" fill="white" transform="translate(0 3.5)" />
+</clipPath>
+<clipPath id="fg-clip2_11_15121">
+<rect width="74.1905" height="41" fill="white" transform="translate(0.904785 3.5)" />
+</clipPath>
+</defs>
+</svg></g></g></svg>

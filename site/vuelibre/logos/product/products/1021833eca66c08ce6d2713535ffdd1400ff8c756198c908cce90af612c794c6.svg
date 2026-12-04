@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.3","generatedAt":"2026-11-17T18:04:11.695Z","generationId":"5b6a1eb7471780e73e823d2c2079a9f39704f0add56a404d0dcd1766ecc3480d","method":"native-contained-svg-1","optionsSha256":"45103b3a9ad4bb3bb75ac1c5ebc9f7d8674925210411570cb7f00a6cf37acba3","protocol":"workspace-svg-only-v1","rankId":4646,"sourceId":"d7d92e34ce5fa859b5f70f6ccbcc8c3d8a87c1ae0fd6c3a6bb42a40417d0fa87","sourceSha256":"f9640dfbf89221127bd0e1dabdbd8dac3fb449205c27458c5b11dfd39b7c401a","sourceSlot":"variant.contained","surface":"circle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(21.333333333 0 0 21.333333333 0 0)"><svg x="0" y="0" width="48" height="48" viewBox="0 0 48 48" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none"><defs>
+<radialGradient id="contained-bg-paint0_radial_432_1314" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(48) rotate(135) scale(67.8823 53.0487)">
+<stop offset="0.06" stop-color="#E4022D" />
+<stop offset="0.94" stop-color="#5615A4" />
+</radialGradient>
+<clipPath id="contained-bg-clip0_432_1314">
+<rect width="48" height="48" rx="7.5" fill="white" />
+</clipPath>
+</defs><rect x="0" y="0" width="48" height="48" fill="url(#contained-bg-paint0_radial_432_1314)" /></svg></g><g transform="matrix(18.88373079 0 0 18.88373079 53.830447412 58.55763684)"><svg x="0" y="0" width="48" height="48" viewBox="0 0 48 48" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+<g clip-path="url(#contained-fg-clip0_432_1314)">
+
+<path d="M11.625 9.26465V38.7351H21.0361V27.4942L27.812 38.7351H38.8125L29.1505 23.6631L38.8125 9.26465H28.4812L21.0361 20.8844V9.26465H11.625Z" fill="white" />
+</g>
+<defs>
+<radialGradient id="contained-fg-paint0_radial_432_1314" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(48) rotate(135) scale(67.8823 53.0487)">
+<stop offset="0.06" stop-color="#E4022D" />
+<stop offset="0.94" stop-color="#5615A4" />
+</radialGradient>
+<clipPath id="contained-fg-clip0_432_1314">
+<rect width="48" height="48" rx="7.5" fill="white" />
+</clipPath>
+</defs>
+</svg></g></g></svg>

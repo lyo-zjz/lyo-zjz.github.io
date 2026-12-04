@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.2","generatedAt":"2026-11-15T04:48:37.069Z","generationId":"39b4a82e4542b86ba812b3331224812fe1dde39a99e9998c17eb77937512f156","method":"native-contained-svg-1","optionsSha256":"89e6f0f3a1768cd544f9ac2af3c12d5e15e1ce2dc78f3d6a55befcf504d036e3","protocol":"workspace-svg-only-v1","rankId":3504,"sourceId":"9bd727d6ba040436895381ced89105ee423869d0f25307a475db32f2dfcd2532","sourceSha256":"dcc4537bfc9bc0c043bd27c11c7cbfa5b098778d35304467100426b48fda8920","sourceSlot":"variant.contained-large","surface":"circle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(54.635541916 0 0 54.635541916 43.303127115 43.313235391)"><svg x="-0.792581635" y="-0.792766647" width="18.742378387" height="18.742378387" viewBox="-0.792581635 -0.792766647 18.742378387 18.742378387" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><rect x="-0.7925816345214844" y="-0.7927666473388673" width="18.742378387451172" height="18.742378387451172" fill="#ffdc00" /></svg></g><g transform="matrix(71.637865019 0 0 71.637865019 -102.503130381 -115.822146081)"><svg x="-0.792581635" y="-0.792766647" width="18.742378387" height="18.742378387" viewBox="-0.792581635 -0.792766647 18.742378387 18.742378387" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="contained-fg-svg5583">
+  <defs id="contained-fg-defs5577" />
+  <g id="contained-fg-layer1" transform="translate(18.898935,-182.08824)">
+    <g id="contained-fg-g5634" transform="translate(0.49999457,-0.49999912)">
+      <path d="m -10.820534,187.75753 -5.428541,5.4289 c 0,0 1.102431,1.10172 1.26223,1.26153 0.15981,0.15981 0.370421,0.17956 0.546811,0.004 0.144639,-0.14499 3.37361,-3.42406 3.37361,-3.42406 0.17287,-0.18662 0.23284,-0.32385 0.24589,-0.37536 0.0138,0.0515 0.0737,0.18874 0.24624,0.37536 0,0 3.2289695,3.27907 3.3739695,3.42406 0.17603,0.17603 0.38699,0.15628 0.5468,-0.004 0.16016,-0.15981 1.26189,-1.26153 1.26189,-1.26153 z" style="fill:#7323dc;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.35277778" id="contained-fg-path5353" />
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+    </g>
+  </g>
+</svg></g></g></svg>

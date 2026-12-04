@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.0","method":"native-canvas-crop","rankId":1736,"sourceId":"43242a507cd84def6a4712e22201845dc8526228bd2dc822bf1be6fad646c8c8","generationId":"fa7ddf51d6a3178c03eee94e5bd632b230ae3af34a5d75d5f757714782ec074d","generatedAt":"2026-11-12T17:05:40.146Z","sourceSlot":"symbol.lettermark","surface":"circle","sourceSha256":"b604d9418f5b9459c976f540c8bf779c56b69dc93a833e9e276cd20df4007c0e","optionsSha256":"0f8edf2220bc7a4dfe7549e80e72b11f52fc788ed2e2452d560e86b9cafb9bd5","vectorGeometry":{"converted":[],"retained":[]}}</metadata><g transform="matrix(1 0 0 1 0 0)"><svg x="0" y="0" width="1024" height="1024" viewBox="0 0 1024 1024" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z" /></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="translate(512 502) scale(1.0109978812939941) translate(-512 -512)"><g transform="matrix(61.438406437 0 0 61.438406437 189.312132864 168.259684069)"><svg x="-0.020943764" y="0.55637252" width="10.513769394" height="10.060732132" viewBox="-0.020943764 0.55637252 10.513769394 10.060732132" preserveAspectRatio="none" id="fg-svg1">
+  <defs id="fg-defs1">
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath29">
+      <path d="M 0.32,0 V 1122.5601 H 793.76001 V 0 Z" transform="translate(-302.72,-85.150002)" clip-rule="evenodd" id="fg-path29" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath27">
+      <path d="M 0.32,0 V 1122.5601 H 793.76001 V 0 Z" transform="translate(-288.45001,-91.879997)" clip-rule="evenodd" id="fg-path27" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath25">
+      <path d="M 0.32,0 V 1122.5601 H 793.76001 V 0 Z" transform="translate(-272.26999,-69.290001)" clip-rule="evenodd" id="fg-path25" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath23">
+      <path d="M 0.32,0 V 1122.5601 H 793.76001 V 0 Z" transform="translate(-253.83,-91.879997)" clip-rule="evenodd" id="fg-path23" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath21">
+      <path d="M 0.32,0 V 1122.5601 H 793.76001 V 0 Z" transform="translate(-239.25,-91.400002)" clip-rule="evenodd" id="fg-path21" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath19">
+      <path d="M 0.32,0 V 1122.5601 H 793.76001 V 0 Z" transform="translate(-222.42,-80.349998)" clip-rule="evenodd" id="fg-path19" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath17">
+      <path d="M 0.32,0 V 1122.5601 H 793.76001 V 0 Z" transform="translate(-198.53999,-91.879997)" clip-rule="evenodd" id="fg-path17" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath15">
+      <path d="M 0.32,0 V 1122.5601 H 793.76001 V 0 Z" transform="translate(-169.53,-85.949997)" clip-rule="evenodd" id="fg-path15" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath13">
+      <path d="M 0.32,0 V 1122.5601 H 793.76001 V 0 Z" clip-rule="evenodd" id="fg-path13" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath11">
+      <path d="M 0.32,0 V 1122.5601 H 793.76001 V 0 Z" transform="translate(-132.82001,-91.879997)" clip-rule="evenodd" id="fg-path11" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath9">
+      <path d="M 0.32,0 V 1122.5601 H 793.76001 V 0 Z" transform="translate(-112.15,-91.879997)" clip-rule="evenodd" id="fg-path9" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath7">
+      <path d="M 0.32,0 V 1122.5601 H 793.76001 V 0 Z" transform="translate(-89.709999,-91.879997)" clip-rule="evenodd" id="fg-path7" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath5">
+      <path d="M 0.32,0 V 1122.5601 H 793.76001 V 0 Z" transform="translate(-67.75,-91.879997)" clip-rule="evenodd" id="fg-path5" />
+    </clipPath>
+  </defs>
+  <g id="fg-layer1" transform="translate(-52.122917,-143.13959)">
+    <path id="fg-path4" d="M 0.0,0.0 L -1.12,-4.64 L -8.66,-4.64 L -9.78,0.0 L -17.950001,0.0 L -9.3,-24.99 L 0.0,-24.99 L 8.17,0.0 L 0.0,0.0 M -4.81,-19.540001 L -4.97,-19.540001 C -4.97,-19.219999 -4.97,-18.740000000000002 -5.13,-18.1 C -5.29,-17.459999 -6.09,-14.740000000000002 -7.21,-9.930000000000001 L -2.5700000000000003,-9.930000000000001 L -4.33,-16.660000000000004 C -4.49,-17.780001000000002 -4.65,-18.740000000000002 -4.8100000000000005,-19.540001000000004 L -4.81,-19.540001" style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none" transform="matrix(0.4009142,0,0,0.4009142,59.319327,153.73575)" clip-path="url(#fg-clipPath5)" />
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </g>
+</svg></g></g></g></svg></g></svg>

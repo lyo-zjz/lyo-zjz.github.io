@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.3","method":"native-adaptive-pictorial-svg-1","rankId":5015,"sourceId":"e8ccf640496004c74e400e5a94895f93514484405022023187f4772e74bdcaec","generationId":"d0b531606c055559ef4408a3659176490d683d2ca7b63518bad5eca63bdbd6b4","generatedAt":"2026-11-17T16:44:31.753Z","sourceSlot":"symbol.pictorial","surface":"circle","sourceSha256":"284f18a652f16327200ac44dd7598e60057c47384d48fa0aec3fecf04c48fb60","optionsSha256":"d97326e014b38a99e2ee06caf3ac49372f081557e1481f6ea604db434b67d1d3","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(2.292580235 0 0 2.292580235 148.921791154 179.926777667)"><svg x="-0.125" y="-0.1" width="314.7" height="288.6" viewBox="-0.125 -0.1 314.7 288.6" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-Livello_1">
+<style type="text/css">
+    .st1{fill:#fff}.st2{fill:#101820}
+  </style>
+<path d="M258.7 27.5C194-19.6 103.9-4.5 55.8 59.9 4.1 129-29.6 217.9 37.1 262.3c46.1 30.7 185 48.9 246.2-31.4C332 167 323.5 74.7 258.7 27.5" fill-rule="evenodd" clip-rule="evenodd" fill="#5b5ba5" />
+<polygon class="st1" points="57.7,239.1 159.7,60 183.4,60 81.4,239.1" />
+<polygon class="st1" points="130,239.1 232,60 255.7,60 153.7,239.1" />
+</svg></g></g></svg>

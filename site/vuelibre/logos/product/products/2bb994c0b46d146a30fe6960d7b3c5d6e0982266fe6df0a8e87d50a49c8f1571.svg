@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3839" height="1303" viewBox="0 0 3839 1303"><metadata>{"exportVersion":"1","sourceAssetId":"f3aff61120bae7279be1470218246bdc4d23c3257639c24ec5b3c4db2c1f6bae","sourceSha256":"9c2b753c2c7b5d19744536b8b1d6589bcf53de2673e007ce6f456ae8f549d457","acceptedPngSha256":"4f8e310a81baddf4eac160c19ca5fc4e74da582b54f28a8daae3f44b63e9de55","manufactureRunId":"b989df6bd6097185a230ca6d85d77650d33c8fcf8ce293fdc62bfe62a4d3e847","vectorGeometry":{"converted":[],"retained":[]}}</metadata><g transform="matrix(6.67419732 0 0 6.67419732 139.076077835 138.996093994)"><svg x="0" y="0" width="533.33722" height="153.42786" viewBox="0 0 533.33722 153.42786" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Layer_1" enable-background="new 0 0 833.3137207 1000"><defs id="fg-defs1444" /><g id="fg-g1439" transform="translate(-145.81374,-622.91272)">
+	
+	
+	
+	
+	<path d="m 265.28693,776.34058 c -1.88147,-8.0257 -5.49741,-22.37183 -7.2613,-28.25141 h -55.29751 c -1.82265,5.87958 -5.37982,20.25525 -7.26129,28.25141 h -49.65309 c 21.04892,-66.49811 30.66201,-94.48493 54.15097,-153.42786 h 60.76551 c 23.51835,58.97229 33.13147,86.95905 54.15098,153.42786 z m -55.6209,-61.35352 h 41.3923 c -5.87959,-20.57855 -16.81562,-54.68011 -20.57855,-64.44025 -3.99812,9.76014 -14.99296,43.89106 -20.81375,64.46961 v -0.0294 z" id="fg-path1245" style="fill:#000000" />
+	<path d="m 369.44376,776.34058 c -25.78199,0 -40.01059,-14.69898 -40.01059,-41.4217 V 622.91272 h 46.41931 v 103.12793 c 0,12.90576 3.55719,16.25708 17.2272,16.25708 h 45.06702 l 6.87912,34.04272 z" id="fg-path1247" style="fill:#000000" />
+	<rect x="632.76105" y="622.91272" width="46.389931" height="153.42776" id="fg-rect1249" style="fill:#000000" />
+	<path d="M 463.51712,776.34058 V 622.91272 h 64.14627 c 47.03668,0 80.1388,19.22632 80.1388,75.4939 0,54.97418 -26.45813,77.93396 -78.08088,77.93396 z m 46.41934,-33.16089 h 13.08203 c 28.4278,0 39.74604,-12.69995 39.74604,-44.77307 0,-30.13288 -13.75818,-42.30365 -41.39228,-42.30365 h -11.46518 z" id="fg-path1251" style="fill:#000000" />
+	
+		<linearGradient id="fg-SVGID_1_" gradientUnits="userSpaceOnUse" x1="402.55212" y1="530.448" x2="402.55212" y2="914.06158" gradientTransform="matrix(1,0,0,-1,-70.870003,1087.48)">
+		<stop offset="0" style="stop-color:#1482AF" id="fg-stop1253" />
+		<stop offset="0.02" style="stop-color:#3898BF" id="fg-stop1255" />
+		<stop offset="0.05" style="stop-color:#6EB9D8" id="fg-stop1257" />
+		<stop offset="0.08" style="stop-color:#96D1EA" id="fg-stop1259" />
+		<stop offset="0.11" style="stop-color:#AEE0F5" id="fg-stop1261" />
+		<stop offset="0.12" style="stop-color:#B7E5F9" id="fg-stop1263" />
+		<stop offset="0.2" style="stop-color:#97DAF6" id="fg-stop1265" />
+		<stop offset="0.33" style="stop-color:#67C9F2" id="fg-stop1267" />
+		<stop offset="0.4" style="stop-color:#55C3F0" id="fg-stop1269" />
+		<stop offset="0.6" style="stop-color:#55C3F0" id="fg-stop1271" />
+		<stop offset="0.67" style="stop-color:#67C9F2" id="fg-stop1273" />
+		<stop offset="0.8" style="stop-color:#97DAF6" id="fg-stop1275" />
+		<stop offset="0.88" style="stop-color:#B7E5F9" id="fg-stop1277" />
+		<stop offset="0.89" style="stop-color:#AEE0F5" id="fg-stop1279" />
+		<stop offset="0.92" style="stop-color:#96D1EA" id="fg-stop1281" />
+		<stop offset="0.95" style="stop-color:#6EB9D8" id="fg-stop1283" />
+		<stop offset="0.98" style="stop-color:#3898BF" id="fg-stop1285" />
+		<stop offset="1" style="stop-color:#1482AF" id="fg-stop1287" />
+	</linearGradient>
+	
+	
+		<linearGradient id="fg-SVGID_2_" gradientUnits="userSpaceOnUse" x1="494.77347" y1="531.24176" x2="494.77347" y2="914.5614" gradientTransform="matrix(1,0,0,-1,-70.870003,1087.48)">
+		<stop offset="0" style="stop-color:#1482AF" id="fg-stop1292" />
+		<stop offset="0.02" style="stop-color:#3898BF" id="fg-stop1294" />
+		<stop offset="0.05" style="stop-color:#6EB9D8" id="fg-stop1296" />
+		<stop offset="0.08" style="stop-color:#96D1EA" id="fg-stop1298" />
+		<stop offset="0.11" style="stop-color:#AEE0F5" id="fg-stop1300" />
+		<stop offset="0.12" style="stop-color:#B7E5F9" id="fg-stop1302" />
+		<stop offset="0.2" style="stop-color:#97DAF6" id="fg-stop1304" />
+		<stop offset="0.33" style="stop-color:#67C9F2" id="fg-stop1306" />
+		<stop offset="0.4" style="stop-color:#55C3F0" id="fg-stop1308" />
+		<stop offset="0.6" style="stop-color:#55C3F0" id="fg-stop1310" />
+		<stop offset="0.67" style="stop-color:#67C9F2" id="fg-stop1312" />
+		<stop offset="0.8" style="stop-color:#97DAF6" id="fg-stop1314" />
+		<stop offset="0.88" style="stop-color:#B7E5F9" id="fg-stop1316" />
+		<stop offset="0.89" style="stop-color:#AEE0F5" id="fg-stop1318" />
+		<stop offset="0.92" style="stop-color:#96D1EA" id="fg-stop1320" />
+		<stop offset="0.95" style="stop-color:#6EB9D8" id="fg-stop1322" />
+		<stop offset="0.98" style="stop-color:#3898BF" id="fg-stop1324" />
+		<stop offset="1" style="stop-color:#1482AF" id="fg-stop1326" />
+	</linearGradient>
+	
+	
+		<linearGradient id="fg-SVGID_3_" gradientUnits="userSpaceOnUse" x1="321.35504" y1="529.5661" x2="321.35504" y2="913.47363" gradientTransform="matrix(1,0,0,-1,-70.870003,1087.48)">
+		<stop offset="0" style="stop-color:#1482AF" id="fg-stop1331" />
+		<stop offset="0.02" style="stop-color:#3898BF" id="fg-stop1333" />
+		<stop offset="0.05" style="stop-color:#6EB9D8" id="fg-stop1335" />
+		<stop offset="0.08" style="stop-color:#96D1EA" id="fg-stop1337" />
+		<stop offset="0.11" style="stop-color:#AEE0F5" id="fg-stop1339" />
+		<stop offset="0.12" style="stop-color:#B7E5F9" id="fg-stop1341" />
+		<stop offset="0.2" style="stop-color:#97DAF6" id="fg-stop1343" />
+		<stop offset="0.33" style="stop-color:#67C9F2" id="fg-stop1345" />
+		<stop offset="0.4" style="stop-color:#55C3F0" id="fg-stop1347" />
+		<stop offset="0.6" style="stop-color:#55C3F0" id="fg-stop1349" />
+		<stop offset="0.67" style="stop-color:#67C9F2" id="fg-stop1351" />
+		<stop offset="0.8" style="stop-color:#97DAF6" id="fg-stop1353" />
+		<stop offset="0.88" style="stop-color:#B7E5F9" id="fg-stop1355" />
+		<stop offset="0.89" style="stop-color:#AEE0F5" id="fg-stop1357" />
+		<stop offset="0.92" style="stop-color:#96D1EA" id="fg-stop1359" />
+		<stop offset="0.95" style="stop-color:#6EB9D8" id="fg-stop1361" />
+		<stop offset="0.98" style="stop-color:#3898BF" id="fg-stop1363" />
+		<stop offset="1" style="stop-color:#1482AF" id="fg-stop1365" />
+	</linearGradient>
+	
+	
+		<linearGradient id="fg-SVGID_4_" gradientUnits="userSpaceOnUse" x1="560.12177" y1="737.00714" x2="671.9989" y2="783.34576" gradientTransform="matrix(1,0,0,-1,-70.870003,1087.48)">
+		<stop offset="0.2" style="stop-color:#55C3F0" id="fg-stop1370" />
+		<stop offset="0.32" style="stop-color:#67C9F2" id="fg-stop1372" />
+		<stop offset="0.55" style="stop-color:#97DAF6" id="fg-stop1374" />
+		<stop offset="0.69" style="stop-color:#B7E5F9" id="fg-stop1376" />
+		<stop offset="0.73" style="stop-color:#AEE0F5" id="fg-stop1378" />
+		<stop offset="0.79" style="stop-color:#96D1EA" id="fg-stop1380" />
+		<stop offset="0.86" style="stop-color:#6EB9D8" id="fg-stop1382" />
+		<stop offset="0.95" style="stop-color:#3898BF" id="fg-stop1384" />
+		<stop offset="1" style="stop-color:#1482AF" id="fg-stop1386" />
+	</linearGradient>
+	
+	
+		<linearGradient id="fg-SVGID_5_" gradientUnits="userSpaceOnUse" x1="535.73975" y1="639.52435" x2="702.67114" y2="708.67236" gradientTransform="matrix(1,0,0,-1,-70.870003,1087.48)">
+		<stop offset="0.3" style="stop-color:#55C3F0" id="fg-stop1391" />
+		<stop offset="0.41" style="stop-color:#67C9F2" id="fg-stop1393" />
+		<stop offset="0.63" style="stop-color:#97DAF6" id="fg-stop1395" />
+		<stop offset="0.76" style="stop-color:#B7E5F9" id="fg-stop1397" />
+		<stop offset="0.79" style="stop-color:#AEE0F5" id="fg-stop1399" />
+		<stop offset="0.83" style="stop-color:#96D1EA" id="fg-stop1401" />
+		<stop offset="0.89" style="stop-color:#6EB9D8" id="fg-stop1403" />
+		<stop offset="0.96" style="stop-color:#3898BF" id="fg-stop1405" />
+		<stop offset="1" style="stop-color:#1482AF" id="fg-stop1407" />
+	</linearGradient>
+	
+	
+		<linearGradient id="fg-SVGID_6_" gradientUnits="userSpaceOnUse" x1="511.00577" y1="541.60938" x2="732.58289" y2="633.39178" gradientTransform="matrix(1,0,0,-1,-70.870003,1087.48)">
+		<stop offset="0" style="stop-color:#73CDF3" id="fg-stop1412" />
+		<stop offset="0.12" style="stop-color:#62C7F1" id="fg-stop1414" />
+		<stop offset="0.24" style="stop-color:#58C4F0" id="fg-stop1416" />
+		<stop offset="0.4" style="stop-color:#55C3F0" id="fg-stop1418" />
+		<stop offset="0.5" style="stop-color:#67C9F2" id="fg-stop1420" />
+		<stop offset="0.69" style="stop-color:#97DAF6" id="fg-stop1422" />
+		<stop offset="0.81" style="stop-color:#B7E5F9" id="fg-stop1424" />
+		<stop offset="0.83" style="stop-color:#AEE0F5" id="fg-stop1426" />
+		<stop offset="0.87" style="stop-color:#96D1EA" id="fg-stop1428" />
+		<stop offset="0.92" style="stop-color:#6EB9D8" id="fg-stop1430" />
+		<stop offset="0.97" style="stop-color:#3898BF" id="fg-stop1432" />
+		<stop offset="1" style="stop-color:#1482AF" id="fg-stop1434" />
+	</linearGradient>
+	
+</g>
+</svg></g></svg>

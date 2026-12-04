@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.0","generatedAt":"2026-11-11T23:33:08.826Z","generationId":"f1374fdd22c4226e140a98382859f13630d74ce5697eda645f5ba67343ddf421","method":"native-pictorial-svg-1","optionsSha256":"892b8d3024daa768ce7ec963ac3b262f05c9197adae3028293f41f2c1290a034","protocol":"workspace-svg-only-v1","rankId":1494,"sourceId":"5dcc074f4bd6cd5d3bf8637009f4c06c2cdee1a3da44906d9af981ffab7a71a4","sourceSha256":"1ab0a73a48f381855ecb9c0a2c8e565cf4277bf697e08523b9a554fa96de0c0c","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(25.483279461 0 0 25.483279461 118.239596301 96.631027186)"><svg x="0.540600026" y="1.540600026" width="29.818798851" height="29.518799614" viewBox="0.540600026 1.540600026 29.818798851 29.518799614" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-レイヤー_1" style="enable-background:new 0 0 162 32;">
+<style type="text/css">
+	.st0{fill-rule:evenodd;clip-rule:evenodd;fill:#231916;}
+	.st1{fill-rule:evenodd;clip-rule:evenodd;fill:#0078C6;}
+	.st2{fill-rule:evenodd;clip-rule:evenodd;fill:#FEFEFE;}
+</style>
+
+
+
+<path class="st1" d="M15.5,31c8.2,0,14.8-6.6,14.8-14.7S23.7,1.6,15.5,1.6S0.6,8.2,0.6,16.3S7.3,31,15.5,31" />
+<path class="st2" d="M15.5,26.6c7.9,0,14.3-4.6,14.3-10.3S23.4,6,15.5,6S1.1,10.6,1.1,16.3S7.6,26.6,15.5,26.6" />
+<path class="st1" d="M15.5,26.8c5.8,0,10.5-4.7,10.5-10.4C26,10.6,21.3,6,15.5,6S4.9,10.6,4.9,16.3C4.9,22.1,9.6,26.8,15.5,26.8" />
+<path class="st2" d="M15.5,22.4c5.9,0,10.8-2.7,10.8-6.1s-4.8-6.1-10.8-6.1c-5.9,0-10.8,2.7-10.8,6.1S9.5,22.4,15.5,22.4" />
+<path class="st1" d="M15.5,22.7c3.6,0,6.4-2.9,6.4-6.4S19,10,15.5,10C11.9,10,9,12.8,9,16.3S11.9,22.7,15.5,22.7" />
+<path class="st2" d="M14.6,14.8c0,0,0.9-1.7,0.9-1.8l0.9,1.8l2,0.3L17,16.5v0.2l0.3,1.9c-0.1,0-1.7-0.9-1.7-0.9h-0.2&#10;&#09;c-0.1,0.1-1.8,0.9-1.8,0.9l0.3-2c0-0.1-0.1-0.1-0.1-0.1c-0.1-0.1-1.4-1.3-1.4-1.3s-0.1,0,0,0C12.6,15.2,14.5,14.9,14.6,14.8z" />
+
+
+
+
+
+
+</svg></g></g></svg>

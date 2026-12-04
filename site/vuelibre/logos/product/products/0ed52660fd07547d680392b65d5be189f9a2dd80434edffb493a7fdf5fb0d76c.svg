@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-01T21:42:24.279Z","generationId":"166501d2ab186698cbc708b732c8f3a518d9f26f682613bcb399f6f1cc17b7f3","method":"native-contained-svg-1","optionsSha256":"9867cb6ecb5acce3290c7f3cdcadce769128f2d8ea51510765b0207e16595aa6","protocol":"workspace-svg-only-v1","rankId":1351576,"sourceId":"eaf3e6588f8276c2746b7d4548617f0888c07043a97470fb9b9c7c382e8ea5e1","sourceSha256":"cb642aa8ab74d49e55bb6b4a9021c184181b40bf4a3355548ac92cab3cd5a2c3","sourceSlot":"variant.contained-large","surface":"circle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(32 0 0 32 0 0)"><svg x="0" y="0" width="32" height="32" viewBox="0 0 32 32" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="32" height="32" fill="#0A0A0C" />
+  
+</svg></g><g transform="matrix(34.002380952 0 0 34.002380952 -32.428615533 -32.013095238)"><svg x="0" y="0" width="32" height="32" viewBox="0 0 32 32" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <path d="M16 5.5 L25.09 10.75 L25.09 21.25 L16 26.5 L6.91 21.25 L6.91 10.75 Z" fill="#F5B301" />
+</svg></g></g></svg>

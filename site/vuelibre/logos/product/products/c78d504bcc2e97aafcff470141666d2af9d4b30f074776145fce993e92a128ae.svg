@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"c3e2439f09e26000f9c8f4abcaf4c9b8abbdc092344f13519bddc6245ea198b0","sourceSha256":"d4df276df6c1ce7bc64f5e92018d1214a42c881fc07fce37c4e834b91fe20c5c","acceptedPngSha256":"6e535e72749d5a21542c5632c57401ddd69cd36111bbce0783d45ca1136badc8","manufactureRunId":"306b7e584b807a2b350e7914337f02a7b0426eb5b2279e82d1f390ec4cfe7c3e","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(3.00305676 0 0 3.00305676 -339.241591568 -389.810368676)"><svg x="188" y="188" width="191" height="236" viewBox="188 188 191 236" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Layer_1" data-name="Layer 1">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #05062c;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g>
+    <rect class="cls-1" x="189" y="189" width="45" height="45" />
+    <rect class="cls-1" x="189" y="261" width="45" height="45" />
+    <rect class="cls-1" x="189" y="333" width="45" height="45" />
+    <rect class="cls-1" x="333" y="189" width="45" height="45" />
+    <rect class="cls-1" x="333" y="261" width="45" height="45" />
+    <rect class="cls-1" x="333" y="333" width="45" height="45" />
+    <rect class="cls-1" x="261" y="234" width="45" height="45" />
+    <rect class="cls-1" x="261" y="306" width="45" height="45" />
+    <rect class="cls-1" x="261" y="378" width="45" height="45" />
+  </g>
+  
+  
+  
+  
+  
+  
+  
+  
+</svg></g></g></svg>

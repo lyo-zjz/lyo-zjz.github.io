@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.1","generatedAt":"2026-11-14T20:35:10.041Z","generationId":"6379b7358afe353dea89d9f231c9aa60d9db23eabb19929fe73f7faa5b77bbd9","method":"native-pictorial-svg-1","optionsSha256":"b959dcf48cb80a07a585c9d18e50747723e55779cda4df9882bce60ebe491609","protocol":"workspace-svg-only-v1","rankId":2861,"sourceId":"d216760165b488c04bc1f67811a40382aa56268bc52d8f7baf547ea31b806bbb","sourceSha256":"6ae666adddaba83e81efa997c314f3e4a415a5adff62be94b2a3e6d43d7baed9","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(12.525478277 0 0 12.525478277 203.481613551 179.545108158)"><svg x="-0.975345612" y="-0.999939426" width="50.922988892" height="53.617920866" viewBox="-0.975345612 -0.999939426 50.922988892 53.617920866" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-svg7918">
+  <defs id="native-fit-defs7920">
+    <clipPath id="native-fit-clipPath3364" clipPathUnits="userSpaceOnUse">
+      <path id="native-fit-path3366" d="m 0,0 841.89,0 0,595.275 L 0,595.275 0,0 Z" />
+    </clipPath>
+  </defs>
+  
+  <g transform="translate(-160.09638,-615.52284)" id="native-fit-layer1">
+    <g id="native-fit-g3360" transform="matrix(1.8993304,0,0,-1.8993304,-664.96344,1719.4471)">
+      <g clip-path="url(#native-fit-clipPath3364)" id="native-fit-g3362">
+        <g transform="translate(447.1327,575.9167)" id="native-fit-g3368">
+          <path id="native-fit-path3370" style="fill:#f58220;fill-opacity:1;fill-rule:nonzero;stroke:none" d="m 0,0 -7.645,0 0,4.774 13.62,0 C 3.89,3.874 1.036,1.753 0,0" />
+        </g>
+        <g transform="translate(450.6327,570.5291)" id="native-fit-g3372">
+          <path id="native-fit-path3374" style="fill:#ee1d23;fill-opacity:1;fill-rule:nonzero;stroke:none" d="m 0,0 c 0.268,1.169 0.635,1.729 1.284,2.556 0.761,0.968 1.789,1.759 3.069,2.313 l 0,5.293 C 3.539,10.054 0.887,8.692 -0.994,7.043 -3.109,5.189 -4.493,3.509 -5.516,0.317 -5.55,0.212 -5.581,0.106 -5.613,0 L 0,0 Z" />
+        </g>
+        <g transform="translate(444.1581,566.0814)" id="native-fit-g3376">
+          <path id="native-fit-path3378" style="fill:#ee1d23;fill-opacity:1;fill-rule:nonzero;stroke:none" d="m 0,0 c -0.321,-2.894 -0.229,-5.425 -0.252,-6.122 l 6.103,0 c 0,1.717 0.017,4.142 0.114,6.122 L 0,0 Z" />
+        </g>
+        <g transform="translate(458.0497,579.6219)" id="native-fit-g3380">
+          <path id="native-fit-path3382" style="fill:#231f20;fill-opacity:1;fill-rule:nonzero;stroke:none" d="M 0,0 1.581,0" />
+        </g>
+        <g transform="translate(450.4286,559.5432)" id="native-fit-g3384">
+          <path id="native-fit-path3386" style="fill:#00a54f;fill-opacity:1;fill-rule:nonzero;stroke:none" d="m 0,0 0,1.201 3.489,0 c 0.396,0 0.89,0.198 1.236,0.544 0.346,0.346 0.395,0.79 0.494,1.235 l 2.273,17.099 1.681,0 0,-25.055 -24.68,0 0,25.055 1.681,0 2.272,-17.099 c 0.1,-0.445 0.149,-0.889 0.494,-1.235 0.347,-0.346 0.841,-0.544 1.237,-0.544 l 2.919,0 L -6.904,0 0,0 Z" />
+        </g>
+        <g transform="translate(439.6542,569.9467)" id="native-fit-g3388">
+          <path id="native-fit-path3390" style="fill:#00a54f;fill-opacity:1;fill-rule:nonzero;stroke:none" d="m 0,0 0,-3.433 1.912,-0.003 0,0.746 -0.789,0 0,0.638 0.775,0 0,0.672 -0.775,0 0,0.634 0.789,0 L 1.912,0 0,0 Z" />
+        </g>
+        <g transform="translate(443.245,569.9467)" id="native-fit-g3392">
+          <path id="native-fit-path3394" style="fill:#00a54f;fill-opacity:1;fill-rule:nonzero;stroke:none" d="m 0,0 -1.123,0 0,-3.433 1.912,-0.003 0,0.746 L 0,-2.69 0,0 Z" />
+        </g>
+        <g transform="translate(444.286,569.9467)" id="native-fit-g3396">
+          <path id="native-fit-path3398" style="fill:#00a54f;fill-opacity:1;fill-rule:nonzero;stroke:none" d="m 0,0 0,-3.433 1.912,-0.003 0,0.746 -0.79,0 0,0.638 0.775,0 0,0.672 -0.775,0 0,0.634 0.79,0 L 1.912,0 0,0 Z" />
+        </g>
+        <g transform="translate(449.619,569.9467)" id="native-fit-g3400">
+          <path id="native-fit-path3402" style="fill:#00a54f;fill-opacity:1;fill-rule:nonzero;stroke:none" d="m 0,0 0,-3.433 1.912,-0.003 0,0.746 -0.789,0 0,0.638 0.774,0 0,0.672 -0.774,0 0,0.634 0.789,0 L 1.912,0 0,0 Z" />
+        </g>
+        <g transform="translate(454.0282,570.0698)" id="native-fit-g3404">
+          <path id="native-fit-path3406" style="fill:#00a54f;fill-opacity:1;fill-rule:nonzero;stroke:none" d="m 0,0 c -0.24,0.014 -0.595,-0.191 -0.83,-0.348 l 0,0.225 -1.123,0 0,-3.433 1.123,0 0,2.499 c 0.024,0.116 0.095,0.206 0.245,0.197 0.205,-0.012 0.264,-0.146 0.258,-0.362 l 0,-2.334 1.123,0 0,2.497 C 0.795,-0.951 0.871,-0.053 0,0" />
+        </g>
+        <g transform="translate(448.0517,567.765)" id="native-fit-g3408">
+          <path id="native-fit-path3410" style="fill:#00a54f;fill-opacity:1;fill-rule:nonzero;stroke:none" d="m 0,0 -0.409,2.182 -1.053,0 0.503,-3.433 1.544,0 0.632,3.433 -0.831,0 L 0,0 Z" />
+        </g>
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+      </g>
+    </g>
+  </g>
+</svg></g></g></svg>

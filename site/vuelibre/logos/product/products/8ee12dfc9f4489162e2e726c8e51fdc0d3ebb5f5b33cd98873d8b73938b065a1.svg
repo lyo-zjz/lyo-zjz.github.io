@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"82f10718a901b6ea887025b248a5292711a128a540e5d5faabc6367669c6b724","sourceSha256":"eb676db297252e32b4f61bd1d4ddda49f6e770d19e6093953888655934291640","acceptedPngSha256":"6d61f7077ff43f7e2615ed07fc29b639d318fbd2dfff2f648495a38f0e89b8ca","manufactureRunId":"6d0cfad4ed58a001f2e5a76ddf4fc5fbf8734dfefbd4b2b1928592939817dfeb","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="rgb(0.00000000%,0.00000000%,0.00000000%)"/><g transform="matrix(3.603411489 0 0 3.603411489 22.219841545 202.588577256)"><svg x="19.990400391" y="19.990400391" width="232.139194336" height="132.029208984" viewBox="19.990400391 19.990400391 232.139194336 132.029208984" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-_Слой_1" data-name="Слой_1"><defs>
+    <style>
+      .st0 {
+        fill: #35ed6b;
+      }
+    </style>
+  </defs>
+  <path class="st0" d="M36,36v100h18.19V54.18h163.75v81.83h18.18V36H36Z" />
+</svg></g></g></svg>

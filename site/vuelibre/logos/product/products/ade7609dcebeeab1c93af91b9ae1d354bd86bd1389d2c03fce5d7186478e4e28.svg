@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.0","generatedAt":"2026-11-11T21:26:11.081Z","generationId":"92fbe9248ac2492e44bc3c5ee4a1c60d263b207631d04f850cfb1d242e489fe4","method":"native-contained-svg-1","optionsSha256":"e58be65b6b44d2ff0b4cbf2f349a2953d05d642f39fc76bf6c21859f85d51002","protocol":"workspace-svg-only-v1","rankId":1344,"sourceId":"26e1afe86b1ff10b1e3182c3afb271c38450f60f21409e4144f4b052c848be29","sourceSha256":"4b3c9b8fb2346ca5885ddc6f2e8a7d317ff5c3aa5be0f6c1131a7d3d8aad0ef4","sourceSlot":"variant.contained-large","surface":"circle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(10.448979592 0 0 10.448979592 0 0)"><svg x="0" y="0" width="98" height="98" viewBox="0 0 98 98" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="contained-bg-svg3766">
+  <defs id="contained-bg-defs3768">
+    <linearGradient id="contained-bg-linearGradient3813">
+      <stop id="contained-bg-stop3815" offset="0" style="stop-color:#cd6702;stop-opacity:1;" />
+      <stop id="contained-bg-stop3817" offset="1" style="stop-color:#b25a02;stop-opacity:1;" />
+    </linearGradient>
+    <linearGradient id="contained-bg-linearGradient4292">
+      <stop id="contained-bg-stop4294" offset="0" style="stop-color:#e69c53;stop-opacity:1;" />
+      <stop id="contained-bg-stop4296" offset="1" style="stop-color:#cd6602;stop-opacity:1;" />
+    </linearGradient>
+    <linearGradient id="contained-bg-linearGradient4284">
+      <stop style="stop-color:#916f6f;stop-opacity:1;" offset="0" id="contained-bg-stop4286" />
+      <stop style="stop-color:#916f6f;stop-opacity:0;" offset="1" id="contained-bg-stop4288" />
+    </linearGradient>
+    <linearGradient xlink:href="#contained-bg-linearGradient4292" id="contained-bg-linearGradient4308" x1="148.9975" y1="864.52032" x2="149.17648" y2="1052.4087" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.3142929,0,0,0.52184487,-9.8667921e-4,503.19238)" />
+    <linearGradient xlink:href="#contained-bg-linearGradient3813" id="contained-bg-linearGradient3825" x1="143.91071" y1="1024.999" x2="144.08928" y2="1039.1954" gradientUnits="userSpaceOnUse" gradientTransform="translate(3.9285714,-1.9642857)" />
+    <linearGradient xlink:href="#contained-bg-linearGradient3813" id="contained-bg-linearGradient3832" gradientUnits="userSpaceOnUse" gradientTransform="translate(9.9285714,-0.672558)" x1="143.91071" y1="1024.999" x2="144.08928" y2="1039.1954" />
+    <filter id="contained-bg-filter3047" width="1.5" height="1.5" x="-0.25" y="-0.25" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="contained-bg-feGaussianBlur3049" in="SourceAlpha" stdDeviation="2" result="blur" />
+      <feColorMatrix id="contained-bg-feColorMatrix3051" result="bluralpha" type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.3 0 " />
+      <feOffset id="contained-bg-feOffset3053" in="bluralpha" dx="1" dy="1" result="offsetBlur" />
+      <feMerge id="contained-bg-feMerge3055">
+        <feMergeNode id="contained-bg-feMergeNode3057" in="offsetBlur" />
+        <feMergeNode id="contained-bg-feMergeNode3059" in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <g id="contained-bg-layer1" transform="translate(0,-954.36219)">
+    <rect style="fill:url(#contained-bg-linearGradient4308);fill-opacity:1;stroke:none" id="contained-bg-rect3774" width="98" height="98" x="-0.00098667922" y="954.36218" />
+    </g>
+</svg></g><g transform="matrix(7.771961994 0 0 7.771961994 131.153466307 131.132990283)"><svg x="0" y="0" width="98" height="98" viewBox="0 0 98 98" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="contained-fg-svg3766">
+  <defs id="contained-fg-defs3768">
+    <linearGradient id="contained-fg-linearGradient3813">
+      <stop id="contained-fg-stop3815" offset="0" style="stop-color:#cd6702;stop-opacity:1;" />
+      <stop id="contained-fg-stop3817" offset="1" style="stop-color:#b25a02;stop-opacity:1;" />
+    </linearGradient>
+    <linearGradient id="contained-fg-linearGradient4292">
+      <stop id="contained-fg-stop4294" offset="0" style="stop-color:#e69c53;stop-opacity:1;" />
+      <stop id="contained-fg-stop4296" offset="1" style="stop-color:#cd6602;stop-opacity:1;" />
+    </linearGradient>
+    <linearGradient id="contained-fg-linearGradient4284">
+      <stop style="stop-color:#916f6f;stop-opacity:1;" offset="0" id="contained-fg-stop4286" />
+      <stop style="stop-color:#916f6f;stop-opacity:0;" offset="1" id="contained-fg-stop4288" />
+    </linearGradient>
+    <linearGradient xlink:href="#contained-fg-linearGradient4292" id="contained-fg-linearGradient4308" x1="148.9975" y1="864.52032" x2="149.17648" y2="1052.4087" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.3142929,0,0,0.52184487,-9.8667921e-4,503.19238)" />
+    <linearGradient xlink:href="#contained-fg-linearGradient3813" id="contained-fg-linearGradient3825" x1="143.91071" y1="1024.999" x2="144.08928" y2="1039.1954" gradientUnits="userSpaceOnUse" gradientTransform="translate(3.9285714,-1.9642857)" />
+    <linearGradient xlink:href="#contained-fg-linearGradient3813" id="contained-fg-linearGradient3832" gradientUnits="userSpaceOnUse" gradientTransform="translate(9.9285714,-0.672558)" x1="143.91071" y1="1024.999" x2="144.08928" y2="1039.1954" />
+    <filter id="contained-fg-filter3047" width="1.5" height="1.5" x="-0.25" y="-0.25" color-interpolation-filters="sRGB">
+      <feGaussianBlur id="contained-fg-feGaussianBlur3049" in="SourceAlpha" stdDeviation="2" result="blur" />
+      <feColorMatrix id="contained-fg-feColorMatrix3051" result="bluralpha" type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.3 0 " />
+      <feOffset id="contained-fg-feOffset3053" in="bluralpha" dx="1" dy="1" result="offsetBlur" />
+      <feMerge id="contained-fg-feMerge3055">
+        <feMergeNode id="contained-fg-feMergeNode3057" in="offsetBlur" />
+        <feMergeNode id="contained-fg-feMergeNode3059" in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <g id="contained-fg-layer1" transform="translate(0,-954.36219)">
+    <rect style="fill:none;stroke:#ffffff;stroke-width:10.00000095;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" id="contained-fg-rect2985-1" width="71.989037" height="71.989037" x="13" y="967.37317" ry="10.000001" rx="10.000001" />
+    <path fill="#ffffff" d="M52.044187103632815 1007.6527845491993Q52.044187103632815 1015.1320265313087 51.691681846279295 1018.2432685853419Q51.33917658892578 1021.3545106393751 49.484692408935544 1023.9293316496095Q47.630208228945314 1026.5041526598438 44.47298722830078 1027.8835210581838Q41.315766227656255 1029.2628894565235 37.11635577048828 1029.2628894565235Q33.13151373083984 1029.2628894565235 29.958966414658203 1027.9601526358692Q26.786419098476564 1026.657415815215 24.85530334080078 1024.0519421739064Q22.924187583125 1021.4464685325977 22.556356010234374 1018.3812054251758Q22.18852443734375 1015.315942317754 22.18852443734375 1007.6527845491993V999.1620057416407Q22.18852443734375 991.6827637595313 22.541029694697265 988.5715217054981Q22.893534952050782 985.4602796514649 24.748019132041016 982.8854586412306Q26.602503312031253 980.3106376309962 29.759724312675782 978.9312692326564Q32.91694531332031 977.5519008343165 37.11635577048828 977.5519008343165Q41.10119781013672 977.5519008343165 44.27374512631836 978.8546376549707Q47.446292442499995 980.157374475625 49.37740820017578 982.7628481169336Q51.30852395785156 985.3683217582422 51.676355530742185 988.4335848656641Q52.044187103632815 991.498847973086 52.044187103632815 999.1620057416407ZM39.13942942138672 991.3455848177149Q39.13942942138672 987.8818375063282 38.75627153295899 986.9162796274903Q38.37311364453125 985.9507217486524 37.17766103263672 985.9507217486524Q36.1661242071875 985.9507217486524 35.62970316338867 986.7323638410451Q35.093282119589844 987.5140059334376 35.093282119589844 991.3455848177149V1014.5189739098244Q35.093282119589844 1018.8409948912891 35.44578737694336 1019.8525317167384Q35.79829263429687 1020.8640685421876 37.085703139414065 1020.8640685421876Q38.40376627560547 1020.8640685421876 38.7715978484961 1019.6992685613673Q39.13942942138672 1018.5344685805469 39.13942942138672 1014.1511423369336Z M75.76932355507813 987.5446585645118V996.5565321003321L66.63483949496094 1020.0671001342579H75.76932355507813V1028.2207H54.64966074494141V1019.6992685613673L63.998713222578125 995.698258430254H55.59989230824219V987.5446585645118Z" /></g>
+</svg></g></g></svg>

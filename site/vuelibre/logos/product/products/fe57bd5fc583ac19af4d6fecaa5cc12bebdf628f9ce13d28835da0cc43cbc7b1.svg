@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"607e971ab759376165af81e84397a21d79ae87219dbea9115817b8aeb94b5289","sourceSha256":"6b3d3ee373b3858ae21884bbc3254af51130353dbaca393e167a67db422dcebb","sourcePngSha256":"e6ddf2d593aa8afae1cf1bbc822b3d858a68790e989286e3b1713e22e192ea5d","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(10.012532402 0 0 10.012532402 156.361315155 212.89058595)"><svg x="-0.357246246" y="-0.362224426" width="71.553451233" height="60.471454315" viewBox="-0.357246246 -0.362224426 71.553451233 60.471454315" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .cls-1 {
+        fill:#3643ba;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <path id="fg-Logo_Decathlon" data-name="Logo Decathlon" class="cls-1" d="M558.209,46.117c-23.366,0-52.431,24.17-52.431,44.2,0,10.346,7.949,15.563,18.447,15.563,7.708,0,17.036-2.819,26.035-8.247V57.663c-2.4,4.108-13.678,20.661-22.736,29.478-4.618,4.5-8.279,6.447-11.428,6.447-3.539,0-5.219-2.4-5.219-5.968,0-16.194,27.265-37.245,45.322-37.245,7.438,0,12.237,3.3,12.237,9.716,0,5.878-3.988,13.255-10.8,20.062V92.538c11.877-9.386,18.987-21.352,18.987-31.007C576.626,51.365,568.707,46.117,558.209,46.117Z" transform="translate(-505.781 -46.125)" />
+</svg></g></g></svg>

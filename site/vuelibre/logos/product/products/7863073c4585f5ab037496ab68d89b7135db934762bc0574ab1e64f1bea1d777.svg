@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"02f63e955b0cd428227ee0d8100335ce2658173483c1e834e6f96ca09ebf1aa8","sourceSha256":"9a763adeac7727a3e7eb535fa8bba239d856c33e4ecbd3425106ee01cf3945d5","sourcePngSha256":"31148968bae7a9aa75c391173352452dd0a9e5946daafe418ff95b1913c73325","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(0.705330666 0 0 0.705330666 317.142223995 161.334674181)"><svg x="0" y="0" width="551.11109" height="999.99998" viewBox="0 0 551.11109 999.99998" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fg-leftFold" x1="78.23394" y1="423.76712" x2="221.66281" y2="365.09167" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b20710" />
+      <stop offset="0.62500739" stop-color="#7b010c" />
+      <stop offset="1" stop-color="#b20710" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="fg-rightFold" x1="456.36462" y1="521.55957" x2="309.67599" y2="583.49475" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b20710" />
+      <stop offset="0.54607224" stop-color="#7b010c" />
+      <stop offset="1" stop-color="#e50914" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <path fill="url(#fg-leftFold)" d="M-1.1525-1.1525 2.305 1002.6704c73.2727-14.1114 130.8922-12.5694 195.9241-18.4399V0Z" />
+  <path fill="url(#fg-rightFold)" d="M353.8159 0h199.3815l2.305 1000.3654-202.839-33.4224Z" />
+  <path fill="#e50914" d="M1.1525 0c4.61 11.5249 345.7484 981.9255 345.7484 981.9255 56.0558-.4004 131.2191 8.7531 205.1441 17.2874L197.0766 0Z" />
+</svg></g></g></svg>

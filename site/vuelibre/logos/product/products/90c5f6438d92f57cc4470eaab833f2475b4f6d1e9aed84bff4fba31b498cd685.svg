@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.2","generatedAt":"2026-11-15T05:19:31.214Z","generationId":"1f7bd4feab51d0465749b83be97016c8a89745025e3029fdec7a4257be037b49","method":"native-contained-svg-1","optionsSha256":"08f2812fd1416f6948808f53d82a4e875fe46b07e19f6f263633817560b54e98","protocol":"workspace-svg-only-v1","rankId":3801,"sourceId":"a824b0c7d078c05eb61f0d9f1bffb38974b5d482911f5c88dbcfa26e69346cf6","sourceSha256":"0150ff6b35482b70b0c7124b5de1482ac83f579c0607ca5cec38d4af315a1378","sourceSlot":"variant.contained","surface":"circle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(0.948148148 0 0 0.948148148 0 0)"><svg x="0" y="0" width="1080" height="1080" viewBox="0 0 1080 1080" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><g>
+		<defs>
+			<path id="contained-bg-SVGID_1_" d="M191.6,11.1c-98.4,0-179,79.7-180.5,177.7v702.4c1.5,98,82.2,177.7,180.5,177.7h696.8     c99.3,0,180.5-81.2,180.5-180.5V191.6c0-99.3-81.2-180.5-180.5-180.5H191.6z" />
+		</defs>
+		<clipPath id="contained-bg-SVGID_2_">
+			<use xlink:href="#contained-bg-SVGID_1_" style="overflow:visible;" />
+		</clipPath>
+		
+			<linearGradient id="contained-bg-SVGID_3_" gradientUnits="userSpaceOnUse" x1="-419.4726" y1="1080.0031" x2="-417.4636" y2="1080.0031" gradientTransform="matrix(0 -526.5541 -526.5541 0 569220.0625 -219806.1094)">
+			<stop offset="0" style="stop-color:#000C37" />
+			<stop offset="0.1675" style="stop-color:#001641" />
+			<stop offset="0.4338" style="stop-color:#001E49" />
+			<stop offset="0.8791" style="stop-color:#00214C" />
+			<stop offset="1" style="stop-color:#00214C" />
+		</linearGradient>
+		<rect x="0" y="0" width="1080" height="1080" fill="url(#contained-bg-SVGID_3_)" />
+	</g><g>
+		<defs>
+			<path id="contained-bg-SVGID_6_" d="M191.6,11.1c-98.4,0-179,79.7-180.5,177.7v702.4c1.5,98,82.2,177.7,180.5,177.7h696.8     c99.3,0,180.5-81.2,180.5-180.5V191.6c0-99.3-81.2-180.5-180.5-180.5H191.6z" />
+		</defs>
+		<clipPath id="contained-bg-SVGID_7_">
+			<use xlink:href="#contained-bg-SVGID_6_" style="overflow:visible;" />
+		</clipPath>
+		<polygon style="clip-path:url(#contained-bg-SVGID_7_);fill:#BEA36F;" points="641,296.9 632.1,296.9 769.5,-31.6 778.4,-31.6   " />
+		<polygon style="clip-path:url(#contained-bg-SVGID_7_);fill:#BEA36F;" points="312,1083 303.1,1083 432.1,774.6 441.1,774.6   " />
+	</g></svg></g><g transform="matrix(1.156715576 0 0 1.156715576 -110.429081281 -108.306633377)"><svg x="0" y="0" width="1080" height="1080" viewBox="0 0 1080 1080" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><g>
+		<defs>
+			<path id="contained-fg-SVGID_4_" d="M191.6,11.1c-99.3,0-180.5,81.2-180.5,180.5v696.8c0,99.3,81.2,180.5,180.5,180.5h696.8     c99.3,0,180.5-81.2,180.5-180.5V191.6c0-99.3-81.2-180.5-180.5-180.5H191.6z" />
+		</defs>
+		<clipPath id="contained-fg-SVGID_5_">
+			<use xlink:href="#contained-fg-SVGID_4_" style="overflow:visible;" />
+		</clipPath>
+		<path style="clip-path:url(#contained-fg-SVGID_5_);fill:#FFFFFF;" d="M454.8,366.5c18.6,8.1,36,20.2,52.1,36.4l-48.5,48.5    c-16.2-19.4-38.8-29.1-67.9-29.1c-29.1,0-47.7,6.9-55.8,20.6c-8.1,13.7-8.1,25.5,0,35.2c8.1,9.7,26.7,17,55.8,21.8    c30.7,3.2,58.6,13.3,83.7,30.3c25.1,17,37.6,44.1,37.6,81.2c0,29.1-13.4,54.2-40.1,75.2c-26.8,21-57.9,31.5-93.5,31.5    c-33.8,0-62-4.8-84.6-14.5c-22.6-9.7-42-22.6-58.2-38.8l48.5-48.5c16.2,19.4,43.6,30.7,82.4,33.9c32.3,0,52.5-6.9,60.5-20.6    c8-13.7,8-27.5,0-41.2c-8-13.7-28.2-22.2-60.5-25.5c-29.1-3.2-55.8-12.1-80-26.7c-24.2-14.5-36.4-39.6-36.4-75.2    c0-32.2,13.8-58,41.3-77.5c27.6-19.5,55.9-29.2,85-29.2C410,354.4,436.2,358.4,454.8,366.5" />
+		<polygon style="clip-path:url(#contained-fg-SVGID_5_);fill:#FFFFFF;" points="647,354.4 647,650.2 841,650.2 841,718.1 574.3,718.1     574.3,354.4   " />
+	</g></svg></g></g></svg>

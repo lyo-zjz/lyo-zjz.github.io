@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"17aa2baff2797a5c86d220f99d01c94162e1b9c75572167ce429cf0651fe7789","sourceSha256":"4f6962ccc8f9572086c2c683baa252c444a344366b5a09a74f8c5f27c6c7bb8a","sourcePngSha256":"a8b5ca701d6b184b0049552c661dab653f4d308795b441a41296937af46db222","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(1.902066187 0 0 1.902066187 173.511327507 209.881788792)"><svg x="0" y="0" width="356.17969" height="317.67371" viewBox="0 0 356.17969 317.67371" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-svg1">
+  <defs id="fg-defs1" />
+  <g id="fg-Logo-ShieldOnly-Primary" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" transform="translate(-178,-197)">
+    <g id="fg-Logo/ShieldOnly/Primary" transform="translate(178,197)">
+      <g id="fg-shield/full-color">
+        <path d="m 0,0 v 224.29688 c 0,51.50165 41.875181,93.37682 93.37684,93.37682 H 356.1797 V 93.376815 C 356.1797,41.875169 314.30452,0 262.80286,0 Z" id="fg-Outer-Shield" fill="#26d07c" fill-rule="nonzero" />
+        <path d="M 14.439718,14.439714 H 262.80286 c 43.31915,0 78.93712,35.61796 78.93712,78.937101 V 303.23399 H 93.37684 c -43.319152,0 -78.937122,-35.61796 -78.937122,-78.93711 V 14.439714" id="fg-Middle-Shield" fill="#ffffff" />
+        <path d="M 28.879435,28.398104 V 221.40894 c 0,36.58061 29.842083,66.90401 66.904025,66.90401 H 327.30027 V 95.30211 c 0,-36.580608 -29.84209,-66.904006 -66.90403,-66.904006 z" id="fg-Inner-Shield" fill="#1d4094" fill-rule="nonzero" />
+        <g id="fg-53-lockup" transform="translate(62.5721,62.5721)" fill="#ffffff">
+          <g id="fg-g1">
+            <path d="m 203.53761,126.41549 c 25.93909,-5.26548 29.85493,-25.364 25.45065,-38.286614 -3.91584,-10.049714 -16.64024,-22.493814 -32.30361,-22.493814 h -59.22142 c 23.00383,7.657141 28.87806,27.27896 28.87806,27.27896 0,0 9.29885,26.802258 -26.43124,33.979978 0,0 22.02603,9.5712 25.94187,27.27987 5.8733,26.80135 -28.38869,33.97997 -28.38869,33.97997 h 57.75426 c 27.40811,0 38.17505,-21.05917 34.75043,-35.41642 -2.93712,-14.83577 -13.70406,-21.05646 -26.43031,-26.32193" id="fg-Fill-4" />
+            <polygon id="fg-Fill-6" points="130.22822,0 79.817361,192.52952 91.486672,192.52952 141.89753,0 " />
+            <path d="m 63.739078,126.89445 c 15.565639,0 33.075717,-16.87708 28.698658,-37.973871 C 89.517855,74.385516 75.444395,61.259391 57.902999,61.259391 H 0 c 24.320678,7.969782 30.157678,29.066576 30.157678,29.066576 0,0 9.727718,29.067463 -27.7250575,36.568483 z" id="fg-Fill-8" />
+            <polygon id="fg-Fill-10" points="84.251658,4.3756708 0,4.3756708 0,48.132379 84.251658,48.132379 " />
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg></g></g></svg>

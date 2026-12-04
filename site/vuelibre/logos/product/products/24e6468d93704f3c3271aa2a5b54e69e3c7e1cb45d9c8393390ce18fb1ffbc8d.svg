@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"5da306071c5f522bdd421a00a04db2cc2db627627cd6bb92648647483c872596","sourceSha256":"0eee90b5e00ec39c26114c3ed24919a11de456ccc5f53a65258c0a9b4a015013","sourcePngSha256":"b03958bdc8fc8b420401b283c1ff1376ba3ef7412f59b64835ac33a4667e3615","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(7.075532303 0 0 7.075532303 130.883489461 353.361853018)"><svg x="0" y="1" width="109" height="42.7" viewBox="0 1 109 42.7" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="fg-clip-path">
+      <rect id="fg-Retângulo_1" data-name="Retângulo 1" width="248.7" height="44.49" fill="none" />
+    </clipPath>
+  </defs>
+  <g id="fg-FGV" transform="translate(124.35 22.245)">
+    <g id="fg-Grupo_2" data-name="Grupo 2" transform="translate(-124.35 -22.245)">
+      <g id="fg-Grupo_1" data-name="Grupo 1" clip-path="url(#fg-clip-path)">
+        <path id="fg-Caminho_4" data-name="Caminho 4" d="M61.1,14.8,75.8,1H109L80.9,27.1Z" fill="#008ed1" fill-rule="evenodd" />
+        <path id="fg-Caminho_5" data-name="Caminho 5" d="M0,1H34.2L71.3,43.7H37.2Z" fill="#003a79" fill-rule="evenodd" />
+      </g>
+    </g>
+  </g>
+</svg></g></g></svg>

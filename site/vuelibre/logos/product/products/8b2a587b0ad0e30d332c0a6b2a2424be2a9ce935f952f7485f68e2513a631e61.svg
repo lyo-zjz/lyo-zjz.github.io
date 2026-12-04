@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.3","generatedAt":"2026-11-15T11:03:25.569Z","generationId":"167b876019fdb457c5e1af24ba3850c6125bd4752befe3bed1014a878ca862db","method":"native-pictorial-svg-1","optionsSha256":"892b8d3024daa768ce7ec963ac3b262f05c9197adae3028293f41f2c1290a034","protocol":"workspace-svg-only-v1","rankId":4099,"sourceId":"4164a95ee25b4b64218cdee14033e8552a18fe80727c8fe2af44f13ed2ed5008","sourceSha256":"47de627806d1ab4b59ec792569aced4a58ad25bac806702fa08954921ce27d26","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(24.915155607 0 0 24.915155607 209.25 197.560144199)"><svg x="0" y="0" width="24.3" height="25.1" viewBox="0 0 24.3 25.1" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <defs><style>.st2{fill:#fbc82b}</style></defs>
+  <g>
+    <polygon points="24.3 7.7 6.7 11.6 20.7 .5 24.3 .5 24.3 7.7" />
+    <polygon points="0 .5 0 11.7 14 .5 0 .5" />
+    <polygon class="st2" points="17.6 13.5 0 17.4 0 24.7 3.6 24.7 17.6 13.5" />
+    <polygon class="st2" points="24.3 13.5 10.3 24.7 24.3 24.7 24.3 13.5" />
+  </g>
+</svg></g></g></svg>

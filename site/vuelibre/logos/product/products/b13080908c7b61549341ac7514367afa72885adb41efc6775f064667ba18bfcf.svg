@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"dd2af640139b255d2bbf16665ded55ac0f8d90188fce78147bd973c813291d2d","sourceSha256":"c762c2a0dcf79e96afb0144531b810c7dfdaeb3f45d45219d194081b65b6d739","acceptedPngSha256":"034b88670b5e357252937936ff9267af4d7a60c553fa6db73306564d51f4f94b","manufactureRunId":"86d9de9022ca7bd77aa04ac072ba1e5bffd524187be6e9a0b9083d5b4c827062","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(21.333333333 0 0 21.333333333 0 0)"><svg x="0" y="0" width="48" height="48" viewBox="0 0 48 48" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="48" height="48" fill="#0A3761" />
+  <path fill="#FFFFFF" d="M15 9h9v9h-9zm0 12h9v18h-9z" />
+  <path fill="#FF6600" d="M30 30h9v9h-9z" />
+</svg></g></g></svg>

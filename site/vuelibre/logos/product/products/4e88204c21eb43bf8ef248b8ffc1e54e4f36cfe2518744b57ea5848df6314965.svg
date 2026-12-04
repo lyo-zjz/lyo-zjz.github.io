@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.0","generatedAt":"2026-11-12T18:54:20.579Z","generationId":"925dbe4a1c61dd64d219b92abcadf9c7f94ba3d846e92bc2bfa4463cbd1917dd","method":"native-contained-svg-1","optionsSha256":"8adcdf2da0dabf1a74f64f8c2eb75e52a015c5424f767f5d71c478588ab401c5","protocol":"workspace-svg-only-v1","rankId":2377,"sourceId":"980890e7c18ecf8e482260a9ce8366a07476b10c15214b1bfd39def9ba99460e","sourceSha256":"65886c72cb1531fa13e9457e9ecf62e4246246df7932b1969b38ee6815f8c182","sourceSlot":"variant.contained-large","surface":"circle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(1.722354926 0 0 1.722354926 66.590411717 135.665448666)"><svg x="-38.662421265" y="-78.767416992" width="594.534833984" height="594.534833984" viewBox="-38.662421265 -78.767416992 594.534833984 594.534833984" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><rect x="-38.66242126464846" y="-78.76741699218752" width="594.534833984375" height="594.534833984375" fill="#000000" />
+	<style>
+		.s0 { fill:#060606 } 
+	</style>
+	<g>
+		
+		
+		
+		
+		
+		
+	</g>
+</svg></g><g transform="matrix(1.1946521 0 0 1.1946521 203.038248908 250.764876258)"><svg x="-38.662421265" y="-78.767416992" width="594.534833984" height="594.534833984" viewBox="-38.662421265 -78.767416992 594.534833984 594.534833984" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+	<style>
+		.s0 { fill:#060606 } 
+	</style>
+	<g>
+		<path style="fill:rgb(100.0000000000%,100.0000000000%,100.0000000000%);" class="s0" d="m271.42 0l-35.88 51.41c-2.78 4.02-6.5 7.29-10.83 9.53-4.33 2.24-9.15 3.38-14.02 3.32h-195.53v-64.26z" />
+		<path style="fill:rgb(100.0000000000%,100.0000000000%,100.0000000000%);" class="s0" d="m514.87 0l-307.51 437h-205.02l307.52-437z" />
+		<path style="fill:rgb(100.0000000000%,100.0000000000%,100.0000000000%);" class="s0" d="m245.8 437l36.13-51.41c2.82-3.98 6.55-7.22 10.87-9.46 4.33-2.24 9.13-3.4 13.99-3.4h195.27v64.27z" />
+		
+		
+		
+	</g>
+</svg></g></g></svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"2b1ed059d2884c656c66d11db79b69eec28078fb35d693a67319cad966d24fc6","sourceSha256":"508bb6cdc00f041ba26eb66766e476c7d253f22c003eec5b314f334b43ab606e","acceptedPngSha256":"18b56f46f8b187fefa002d810162be162e2974aa5f56aa3d16f70cc0a8466816","manufactureRunId":"7f481eb955700ba7108970d94be53d62fb30d3c1eebf99ac6b60651d2e750b21","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(1.011857708 0 0 1.011857708 6.071146245 192.945773281)"><svg x="-6" y="-190.68469" width="1012" height="1012" viewBox="-6 -190.68469 1012 1012" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><rect x="-6" y="-190.68469" width="1012" height="1012" fill="#C1FD69" /></svg></g><g transform="matrix(0.682106665 0 0 0.682106665 170.946667521 296.421325486)"><svg x="-6" y="-190.68469" width="1012" height="1012" viewBox="-6 -190.68469 1012 1012" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-svg2">
+  <defs id="fg-defs56" />
+  <g id="fg-g4" transform="scale(9.009009,9.009009)" style="fill:none;stroke:none">
+    <polygon points="41,70 111,70 111,0 41,0 " id="fg-polygon6" style="fill:#000000" />
+    <polygon points="27,70 38,70 38,0 27,0 " id="fg-polygon8" style="fill:#000000" />
+    <polygon points="14,70 19,70 19,0 14,0 " id="fg-polygon10" style="fill:#000000" />
+    <polygon points="1.1768364e-014,70 3,70 3,0 1.1768364e-014,0 " id="fg-polygon12" style="fill:#000000" />
+    <g transform="translate(51,12)" id="fg-g14" style="fill:#ffffff">
+      <g id="fg-g16">
+        </g>
+    </g>
+  </g>
+</svg></g></g></svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"511d02883cb20f20cf37bde6b9c2aab73247a2f848aa7782af75162a2cd5c7ff","sourceSha256":"af4af613752bed138cb284ca8a6699c267209a582e35c541947e20769791543c","sourcePngSha256":"16d41ad699b12025d21ba7f483eb7b28a8c9660339913f1f314dfb6ab0e568eb","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(2.387956698 0 0 2.387956698 -681.978203045 150.189216107)"><svg x="343.958705078" y="-0.621678223" width="312.082467773" height="304.272958496" viewBox="343.958705078 -0.621678223 312.082467773 304.272958496" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-svg2">
+  <defs id="fg-defs6">
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath22">
+      <path d="M 0,648 H 1152 V 0 H 0 Z" id="fg-path20" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath146">
+      <path d="m 904.04,112.523 h 120.515 V 327 H 904.04 Z" id="fg-path144" />
+    </clipPath>
+  </defs>
+  <g id="fg-g1314">
+    
+    
+    
+    
+    
+    <path id="fg-path1265" style="fill:#f2561a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5.97541" d="M 499.99995,0 375.36568,60.011101 344.58039,194.87761 430.83314,303.0296 H 569.16675 L 655.4195,194.87761 624.6342,60.011101 Z m -56.8861,41.287187 h 113.77218 l 70.93557,88.949163 -25.32407,110.91881 -102.49758,49.3583 -102.50765,-49.3583 -25.312,-110.91881 z m -4.4551,71.609663 v 94.56734 h 26.87954 V 177.3369 h 31.57409 l 36.43768,30.12729 h 37.55046 v -0.4105 L 531.95636,176.6628 c 16.21126,-1.21899 23.77578,-4.72793 29.18356,-10.13566 6.48326,-6.48326 7.97451,-14.59381 7.97451,-21.75235 0,-7.42743 -1.62453,-15.67192 -7.56402,-21.61148 -6.8897,-6.88964 -16.48109,-10.26646 -44.98971,-10.26646 z m 26.87954,21.75033 h 51.02241 c 13.7793,0 19.85317,0.53561 22.82889,3.51136 2.02571,2.01969 2.84329,4.32401 2.84329,7.43121 0,2.70089 -0.95361,5.40279 -2.70445,7.15956 -3.51352,3.51353 -10.5389,4.45511 -22.96773,4.45511 h -51.02241 z" />
+  </g>
+</svg></g></g></svg>

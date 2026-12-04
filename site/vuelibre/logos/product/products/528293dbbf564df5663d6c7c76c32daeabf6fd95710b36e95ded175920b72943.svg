@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"e1fa39cc43a9c7bdf0665f6a4a674a1ac6b7be3e7abeb25c163346be0b2b511c","sourceSha256":"d8f32fb536a3e3f1b46b898093402a331ae3a494f16c8db1f9583897b67a90c8","acceptedPngSha256":"64e208ee38102c285d70b225c73e765d95197a58508b43a0c1bc93fe98c132ba","manufactureRunId":"cc511a9cb801b9fb6144bcf10dbc85064f45459bfb3d758a0b0160e8036f36b0"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="rgb(150,20,74)"/><g transform="matrix(5.824571432 0 0 5.824571432 -174.895332664 -110.152334765)"><svg x="0" y="0" width="236.46" height="224.09" viewBox="0 0 236.46 224.09" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Calque_1" data-name="Calque 1">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #96144a;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-3 {
+        fill: #ffcc05;
+      }
+    </style>
+  </defs>
+  <path class="cls-2" d="M125.34,106.49c-14.6-2.6-24.4,5.2-24.4,17.9v30.9l-23,15.9v-46.7c0-25.4,17.6-43.1,47.4-39.5v21.6h0v-.1Z" />
+  <path class="cls-2" d="M117.64,62.49c0,2.6-.8,5.2-2.2,7.3-1.5,2.2-3.5,3.9-5.9,4.9s-5.1,1.3-7.6.8c-2.6-.5-4.9-1.8-6.8-3.6-1.8-1.8-3.1-4.2-3.6-6.8s-.2-5.2.8-7.6,2.7-4.5,4.9-5.9c2.2-1.5,4.7-2.2,7.3-2.2s3.5.3,5.1,1,3.1,1.6,4.3,2.9c1.2,1.2,2.2,2.7,2.9,4.3.7,1.6,1,3.3,1,5" />
+  <path class="cls-3" d="M157.94,104.19c0,.8-.3,1.6-.8,2.2s-1.2,1.1-2,1.3c-6.4,1.1-12.9,1.1-19.3,0-.8-.2-1.5-.6-2-1.3-.5-.6-.8-1.4-.8-2.2v-16.9c0-.8.3-1.6.8-2.2s1.2-1.1,2-1.3c6.4-1.1,12.9-1.1,19.3,0,.8.2,1.5.6,2,1.3.5.6.8,1.4.8,2.2v16.9h0Z" />
+</svg></g></g></svg>

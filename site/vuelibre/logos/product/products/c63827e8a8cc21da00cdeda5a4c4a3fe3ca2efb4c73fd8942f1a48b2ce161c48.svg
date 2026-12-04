@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"d02c1d9f757128e71eedd857e2c81471d10bb28ef159b27cc3481f2d9442a9e5","sourceSha256":"21c058db88af74575324e388a2e63960d3a332a8df458dfbf21948d06ae19829","acceptedPngSha256":"e1d9ba1ba015425ee949404a800415f41376df79665d71dc94143a5f92f32a12","manufactureRunId":"ccef6ca72665a0803178b0756e0b0d8afacd070599ce0fb98103ce9dad7bfa42","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="rgb(100.00000000%,80.78431373%,0.00000000%)"/><g transform="matrix(3.72903843 0 0 3.72903843 -173.04304013 -50.01518552)"><svg x="65.541603088" y="63.881599426" width="236.326812744" height="173.126800537" viewBox="65.541603088 63.881599426 236.326812744 173.126800537" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Capa_1" data-name="Capa 1"><defs>
+    <style>
+      .cls-1 {
+        fill: #ffce00;
+      }
+
+      .cls-1, .cls-2 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: #152663;
+      }
+    </style>
+  </defs>
+  
+  <g>
+    <path class="cls-2" d="M207.87,141.27c-11.63,0-21.05-9.42-21.05-21.05s9.42-21.05,21.05-21.05,21.05,9.42,21.05,21.05-9.42,21.05-21.05,21.05M207.87,80.18c-22.07,0-39.96,17.89-39.96,39.96s17.89,39.95,39.96,39.95,39.96-17.89,39.96-39.95-17.89-39.96-39.96-39.96" />
+    <path class="cls-2" d="M152.94,99.18h-69.21c-1.2,6.15-1.85,12.5-1.89,18.99h67.29c.22-6.67,1.55-13.06,3.81-18.99" />
+    <path class="cls-2" d="M283.67,99.18h-20.87c2.49,6.51,3.86,13.58,3.86,20.97,0,32.47-26.32,58.79-58.79,58.79-26.55,0-48.98-17.6-56.28-41.77h-68.11c8.63,47.52,50.22,83.54,100.22,83.54,56.26,0,101.87-45.61,101.87-101.87,0-6.73-.66-13.29-1.9-19.66" />
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </g>
+</svg></g></g></svg>

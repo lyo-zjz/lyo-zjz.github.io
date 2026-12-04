@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"28509dae202d3772dd2ccf7317653c62762d5c50ecd516b6bd91690ad2bbbdcb","sourceSha256":"e31c91ce0604dc22cf0489771658b6a472073118988263f96f24e8892105ad87","acceptedPngSha256":"607a29238e8a5ea113658d8ceed712d775b8c5b58b7520d2b34b830ccfd421ff","manufactureRunId":"310aa10f0a4005cf4cbf25ed237091bf173de8e4c28a0ba41cb49aebf0151222"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="rgb(0,30,40)"/><g transform="matrix(2.069964786 0 0 2.069964786 -16.355334817 26.781527531)"><svg x="0" y="0" width="469.4" height="469.4" viewBox="0 0 469.4 469.4" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Layer_1" data-name="Layer 1">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #001e28;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-3 {
+        fill: #ff0046;
+      }
+    </style>
+  </defs>
+  <g id="fg-fs_favicon" data-name="fs favicon">
+    <g id="fg-logo">
+      <path id="fg-Fill-21" class="cls-2" d="M174.48,264.05a75.59,75.59,0,0,1-.86-19.74l-53.12-4.65a129.55,129.55,0,0,0,11.59,65.8l48.33-22.56a75.11,75.11,0,0,1-5.94-18.85" transform="translate(-15.3 -15.3)" />
+      <path id="fg-Fill-23" class="cls-2" d="M191.05,299.54l-40.84,34.32a129.75,129.75,0,0,0,44.27,34L217,319.47a76.15,76.15,0,0,1-25.95-19.93" transform="translate(-15.3 -15.3)" />
+      <path id="fg-Fill-25" class="cls-2" d="M262.06,325.45a75,75,0,0,1-19.72.86L237.7,379.5A128.48,128.48,0,0,0,271.32,378q5.6-1,11-2.44L268.49,324c-2.1.56-4.24,1.06-6.43,1.44" transform="translate(-15.3 -15.3)" />
+      <path id="fg-Fill-27" class="cls-2" d="M235.81,176.36a75.12,75.12,0,0,1,26.84.1l22.91-49.3A128.81,128.81,0,0,0,124.43,217.5l51.5,13.81a75.7,75.7,0,0,1,59.88-54.95" transform="translate(-15.3 -15.3)" />
+      <path id="fg-Fill-29" class="cls-2" d="M297.51,308.87l34.28,40.89a130.22,130.22,0,0,0,22.7-24.85l-43.65-30.6a76.41,76.41,0,0,1-13.33,14.56" transform="translate(-15.3 -15.3)" />
+      <path id="fg-Fill-31" class="cls-2" d="M377.36,239.66l-53.12,4.65a75.58,75.58,0,0,1,0,13.2l53.11,4.66a128.2,128.2,0,0,0,0-22.51" transform="translate(-15.3 -15.3)" />
+      <polygon id="fg-Fill-33" class="cls-3" points="293.74 106.52 244.14 213.03 458.57 106.52 293.74 106.52" />
+    </g>
+  </g>
+</svg></g></g></svg>

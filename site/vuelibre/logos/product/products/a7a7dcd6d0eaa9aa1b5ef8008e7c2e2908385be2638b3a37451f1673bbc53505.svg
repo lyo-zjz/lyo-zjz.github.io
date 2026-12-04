@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.3","generatedAt":"2026-11-17T17:55:41.237Z","generationId":"0c896f1e375b1f506b7161ffad6118dd87c5de5aeef1cf4dbae4006a6d434270","method":"native-pictorial-svg-1","optionsSha256":"1049cd3f10c5a8a88b6e47747693a30f31c06879a9b8a3b1b0594a26765582ba","protocol":"workspace-svg-only-v1","rankId":5777,"sourceId":"3feb03e4098d9c91b3fa606ffe1fa3a863b918eab38efafc0c37a3ecdccea9a8","sourceSha256":"f809040e6675344eafa6945ebcdbba83d1d9503ea12281c0db3f6c6952bada63","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(4.26610274 0 0 4.26610274 151.467443442 151.467443442)"><svg x="0" y="0" width="169" height="169" viewBox="0 0 169 169" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-Layer_1">
+  
+  <defs>
+    <style>
+      .st0, .st1 {
+        fill:#1e1e1f;
+      }
+
+      .st1 {
+        fill-opacity: .4;
+      }
+    </style>
+  </defs>
+  <path class="st0" d="M30.5,102.5c9.9,0,18-8.1,18-18s-8.1-18-18-18-18,8.1-18,18,8.1,18,18,18Z" />
+  <path class="st0" d="M84.5,102.5c9.9,0,18-8.1,18-18s-8.1-18-18-18-18,8.1-18,18,8.1,18,18,18Z" />
+  <path class="st0" d="M84.5,156.5c9.9,0,18-8.1,18-18s-8.1-18-18-18-18,8.1-18,18,8.1,18,18,18Z" />
+  <path class="st0" d="M138.5,102.5c9.9,0,18-8.1,18-18s-8.1-18-18-18-18,8.1-18,18,8.1,18,18,18Z" />
+  <path class="st1" d="M30.5,156.5c9.9,0,18-8.1,18-18s-8.1-18-18-18-18,8.1-18,18,8.1,18,18,18Z" />
+  <path class="st1" d="M138.5,156.5c9.9,0,18-8.1,18-18s-8.1-18-18-18-18,8.1-18,18,8.1,18,18,18Z" />
+  <path class="st1" d="M30.5,48.5c9.9,0,18-8.1,18-18s-8.1-18-18-18S12.5,20.6,12.5,30.5s8.1,18,18,18Z" />
+  <path class="st1" d="M84.5,48.5c9.9,0,18-8.1,18-18s-8.1-18-18-18-18,8.1-18,18,8.1,18,18,18Z" />
+  <path class="st1" d="M138.5,48.5c9.9,0,18-8.1,18-18s-8.1-18-18-18-18,8.1-18,18,8.1,18,18,18Z" />
+</svg></g></g></svg>

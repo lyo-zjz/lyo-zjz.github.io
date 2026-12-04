@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.0","method":"native-adaptive-pictorial-svg-1","rankId":1929,"sourceId":"3a8e5c7c32bf50575f572e592bfd61e3e59e81025084d88f5348bbc6874e35cf","generationId":"de00b9433ebbca82a442239b118fceaccb352ec8afa82f4b5aa0de28b59b93a9","generatedAt":"2026-11-12T19:13:47.963Z","sourceSlot":"symbol.pictorial","surface":"circle","sourceSha256":"3b334f92006dc7c6ae717eec118eda19bdec152f1747bf42278b5f3ebc8b2099","optionsSha256":"0f1357175ef79bac6002ad25fa857cd3ee0350f402f71f711d624e8acb1fa7f9","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(11.798313266 0 0 11.798313266 -1784.345512327 294.796289642)"><svg x="161.563159" y="-0.999992" width="66.142351" height="52.479128" viewBox="161.563159 -0.999992 66.142351 52.479128" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<defs id="native-fit-defs1">
+    
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath2">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-200.89651,-143.3249)" id="native-fit-path2" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath4">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-209.90331,-127.90501)" id="native-fit-path4" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath6">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-84.063505,-154.16431)" id="native-fit-path6" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath8">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-160.90821,-154.16431)" id="native-fit-path8" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath10">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-79.192404,-140.2507)" id="native-fit-path10" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath12">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-83.237305,-140.2507)" id="native-fit-path12" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath14">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-62.956102,-140.2507)" id="native-fit-path14" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath16">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" id="native-fit-path16" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath18">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" id="native-fit-path18" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath20">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-120.23931,-144.93631)" id="native-fit-path20" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath22">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-167.7627,-140.3074)" id="native-fit-path22" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath24">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-98.230502,-149.6003)" id="native-fit-path24" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath26">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-148.91211,-125.81221)" id="native-fit-path26" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath28">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-99.795902,-129.47731)" id="native-fit-path28" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath30">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-153.9951,-132.4265)" id="native-fit-path30" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath32">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-117.94821,-132.4265)" id="native-fit-path32" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath34">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-130.1797,-132.4265)" id="native-fit-path34" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath36">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" id="native-fit-path36" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath38">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-145.18071,-129.28201)" id="native-fit-path38" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath40">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-97.5547,-129.9578)" id="native-fit-path40" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath42">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-107.874,-126.8884)" id="native-fit-path42" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath44">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-168.3691,-125.85721)" id="native-fit-path44" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath46">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-90.333002,-133.96561)" id="native-fit-path46" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath48">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-138.2178,-131.1374)" id="native-fit-path48" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath50">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-163.123,-131.1374)" id="native-fit-path50" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath52">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-163.11621,-131.5456)" id="native-fit-path52" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath54">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-159.53031,-131.32591)" id="native-fit-path54" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="native-fit-clipPath56">
+      <path d="M 0,283.465 H 283.465 V 0 H 0 Z" transform="translate(-163.1116,-131.5456)" id="native-fit-path56" />
+    </clipPath>
+  </defs>
+<g id="native-fit-layer-MC0" transform="translate(-73.958007,-162.75999)">
+<path id="native-fit-path1" d="M 0,0 C -2.171,-0.012 -3.937,1.743 -3.949,3.908 -3.961,6.074 -2.213,7.846 -0.043,7.857 2.126,7.867 3.896,6.115 3.907,3.953 3.918,1.781 2.164,0.016 0,0" style="fill:#1a346c;fill-opacity:1;fill-rule:nonzero;stroke:none" transform="matrix(1.3333333,0,0,-1.3333333,267.862,186.85347)" clip-path="url(#native-fit-clipPath2)" />
+<path id="native-fit-path3" d="m 0,0 c -3.27,1.013 -5.837,2.534 -7.86,4.33 1.736,2.117 2.949,4.92 2.767,8.568 4.604,0 8.207,1.754 10.952,4.108 C 7.823,14.678 9.376,11.514 9.694,7.237 7.185,4.033 3.845,1.517 0,0 m -8.342,-1.629 c -2.29,-0.012 -4.496,0.322 -6.591,0.93 1.678,0.707 3.876,1.864 5.766,3.633 2.271,-1.95 4.675,-3.139 6.41,-3.819 -1.79,-0.456 -3.654,-0.733 -5.585,-0.744 m 22.955,23.213 c 0.025,-4.383 -1.195,-8.47 -3.293,-11.969 -0.552,2.329 -1.729,5.765 -4.179,8.586 4.102,4.168 5.959,9.426 6.301,10.497 0.74,-2.241 1.163,-4.628 1.171,-7.114 m -45.793,3.953 c 0.604,-1.552 2.393,-5.282 6.446,-8.183 -1.846,-3.094 -2.735,-6.225 -3.159,-8.344 -2.283,3.556 -3.639,7.773 -3.661,12.317 -0.01,1.441 0.128,2.841 0.374,4.21 m 42.416,7.953 c 0.51,-0.844 0.972,-1.713 1.376,-2.622 -1.656,-5.179 -4.08,-8.82 -6.734,-11.378 -2.331,2.099 -5.571,3.608 -10.08,3.576 0,0 4.825,-0.951 8.801,-4.726 -6.903,-5.662 -14.746,-4.795 -14.746,-4.795 1.708,-0.428 3.304,-0.63 4.803,-0.655 -0.357,-1.492 -1.327,-4.605 -3.693,-7.434 -6.878,7.173 -6.317,17.45 -6.317,17.45 -1.541,-9.26 1.347,-15.16 4.999,-18.853 -1.767,-1.651 -4.104,-3.073 -7.207,-3.811 -3.358,1.442 -6.315,3.653 -8.63,6.423 0.31,3.894 1.435,7.095 3,9.707 1.989,-1.146 4.407,-2.069 7.377,-2.513 0,0 -3.275,0.937 -6.777,3.465 5.503,8.168 15.195,10.162 15.195,10.162 -8.593,-0.603 -13.657,-4.642 -16.632,-9.033 -2.709,2.303 -5.294,5.621 -6.35,10.253 0.529,1.607 1.222,3.136 2.076,4.561 -2.675,-3.897 -4.239,-8.621 -4.209,-13.714 0.071,-13.285 10.893,-23.992 24.184,-23.922 13.284,0.074 23.992,10.9 23.922,24.183 -0.029,5.092 -1.642,9.8 -4.358,13.676" style="fill:#8a1739;fill-opacity:1;fill-rule:nonzero;stroke:none" transform="matrix(1.3333333,0,0,-1.3333333,279.87107,207.41333)" clip-path="url(#native-fit-clipPath4)" />
+</g>
+</svg></g></g></svg>

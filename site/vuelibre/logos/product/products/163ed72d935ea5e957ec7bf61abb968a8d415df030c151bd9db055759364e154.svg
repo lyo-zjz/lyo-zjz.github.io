@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"9b392507dec5ad9b1f180906accba31788cbd50e6e99615c2549662b56e92b00","sourceSha256":"a96f7c91ae352a2df1853e712f93013b43115ac26e353dabbf380661f7288763","acceptedPngSha256":"09f0c5f14cdfd36aebe3f12bfbccf1b0fc613a15e1717c110bbbbf57a607b9b7","manufactureRunId":"df3271fbd59dc562e65fbd957e8f4e3d8b99b0e63a7fcb61eed0bfa0c8d2f829"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="rgb(0,0,0)"/><g transform="matrix(0.999970292 0 0 0.999970292 111.025699142 109.066874165)"><svg x="23.549989929" y="23.008798828" width="753.872416992" height="753.872416992" viewBox="23.549989929 23.008798828 753.872416992 753.872416992" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-FINAL"><defs>
+    <style>
+      .cls-1 {
+        fill: #bf913b;
+      }
+    </style>
+  </defs>
+  <g>
+    <path class="cls-1" d="M438.14,168A235.31,235.31,0,0,1,580.08,552.7h79.45a299,299,0,0,0,41.4-152.25c0-153.18-114.63-279.58-262.79-298.11Z" />
+    <path class="cls-1" d="M208.88,631.86V537.33a235.17,235.17,0,0,1,0-273.77V169a300.44,300.44,0,0,0,0,462.83Z" />
+  </g>
+  <polygon class="cls-1" points="393.14 75 220.98 75 253.88 142.3 253.88 658.33 221.32 724.89 611.49 724.89 647.14 597.7 393.14 597.7 393.14 75" />
+</svg></g></g></svg>

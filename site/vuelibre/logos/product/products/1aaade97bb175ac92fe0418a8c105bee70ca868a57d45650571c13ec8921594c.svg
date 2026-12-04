@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="5490" height="1303" viewBox="0 0 5490 1303"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.0","method":"native-brand-rectangle-svg-1","rankId":237,"sourceId":"883426edda36fc73a418ec4e7d23f19ceb7dec3eb3d8e1c8cb0daf6a1466b41c","sourceSha256":"4bcddfd31b3588186d39e34fa57426942fd98e4fc548640a1b662a93eaeb0927","sourceSlot":"lockup.horizontal","generationId":"fbb325ad168b7b39d6fc71bbd0e4428ee322b5a39e46b2eb0cc860ee152dc67d","generatedAt":"2026-11-09T12:16:35.055Z","paintFallback":null,"brandField":{"sourceSha256":"4bcddfd31b3588186d39e34fa57426942fd98e4fc548640a1b662a93eaeb0927","elementSha256":"10b294cf4b1f2bb8162da22e5cbae11ef672288f60ff53c0f39183487fe01888","linearGradient":{"angle":180,"stops":[{"offset":0,"colour":"#ff0000"},{"offset":1,"colour":"#b40000"}]},"treatment":"extend","evidence":"Preserve the selected native red gradient; measure NDTV white lettering independently of its backing, and extend the backing through the normal Brand padding."},"optionsSha256":"df811e735d414e730141d96bf448abec59c0aa23cdb8f52a0ad752f2975022f7","surface":"rectangle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><g transform="matrix(1 0 0 1 0 0)"><svg x="0" y="0" width="5490" height="1303" viewBox="0 0 5490 1303" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="native-brand-field-logo-atlas-field-10b294cf4b1f2bb8162da22e5cbae11ef672288f60ff53c0f39183487fe01888" gradientUnits="userSpaceOnUse" x1="2745" y1="-3.410605131648481e-13" x2="2745" y2="1303.0000000000005"><stop offset="0" stop-color="#ff0000" /><stop offset="1" stop-color="#b40000" /></linearGradient></defs><rect x="0" y="0" width="5490" height="1303" fill="url(#native-brand-field-logo-atlas-field-10b294cf4b1f2bb8162da22e5cbae11ef672288f60ff53c0f39183487fe01888)" /></svg></g><g transform="matrix(8.120700252 0 0 8.120700252 -315.170780547 -469.64879161)"><svg x="0" y="0" width="753.55" height="276" viewBox="0 0 753.55 276" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" data-logo-atlas-role="brand-icon" id="native-brand-Layer_1" data-name="Layer 1">
+  <defs>
+    <style>
+      .cls-1 {
+        fill:url(#native-brand-linear-gradient);
+      }
+
+      .cls-2 {
+        fill:#fff;
+      }
+    </style>
+    <linearGradient id="native-brand-linear-gradient" x1="376.77" y1="-616.11" x2="376.77" y2="-892.11" gradientTransform="translate(0 -616.11) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="red" />
+      <stop offset="1" stop-color="#b40000" />
+    </linearGradient>
+  </defs>
+  
+  <g>
+    <path class="cls-2" d="M657.53,75h0l-46.64,93.84-49.95-93.55H233.54v39.71c10.33,2.98,17.86,12.26,17.86,23.25s-7.54,20.28-17.86,23.25v39.5h105.02c36.41,0,53.56-21.92,53.56-57.88v-13.74c0-4.1,0-14.33-3.01-24.56h57.78v95.89h37.01v-96.18h51.76l51.46,96.18h46.64l63.79-125.71h-40.02,0ZM354.51,151.3c0,12.87-6.32,19.88-21.06,19.59h-62.29v-66.36h61.99c14.44,0,21.36,7.6,21.36,19.29v27.48Z" />
+    <path class="cls-2" d="M201.44,138.25c0-11.24,7.87-20.7,18.56-23.45v-39.8h-38.52v89.75h-1.5c-8.43,0-13.24-8.78-15.35-12.58l-21.06-44.14c-9.93-20.75-27.68-33.03-47.54-33.03h-40.02v125.72h39.13v-89.75h1.2c8.73,0,14.15,9.65,15.35,12.57l21.36,44.14c9.32,20.46,27.08,33.03,47.24,33.03h39.72v-39.01c-10.69-2.75-18.56-12.2-18.56-23.45h0Z" />
+  </g>
+</svg></g></svg>

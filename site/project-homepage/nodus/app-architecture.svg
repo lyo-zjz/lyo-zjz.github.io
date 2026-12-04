@@ -1,0 +1,1336 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1097 800" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="editorial" data-quality-profile="showcase" data-node-ui="" data-reader-fit="intrinsic-height" data-reader-min-text="7.5" data-reader-primary-text="14" style="--flow-cycle: 4.561s; width: 1097px; height: 800px; min-width: 0px;" width="1097" height="800" xmlns="http://www.w3.org/2000/svg" data-theme="light"><style>
+/*
+JetBrains Mono variable WOFF2 subsets from Google Fonts service revision v24.
+These fixed bytes are shared by the viewer and its SVG/raster exports.
+No local() source: an installed copy must not override the bundled font.
+Uncovered characters (including CJK) still use the system fallback stack.
+Upstream: https://github.com/JetBrains/JetBrainsMono
+
+cyrillic-ext    1664 bytes  sha256 9343de2ca5d9549f792e7962375af8efb0f320c7643bfd36c884b5a30e5c396f
+cyrillic        8892 bytes  sha256 4995a9a43ac659ec32fcd8b463755cd6a07b31a6e6b3894a6a153b661cf490e2
+greek           6800 bytes  sha256 49c3da6c9a2b279b0f1f860f5cfb1f5dc38d88a5c7be9c9b1837bbc4e3db6111
+vietnamese      5872 bytes  sha256 d44eb1936043a56038eb02dd70b243f379bef65783f94ec12f277550720411f1
+latin-ext      11596 bytes  sha256 9c38cb2d0d2d93c1ee6e21fa78db76f13ea7e15e15cc64214c7ca89b6aaa35c4
+latin          31340 bytes  sha256 2c32b9b3ee358c119e210f6f5195f9bd34894d78a785ff2e95d60e718e400af4
+
+Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+*/
+    /* cyrillic-ext */
+    
+    /* cyrillic */
+    
+    /* greek */
+    
+    /* vietnamese */
+    
+    /* latin-ext */
+    
+    /* latin */
+    
+  
+svg { font-family:"OpenAI Sans",sans-serif; }
+:root, [data-theme="dark"] { color-scheme: dark; --bg: #020617; --grid: #1e293b; --canvas-dot: rgba(148, 163, 184, 0.16); --text: #ffffff; --text-muted: #94a3b8; --text-dim: #475569; --text-faint: #7d8da1; --panel: rgba(15, 23, 42, 0.5); --panel-border: #1e293b; --lane-fill: rgba(15, 23, 42, 0.22); --lane-stroke: #334155; --arrow: #94a3b8; --arrow-emphasis: #34d399; --arrow-security: #e28295; --arrow-dashed: #9d8df1; --edge-label: var(--arrow); --mask: #0f172a; --frontend-fill: rgba(8, 51, 68, 0.4); --frontend-stroke: #22d3ee; --backend-fill: rgba(6, 78, 59, 0.4); --backend-stroke: #34d399; --database-fill: rgba(76, 29, 149, 0.4); --database-stroke: #a78bfa; --cloud-fill: rgba(120, 53, 15, 0.3); --cloud-stroke: #fbbf24; --security-fill: rgba(136, 19, 55, 0.4); --security-stroke: #fb7185; --messagebus-fill: rgba(251, 146, 60, 0.3); --messagebus-stroke: #fb923c; --external-fill: rgba(30, 41, 59, 0.5); --external-stroke: #94a3b8; --toolbar-bg: rgba(15, 23, 42, 0.8); --toolbar-border: #334155; --toolbar-text: #e2e8f0; --toolbar-hover: rgba(15, 23, 42, 0.95); --toolbar-menu-bg: #0f172a; }
+[data-theme="light"] { color-scheme: light; --bg: #f4f5f7; --grid: #e9edf2; --canvas-dot: #e2e7ec; --text: #111827; --text-muted: #5b6474; --text-dim: #9aa3b2; --text-faint: #6b7280; --panel: #ffffff; --panel-border: #e5e7eb; --lane-fill: rgba(248, 250, 252, 0.65); --lane-stroke: #cbd5e1; --arrow: #64748b; --arrow-emphasis: #059669; --arrow-security: #b43b57; --arrow-dashed: #6d4fc2; --edge-label: var(--text-muted); --mask: #ffffff; --frontend-fill: rgba(34, 211, 238, 0.15); --frontend-stroke: #0891b2; --reader-accent: #077f9c; --backend-fill: rgba(52, 211, 153, 0.18); --backend-stroke: #059669; --database-fill: rgba(167, 139, 250, 0.2); --database-stroke: #7c3aed; --cloud-fill: rgba(251, 191, 36, 0.18); --cloud-stroke: #d97706; --security-fill: rgba(251, 113, 133, 0.15); --security-stroke: #e11d48; --messagebus-fill: rgba(251, 146, 60, 0.15); --messagebus-stroke: #ea580c; --external-fill: rgba(148, 163, 184, 0.18); --external-stroke: #64748b; --toolbar-bg: rgba(255, 255, 255, 0.92); --toolbar-border: #cbd5e1; --toolbar-text: #334155; --toolbar-hover: #ffffff; --toolbar-menu-bg: #ffffff; }
+[data-preset="signal-flow"][data-theme="dark"] { --bg: #030711; --grid: #15233a; --panel: rgba(6, 14, 28, 0.78); --panel-border: #1d3350; --lane-fill: rgba(9, 22, 40, 0.5); --lane-stroke: #2c4564; --text: #f5fbff; --text-muted: #9eb0c7; --text-dim: #52667f; --text-faint: #7890ad; --mask: #07101e; --frontend-fill: rgba(6, 182, 212, 0.14); --frontend-stroke: #67e8f9; --backend-fill: rgba(16, 185, 129, 0.14); --backend-stroke: #5eead4; --database-fill: rgba(139, 92, 246, 0.16); --database-stroke: #c4b5fd; --cloud-fill: rgba(245, 158, 11, 0.13); --cloud-stroke: #fcd34d; --security-fill: rgba(244, 63, 94, 0.13); --security-stroke: #fda4af; --messagebus-fill: rgba(249, 115, 22, 0.13); --messagebus-stroke: #fdba74; --external-fill: rgba(71, 85, 105, 0.24); --external-stroke: #a5b4c7; --arrow: #7890ad; --arrow-emphasis: #2dd4bf; --arrow-security: var(--security-stroke); --arrow-dashed: var(--database-stroke); --edge-label: var(--arrow); --toolbar-bg: rgba(7, 16, 30, 0.86); --toolbar-border: #29415f; --toolbar-menu-bg: #07101e; }
+[data-preset="signal-flow"][data-theme="light"] { --bg: #f4f9fc; --grid: #d4e5ee; --panel: rgba(255, 255, 255, 0.82); --panel-border: #bfd5e2; --lane-fill: rgba(232, 243, 248, 0.62); --lane-stroke: #a9c5d5; --text: #102638; --text-muted: #587287; --text-dim: #8aa2b4; --text-faint: #5d778a; --mask: #ffffff; --frontend-fill: rgba(6, 182, 212, 0.09); --frontend-stroke: #0789a1; --reader-accent: #067e95; --backend-fill: rgba(5, 150, 105, 0.09); --backend-stroke: #087f69; --database-fill: rgba(124, 58, 237, 0.09); --database-stroke: #7254c7; --cloud-fill: rgba(217, 119, 6, 0.08); --cloud-stroke: #b9670b; --security-fill: rgba(225, 29, 72, 0.08); --security-stroke: #c53a59; --messagebus-fill: rgba(234, 88, 12, 0.08); --messagebus-stroke: #c65f27; --external-fill: rgba(100, 116, 139, 0.1); --external-stroke: #607a8c; --arrow: #7b97aa; --arrow-emphasis: #0d9488; --arrow-security: var(--security-stroke); --arrow-dashed: var(--database-stroke); --edge-label: var(--text-muted); }
+[data-preset="blueprint"][data-theme="dark"] { --bg: #06131f; --grid: #17425a; --panel: rgba(7, 27, 43, 0.9); --panel-border: #27627f; --lane-fill: rgba(10, 43, 66, 0.36); --lane-stroke: #34799a; --text: #e3f6ff; --text-muted: #91b8ca; --text-dim: #557e92; --text-faint: #739caf; --mask: #0a2031; --frontend-fill: rgba(26, 157, 193, 0.14); --frontend-stroke: #66d9ef; --backend-fill: rgba(31, 155, 124, 0.13); --backend-stroke: #69dfbd; --database-fill: rgba(120, 105, 196, 0.14); --database-stroke: #b4a8ff; --cloud-fill: rgba(197, 145, 43, 0.13); --cloud-stroke: #ffd166; --security-fill: rgba(199, 76, 104, 0.13); --security-stroke: #ff8da1; --messagebus-fill: rgba(207, 112, 49, 0.13); --messagebus-stroke: #ffad66; --external-fill: rgba(84, 119, 139, 0.18); --external-stroke: #a7cad9; --arrow: #78a3b7; --arrow-emphasis: #64dfc1; --arrow-security: var(--security-stroke); --arrow-dashed: var(--database-stroke); --edge-label: var(--arrow); --toolbar-bg: rgba(7, 28, 45, 0.92); --toolbar-border: #34799a; --toolbar-text: #d8f3ff; --toolbar-hover: rgba(18, 58, 83, 0.95); --toolbar-menu-bg: #0a2031; }
+[data-preset="blueprint"][data-theme="light"] { --bg: #edf7fa; --grid: #b5d5e1; --panel: rgba(249, 253, 255, 0.94); --panel-border: #78aabd; --lane-fill: rgba(210, 232, 240, 0.42); --lane-stroke: #83b2c4; --text: #123344; --text-muted: #4e7486; --text-dim: #86a6b4; --text-faint: #577786; --mask: #f9fdff; --frontend-fill: rgba(8, 145, 178, 0.08); --frontend-stroke: #087f9c; --backend-fill: rgba(5, 128, 101, 0.08); --backend-stroke: #08755f; --database-fill: rgba(100, 75, 180, 0.08); --database-stroke: #6757a8; --cloud-fill: rgba(181, 120, 15, 0.08); --cloud-stroke: #a86609; --security-fill: rgba(190, 48, 80, 0.07); --security-stroke: #b32f50; --messagebus-fill: rgba(196, 81, 22, 0.07); --messagebus-stroke: #b65120; --external-fill: rgba(79, 112, 128, 0.08); --external-stroke: #506f7e; --arrow: #6d93a5; --arrow-emphasis: #087f69; --arrow-security: var(--security-stroke); --arrow-dashed: var(--database-stroke); --edge-label: var(--text-muted); --toolbar-bg: rgba(247, 252, 254, 0.94); --toolbar-border: #8ab5c5; --toolbar-text: #294f61; --toolbar-hover: #ffffff; --toolbar-menu-bg: #f9fdff; }
+[data-preset="editorial"][data-theme="dark"] { --bg: #181611; --grid: #39342a; --panel: rgba(35, 31, 24, 0.96); --panel-border: #625a4a; --lane-fill: rgba(52, 46, 35, 0.46); --lane-stroke: #726957; --text: #f4eddf; --text-muted: #b9ae9b; --text-dim: #776e60; --text-faint: #9d917e; --mask: #231f18; --frontend-fill: rgba(43, 133, 142, 0.16); --frontend-stroke: #7fc6c7; --backend-fill: rgba(63, 132, 92, 0.16); --backend-stroke: #8fc29e; --database-fill: rgba(117, 91, 141, 0.17); --database-stroke: #c0a4d0; --cloud-fill: rgba(170, 119, 49, 0.16); --cloud-stroke: #d8ad68; --security-fill: rgba(157, 69, 65, 0.17); --security-stroke: #df9085; --messagebus-fill: rgba(174, 79, 42, 0.16); --messagebus-stroke: #df946f; --external-fill: rgba(126, 115, 96, 0.18); --external-stroke: #b8ad99; --arrow: #948978; --arrow-emphasis: #dd6b3d; --arrow-security: var(--security-stroke); --arrow-dashed: var(--database-stroke); --edge-label: var(--arrow); --toolbar-bg: rgba(35, 31, 24, 0.92); --toolbar-border: #625a4a; --toolbar-text: #eee5d5; --toolbar-hover: #302a20; --toolbar-menu-bg: #231f18; }
+[data-preset="editorial"][data-theme="light"] { --bg: #f2eee5; --grid: #d8d0c2; --panel: rgba(251, 248, 241, 0.97); --panel-border: #c4b9a6; --lane-fill: rgba(229, 221, 207, 0.42); --lane-stroke: #b8aa94; --text: #242018; --text-muted: #6f6658; --text-dim: #a09788; --text-faint: #796f60; --mask: #fbf8f1; --frontend-fill: rgba(31, 117, 126, 0.09); --frontend-stroke: #287e84; --reader-accent: #267a80; --backend-fill: rgba(42, 119, 75, 0.09); --backend-stroke: #397b53; --database-fill: rgba(105, 75, 130, 0.09); --database-stroke: #765d86; --cloud-fill: rgba(157, 103, 31, 0.1); --cloud-stroke: #9a671f; --security-fill: rgba(153, 58, 52, 0.09); --security-stroke: #9e463f; --messagebus-fill: rgba(182, 70, 27, 0.09); --messagebus-stroke: #ad4b25; --external-fill: rgba(101, 91, 75, 0.09); --external-stroke: #746b5e; --arrow: #8a806f; --arrow-emphasis: #bb4c23; --arrow-security: var(--security-stroke); --arrow-dashed: var(--database-stroke); --edge-label: var(--text-muted); --toolbar-bg: rgba(251, 248, 241, 0.94); --toolbar-border: #c4b9a6; --toolbar-text: #40392f; --toolbar-hover: #fffdf8; --toolbar-menu-bg: #fbf8f1; }
+svg { font-family:"OpenAI Sans",sans-serif; width: 100%; min-width: min(900px, 100%); display: block; transform-origin: 0px 0px; transition: transform 0.18s; }
+@keyframes archify-lens-in { 
+  0% { opacity: 0; transform: translateY(5px) scale(0.985); }
+  100% { opacity: 1; transform: translateY(0px) scale(1); }
+}
+svg [data-node-id][data-node-drilldowns] { cursor: pointer; }
+svg a.archify-drilldown-link { text-decoration: none; color: inherit; cursor: pointer; }
+svg .archify-drilldown-mark-disc { fill: color-mix(in srgb, var(--backend-stroke) 88%, var(--panel)); stroke: color-mix(in srgb, var(--backend-stroke) 55%, var(--toolbar-border)); stroke-width: 1; }
+svg .archify-drilldown-mark-arrow { stroke: var(--panel); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+@keyframes archify-guide-in { 
+  0% { opacity: 0; transform: translateY(-5px) scale(0.985); }
+  100% { opacity: 1; transform: translateY(0px) scale(1); }
+}
+[data-theme="dark"] .toolbar #btn-theme::before { background: rgba(148, 163, 184, 0.16); }
+[data-theme="dark"] .toolbar #btn-theme::after { left: calc(100% - 1.6875rem); background: rgb(59, 74, 99); box-shadow: rgba(0, 0, 0, 0.4) 0px 1px 3px; }
+[data-theme="dark"] .toolbar #theme-icon { left: calc(100% - 1.5rem); color: rgb(199, 210, 254); }
+[data-theme="light"] #theme-icon { mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cg fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round'%3E%3Ccircle cx='10' cy='10' r='3.1'/%3E%3Cpath d='M10 2.2v1.4M10 16.4v1.4M2.2 10h1.4M16.4 10h1.4M4.5 4.5l1 1M14.5 14.5l1 1M15.5 4.5l-1 1M5.5 14.5l-1 1'/%3E%3C/g%3E%3C/svg%3E"); }
+[data-theme="dark"] #theme-icon { mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M15.2 12.7A6.3 6.3 0 017.3 4.8a6.3 6.3 0 107.9 7.9Z' fill='none' stroke='black' stroke-width='1.7' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+[data-theme="dark"] .toolbar .preset-menu, [data-theme="dark"] .toolbar .export-menu { border-color: rgba(148, 163, 184, 0.16); box-shadow: rgba(0, 0, 0, 0.3) 0px 1px 2px, rgba(0, 0, 0, 0.6) 0px 18px 44px -12px; }
+[data-theme="light"] .preset-option-swatch.classic { background: radial-gradient(circle at 1px 1px, rgb(217, 222, 229) 0.6px, transparent 0.9px) 0px 0px / 5px 5px, rgb(255, 255, 255); }
+[data-theme="light"] .preset-option-swatch.classic::before { border-color: rgb(27, 135, 163); background: rgba(14, 116, 144, 0.08); box-shadow: rgba(17, 24, 39, 0.12) 0px 2px 4px; }
+@keyframes archify-motion-dot-breathe { 
+  0%, 100% { opacity: 1; transform: scale(1); }
+  46% { opacity: 0.55; transform: scale(0.72); }
+}
+.c-grid { stroke: var(--grid); fill: none; }
+.c-mask { fill: var(--mask); stroke: none; }
+.c-lane-rule { stroke: var(--lane-stroke); fill: none; opacity: 0.7; }
+.c-lane-wash { fill: var(--lane-fill); stroke: none; }
+.c-frontend { fill: var(--frontend-fill); stroke: var(--frontend-stroke); }
+.c-backend { fill: var(--backend-fill); stroke: var(--backend-stroke); }
+.c-database { fill: var(--database-fill); stroke: var(--database-stroke); }
+.c-cloud { fill: var(--cloud-fill); stroke: var(--cloud-stroke); }
+.c-security { fill: var(--security-fill); stroke: var(--security-stroke); }
+.c-messagebus { fill: var(--messagebus-fill); stroke: var(--messagebus-stroke); }
+.c-external { fill: var(--external-fill); stroke: var(--external-stroke); }
+.t-primary { fill: var(--text); }
+.t-muted { fill: var(--text-muted); }
+.t-dim { fill: var(--text-dim); }
+.t-frontend { fill: var(--frontend-stroke); }
+.t-backend { fill: var(--backend-stroke); }
+.t-database { fill: var(--database-stroke); }
+.t-cloud { fill: var(--cloud-stroke); }
+.t-security { fill: var(--security-stroke); }
+.t-messagebus { fill: var(--messagebus-stroke); }
+.t-external { fill: var(--external-stroke); }
+.t-edge-default { fill: var(--edge-label); }
+.t-edge-emphasis { fill: var(--arrow-emphasis); }
+.t-edge-security { fill: var(--arrow-security); }
+.t-edge-dashed { fill: var(--arrow-dashed); }
+svg[data-preset="classic"] .c-grid { stroke: transparent; }
+svg .semantic-sigil { fill: none; stroke: currentcolor; stroke-width: 1.35; stroke-linecap: round; stroke-linejoin: round; opacity: 0.76; pointer-events: none; }
+svg .semantic-sigil &gt; * { vector-effect: non-scaling-stroke; }
+svg .semantic-sigil .sigil-fill { fill: currentcolor; stroke: none; }
+svg .s-frontend { color: var(--frontend-stroke); }
+svg .s-backend { color: var(--backend-stroke); }
+svg .s-database { color: var(--database-stroke); }
+svg .s-cloud { color: var(--cloud-stroke); }
+svg .s-security { color: var(--security-stroke); }
+svg .s-messagebus { color: var(--messagebus-stroke); }
+svg .s-external { color: var(--external-stroke); }
+svg .brand-mark { pointer-events: none; }
+svg .brand-mark-badge { fill: rgb(255, 255, 255); stroke: none; }
+svg .brand-mark-frame { fill: none; stroke: rgb(203, 213, 225); stroke-width: 0.8; vector-effect: non-scaling-stroke; }
+svg .brand-mark-fallback { fill: none; stroke: rgb(71, 85, 105); stroke-width: 1.15; stroke-linecap: round; stroke-linejoin: round; }
+svg[data-preset="blueprint"] .brand-mark-badge, svg[data-preset="blueprint"] .brand-mark-frame { rx: 1px; }
+svg [data-detail] { transition: opacity 160ms; }
+svg [data-detail-anchor] { transform-box: fill-box; transform-origin: center center; transition: transform 160ms; }
+svg[data-focus-active] [data-focus-match][data-detail], svg[data-focus-active] [data-focus-match] [data-detail], svg[data-reach-active] [data-reach-match][data-detail], svg[data-reach-active] [data-reach-match] [data-detail], svg[data-lens-active] [data-lens-match][data-detail], svg[data-lens-active] [data-lens-match] [data-detail], svg[data-legend-preview-active] [data-legend-preview-match][data-detail], svg[data-legend-preview-active] [data-legend-preview-match] [data-detail], svg[data-intent-trace-active] [data-intent-trace-match][data-detail], svg[data-intent-trace-active] [data-intent-trace-match] [data-detail], svg[data-route-active] [data-route-match][data-detail], svg[data-route-active] [data-route-match] [data-detail], svg[data-relationship-preview-active] [data-relationship-preview][data-detail], svg[data-relationship-preview-active] [data-relationship-preview] [data-detail], svg [data-node-id]:hover [data-detail], svg [data-node-id]:focus-visible [data-detail] { opacity: 1; pointer-events: auto; }
+svg[data-focus-active] [data-focus-match] [data-detail-anchor], svg[data-reach-active] [data-reach-match] [data-detail-anchor], svg[data-lens-active] [data-lens-match] [data-detail-anchor], svg[data-legend-preview-active] [data-legend-preview-match] [data-detail-anchor], svg[data-intent-trace-active] [data-intent-trace-match] [data-detail-anchor], svg[data-route-active] [data-route-match] [data-detail-anchor], svg [data-node-id]:hover [data-detail-anchor], svg [data-node-id]:focus-visible [data-detail-anchor] { transform: none; }
+.a-default { stroke: var(--arrow); fill: none; }
+.a-emphasis { stroke: var(--arrow-emphasis); fill: none; }
+.a-security { stroke: var(--arrow-security); fill: none; stroke-dasharray: 5, 5; }
+.a-dashed { stroke: var(--arrow-dashed); fill: none; stroke-dasharray: 4, 4; }
+.m-default { fill: var(--arrow); }
+.m-emphasis { fill: var(--arrow-emphasis); }
+.m-security { fill: var(--arrow-security); }
+.m-dashed { fill: var(--arrow-dashed); }
+.c-change-swatch-added { fill: var(--backend-fill); stroke: var(--backend-stroke); }
+.c-change-swatch-modified { fill: var(--cloud-fill); stroke: var(--cloud-stroke); }
+.c-change-swatch-removed { fill: var(--security-fill); stroke: var(--security-stroke); }
+.c-change-badge-added { fill: color-mix(in srgb, var(--backend-stroke) 18%, var(--mask)); stroke: var(--backend-stroke); }
+.c-change-badge-modified { fill: color-mix(in srgb, var(--cloud-stroke) 18%, var(--mask)); stroke: var(--cloud-stroke); }
+.c-change-badge-removed { fill: color-mix(in srgb, var(--security-stroke) 18%, var(--mask)); stroke: var(--security-stroke); }
+.c-change-swatch-removed { stroke-dasharray: 0.1, 2.6; stroke-linecap: round; stroke-width: 1.4; }
+.c-change-swatch-unchanged { fill: var(--mask); stroke: var(--text-dim); }
+.t-change-added, .t-change-badge-added { fill: var(--backend-stroke); }
+.t-change-modified, .t-change-badge-modified { fill: var(--cloud-stroke); }
+.t-change-removed, .t-change-badge-removed { fill: var(--security-stroke); }
+.m-change-added { fill: var(--backend-stroke); }
+.m-change-modified { fill: var(--cloud-stroke); }
+.m-change-removed { fill: var(--security-stroke); }
+svg [data-change="added"] &gt; :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask) { stroke: var(--backend-stroke); stroke-width: 1.75; }
+svg [data-change="modified"] &gt; :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask) { stroke: var(--cloud-stroke); stroke-width: 1.75; }
+svg [data-change="removed"] &gt; :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask) { stroke: var(--security-stroke); stroke-width: 1.6; stroke-dasharray: 0.1, 3.4; stroke-linecap: round; }
+svg rect[data-change="added"][data-graph-role], svg [data-change="added"] &gt; rect.c-lane-wash, svg [data-change="added"] &gt; rect.c-lane-rule { stroke: var(--backend-stroke); stroke-width: 1.25; stroke-dasharray: none; }
+svg rect[data-change="modified"][data-graph-role], svg [data-change="modified"] &gt; rect.c-lane-wash, svg [data-change="modified"] &gt; rect.c-lane-rule { stroke: var(--cloud-stroke); stroke-width: 1.25; stroke-dasharray: none; }
+svg rect[data-change="removed"][data-graph-role], svg [data-change="removed"] &gt; rect.c-lane-wash, svg [data-change="removed"] &gt; rect.c-lane-rule { stroke: var(--security-stroke); stroke-width: 1.4; stroke-dasharray: 0.1, 3.4; stroke-linecap: round; }
+svg path[data-change="added"][data-edge-from], svg [data-change="added"][data-edge-from] &gt; path { stroke: var(--backend-stroke); stroke-width: 1.75; }
+svg path[data-change="modified"][data-edge-from], svg [data-change="modified"][data-edge-from] &gt; path { stroke: var(--cloud-stroke); stroke-width: 1.75; }
+svg path[data-change="removed"][data-edge-from], svg [data-change="removed"][data-edge-from] &gt; path { stroke: var(--security-stroke); stroke-width: 1.6; stroke-dasharray: 0.1, 3.4; stroke-linecap: round; }
+svg [data-change]:not([data-change="unchanged"])[data-edge-from] &gt; text:not([data-detail]):not([class*="t-change-badge"]), svg [data-change]:not([data-change="unchanged"])[data-edge-from] &gt; g &gt; text:not([class*="t-change-badge"]) { fill: var(--text); }
+svg [data-change="removed"], svg text[data-change="removed"] { opacity: 0.62; }
+svg [data-change="removed"] &gt; text[data-node-label], svg [data-change="removed"][data-graph-role] &gt; text, svg [data-change="removed"][data-edge-from] text, svg text[data-change="removed"], svg [data-er-row][data-change="removed"] &gt; text, svg [data-class-row][data-change="removed"] &gt; text { text-decoration: line-through; }
+svg [data-emphasis] &gt; :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask), svg path[data-emphasis][data-edge-from], svg [data-emphasis][data-edge-from] &gt; path { stroke-width: 2.4; }
+svg [data-emphasis] &gt; text[data-node-label] { font-weight: 800; }
+svg [data-change-context="subdued"] { opacity: 0.48; }
+svg [data-change-context="subdued"] &gt; :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask) { stroke-dasharray: none; }
+svg [data-node-id][data-change-context] &gt; :is(rect, circle, ellipse, polygon, path):not(.c-mask, .wf-solid, .wf-span, .wf-open, .tree-root, .tree-branch, .tree-leaf, .cl-type, .er-table):is(.c-frontend, .c-backend, .c-database, .c-cloud, .c-security, .c-messagebus, .c-external) { fill: color-mix(in srgb, var(--text-dim) 6%, var(--mask)) !important; stroke: color-mix(in srgb, var(--text-dim) 72%, var(--mask)) !important; }
+svg [data-node-id][data-change="added"] &gt; :is(rect, circle, ellipse, polygon, path):not(.c-mask, .wf-solid, .wf-span, .wf-open, .tree-root, .tree-branch, .tree-leaf, .cl-type, .er-table):is(.c-frontend, .c-backend, .c-database, .c-cloud, .c-security, .c-messagebus, .c-external) { fill: color-mix(in srgb, var(--backend-stroke) 11%, var(--mask)) !important; stroke: var(--backend-stroke) !important; }
+svg [data-node-id][data-change="modified"] &gt; :is(rect, circle, ellipse, polygon, path):not(.c-mask, .wf-solid, .wf-span, .wf-open, .tree-root, .tree-branch, .tree-leaf, .cl-type, .er-table):is(.c-frontend, .c-backend, .c-database, .c-cloud, .c-security, .c-messagebus, .c-external) { fill: color-mix(in srgb, var(--cloud-stroke) 12%, var(--mask)) !important; stroke: var(--cloud-stroke) !important; }
+svg [data-node-id][data-change="removed"] &gt; :is(rect, circle, ellipse, polygon, path):not(.c-mask, .wf-solid, .wf-span, .wf-open, .tree-root, .tree-branch, .tree-leaf, .cl-type, .er-table):is(.c-frontend, .c-backend, .c-database, .c-cloud, .c-security, .c-messagebus, .c-external) { fill: color-mix(in srgb, var(--security-stroke) 7%, var(--mask)) !important; stroke: var(--security-stroke) !important; }
+svg path[data-change-context][data-edge-from]:is(.a-emphasis, .a-security, .a-dashed), svg [data-change-context][data-edge-from] &gt; path:is(.a-emphasis, .a-security, .a-dashed) { stroke: var(--arrow); }
+svg [data-change-context][data-edge-from] text:is(.t-edge-emphasis, .t-edge-security, .t-edge-dashed) { fill: var(--edge-label); }
+svg g[data-composition-frame-kind]:is([data-change], [data-change-context]) &gt; [data-graph-role="structural-frame-label-mask"] { fill: var(--mask) !important; stroke: var(--lane-stroke) !important; }
+svg g[data-composition-frame-kind]:is([data-change], [data-change-context]) &gt; text[data-boundary-label] { fill: var(--text-muted); }
+svg rect[data-graph-role="structural-frame"][data-change-context]:is(.c-security-group, .c-region) { stroke: var(--lane-stroke); }
+.c-activation-review { fill: color-mix(in srgb, var(--text-dim) 14%, var(--mask)); stroke: color-mix(in srgb, var(--text-dim) 80%, var(--mask)); }
+svg [data-node-id] { cursor: pointer; transition: opacity 0.18s, fill-opacity 0.18s, stroke-opacity 0.18s, filter 0.18s; }
+svg [data-edge-from], svg [data-graph-role="automatic-crossover-underlay"] { transition: opacity 0.18s, filter 0.18s; }
+svg [data-node-id]:hover, svg [data-node-id]:focus-visible { filter: drop-shadow(0 0 7px var(--frontend-stroke)); outline: none; }
+svg [data-legend-kind][role="button"] { cursor: pointer; }
+svg [data-legend-kind]:focus { outline: none; }
+svg [data-legend-hit] { fill: transparent; stroke: transparent; stroke-width: 1.4; pointer-events: all; vector-effect: non-scaling-stroke; transition: stroke 150ms, stroke-width 150ms, filter 150ms; }
+svg [data-legend-count-badge] { pointer-events: none; }
+svg [data-legend-count-badge] rect { fill: var(--mask); stroke: var(--panel-border); stroke-width: 1; vector-effect: non-scaling-stroke; }
+svg [data-legend-count-badge] text { fill: var(--text-muted); font-size: 8px; font-weight: 700; text-anchor: middle; }
+svg [data-legend-kind][role="button"]:hover [data-legend-hit] { stroke: color-mix(in srgb, var(--database-stroke) 58%, transparent); }
+svg [data-legend-kind][role="button"]:focus-visible [data-legend-hit] { stroke: var(--frontend-stroke); stroke-width: 1.8; filter: drop-shadow(0 0 3px var(--frontend-stroke)); }
+svg [data-legend-kind][data-legend-selected] [data-legend-hit] { stroke: var(--database-stroke); stroke-width: 2.2; stroke-dasharray: 3, 2; }
+svg [data-legend-kind][data-legend-selected] [data-legend-count-badge] rect { stroke: var(--database-stroke); stroke-width: 1.8; }
+svg [data-legend-kind][data-legend-zero] { opacity: 0.44; }
+svg[data-preset="signal-flow"] [data-legend-kind][data-legend-selected] [data-legend-hit] { filter: drop-shadow(0 0 4px var(--database-stroke)); }
+svg[data-preset="blueprint"] [data-legend-hit], svg[data-preset="blueprint"] [data-legend-count-badge] rect { rx: 0; filter: none; }
+svg[data-legend-preview-active] [data-node-id], svg[data-legend-preview-active] [data-edge-from] { opacity: 0.11; }
+svg[data-legend-preview-active] [data-legend-preview-match] { opacity: 1; }
+svg[data-legend-preview-active] [data-legend-preview-peer] { opacity: 0.62; }
+svg[data-legend-preview-active] [data-legend-preview-selected] { filter: drop-shadow(0 0 8px var(--database-stroke)); }
+svg[data-lens-active] [data-node-id], svg[data-lens-active] [data-edge-from] { opacity: 0.11; }
+svg[data-lens-active] [data-lens-match] { opacity: 1; }
+svg[data-lens-active] [data-lens-peer] { opacity: 0.62; }
+svg[data-lens-active] [data-lens-selected] { filter: drop-shadow(0 0 10px var(--database-stroke)); }
+svg[data-preset="signal-flow"] .semantic-lens-flow { stroke-width: 3.7; opacity: 1; }
+svg[data-preset="signal-flow"] .semantic-lens-flow[data-direction="out"], svg[data-preset="signal-flow"] .semantic-lens-flow[data-direction="forward"] { filter: drop-shadow(0 0 6px var(--frontend-stroke)); }
+svg[data-preset="signal-flow"] .semantic-lens-flow[data-direction="in"], svg[data-preset="signal-flow"] .semantic-lens-flow[data-direction="reverse"] { filter: drop-shadow(0 0 6px var(--database-stroke)); }
+svg[data-preset="signal-flow"] .semantic-lens-flow[data-direction="within"] { filter: drop-shadow(0 0 6px var(--messagebus-stroke)); }
+svg[data-preset="blueprint"] .semantic-lens-flow { stroke-width: 2.45; stroke-linecap: square; filter: none; opacity: 0.78; }
+svg[data-legend-preview-active] [data-graph-role="automatic-crossover"] &gt; [data-graph-role="automatic-crossover-underlay"], svg[data-lens-active] [data-graph-role="automatic-crossover"] &gt; [data-graph-role="automatic-crossover-underlay"] { opacity: 0.11; }
+svg[data-legend-preview-active] [data-graph-role="automatic-crossover"]:has(&gt; [data-legend-preview-match]) &gt; [data-graph-role="automatic-crossover-underlay"], svg[data-lens-active] [data-graph-role="automatic-crossover"]:has(&gt; [data-lens-match]) &gt; [data-graph-role="automatic-crossover-underlay"] { opacity: 1; }
+svg[data-legend-preview-active] [data-graph-role="automatic-crossover"]:has(&gt; [data-legend-preview-peer]) &gt; [data-graph-role="automatic-crossover-underlay"], svg[data-lens-active] [data-graph-role="automatic-crossover"]:has(&gt; [data-lens-peer]) &gt; [data-graph-role="automatic-crossover-underlay"] { opacity: 0.62; }
+svg[data-focus-active] [data-node-id], svg[data-focus-active] [data-edge-from] { opacity: 0.13; }
+svg[data-focus-active] [data-graph-role="automatic-crossover"] &gt; [data-graph-role="automatic-crossover-underlay"] { opacity: 0.13; }
+svg[data-focus-active] [data-lifecycle-rail] { opacity: 0; }
+svg[data-focus-active] [data-focus-match] { opacity: 1; }
+svg[data-focus-active] [data-graph-role="automatic-crossover"]:has(&gt; [data-focus-match]) &gt; [data-graph-role="automatic-crossover-underlay"] { opacity: 1; }
+svg[data-focus-active] [data-focus-selected] { filter: drop-shadow(0 0 10px var(--frontend-stroke)); }
+svg[data-reach-active] [data-node-id], svg[data-reach-active] [data-edge-from] { opacity: 0.09; }
+svg[data-reach-active] [data-graph-role="automatic-crossover"] &gt; [data-graph-role="automatic-crossover-underlay"] { opacity: 0.09; }
+svg[data-reach-active] [data-reach-match] { opacity: 1; }
+svg[data-reach-active] [data-graph-role="automatic-crossover"]:has(&gt; [data-reach-match]) &gt; [data-graph-role="automatic-crossover-underlay"] { opacity: 1; }
+svg[data-reach-active="upstream"] [data-reach-origin] { filter: drop-shadow(0 0 11px var(--database-stroke)); }
+svg[data-reach-active="downstream"] [data-reach-origin] { filter: drop-shadow(0 0 11px var(--backend-stroke)); }
+svg[data-reach-active="upstream"] [data-edge-from][data-reach-match] { filter: drop-shadow(0 0 4px color-mix(in srgb, var(--database-stroke) 72%, transparent)); }
+svg[data-reach-active="downstream"] [data-edge-from][data-reach-match] { filter: drop-shadow(0 0 4px color-mix(in srgb, var(--backend-stroke) 72%, transparent)); }
+svg[data-preset="blueprint"][data-reach-active] [data-reach-origin], svg[data-preset="blueprint"][data-reach-active] [data-edge-from][data-reach-match] { filter: none; }
+svg[data-preset="blueprint"] .relationship-hit-target:focus-visible .relationship-focus-rail { stroke-linecap: square; filter: none; }
+svg[data-relationship-direct-active] [data-node-id], svg[data-relationship-direct-active] [data-edge-from] { opacity: 0.16; }
+svg[data-relationship-direct-active] [data-graph-role="automatic-crossover"] &gt; [data-graph-role="automatic-crossover-underlay"] { opacity: 0.16; }
+svg[data-relationship-direct-active] [data-relationship-preview], svg[data-relationship-direct-active] [data-relationship-preview-node] { opacity: 1; }
+svg[data-relationship-direct-active] [data-graph-role="automatic-crossover"]:has(&gt; [data-relationship-preview]) &gt; [data-graph-role="automatic-crossover-underlay"] { opacity: 1; }
+svg[data-focus-active]:not([data-relationship-pin-active]) .relationship-hit-rail, svg[data-route-picking] .relationship-hit-rail, svg[data-route-active] .relationship-hit-rail, svg[data-lens-active] .relationship-hit-rail { pointer-events: none; }
+svg[data-relationship-preview-active] [data-focus-match] { opacity: 0.18; }
+svg[data-relationship-preview-active] [data-graph-role="automatic-crossover"]:has(&gt; [data-focus-match]) &gt; [data-graph-role="automatic-crossover-underlay"] { opacity: 0.18; }
+svg[data-relationship-preview-active] [data-lifecycle-rail] { opacity: 0; }
+svg[data-relationship-preview-active] [data-relationship-preview], svg[data-relationship-preview-active] [data-relationship-preview-node] { opacity: 1; }
+svg[data-relationship-preview-active] [data-graph-role="automatic-crossover"]:has(&gt; [data-relationship-preview]) &gt; [data-graph-role="automatic-crossover-underlay"] { opacity: 1; }
+svg[data-relationship-preview-active] [data-relationship-preview] { filter: drop-shadow(0 0 5px var(--arrow-emphasis)); }
+svg[data-relationship-preview-active] [data-relationship-preview] path, svg[data-relationship-preview-active] path[data-relationship-preview], svg[data-relationship-preview-active] [data-relationship-preview] line, svg[data-relationship-preview-active] line[data-relationship-preview], svg[data-relationship-preview-active] [data-relationship-preview] polyline, svg[data-relationship-preview-active] polyline[data-relationship-preview] { stroke-width: 2.75; }
+svg[data-relationship-preview-active] [data-relationship-preview-source] { filter: drop-shadow(0 0 7px var(--frontend-stroke)); }
+svg[data-relationship-preview-active] [data-relationship-preview-target] { filter: drop-shadow(0 0 7px var(--database-stroke)); }
+svg[data-preset="signal-flow"] .relationship-flow-pulse { stroke: var(--frontend-stroke); stroke-width: 3.85; filter: drop-shadow(0 0 7px var(--frontend-stroke)); }
+svg[data-preset="blueprint"] .relationship-flow-pulse { stroke-width: 2.5; stroke-linecap: square; filter: none; }
+svg[data-preset="editorial"] .relationship-flow-pulse { stroke: var(--arrow-emphasis); stroke-width: 2.75; filter: none; }
+svg[data-preset="signal-flow"] .semantic-flow-token { filter: drop-shadow(currentcolor 0px 0px 5px); }
+svg[data-preset="blueprint"] .semantic-flow-token { filter: none; }
+svg[data-preset="editorial"] .semantic-flow-token { filter: none; }
+svg[data-intent-trace-active] [data-node-id] { fill-opacity: 0.2; stroke-opacity: 0.2; }
+svg [data-node-id] &gt; .c-mask { fill-opacity: 1; }
+svg[data-intent-trace-active] [data-node-id][data-intent-trace-match] { fill-opacity: 1; stroke-opacity: 1; }
+svg[data-intent-trace-active] [data-edge-from] { opacity: 0.2; }
+svg[data-intent-trace-active] [data-graph-role="automatic-crossover"] &gt; [data-graph-role="automatic-crossover-underlay"] { opacity: 0.2; }
+svg[data-intent-trace-active] [data-lifecycle-rail] { opacity: 0; }
+svg[data-intent-trace-active] [data-intent-trace-match] { opacity: 1; }
+svg[data-intent-trace-active] [data-graph-role="automatic-crossover"]:has(&gt; [data-intent-trace-match]) &gt; [data-graph-role="automatic-crossover-underlay"] { opacity: 1; }
+svg[data-intent-trace-active] [data-intent-trace-selected] { filter: drop-shadow(0 0 10px var(--frontend-stroke)); }
+svg[data-preset="blueprint"] [data-intent-trace-selected], svg[data-preset="blueprint"] .intent-trace-flow { filter: none; stroke-linecap: square; }
+svg[data-preset="editorial"] [data-intent-trace-selected], svg[data-preset="editorial"] .intent-trace-flow { filter: none; }
+svg[data-route-picking="target"] [data-node-id] { opacity: 0.24; }
+svg[data-route-picking="target"] [data-route-candidate], svg[data-route-picking="target"] [data-route-start] { opacity: 1; }
+svg[data-route-picking] [data-node-id] { cursor: crosshair; }
+svg[data-route-picking] [data-route-start] { filter: drop-shadow(0 0 10px var(--frontend-stroke)); }
+svg[data-route-active] [data-node-id], svg[data-route-active] [data-edge-from] { opacity: 0.11; }
+svg[data-route-active] [data-graph-role="automatic-crossover"] &gt; [data-graph-role="automatic-crossover-underlay"] { opacity: 0.11; }
+svg[data-route-active] [data-route-match] { opacity: 1; }
+svg[data-route-active] [data-graph-role="automatic-crossover"]:has(&gt; [data-route-match]) &gt; [data-graph-role="automatic-crossover-underlay"] { opacity: 1; }
+svg[data-route-active] [data-route-start] { filter: drop-shadow(0 0 11px var(--frontend-stroke)); }
+svg[data-route-active] [data-route-end] { filter: drop-shadow(0 0 11px var(--security-stroke)); }
+svg[data-route-active] [data-route-step]:not([data-route-start]):not([data-route-end]) { filter: drop-shadow(0 0 7px var(--backend-stroke)); }
+svg[data-route-journey] [data-route-match][data-route-journey-state="past"] { opacity: 0.62; }
+svg[data-route-journey] [data-route-match][data-route-journey-state="future"] { opacity: 0.34; }
+svg[data-route-journey] [data-route-match][data-route-journey-state="current"] { opacity: 1; }
+svg[data-route-journey] [data-graph-role="automatic-crossover"]:has(&gt; [data-route-match][data-route-journey-state="past"]) &gt; [data-graph-role="automatic-crossover-underlay"] { opacity: 0.62; }
+svg[data-route-journey] [data-graph-role="automatic-crossover"]:has(&gt; [data-route-match][data-route-journey-state="future"]) &gt; [data-graph-role="automatic-crossover-underlay"] { opacity: 0.34; }
+svg[data-route-journey] [data-graph-role="automatic-crossover"]:has(&gt; [data-route-match][data-route-journey-state="current"]) &gt; [data-graph-role="automatic-crossover-underlay"] { opacity: 1; }
+svg[data-route-journey] [data-node-id][data-route-journey-current] { filter: drop-shadow(0 0 10px var(--backend-stroke)); }
+svg[data-route-journey] [data-edge-from][data-route-journey-current] { opacity: 1; filter: drop-shadow(0 0 6px var(--backend-stroke)); }
+svg[data-preset="blueprint"] [data-route-start], svg[data-preset="blueprint"] [data-route-end], svg[data-preset="blueprint"] [data-route-step], svg[data-preset="blueprint"] .route-probe-flow { filter: none; stroke-linecap: square; }
+svg[data-preset="blueprint"] .route-journey-flow { filter: none; stroke-linecap: square; }
+svg[data-preset="editorial"] [data-route-start], svg[data-preset="editorial"] [data-route-end], svg[data-preset="editorial"] [data-route-step], svg[data-preset="editorial"] .route-probe-flow, svg[data-preset="editorial"] .route-journey-flow { filter: none; }
+svg[data-preset="editorial"] .c-grid { stroke-dasharray: 1, 4; opacity: 0.48; }
+svg[data-preset="editorial"] .c-region { fill: color-mix(in srgb, var(--cloud-fill) 48%, transparent); stroke-dasharray: 9, 4; }
+svg[data-preset="editorial"] [data-node-id]:hover, svg[data-preset="editorial"] [data-node-id]:focus-visible, svg[data-preset="editorial"][data-focus-active] [data-focus-selected] { filter: drop-shadow(0 2px 2px color-mix(in srgb, var(--text) 18%, transparent)); }
+svg[data-preset="blueprint"] .c-grid { stroke-dasharray: 1, 3; opacity: 0.78; }
+svg[data-preset="blueprint"] .c-region { fill: color-mix(in srgb, var(--cloud-fill) 58%, transparent); stroke-dasharray: 12, 4, 2, 4; }
+svg[data-preset="blueprint"] .c-security-group, svg[data-preset="blueprint"] .c-lane { stroke-dasharray: 7, 3; }
+svg[data-preset="blueprint"] [data-node-id]:hover, svg[data-preset="blueprint"] [data-node-id]:focus-visible { filter: drop-shadow(0 0 3px var(--frontend-stroke)); }
+svg[data-preset="blueprint"][data-focus-active] [data-focus-selected] { filter: drop-shadow(0 0 3px var(--frontend-stroke)); }
+svg[data-preset="blueprint"][data-focus-active][data-reach-active] [data-focus-selected][data-reach-origin] { filter: none; }
+svg[data-preset="blueprint"][data-relationship-preview-active] [data-relationship-preview], svg[data-preset="blueprint"][data-relationship-preview-active] [data-relationship-preview-source], svg[data-preset="blueprint"][data-relationship-preview-active] [data-relationship-preview-target] { filter: drop-shadow(0 0 3px var(--frontend-stroke)); }
+.c-security-group { fill: transparent; stroke: var(--security-stroke); stroke-dasharray: 4, 4; }
+.c-region { fill: rgba(251, 191, 36, 0.05); stroke: var(--cloud-stroke); stroke-dasharray: 8, 4; }
+.c-lane { fill: var(--lane-fill); stroke: var(--lane-stroke); stroke-dasharray: 6, 6; }
+svg[data-animation="trace"] { --flow-cycle: 6.4s; --flow-halo-peak: 0.17; --flow-glow-peak: 0.5; --flow-tail-peak: 0.42; --flow-head-peak: 0.95; --flow-wake-peak: 0.3; --flow-ripple-peak: 0.65; }
+svg[data-preset="editorial"] .ambient-flow-fill { --flow-peak: 0.2; }
+svg[data-preset="editorial"] .ambient-flow-playhead-glow { --flow-peak: 0.14; }
+svg[data-preset="blueprint"] .ambient-edge-flow { stroke-linecap: square; }
+svg[data-preset="editorial"] { --flow-halo-peak: 0.07; --flow-glow-peak: 0.28; --flow-tail-peak: 0.2; --flow-head-peak: 0.7; --flow-wake-peak: 0.14; --flow-ripple-peak: 0.3; }
+@keyframes archify-node-enter { 
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes archify-node-pulse { 
+  0%, 72%, 100% { filter: none; stroke-width: 1.5; }
+  18%, 36% { filter: drop-shadow(0 0 8px var(--arrow-emphasis)); stroke-width: 2.4; }
+}
+@keyframes archify-blueprint-node-pulse { 
+  0%, 72%, 100% { opacity: 1; filter: none; }
+  18%, 36% { opacity: 0.72; filter: drop-shadow(0 0 2px var(--frontend-stroke)); }
+}
+@keyframes archify-editorial-node-pulse { 
+  0%, 72%, 100% { opacity: 1; filter: none; }
+  18%, 36% { opacity: 0.78; filter: drop-shadow(0 2px 2px color-mix(in srgb, var(--text) 18%, transparent)); }
+}
+@keyframes archify-signal-scan { 
+  0%, 18% { opacity: 1; transform: translateX(-70%); }
+  70% { opacity: 1; transform: translateX(70%); }
+  100% { opacity: 0; transform: translateX(70%); }
+}
+@keyframes archify-radar-live { 
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--backend-stroke) 52%, transparent); }
+  55%, 100% { box-shadow: transparent 0px 0px 0px 0.32rem; }
+}
+@keyframes archify-intent-trace-flow { 
+  0% { opacity: 0.94; stroke-dashoffset: 0; }
+  100% { opacity: 0.94; stroke-dashoffset: -1; }
+}
+@keyframes archify-route-probe-flow { 
+  0% { stroke-dashoffset: 0; opacity: 0.96; }
+  78% { stroke-dashoffset: -1; opacity: 0.96; }
+  100% { stroke-dasharray: none; stroke-dashoffset: 0; opacity: 0.58; }
+}
+@keyframes archify-route-journey-flow { 
+  0% { opacity: 0.16; stroke-dashoffset: 0; }
+  14%, 76% { opacity: 1; }
+  100% { opacity: 0; stroke-dashoffset: -1; }
+}
+@keyframes archify-semantic-lens-flow { 
+  0% { opacity: 0.2; stroke-dashoffset: 0; }
+  12%, 78% { opacity: 0.9; }
+  100% { opacity: 0; stroke-dashoffset: -1; }
+}
+@keyframes archify-relationship-pulse { 
+  0% { opacity: 0.18; stroke-dashoffset: 0; }
+  10%, 76% { opacity: 0.98; }
+  100% { opacity: 0; stroke-dashoffset: -1; }
+}
+@keyframes archify-relationship-token-life { 
+  0%, 7% { opacity: 0; }
+  13%, 82% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@keyframes archify-share-cue-enter { 
+  0% { opacity: 0; transform: translate(-50%, -0.45rem); }
+  100% { opacity: 1; transform: translate(-50%, 0px); }
+}
+@keyframes archify-share-cue-pulse { 
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.48; transform: scale(0.78); }
+}
+@keyframes archify-relay-ripple { 
+  0% { r: 2px; opacity: var(--flow-peak, 0.6); }
+  16.444%, 100% { r: 20px; opacity: 0; }
+}
+@keyframes archify-relay-comet-0 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  2.631% { opacity: var(--flow-peak, 0.9); }
+  17.922% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  21.43%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-0 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  17.922% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  37.655%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-1 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.842% { opacity: var(--flow-peak, 0.9); }
+  9.209% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  12.717%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-1 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  9.209% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  28.942%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-2 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.842% { opacity: var(--flow-peak, 0.9); }
+  9.209% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  12.717%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-2 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  9.209% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  28.942%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-3 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  2.631% { opacity: var(--flow-peak, 0.9); }
+  18.65% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  22.158%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-3 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  18.65% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  38.383%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-4 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  2.631% { opacity: var(--flow-peak, 0.9); }
+  24.501% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  28.009%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-4 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  24.501% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  44.233%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-5 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.842% { opacity: var(--flow-peak, 0.9); }
+  9.209% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  12.717%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-5 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  9.209% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  28.942%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-6 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  2.631% { opacity: var(--flow-peak, 0.9); }
+  17.062% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  20.57%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-6 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  17.062% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  36.794%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-7 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  2.631% { opacity: var(--flow-peak, 0.9); }
+  19.511% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  23.019%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-7 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  19.511% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  39.244%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-8 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  2.631% { opacity: var(--flow-peak, 0.9); }
+  30.317% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  33.826%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-8 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  30.317% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  50.05%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-9 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  2.631% { opacity: var(--flow-peak, 0.9); }
+  32.888% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  36.396%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-9 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  32.888% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  52.621%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-10 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.842% { opacity: var(--flow-peak, 0.9); }
+  9.209% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  12.717%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-10 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  9.209% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  28.942%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-node-0 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  0% { filter: var(--ambient-node-base-filter, none); }
+  2.631%, 9.209% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  26.31% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-1 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  17.922% { filter: var(--ambient-node-base-filter, none); }
+  20.553%, 27.13% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  44.232% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-2 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  9.209% { filter: var(--ambient-node-base-filter, none); }
+  11.84%, 18.417% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  35.519% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-3 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  17.062% { filter: var(--ambient-node-base-filter, none); }
+  19.693%, 26.27% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  43.372% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-4 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  32.888% { filter: var(--ambient-node-base-filter, none); }
+  35.519%, 42.097% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  59.199% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-5 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  9.209% { filter: var(--ambient-node-base-filter, none); }
+  11.84%, 18.417% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  35.519% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-6 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  20.61% { filter: var(--ambient-node-base-filter, none); }
+  23.241%, 29.819% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  46.92% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-7 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  30.051% { filter: var(--ambient-node-base-filter, none); }
+  32.682%, 39.26% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  56.362% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-8 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  38.765% { filter: var(--ambient-node-base-filter, none); }
+  41.397%, 47.974% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  65.076% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-9 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  49.572% { filter: var(--ambient-node-base-filter, none); }
+  52.203%, 58.78% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  75.882% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-10 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  47.303% { filter: var(--ambient-node-base-filter, none); }
+  49.934%, 56.512% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  73.613% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-11 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  32.011% { filter: var(--ambient-node-base-filter, none); }
+  34.642%, 41.22% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  58.322% { filter: var(--ambient-node-base-filter, none); }
+}
+svg[data-node-ui] [data-node-id] &gt; rect:not(.c-mask) { stroke-width: 1.25px; }
+:is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-frontend { fill: color-mix(in srgb, var(--frontend-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--frontend-stroke) 72%, var(--mask)); }
+:is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-backend { fill: color-mix(in srgb, var(--backend-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--backend-stroke) 72%, var(--mask)); }
+:is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-database { fill: color-mix(in srgb, var(--database-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--database-stroke) 72%, var(--mask)); }
+:is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-cloud { fill: color-mix(in srgb, var(--cloud-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--cloud-stroke) 72%, var(--mask)); }
+:is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-security { fill: color-mix(in srgb, var(--security-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--security-stroke) 72%, var(--mask)); }
+:is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-messagebus { fill: color-mix(in srgb, var(--messagebus-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--messagebus-stroke) 72%, var(--mask)); }
+:is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-external { fill: color-mix(in srgb, var(--external-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--external-stroke) 72%, var(--mask)); }
+svg[data-node-ui]:is([data-preset="classic"], [data-preset="signal-flow"], [data-preset="editorial"]) .c-region { fill: color-mix(in srgb, var(--cloud-stroke) 3%, transparent); stroke: color-mix(in srgb, var(--cloud-stroke) 42%, var(--lane-stroke)); stroke-dasharray: none; }
+svg[data-node-ui] .c-security-group { stroke: color-mix(in srgb, var(--security-stroke) 58%, var(--lane-stroke)); }
+svg[data-node-ui]:is([data-preset="classic"], [data-preset="signal-flow"], [data-preset="editorial"]) .c-security-group { stroke-dasharray: 4, 3; }
+svg[data-node-ui]:is([data-preset="classic"], [data-preset="signal-flow"], [data-preset="editorial"]) .c-lane { stroke: var(--lane-stroke); stroke-dasharray: none; }
+svg[data-node-ui] [data-graph-role="structural-frame-label-mask"] { rx: 5px; fill: color-mix(in srgb, var(--cloud-stroke) 10%, var(--mask)); stroke: color-mix(in srgb, var(--cloud-stroke) 38%, var(--mask)); stroke-width: 0.8px; }
+svg[data-node-ui] [data-composition-frame-kind="security-group"] &gt; [data-graph-role="structural-frame-label-mask"] { fill: color-mix(in srgb, var(--security-stroke) 9%, var(--mask)); stroke: color-mix(in srgb, var(--security-stroke) 36%, var(--mask)); }
+svg[data-node-ui] .phase-rule { opacity: 0.5; stroke-dasharray: none; }
+svg[data-node-ui] .phase-chip { stroke: var(--lane-stroke); stroke-width: 0.75px; }
+svg[data-node-ui] g[data-edge-from] &gt; rect.c-mask { rx: 7px; stroke: var(--lane-stroke); stroke-width: 0.75px; }
+svg[data-node-ui][data-preset="blueprint"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask, .phase-chip) { rx: 2px; }
+svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask, .phase-chip) { rx: 3px; }
+:root, svg { --bg: #f2eee5; --grid: #d8d0c2; --canvas-dot: #e2e7ec; --text: #242018; --text-muted: #6f6658; --text-dim: #a09788; --text-faint: #796f60; --panel: rgba(251, 248, 241, 0.97); --panel-border: #c4b9a6; --lane-fill: rgba(229, 221, 207, 0.42); --lane-stroke: #b8aa94; --arrow: #8a806f; --arrow-emphasis: #bb4c23; --arrow-security: #9e463f; --arrow-dashed: #765d86; --edge-label: #6f6658; --mask: #fbf8f1; --frontend-fill: rgba(31, 117, 126, 0.09); --frontend-stroke: #287e84; --backend-fill: rgba(42, 119, 75, 0.09); --backend-stroke: #397b53; --database-fill: rgba(105, 75, 130, 0.09); --database-stroke: #765d86; --cloud-fill: rgba(157, 103, 31, 0.1); --cloud-stroke: #9a671f; --security-fill: rgba(153, 58, 52, 0.09); --security-stroke: #9e463f; --messagebus-fill: rgba(182, 70, 27, 0.09); --messagebus-stroke: #ad4b25; --external-fill: rgba(101, 91, 75, 0.09); --external-stroke: #746b5e; --toolbar-bg: rgba(251, 248, 241, 0.94); --toolbar-border: #c4b9a6; --toolbar-text: #40392f; --toolbar-hover: #fffdf8; --toolbar-menu-bg: #fbf8f1; --reader-accent: #267a80; --flow-cycle: ; --flow-halo-peak: ; --flow-glow-peak: ; --flow-tail-peak: ; --flow-head-peak: ; --flow-wake-peak: ; --flow-ripple-peak: ; --flow-peak: ; }
+</style><rect x="0" y="0" width="1097" height="800" fill="#f2eee5"/><metadata id="archify-software-notices">NOTICE
+Archify
+Copyright (c) 2026 tt-a1i (Archify)
+Copyright (c) 2025 Cocoon AI
+
+Archify is distributed under the Apache License, Version 2.0 (LICENSE),
+except where a file, package manifest, or third-party notice specifies otherwise.
+The separately versioned DeepSeek Harness adapter remains MIT; its bundled
+Skill retains the license of the immutable source selected in release.json.
+
+Code and contributions received under the MIT License through pre-transition
+commit 82c7e0f089a02a4d514714adf37dc2061682da5f remain available under their
+original terms. Previously published releases keep their existing licenses. The complete historical MIT
+copyright and permission notice is preserved in LICENSE-MIT. This transition
+does not revoke existing MIT grants or assert a new patent grant on behalf
+of historical contributors.
+
+Archify originated from Cocoon-AI/architecture-diagram-generator:
+https://github.com/Cocoon-AI/architecture-diagram-generator
+
+Third-party components retain their own licenses; see THIRD_PARTY_NOTICES.md
+and the license files beside those components. Names and logos do not imply
+official endorsement, and the software license grants no general trademark
+permission.
+
+These software licenses cover Archify's embedded runtime and templates, not
+ownership of a user's authored content, business data, or source repository.
+
+LICENSE
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+LICENSE-MIT
+MIT License
+
+Copyright (c) 2026 tt-a1i (Archify)
+Copyright (c) 2025 Cocoon AI
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+THIRD_PARTY_NOTICES.md
+# Third-party notices
+
+Archify includes optional vector data for third-party brand marks. These marks
+are provided only to identify technologies and services in user-authored
+diagrams. Their inclusion does not imply sponsorship, endorsement, partnership,
+or affiliation with Archify.
+
+Archify's license and historical MIT grants are described in LICENSE, NOTICE,
+and LICENSE-MIT. The software license does not
+replace the copyright licenses, trademark policies, or brand guidelines that
+apply to third-party marks. Users are responsible for confirming that their
+particular use is permitted.
+
+## Simple Icons
+
+Most of the built-in vector paths and their metadata were generated from
+[Simple Icons 16.28.0](https://github.com/simple-icons/simple-icons/tree/16.28.0).
+Simple Icons makes its collection work available under
+[CC0 1.0 Universal](https://github.com/simple-icons/simple-icons/blob/16.28.0/LICENSE.md).
+
+As Simple Icons explains in its
+[disclaimer](https://github.com/simple-icons/simple-icons/blob/16.28.0/DISCLAIMER.md),
+CC0 for the collection does not mean that every underlying icon is CC0. License
+and brand-guideline metadata may be incomplete or change over time. The absence
+of an individual license entry is not a grant of permission.
+
+Archify embeds the selected icons as vector-path data and may render them in a
+user-selected color. The following individual licenses were recorded in the
+pinned Simple Icons 16.28.0 metadata:
+
+| Mark | Recorded source | Recorded license | Archify treatment |
+|---|---|---|---|
+| Angular | [Angular press kit](https://angular.dev/press-kit) | [`CC-BY-4.0`](https://creativecommons.org/licenses/by/4.0/) | Embedded as vector-path data; color may be changed by the authored diagram. |
+| Apache Airflow | [Apache logos](https://apache.org/logos) | [`Apache-2.0`](https://www.apache.org/licenses/LICENSE-2.0) | Embedded as vector-path data; Apache trademarks remain subject to the [ASF trademark policy](https://www.apache.org/foundation/marks/). |
+| Apache Kafka | [Apache logos](https://apache.org/logos) | [`Apache-2.0`](https://www.apache.org/licenses/LICENSE-2.0) | Embedded as vector-path data; Apache trademarks remain subject to the [ASF trademark policy](https://www.apache.org/foundation/marks/). |
+| .NET | [.NET brand repository](https://github.com/dotnet/brand/blob/c7d0f51b8ec59531332d05fb27a5b758a7a3d689/logo/dotnet-logo.svg) | [`CC0-1.0`](https://creativecommons.org/publicdomain/zero/1.0/) | Embedded as vector-path data; color may be changed by the authored diagram. |
+| JavaScript | [JS community logo](https://github.com/voodootikigod/logo.js/blob/1544bdeed6d618a6cfe4f0650d04ab8d9cfa76d9/js.svg) | [`MIT`](https://github.com/voodootikigod/logo.js/blob/1544bdeed6d618a6cfe4f0650d04ab8d9cfa76d9/LICENSE) | Embedded as vector-path data; color may be changed by the authored diagram. |
+| Jenkins | [Jenkins artwork source](https://get.jenkins.io/art/) | [`CC-BY-SA-3.0`](https://creativecommons.org/licenses/by-sa/3.0/) | Embedded as vector-path data; color may be changed by the authored diagram. Jenkins retains its trademark rights. |
+| Rust | [Rust project](https://www.rust-lang.org) | [`CC-BY-SA-4.0`](https://creativecommons.org/licenses/by-sa/4.0/) | Embedded as vector-path data; color may be changed by the authored diagram. See the [Rust media guide](https://www.rust-lang.org/policies/media-guide). |
+| Vue.js | [Vue logo source](https://github.com/vuejs/art/blob/a1c78b74569b70a25300925b4eacfefcc143b8f6/logo.svg) | [`CC-BY-NC-SA-4.0`](https://creativecommons.org/licenses/by-nc-sa/4.0/) | Embedded as vector-path data; color may be changed by the authored diagram. The non-commercial and share-alike conditions remain applicable; see the [Vue artwork terms](https://github.com/vuejs/art/blob/a1c78b74569b70a25300925b4eacfefcc143b8f6/README.md). |
+
+The source, guideline, and known license fields for every packaged mark are
+preserved in `renderers/shared/generated-brand-marks.mjs`.
+
+## OpenAI mark
+
+The OpenAI vector path is recorded from the
+[OpenAI brand guidelines](https://openai.com/brand/), not from Simple Icons.
+Use remains subject to those current guidelines and any applicable trademark
+rights. Its inclusion does not state or imply endorsement by OpenAI.
+
+## JetBrains Mono
+
+Delivered Archify viewer artifacts embed the JetBrains Mono variable font
+subsets served by Google Fonts. For characters covered by these subsets, font
+selection does not depend on a network request or a locally installed copy.
+Uncovered characters (including CJK) still use the system fallback stack;
+browser and operating-system rasterization can differ.
+JetBrains Mono is maintained at
+[github.com/JetBrains/JetBrainsMono](https://github.com/JetBrains/JetBrainsMono)
+and is distributed under the SIL Open Font License 1.1. The complete license
+text is preserved in `assets/JetBrainsMono-OFL.txt` in the packaged Skill and
+in the font CSS carried by standalone HTML and SVG exports.
+
+## Pele
+
+The explainer renders Mermaid chart fences with an unmodified subset of
+[Pele 1.3.0](https://github.com/obsidianmd/pele), copyright (c) 2026 kepano,
+distributed under the MIT License. The subset and its license text are in
+`explainer/vendor/pele/` in the packaged Skill. Charts are rendered to static
+SVG when a page is built; delivered pages contain no Pele code.
+
+## No additional rights granted
+
+Brand names, logos, and trademarks remain the property of their respective
+owners. This notice records provenance and known terms; it does not grant rights
+that Archify does not hold, and it does not state that every packaged mark has
+been cleared for every commercial, promotional, or redistributive use.
+
+## Story HTML parser
+
+The Node story scanner and builder include parse5 7.3.0 (MIT) and entities
+6.0.1 (BSD-2-Clause), bundled into `story/vendor/html-parser.mjs`. The parser is
+not embedded in generated HTML. Pinned sources, rebuild instructions and the
+complete licenses are in `story/vendor/`.
+
+## Code Analysis external diagnostics
+
+The Code Analysis module includes the unmodified
+[OASIS SARIF 2.1.0 schema](https://github.com/oasis-tcs/sarif-spec/blob/1742a253eb654bf8a4ed7c60eaef7412b2c23553/sarif-2.1/schema/sarif-schema-2.1.0.json)
+from revision `1742a253`. Its repository content is governed by the
+[OASIS license terms and policies](https://github.com/oasis-tcs/sarif-spec/blob/1742a253eb654bf8a4ed7c60eaef7412b2c23553/LICENSE.md),
+including RF on RAND Terms Mode. The original terms are preserved in
+`modules/code-analysis/import/vendor/OASIS-LICENSE.md` in the packaged Skill.
+
+The line-context fingerprint algorithm is adapted from
+[github/codeql-action](https://github.com/github/codeql-action/blob/592d162ba3b2f5a3411d2cbf01df9f82c492f269/src/fingerprints.ts),
+revision `592d162b`, copyright (c) 2020 GitHub, under the MIT License.
+The complete license is preserved in
+`modules/code-analysis/import/vendor/CODEQL-LICENSE.txt` in the packaged Skill.
+
+## Code Analysis Atlas 3D
+
+The Atlas 3D view includes the unmodified minified build of
+[three.js](https://github.com/mrdoob/three.js) r128 (`three@0.128.0` on npm,
+`build/three.min.js`), copyright 2010-2021 three.js authors, under the MIT
+License. It is embedded in the analysis page and runs only when Atlas 3D is
+opened. The complete license is preserved in
+`modules/code-analysis/overlay/vendor/THREE-LICENSE.txt` in the packaged Skill.</metadata>
+        <title id="archify-diagram-title">Nodus app architecture</title>
+        <desc id="archify-diagram-description">Follow a conversation, a file request, or an account read from the iPhone to its destination.</desc>
+        <!-- Definitions -->
+        <defs>
+          <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" class="m-default"/>
+          </marker>
+          <marker id="arrowhead-emphasis" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" class="m-emphasis"/>
+          </marker>
+          <marker id="arrowhead-security" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" class="m-security"/>
+          </marker>
+          <marker id="arrowhead-dashed" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" class="m-dashed"/>
+          </marker>
+          <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+            <path d="M 40 0 L 0 0 0 40" class="c-grid" stroke-width="0.5"/>
+          </pattern>
+        </defs>
+        <style>
+          svg[data-node-ui] [data-node-id] &gt; rect:not(.c-mask) { stroke-width: 1.25px; }
+          :is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-frontend { fill: color-mix(in srgb, var(--frontend-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--frontend-stroke) 72%, var(--mask)); }
+          :is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-backend { fill: color-mix(in srgb, var(--backend-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--backend-stroke) 72%, var(--mask)); }
+          :is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-database { fill: color-mix(in srgb, var(--database-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--database-stroke) 72%, var(--mask)); }
+          :is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-cloud { fill: color-mix(in srgb, var(--cloud-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--cloud-stroke) 72%, var(--mask)); }
+          :is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-security { fill: color-mix(in srgb, var(--security-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--security-stroke) 72%, var(--mask)); }
+          :is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-messagebus { fill: color-mix(in srgb, var(--messagebus-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--messagebus-stroke) 72%, var(--mask)); }
+          :is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-external { fill: color-mix(in srgb, var(--external-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--external-stroke) 72%, var(--mask)); }
+          svg[data-node-ui]:is([data-preset="classic"], [data-preset="signal-flow"], [data-preset="editorial"]) .c-region { fill: color-mix(in srgb, var(--cloud-stroke) 3%, transparent); stroke: color-mix(in srgb, var(--cloud-stroke) 42%, var(--lane-stroke)); stroke-dasharray: none; }
+          svg[data-node-ui] .c-security-group { stroke: color-mix(in srgb, var(--security-stroke) 58%, var(--lane-stroke)); }
+          svg[data-node-ui]:is([data-preset="classic"], [data-preset="signal-flow"], [data-preset="editorial"]) .c-security-group { stroke-dasharray: 4 3; }
+          svg[data-node-ui]:is([data-preset="classic"], [data-preset="signal-flow"], [data-preset="editorial"]) .c-lane { stroke: var(--lane-stroke); stroke-dasharray: none; }
+          svg[data-node-ui] [data-graph-role="structural-frame-label-mask"] { rx: 5px; fill: color-mix(in srgb, var(--cloud-stroke) 10%, var(--mask)); stroke: color-mix(in srgb, var(--cloud-stroke) 38%, var(--mask)); stroke-width: .8px; }
+          svg[data-node-ui] [data-composition-frame-kind="security-group"] &gt; [data-graph-role="structural-frame-label-mask"] { fill: color-mix(in srgb, var(--security-stroke) 9%, var(--mask)); stroke: color-mix(in srgb, var(--security-stroke) 36%, var(--mask)); }
+          svg[data-node-ui] .phase-rule { opacity: .5; stroke-dasharray: none; }
+          svg[data-node-ui] .phase-chip { stroke: var(--lane-stroke); stroke-width: .75px; }
+          svg[data-node-ui] g[data-edge-from] &gt; rect.c-mask { rx: 7px; stroke: var(--lane-stroke); stroke-width: .75px; }
+          svg[data-node-ui][data-preset="blueprint"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask, .phase-chip) { rx: 2px; }
+          svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask, .phase-chip) { rx: 3px; }
+        </style>
+
+        <!-- Background Grid -->
+        <rect width="100%" height="100%" fill="url(#grid)"/>
+
+        <!-- Boundaries (behind everything) -->
+
+
+        <!-- Connection paths (before components for correct z-order) -->
+        <g data-graph-role="automatic-crossover" style="--step:0">
+          <path data-graph-role="automatic-crossover-underlay" d="M 219 220 L 235 220 Q 243 220 243 212 L 243 86 Q 243 78 251 78 L 311.9 78" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="client" data-edge-to="fleet" data-edge-label="authenticates" data-edge-key="0" data-edge-id="client-fleet" data-composition-points="219,220;243,220;243,78;311.9,78" data-composition-crossover="halo" data-composition-independent="true" d="M 219 220 L 235 220 Q 243 220 243 212 L 243 86 Q 243 78 251 78 L 311.9 78" class="a-default" data-animate="edge" style="--step: 0;" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:1">
+          <path data-graph-role="automatic-crossover-underlay" d="M 219 238 L 311.9 238" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="client" data-edge-to="device" data-edge-label="opens" data-edge-key="1" data-edge-id="client-device" data-composition-points="219,238;311.9,238" data-composition-crossover="halo" data-composition-independent="true" d="M 219 238 L 311.9 238" class="a-default" data-animate="edge" style="--step: 1;" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:2">
+          <path data-graph-role="automatic-crossover-underlay" d="M 487.9 223 L 587.1 223" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="device" data-edge-to="core" data-edge-label="device RPC" data-edge-key="2" data-edge-id="device-core" data-composition-points="487.9,223;587.1,223" data-composition-crossover="halo" data-composition-independent="true" d="M 487.9 223 L 587.1 223" class="a-default" data-animate="edge" style="--step: 2;" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:3">
+          <path data-graph-role="automatic-crossover-underlay" d="M 487.9 241 L 527.5 241 Q 535.5 241 535.5 249 L 535.5 382 Q 535.5 390 543.5 390 L 583.1 390" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="device" data-edge-to="cache" data-edge-label="reads / syncs" data-edge-key="3" data-edge-id="device-cache" data-composition-points="487.9,241;535.5,241;535.5,390;583.1,390" data-composition-crossover="halo" data-composition-independent="true" d="M 487.9 241 L 527.5 241 Q 535.5 241 535.5 249 L 535.5 382 Q 535.5 390 543.5 390 L 583.1 390" class="a-default" data-animate="edge" style="--step: 3;" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:4">
+          <path data-graph-role="automatic-crossover-underlay" d="M 683.1 204 L 683.1 86 Q 683.1 78 691.1 78 L 873 78" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="core" data-edge-to="runtimes" data-edge-label="dispatches" data-edge-key="4" data-edge-id="core-runtimes" data-composition-points="683.1,204;683.1,78;873,78" data-composition-crossover="halo" data-composition-independent="true" d="M 683.1 204 L 683.1 86 Q 683.1 78 691.1 78 L 873 78" class="a-default" data-animate="edge" style="--step: 4;" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:5">
+          <path data-graph-role="automatic-crossover-underlay" d="M 779.1 241 L 873 241" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="core" data-edge-to="space" data-edge-label="file requests" data-edge-key="5" data-edge-id="core-space" data-composition-points="779.1,241;873,241" data-composition-crossover="halo" data-composition-independent="true" d="M 779.1 241 L 873 241" class="a-default" data-animate="edge" style="--step: 5;" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:6">
+          <path data-graph-role="automatic-crossover-underlay" d="M 203 264 L 203 368 Q 203 376 211 376 L 311.9 376" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="client" data-edge-to="hub" data-edge-label="presents" data-edge-key="6" data-edge-id="client-hub" data-composition-points="203,264;203,376;311.9,376" data-composition-crossover="halo" data-composition-independent="true" d="M 203 264 L 203 368 Q 203 376 211 376 L 311.9 376" class="a-default" data-animate="edge" style="--step: 6;" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:7">
+          <path data-graph-role="automatic-crossover-underlay" d="M 487.9 386 L 527.5 386 Q 535.5 386 535.5 394 L 535.5 538 Q 535.5 546 543.5 546 L 583.1 546" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="hub" data-edge-to="feeds" data-edge-label="reads" data-edge-key="7" data-edge-id="hub-feeds" data-composition-points="487.9,386;535.5,386;535.5,546;583.1,546" data-composition-crossover="halo" data-composition-independent="true" d="M 487.9 386 L 527.5 386 Q 535.5 386 535.5 394 L 535.5 538 Q 535.5 546 543.5 546 L 583.1 546" class="a-default" data-animate="edge" style="--step: 7;" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:8">
+          <path data-graph-role="automatic-crossover-underlay" d="M 487.9 404 L 503.9 404 Q 511.9 404 511.9 412 L 511.9 694 Q 511.9 702 519.9 702 L 583.1 702" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="hub" data-edge-to="orvia" data-edge-label="loads projects" data-edge-key="8" data-edge-id="hub-orvia" data-composition-points="487.9,404;511.9,404;511.9,702;583.1,702" data-composition-crossover="halo" data-composition-independent="true" d="M 487.9 404 L 503.9 404 Q 511.9 404 511.9 412 L 511.9 694 Q 511.9 702 519.9 702 L 583.1 702" class="a-default" data-animate="edge" style="--step: 8;" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:9">
+          <path data-graph-role="automatic-crossover-underlay" d="M 131 264 L 131 524 Q 131 532 139 532 L 311.9 532" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="client" data-edge-to="settings" data-edge-label="configures" data-edge-key="9" data-edge-id="client-settings" data-composition-points="131,264;131,532;311.9,532" data-composition-crossover="halo" data-composition-independent="true" d="M 131 264 L 131 524 Q 131 532 139 532 L 311.9 532" class="a-default" data-animate="edge" style="--step: 9;" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:10">
+          <path data-graph-role="automatic-crossover-underlay" d="M 131 204 L 131 156" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="client" data-edge-to="ios" data-edge-label="integrates" data-edge-key="10" data-edge-id="client-ios" data-composition-points="131,204;131,156" data-composition-crossover="halo" data-composition-independent="true" d="M 131 204 L 131 156" class="a-default" data-animate="edge" style="--step: 10;" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+        </g>
+
+        <!-- Components -->
+        <g id="node-client" data-node-id="client" data-node-label="Nodus for iOS" tabindex="0" role="button" aria-label="Focus Nodus for iOS, SwiftUI · account session, Architecture component" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="SwiftUI · account session" data-node-context="Architecture component">
+          <title>Nodus for iOS · SwiftUI · account session · Architecture component</title>
+          <rect x="43" y="204" width="176" height="60" rx="8" class="c-mask"/>
+          <rect x="43" y="204" width="176" height="60" rx="8" class="c-frontend" data-animate="node" style="--step: 0; --flow-node-name: archify-relay-node-0;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(49 210) scale(0.6875)">
+            <rect x="2" y="3" width="12" height="10" rx="2"/>
+            <path d="M2 6.5h12"/>
+            <circle cx="4.1" cy="4.8" r=".7" class="sigil-fill"/>
+            <circle cx="6.3" cy="4.8" r=".7" class="sigil-fill"/>
+          </g>
+          <text data-node-label="" x="131" y="232" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Nodus for iOS</text>
+        <text x="131" y="248" class="t-muted" font-size="10.5" text-anchor="middle">SwiftUI · account session</text>
+        </g>
+
+        <g id="node-fleet" data-node-id="fleet" data-node-label="Fleet bootstrap" tabindex="0" role="button" aria-label="Focus Fleet bootstrap, Account and device access, Architecture component" aria-pressed="false" data-node-kind="security" data-node-sublabel="Account and device access" data-node-context="Architecture component">
+          <title>Fleet bootstrap · Account and device access · Architecture component</title>
+          <rect x="311.9" y="48" width="176" height="60" rx="8" class="c-mask"/>
+          <rect x="311.9" y="48" width="176" height="60" rx="8" class="c-security" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-1;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(317.9 54) scale(0.6875)">
+            <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
+            <path d="m5.8 8 1.5 1.5 3-3"/>
+          </g>
+          <text data-node-label="" x="399.9" y="76" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Fleet bootstrap</text>
+        <text x="399.9" y="92" class="t-muted" font-size="10.5" text-anchor="middle">Account and device access</text>
+        </g>
+
+        <g id="node-device" data-node-id="device" data-node-label="Device &amp; Files" tabindex="0" role="button" aria-label="Focus Device &amp; Files, Private device clients, Architecture component" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="Private device clients" data-node-context="Architecture component">
+          <title>Device &amp; Files · Private device clients · Architecture component</title>
+          <rect x="311.9" y="204" width="176" height="60" rx="8" class="c-mask"/>
+          <rect x="311.9" y="204" width="176" height="60" rx="8" class="c-frontend" data-animate="node" style="--step: 2; --flow-node-name: archify-relay-node-2;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(317.9 210) scale(0.6875)">
+            <rect x="2" y="3" width="12" height="10" rx="2"/>
+            <path d="M2 6.5h12"/>
+            <circle cx="4.1" cy="4.8" r=".7" class="sigil-fill"/>
+            <circle cx="6.3" cy="4.8" r=".7" class="sigil-fill"/>
+          </g>
+          <text data-node-label="" x="399.9" y="232" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Device &amp; Files</text>
+        <text x="399.9" y="248" class="t-muted" font-size="10.5" text-anchor="middle">Private device clients</text>
+        </g>
+
+        <g id="node-core" data-node-id="core" data-node-label="Nodus Core" tabindex="0" role="button" aria-label="Focus Nodus Core, Selected machine, Architecture component" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Selected machine" data-node-context="Architecture component">
+          <title>Nodus Core · Selected machine · Architecture component</title>
+          <rect x="587.1" y="204" width="192" height="60" rx="8" class="c-mask"/>
+          <rect x="587.1" y="204" width="192" height="60" rx="8" class="c-backend" data-animate="node" style="--step: 3; --flow-node-name: archify-relay-node-6;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(593.1 210) scale(0.6875)">
+            <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
+          </g>
+          <text data-node-label="" x="683.1" y="232" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Nodus Core</text>
+        <text x="683.1" y="248" class="t-muted" font-size="10.5" text-anchor="middle">Selected machine</text>
+        </g>
+
+        <g id="node-runtimes" data-node-id="runtimes" data-node-label="Agent runtimes" tabindex="0" role="button" aria-label="Focus Agent runtimes, Host-side execution, Architecture component" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Host-side execution" data-node-context="Architecture component">
+          <title>Agent runtimes · Host-side execution · Architecture component</title>
+          <rect x="873" y="48" width="184" height="60" rx="8" class="c-mask"/>
+          <rect x="873" y="48" width="184" height="60" rx="8" class="c-backend" data-animate="node" style="--step: 5; --flow-node-name: archify-relay-node-10;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(879 54) scale(0.6875)">
+            <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
+          </g>
+          <text data-node-label="" x="965" y="76" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Agent runtimes</text>
+        <text x="965" y="92" class="t-muted" font-size="10.5" text-anchor="middle">Host-side execution</text>
+        </g>
+
+        <g id="node-space" data-node-id="space" data-node-label="Space file service" tabindex="0" role="button" aria-label="Focus Space file service, Configured file sources, Architecture component" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Configured file sources" data-node-context="Architecture component">
+          <title>Space file service · Configured file sources · Architecture component</title>
+          <rect x="873" y="204" width="184" height="60" rx="8" class="c-mask"/>
+          <rect x="873" y="204" width="184" height="60" rx="8" class="c-backend" data-animate="node" style="--step: 6; --flow-node-name: archify-relay-node-11;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(879 210) scale(0.6875)">
+            <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
+          </g>
+          <text data-node-label="" x="965" y="232" class="t-primary" font-size="12.5" font-weight="600" text-anchor="middle">Space file service</text>
+        <text x="965" y="248" class="t-muted" font-size="10.5" text-anchor="middle">Configured file sources</text>
+        </g>
+
+        <g id="node-cache" data-node-id="cache" data-node-label="Thread history" tabindex="0" role="button" aria-label="Focus Thread history, SQLite · on iPhone, Architecture component" aria-pressed="false" data-node-kind="database" data-node-sublabel="SQLite · on iPhone" data-node-context="Architecture component">
+          <title>Thread history · SQLite · on iPhone · Architecture component</title>
+          <rect x="583.1" y="360" width="200" height="60" rx="8" class="c-mask"/>
+          <rect x="583.1" y="360" width="200" height="60" rx="8" class="c-database" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-7;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(589.1 366) scale(0.6875)">
+            <ellipse cx="8" cy="4" rx="5" ry="2"/>
+            <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
+          </g>
+          <text data-node-label="" x="683.1" y="388" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Thread history</text>
+        <text x="683.1" y="404" class="t-muted" font-size="10.5" text-anchor="middle">SQLite · on iPhone</text>
+        </g>
+
+        <g id="node-hub" data-node-id="hub" data-node-label="Hub &amp; Usage" tabindex="0" role="button" aria-label="Focus Hub &amp; Usage, Account views on iPhone, Architecture component" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="Account views on iPhone" data-node-context="Architecture component">
+          <title>Hub &amp; Usage · Account views on iPhone · Architecture component</title>
+          <rect x="311.9" y="360" width="176" height="60" rx="8" class="c-mask"/>
+          <rect x="311.9" y="360" width="176" height="60" rx="8" class="c-frontend" data-animate="node" style="--step: 7; --flow-node-name: archify-relay-node-3;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(317.9 366) scale(0.6875)">
+            <rect x="2" y="3" width="12" height="10" rx="2"/>
+            <path d="M2 6.5h12"/>
+            <circle cx="4.1" cy="4.8" r=".7" class="sigil-fill"/>
+            <circle cx="6.3" cy="4.8" r=".7" class="sigil-fill"/>
+          </g>
+          <text data-node-label="" x="399.9" y="388" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Hub &amp; Usage</text>
+        <text x="399.9" y="404" class="t-muted" font-size="10.5" text-anchor="middle">Account views on iPhone</text>
+        </g>
+
+        <g id="node-feeds" data-node-id="feeds" data-node-label="Event &amp; Usage APIs" tabindex="0" role="button" aria-label="Focus Event &amp; Usage APIs, Separate read services, Architecture component" aria-pressed="false" data-node-kind="cloud" data-node-sublabel="Separate read services" data-node-context="Architecture component">
+          <title>Event &amp; Usage APIs · Separate read services · Architecture component</title>
+          <rect x="583.1" y="516" width="200" height="60" rx="8" class="c-mask"/>
+          <rect x="583.1" y="516" width="200" height="60" rx="8" class="c-cloud" data-animate="node" style="--step: 8; --flow-node-name: archify-relay-node-8;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="cloud" class="semantic-sigil s-cloud" transform="translate(589.1 522) scale(0.6875)">
+            <path d="M4.3 12.5h7.3a2.4 2.4 0 0 0 .2-4.8 4 4 0 0 0-7.5-1.3A3.1 3.1 0 0 0 4.3 12.5Z"/>
+          </g>
+          <text data-node-label="" x="683.1" y="544" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Event &amp; Usage APIs</text>
+        <text x="683.1" y="560" class="t-muted" font-size="10.5" text-anchor="middle">Separate read services</text>
+        </g>
+
+        <g id="node-orvia" data-node-id="orvia" data-node-label="Orvia" tabindex="0" role="button" aria-label="Focus Orvia, Project registry and reviews, Architecture component" aria-pressed="false" data-node-kind="cloud" data-node-sublabel="Project registry and reviews" data-node-context="Architecture component">
+          <title>Orvia · Project registry and reviews · Architecture component</title>
+          <rect x="583.1" y="672" width="200" height="60" rx="8" class="c-mask"/>
+          <rect x="583.1" y="672" width="200" height="60" rx="8" class="c-cloud" data-animate="node" style="--step: 9; --flow-node-name: archify-relay-node-9;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="cloud" class="semantic-sigil s-cloud" transform="translate(589.1 678) scale(0.6875)">
+            <path d="M4.3 12.5h7.3a2.4 2.4 0 0 0 .2-4.8 4 4 0 0 0-7.5-1.3A3.1 3.1 0 0 0 4.3 12.5Z"/>
+          </g>
+          <text data-node-label="" x="683.1" y="700" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Orvia</text>
+        <text x="683.1" y="716" class="t-muted" font-size="10.5" text-anchor="middle">Project registry and reviews</text>
+        </g>
+
+        <g id="node-settings" data-node-id="settings" data-node-label="Settings &amp; health" tabindex="0" role="button" aria-label="Focus Settings &amp; health, Shared configuration, Architecture component" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="Shared configuration" data-node-context="Architecture component">
+          <title>Settings &amp; health · Shared configuration · Architecture component</title>
+          <rect x="311.9" y="516" width="176" height="60" rx="8" class="c-mask"/>
+          <rect x="311.9" y="516" width="176" height="60" rx="8" class="c-frontend" data-animate="node" style="--step: 10; --flow-node-name: archify-relay-node-4;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(317.9 522) scale(0.6875)">
+            <rect x="2" y="3" width="12" height="10" rx="2"/>
+            <path d="M2 6.5h12"/>
+            <circle cx="4.1" cy="4.8" r=".7" class="sigil-fill"/>
+            <circle cx="6.3" cy="4.8" r=".7" class="sigil-fill"/>
+          </g>
+          <text data-node-label="" x="399.9" y="544" class="t-primary" font-size="12.5" font-weight="600" text-anchor="middle">Settings &amp; health</text>
+        <text x="399.9" y="560" class="t-muted" font-size="10.5" text-anchor="middle">Shared configuration</text>
+        </g>
+
+        <g id="node-ios" data-node-id="ios" data-node-label="iOS integrations" tabindex="0" role="button" aria-label="Focus iOS integrations, Voice and notifications, Architecture component" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="Voice and notifications" data-node-context="Architecture component">
+          <title>iOS integrations · Voice and notifications · Architecture component</title>
+          <rect x="43" y="96" width="176" height="60" rx="8" class="c-mask"/>
+          <rect x="43" y="96" width="176" height="60" rx="8" class="c-frontend" data-animate="node" style="--step: 11; --flow-node-name: archify-relay-node-5;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(49 102) scale(0.6875)">
+            <rect x="2" y="3" width="12" height="10" rx="2"/>
+            <path d="M2 6.5h12"/>
+            <circle cx="4.1" cy="4.8" r=".7" class="sigil-fill"/>
+            <circle cx="6.3" cy="4.8" r=".7" class="sigil-fill"/>
+          </g>
+          <text data-node-label="" x="131" y="124" class="t-primary" font-size="13.3" font-weight="600" text-anchor="middle">iOS integrations</text>
+        <text x="131" y="140" class="t-muted" font-size="10.5" text-anchor="middle">Voice and notifications</text>
+        </g>
+
+        <!-- Connection labels -->
+        <g data-edge-from="client" data-edge-to="fleet" data-edge-label="authenticates" data-edge-key="0" data-edge-id="client-fleet">
+          <rect x="249.05" y="142.00" width="72.30" height="13.30" rx="3" class="c-mask"/>
+          <text x="285.2" y="152" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">authenticates</text>
+        </g>
+        <g data-edge-from="client" data-edge-to="device" data-edge-label="opens" data-edge-key="1" data-edge-id="client-device">
+          <rect x="247.40" y="223.00" width="36.10" height="13.30" rx="3" class="c-mask"/>
+          <text x="265.45" y="233" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">opens</text>
+        </g>
+        <g data-edge-from="device" data-edge-to="core" data-edge-label="device RPC" data-edge-key="2" data-edge-id="device-core">
+          <rect x="506.75" y="203.00" width="61.50" height="13.30" rx="3" class="c-mask"/>
+          <text x="537.5" y="213" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">device RPC</text>
+        </g>
+        <g data-edge-from="device" data-edge-to="cache" data-edge-label="reads / syncs" data-edge-key="3" data-edge-id="device-cache">
+          <rect x="539.09" y="308.50" width="69.20" height="13.30" rx="3" class="c-mask"/>
+          <text x="573.6906976744184" y="318.5" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">reads / syncs</text>
+        </g>
+        <g data-edge-from="core" data-edge-to="runtimes" data-edge-label="dispatches" data-edge-key="4" data-edge-id="core-runtimes">
+          <rect x="748.60" y="58.00" width="58.90" height="13.30" rx="3" class="c-mask"/>
+          <text x="778.05" y="68" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">dispatches</text>
+        </g>
+        <g data-edge-from="core" data-edge-to="space" data-edge-label="file requests" data-edge-key="5" data-edge-id="core-space">
+          <rect x="793.40" y="221.00" width="65.30" height="13.30" rx="3" class="c-mask"/>
+          <text x="826.05" y="231" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">file requests</text>
+        </g>
+        <g data-edge-from="client" data-edge-to="hub" data-edge-label="presents" data-edge-key="6" data-edge-id="client-hub">
+          <rect x="233.15" y="356.00" width="48.60" height="13.30" rx="3" class="c-mask"/>
+          <text x="257.45" y="366" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">presents</text>
+        </g>
+        <g data-edge-from="hub" data-edge-to="feeds" data-edge-label="reads" data-edge-key="7" data-edge-id="hub-feeds">
+          <rect x="536.39" y="459.00" width="33.90" height="13.30" rx="3" class="c-mask"/>
+          <text x="553.337209302325" y="469" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">reads</text>
+        </g>
+        <g data-edge-from="hub" data-edge-to="orvia" data-edge-label="loads projects" data-edge-key="8" data-edge-id="hub-orvia">
+          <rect x="430.55" y="471.50" width="73.50" height="13.30" rx="3" class="c-mask"/>
+          <text x="467.29999999999995" y="481.5" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">loads projects</text>
+        </g>
+        <g data-edge-from="client" data-edge-to="settings" data-edge-label="configures" data-edge-key="9" data-edge-id="client-settings">
+          <rect x="192.70" y="512.00" width="57.50" height="13.30" rx="3" class="c-mask"/>
+          <text x="221.45" y="522" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">configures</text>
+        </g>
+        <g data-edge-from="client" data-edge-to="ios" data-edge-label="integrates" data-edge-key="10" data-edge-id="client-ios">
+          <rect x="68.15" y="173.00" width="55.70" height="13.30" rx="3" class="c-mask"/>
+          <text x="96" y="183" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">integrates</text>
+        </g>
+
+        <!-- Boundary labels (foreground masks keep routes out of titles) -->
+
+
+        <!-- Legend -->
+        <g data-legend="">
+          <text x="40" y="764" class="t-primary" font-size="12" font-weight="650">Legend</text>
+          <g data-legend-semantic-kind="frontend" data-legend-x="40" data-legend-baseline="784" data-legend-width="93">
+            <rect x="40" y="775" width="16" height="10" rx="2.5" class="c-frontend" stroke-width="1"/>
+            <text x="62" y="784" class="t-muted" font-size="10" font-weight="500">Frontend</text>
+          </g>
+          <g data-legend-semantic-kind="backend" data-legend-x="155" data-legend-baseline="784" data-legend-width="87">
+            <rect x="155" y="775" width="16" height="10" rx="2.5" class="c-backend" stroke-width="1"/>
+            <text x="177" y="784" class="t-muted" font-size="10" font-weight="500">Backend</text>
+          </g>
+          <g data-legend-semantic-kind="database" data-legend-x="264" data-legend-baseline="784" data-legend-width="93">
+            <rect x="264" y="775" width="16" height="10" rx="2.5" class="c-database" stroke-width="1"/>
+            <text x="286" y="784" class="t-muted" font-size="10" font-weight="500">Database</text>
+          </g>
+          <g data-legend-semantic-kind="cloud" data-legend-x="379" data-legend-baseline="784" data-legend-width="74">
+            <rect x="379" y="775" width="16" height="10" rx="2.5" class="c-cloud" stroke-width="1"/>
+            <text x="401" y="784" class="t-muted" font-size="10" font-weight="500">Cloud</text>
+          </g>
+          <g data-legend-semantic-kind="security" data-legend-x="475" data-legend-baseline="784" data-legend-width="93">
+            <rect x="475" y="775" width="16" height="10" rx="2.5" class="c-security" stroke-width="1"/>
+            <text x="497" y="784" class="t-muted" font-size="10" font-weight="500">Security</text>
+          </g>
+        </g>
+      <style id="project-diagram-type">@font-face{font-family:"OpenAI Sans";font-style:normal;font-weight:400;src:url(data:font/woff2;base64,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) format("woff2")}
+@font-face{font-family:"OpenAI Sans";font-style:normal;font-weight:500;src:url(data:font/woff2;base64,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) format("woff2")}
+@font-face{font-family:"OpenAI Sans";font-style:normal;font-weight:600;src:url(data:font/woff2;base64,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) format("woff2")}
+@font-face{font-family:"OpenAI Sans";font-style:normal;font-weight:700;src:url(data:font/woff2;base64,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) format("woff2")}
+svg[role="img"] text,svg text tspan,text{font-family:"OpenAI Sans",sans-serif!important}</style></svg>

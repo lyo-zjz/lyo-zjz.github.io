@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"91e7b2018bc929999e13171e790a9f8a0d0313c3e7735b08a69c7904b609a3de","sourceSha256":"0d4f8b4902def1896699070e778937c357b25c6a970c25a361dc77babf5230d8","sourcePngSha256":"35638d65a2bb0f4d3d235e63dc12eef47163bd351921516b4224f6d3515a8cbe","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(14.105991216 0 0 14.105991216 -46.632081359 -52.049300915)"><svg x="10.9" y="17.6" width="59.3" height="47.8" viewBox="10.9 17.6 59.3 47.8" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<g id="fg-Shape_1_1_" enable-background="new    ">
+	<g id="fg-Shape_1">
+		<g>
+			<path fill="#E21725" d="M42.6,18.1c-4.3,1.7-5.9,9.1-3.7,12.9l5.4-4.3C41.7,24.1,41.7,21.5,42.6,18.1z M57,18.1     c0.7,3.5,0.9,6-2,8.6l5.6,4.3C62.9,26.9,61.1,19.8,57,18.1z" />
+		</g>
+	</g>
+</g>
+<g id="fg-Shape_1_copy_1_" enable-background="new    ">
+	<g id="fg-Shape_1_copy">
+		<g>
+			<path fill="#E21725" d="M58.1,35.4c7.4-6.4-9.2,7.2-6,4.9c9.8-2.9,13.1,5.2,4.8,9.2c-4.8,2.6-11.9,2.6-26.2-3.8     c-4.8-2.3-10.4-2.6-14-1.2c-4.2,1.7-4.8,6.4-2.4,9.8c6.2,8.7,18.2,6.9,26.8,4.3c0.3,1.4-0.3,1.7-0.3,3.2c2.7-2,4.2-4.6,5.1-6.9     c0,0.3-6.5,0.9-8.3,0.9c0,0,2.4,0.6,3,1.4C16.2,64.9,11.4,46.1,23,47c11,0.6,23.2,12.4,38.1,4.6C69.7,46.7,67.1,36.3,58.1,35.4z" />
+		</g>
+	</g>
+</g>
+<g id="fg-Ellipse_1_1_" enable-background="new    ">
+	<g id="fg-Ellipse_1">
+		<g>
+			<ellipse fill="#E21725" cx="49.8" cy="34.7" rx="9.5" ry="9.4" />
+		</g>
+	</g>
+</g>
+<g id="fg-Ellipse_1_copy_1_" enable-background="new    ">
+	<g id="fg-Ellipse_1_copy">
+		<g>
+			<ellipse fill="#FFFFFF" cx="45" cy="32.4" rx="2.4" ry="2.3" />
+		</g>
+	</g>
+</g>
+<g id="fg-Ellipse_1_copy_2_1_" enable-background="new    ">
+	<g id="fg-Ellipse_1_copy_2">
+		<g>
+			<ellipse fill="#FFFFFF" cx="53.3" cy="32.4" rx="2.4" ry="2.3" />
+		</g>
+	</g>
+</g>
+</svg></g></g></svg>

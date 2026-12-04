@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"7602d1a4179c480683454c6fa2a4a9bcff6b88b8da1ffb02689126f6fc1c5804","sourceSha256":"abd5a0dd48a19c37bf8b99ff5561dff43828161051292ad4bfa9ff93ef801282","sourcePngSha256":"91e11e2b398c73bdfe3482e40398a16f48d3fe15c45e5a7bdf4656662e6f4642","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(73.824252699 0 0 73.824252699 152.790693099 -311.962289154)"><svg x="0" y="0" width="10" height="22" viewBox="0 0 10 22" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+<rect width="10" height="22" fill="none" />
+<ellipse cx="4.8641" cy="7.87291" rx="1.8641" ry="1.83989" fill="black" />
+<ellipse cx="4.8641" cy="14.4556" rx="1.8641" ry="1.83989" fill="black" />
+</svg></g></g></svg>

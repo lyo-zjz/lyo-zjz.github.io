@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"42af1807d380cb21f0dd6b46d33604997964d5a3703fdf6a71384064409d4244","sourceSha256":"cb30724663de3aeba72da838b4be2de5e8892921e99d008d55155fc48b1b834d","sourcePngSha256":"28164f19d63198bf8647023b0b9d4f3801d0d9606be2345123a9dd1fd02f7473","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(0.409538088 0 0 0.409538088 200.377192515 194.312750901)"><svg x="0" y="0" width="1547" height="1549" viewBox="0 0 1547 1549" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+	<style>
+		.s0 { fill:#4c00ff } 
+		.s1 { fill:#ff5252 } 
+		.s2 { fill:#000000 } 
+	</style>
+	<g id="fg-Layer">
+		<path id="fg-Layer" class="s0" d="m1113.4 1114.9v395.6c0 20.8-16.7 37.6-37.5 37.6h-1038.4c-20.7 0-37.5-16.8-37.5-37.6v-1039c0-20.7 16.8-37.5 37.5-37.5h394.3v643.4c0 20.7 16.8 37.5 37.5 37.5z" />
+		<path id="fg-Layer" class="s1" d="m1546 557.1c0 332.4-193.9 557-432.6 557.8v-418.8c0-12-4.8-24-13.5-31.9l-217.1-217.4c-8.8-8.8-20-13.6-32-13.6h-418.2v-394.8c0-20.8 16.8-37.6 37.5-37.6h585.1c277.7-0.8 490.8 223 490.8 556.3z" />
+		<path id="fg-Layer" class="s2" d="m1099.9 663.4c8.7 8.7 13.5 19.9 13.5 31.9v418.8h-643.3c-20.7 0-37.5-16.8-37.5-37.5v-643.4h418.2c12 0 24 4.8 32 13.6z" />
+	</g>
+</svg></g></g></svg>

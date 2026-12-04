@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"f94733f3f290e9e0efbd0a4dd9b5223be99ccf2c555ca719b20856da4d2caa9e","sourceSha256":"9b25b8bfe39e1b00b50bb277e637d5ef4c2ecdb924e536e5b228defc475cfbdd","sourcePngSha256":"0e0296c38357effab5151fd45cdcc5fdb6882c7ed84025145a62cd877e3a73e2","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="rgb(225,245,110)"/><g transform="matrix(7.432565816 0 0 7.432565816 -230.08654644 -199.193901632)"><svg x="0" y="0" width="194" height="194" viewBox="0 0 194 194" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    
+    <g id="fg-ID" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <rect id="fg-Rectangle" fill="#000000" x="69" y="57" width="11" height="11" />
+        <rect id="fg-Rectangle-Copy-16" fill="#000000" x="102" y="79" width="34" height="11" />
+        <rect id="fg-Rectangle-Copy" fill="#000000" x="57" y="79" width="23" height="11" />
+        <rect id="fg-Rectangle-Copy-6" fill="#000000" x="102" y="123" width="23" height="11" />
+        <rect id="fg-Rectangle-Copy-2" fill="#000000" x="69" y="90" width="11" height="44" />
+        <rect id="fg-Rectangle-Copy-7" fill="#000000" x="125" y="57" width="11" height="77" />
+        <rect id="fg-Rectangle-Copy-5" fill="#000000" x="91" y="90" width="11" height="33" />
+    </g>
+</svg></g></g></svg>

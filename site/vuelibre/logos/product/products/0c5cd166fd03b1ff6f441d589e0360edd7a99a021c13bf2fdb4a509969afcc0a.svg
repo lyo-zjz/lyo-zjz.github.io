@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"20b3f4ba25de9adbefe6a23f7213b5a805330dda0327f5038a989456ce4562de","sourceSha256":"36db1d37085dad4f78e9104f59d052ef127153faa98b02b9bb6d94cb311aef47","sourcePngSha256":"0922bfa0a1bf7c1abddad4f9b966e7ed397386c2ded83c54cf6d9372be2c2361","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(3.67880433 0 0 3.67880433 206.776962347 168.625922042)"><svg x="0" y="0" width="165.936" height="186.677" viewBox="0 0 165.936 186.677" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Layer_1" enable-background="new 0 0 165.936 186.677">
+<g>
+	<path d="M48.995,18.156l0,118.727l-5.287-1.929l-4.81,12.673h-0.142l-10.091-16.916l-3.777-1.888l-13.313,22.154V23.639L0,21.713   V8.638L11.574,0H47.08L48.995,18.156z" />
+	<path d="M48.995,169.018v-14.936h0v-17.198l-4.305-1.571l-5.792,12.314h-0.142l-10.102-18.123l-3.482-1.263l-13.597,22.736v11.947   L0,175.275v8.938h18.85c12.697,0,36.218,2.463,49.235,2.463c98.867,0,97.851-86.1,97.851-95.756   c0-14.723-2.208-27.718-6.626-38.981c-4.418-11.26-10.744-20.701-18.971-28.326c-8.23-7.622-18.193-13.69-30.144-17.411   C97.482,2.245,88.269,0,46.603,0l1.31,18.346c2.249-0.345,6.02-0.794,9.137-0.97c3.118-0.17,6.238-0.26,9.356-0.26   c10.045,0,18.666,2.08,25.856,6.238c7.187,4.158,13.034,9.704,17.541,16.632c4.504,6.931,7.836,14.813,10.005,23.648   c2.165,8.835,3.249,18.02,3.249,27.546c0,10.744-1.039,20.878-3.119,30.403c-2.078,9.531-5.079,18.03-9.251,25.332   C102.091,161.96,85.971,173.781,48.995,169.018z" />
+	<polygon fill="#CC583A" points="25.171,128.24 11.574,150.977 11.574,162.923 30.781,166.052 29.278,149.264 26.769,146.794  " />
+	<polygon fill="#CC583A" points="44.69,135.312 38.897,147.627 41.868,152.96 44.143,147.343  " />
+	<linearGradient id="fg-SVGID_1_" gradientUnits="userSpaceOnUse" x1="24.4975" y1="150.9768" x2="24.4975" y2="21.7878">
+		<stop offset="0" style="stop-color:#7382A8" />
+		<stop offset="0.1519" style="stop-color:#7680A4;stop-opacity:0.8477" />
+		<stop offset="0.3044" style="stop-color:#807C98;stop-opacity:0.6949" />
+		<stop offset="0.4572" style="stop-color:#907484;stop-opacity:0.5417" />
+		<stop offset="0.6103" style="stop-color:#A76968;stop-opacity:0.3882" />
+		<stop offset="0.7622" style="stop-color:#C45C44;stop-opacity:0.2359" />
+		<stop offset="0.798" style="stop-color:#CC583A;stop-opacity:0.2" />
+		<stop offset="0.9557" style="stop-color:#F4DAC2;stop-opacity:0" />
+	</linearGradient>
+	<path fill="url(#fg-SVGID_1_)" d="M48.995,18.156l0,118.727l-4.305-1.571l-5.792,12.314h-0.142l-10.102-18.123l-3.482-1.263   l-13.598,22.736V23.639L0,21.713V8.638L11.574,0H47.08L48.995,18.156z" />
+</g>
+</svg></g></g></svg>

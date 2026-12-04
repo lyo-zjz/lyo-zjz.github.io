@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.3","generatedAt":"2026-11-17T17:00:25.849Z","generationId":"b8dad44c1a5b932e07db891c066828ca309a259d7c5d360f556036e06382d972","method":"native-contained-svg-1","optionsSha256":"ebb05491239e02c710b9814272f5bfa89d742cb091bc2517ef90c20a1973a01e","protocol":"workspace-svg-only-v1","rankId":7163,"sourceId":"d10312216428ea1532712c232704d5f3d50f32f23fbc13c9292e0e6084b09046","sourceSha256":"5875b216712046cb9498d35beb1af8205031dbec0c619628a093c6e7470b518a","sourceSlot":"variant.contained-large","surface":"circle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(7.528682581 0 0 6.303734345 -431.678405046 -242.872175768)"><svg x="57.337841034" y="38.528301239" width="136.01317215" height="162.443393707" viewBox="57.337841034 38.528301239 136.01317215 162.443393707" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="contained-bg-svg2"><rect x="57.33784103393555" y="38.52830123901367" width="136.0131721496582" height="162.4433937072754" fill="#003b95" /></svg></g><g transform="matrix(4.712695466 0 0 4.712695466 -91.430756746 -53.547056938)"><svg x="57.337841034" y="38.528301239" width="136.01317215" height="162.443393707" viewBox="57.337841034 38.528301239 136.01317215 162.443393707" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="contained-fg-svg2"><defs>
+    <style>
+      .cls-1 {
+        fill:#003b95;
+      }
+
+      .cls-2 {
+        fill:#00be64;
+      }
+
+      .cls-3 {
+        fill:#ffb900;
+        fill-rule: evenodd;
+      }
+
+      .cls-4 {
+        fill:#fff;
+      }
+    </style>
+  </defs><g><path class="cls-2" d="M58.33784,151.18888a80.29623,80.29623,0,0,0,73.83484,48.78282A80.21,80.21,0,0,0,58.33784,151.18888Z" /><path class="cls-2" d="M132.17268,199.9717a60.303,60.303,0,0,0,54.83916-35.29314A60.30344,60.30344,0,0,0,132.17268,199.9717Z" /><path class="cls-3" d="M192.351,99.70822A60.1801,60.1801,0,1,1,132.17068,39.5283,60.18034,60.18034,0,0,1,192.351,99.70822Zm-30.06069,0A30.11763,30.11763,0,1,1,132.17268,69.591,30.11755,30.11755,0,0,1,162.29031,99.70822Z" /></g></svg></g></g></svg>

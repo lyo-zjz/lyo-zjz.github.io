@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"268df037ed400142670f964784dbabfffbca7208f0575c41c0accb0a1deb42f0","sourceSha256":"f217451afefee95b0a6b7766b1b125a8334303a0b23b9809db93bed13318fed5","acceptedPngSha256":"8a4de1ca02ee62c9babe641c4b43303c28452074ae7a541c7081cebbcd9ffce6","manufactureRunId":"127ad3ac02305883b184dc8fccc1399310db8be31cfd4c3fd2866704717a6128","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="rgb(3.92156863%,18.03921569%,33.72549020%)"/><g transform="matrix(13.100448061 0 0 13.100448061 217.023487091 13.799171489)"><svg x="-2.81124994" y="12.663359375" width="50.731875" height="50.731875" viewBox="-2.81124994 12.663359375 50.731875 50.731875" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs>
+<clipPath id="fg-clip-0">
+<path clip-rule="nonzero" d="M 177 16 L 216.476562 16 L 216.476562 61 L 177 61 Z M 177 16 " />
+</clipPath>
+<clipPath id="fg-clip-1">
+<path clip-rule="nonzero" d="M 0.6875 16 L 6 16 L 6 60 L 0.6875 60 Z M 0.6875 16 " />
+</clipPath>
+<clipPath id="fg-clip-2">
+<path clip-rule="nonzero" d="M 67 81 L 78 81 L 78 94.425781 L 67 94.425781 Z M 67 81 " />
+</clipPath>
+<clipPath id="fg-clip-3">
+<path clip-rule="nonzero" d="M 78 84 L 86 84 L 86 94.425781 L 78 94.425781 Z M 78 84 " />
+</clipPath>
+<clipPath id="fg-clip-4">
+<path clip-rule="nonzero" d="M 88 84 L 103 84 L 103 94.425781 L 88 94.425781 Z M 88 84 " />
+</clipPath>
+<clipPath id="fg-clip-5">
+<path clip-rule="nonzero" d="M 104 84 L 113 84 L 113 94.425781 L 104 94.425781 Z M 104 84 " />
+</clipPath>
+<clipPath id="fg-clip-6">
+<path clip-rule="nonzero" d="M 119 84 L 127 84 L 127 94.425781 L 119 94.425781 Z M 119 84 " />
+</clipPath>
+<clipPath id="fg-clip-7">
+<path clip-rule="nonzero" d="M 129 84 L 137 84 L 137 94.425781 L 129 94.425781 Z M 129 84 " />
+</clipPath>
+<clipPath id="fg-clip-8">
+<path clip-rule="nonzero" d="M 143 84 L 152 84 L 152 94.425781 L 143 94.425781 Z M 143 84 " />
+</clipPath>
+<clipPath id="fg-clip-9">
+<path clip-rule="nonzero" d="M 153 84 L 161 84 L 161 94.425781 L 153 94.425781 Z M 153 84 " />
+</clipPath>
+<clipPath id="fg-clip-10">
+<path clip-rule="nonzero" d="M 163 80 L 166 80 L 166 94.425781 L 163 94.425781 Z M 163 80 " />
+</clipPath>
+<clipPath id="fg-clip-11">
+<path clip-rule="nonzero" d="M 168 84 L 176 84 L 176 94.425781 L 168 94.425781 Z M 168 84 " />
+</clipPath>
+<clipPath id="fg-clip-12">
+<path clip-rule="nonzero" d="M 177 84 L 186 84 L 186 94.425781 L 177 94.425781 Z M 177 84 " />
+</clipPath>
+<clipPath id="fg-clip-13">
+<path clip-rule="nonzero" d="M 187 80 L 190 80 L 190 94.425781 L 187 94.425781 Z M 187 80 " />
+</clipPath>
+</defs>
+
+<g clip-path="url(#fg-clip-0)">
+
+</g>
+
+
+
+<g clip-path="url(#fg-clip-1)">
+<path style="fill: rgb(100.00000000%,100.00000000%,100.00000000%);" fill-rule="nonzero" fill="rgb(3.977966%, 18.023682%, 33.544922%)" fill-opacity="1" d="M 0.6875 59.703125 L 5.492188 59.703125 L 5.492188 16.355469 L 0.6875 16.355469 L 0.6875 59.703125 " />
+</g>
+<path style="fill: rgb(100.00000000%,100.00000000%,100.00000000%);" fill-rule="nonzero" fill="rgb(3.977966%, 18.023682%, 33.544922%)" fill-opacity="1" d="M 14.539062 59.703125 L 23.523438 59.703125 L 23.523438 16.355469 L 14.539062 16.355469 L 14.539062 59.703125 " />
+<path style="fill: rgb(100.00000000%,100.00000000%,100.00000000%);" fill-rule="nonzero" fill="rgb(3.977966%, 18.023682%, 33.544922%)" fill-opacity="1" d="M 32.566406 59.703125 L 44.421875 59.703125 L 44.421875 16.355469 L 32.566406 16.355469 L 32.566406 59.703125 " />
+<g clip-path="url(#fg-clip-2)">
+
+</g>
+<g clip-path="url(#fg-clip-3)">
+
+</g>
+<g clip-path="url(#fg-clip-4)">
+
+</g>
+<g clip-path="url(#fg-clip-5)">
+
+</g>
+<g clip-path="url(#fg-clip-6)">
+
+</g>
+<g clip-path="url(#fg-clip-7)">
+
+</g>
+<g clip-path="url(#fg-clip-8)">
+
+</g>
+<g clip-path="url(#fg-clip-9)">
+
+</g>
+<g clip-path="url(#fg-clip-10)">
+
+</g>
+<g clip-path="url(#fg-clip-11)">
+
+</g>
+<g clip-path="url(#fg-clip-12)">
+
+</g>
+<g clip-path="url(#fg-clip-13)">
+
+</g>
+</svg></g></g></svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.2","method":"native-canvas-crop","rankId":3811,"sourceId":"4910825004be830069ed9a8e344de68cae31ea077fb425467488ccd4cf7b75ac","generationId":"a8be64b864da198c6444d5d637abcebe51e6df8878119168f2b39d0830f925b5","generatedAt":"2026-11-15T06:58:07.778Z","sourceSlot":"variant.contained","surface":"circle","sourceSha256":"5d94b41bc1ebdfdbc7763b02bbfe2c7dde1f682d67de03639b96c81c56a1fd28","optionsSha256":"50c0efa3ff24cd7645cd69fc5d8b92a355192f6b2aa7df610dedf30c327d55f6","vectorGeometry":{"converted":[],"retained":[]}}</metadata><g transform="matrix(8 0 0 8 0 0)"><svg x="0" y="0" width="128" height="128" viewBox="0 0 128 128" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+<g clip-path="url(#clip0_873_30050)">
+<rect width="128" height="128" fill="#EE2B38" />
+<path d="M62.4733 12.018C61.697 17.1487 60.5501 22.2166 59.0415 27.182C56.3393 34.845 50.5837 45.1703 46.3593 55.6394C47.26 65.2811 52.0969 100.925 52.4392 103.479L41 103.479L41 111.754L43.8283 111.754L43.8283 178.544L46.1251 221.158L50.0072 137.801L54.8261 227.427L58.7173 144.052L63.5361 233.669L67.4183 150.312L72.2281 239.938L76.1193 156.562L80.9291 246L84.1717 176.439L84.1717 111.736L87 111.736L87 103.461L75.5608 103.461C75.9121 100.907 80.749 65.2632 81.6497 55.6215C77.4253 45.1433 71.6427 34.8271 68.9765 27.1641C67.4595 22.1997 66.3065 17.1316 65.5267 12L64.0045 12.2339L62.4733 12.018ZM64.0225 20.0587L65.4367 50.5218L68.2559 55.4686L64.0225 61.8993L59.7891 55.4686L62.6084 50.5218L64.0225 20.0587Z" fill="white" />
+</g>
+<defs>
+<clipPath id="clip0_873_30050">
+<rect width="128" height="128" rx="64" fill="white" />
+</clipPath>
+</defs>
+</svg></g></svg>

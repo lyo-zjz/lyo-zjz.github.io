@@ -1,0 +1,1002 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4783" height="1303" viewBox="0 0 4783 1303"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"fb5f031b1f2cdf35d2c44754e75283156668f13820645ff7a5d83ff2ea2e2d0d","sourceSha256":"8875438ca9d35b2b3e9a1d14c60ff8d7a7db3ee41eba25762469790c29b23b33","sourcePngSha256":"24c5f379fa215764dea37c2dcc9ea91b6d064a75341255c14f7601ba0f95b4fb","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><g transform="matrix(23.219332009 0 0 23.219332009 -23902.574394659 -3740.845815268)"><svg x="1030" y="158" width="235" height="75" viewBox="1030 158 235 75" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs>
+    <style>
+      .cls-1 {
+        stroke:#fb0;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8 {
+        fill:none;
+      }
+
+      .cls-1, .cls-3, .cls-5, .cls-6, .cls-7 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-9 {
+        clip-path:url(#fg-clippath-73);
+      }
+
+      .cls-10 {
+        clip-path:url(#fg-clippath-72);
+      }
+
+      .cls-11 {
+        clip-path:url(#fg-clippath-62);
+      }
+
+      .cls-12 {
+        clip-path:url(#fg-clippath-45);
+      }
+
+      .cls-13 {
+        clip-path:url(#fg-clippath-63);
+      }
+
+      .cls-14 {
+        clip-path:url(#fg-clippath-20);
+      }
+
+      .cls-15 {
+        clip-path:url(#fg-clippath-11);
+      }
+
+      .cls-16 {
+        clip-path:url(#fg-clippath-16);
+      }
+
+      .cls-17 {
+        fill:#f9f9f8;
+      }
+
+      .cls-17, .cls-18, .cls-19, .cls-20, .cls-21, .cls-22, .cls-2, .cls-23, .cls-24, .cls-25, .cls-26, .cls-27, .cls-28, .cls-29, .cls-30, .cls-31, .cls-32, .cls-33, .cls-34, .cls-35, .cls-36 {
+        stroke-width: 0px;
+      }
+
+      .cls-37 {
+        clip-path:url(#fg-clippath-59);
+      }
+
+      .cls-38 {
+        clip-path:url(#fg-clippath-78);
+      }
+
+      .cls-39 {
+        clip-path:url(#fg-clippath-93);
+      }
+
+      .cls-40 {
+        clip-path:url(#fg-clippath-89);
+      }
+
+      .cls-41 {
+        clip-path:url(#fg-clippath-33);
+      }
+
+      .cls-18 {
+        fill:#000;
+      }
+
+      .cls-42 {
+        clip-path:url(#fg-clippath-64);
+      }
+
+      .cls-43 {
+        clip-path:url(#fg-clippath-47);
+      }
+
+      .cls-44 {
+        clip-path:url(#fg-clippath-94);
+      }
+
+      .cls-45 {
+        clip-path:url(#fg-clippath-77);
+      }
+
+      .cls-46 {
+        clip-path:url(#fg-clippath-121);
+      }
+
+      .cls-47 {
+        clip-path:url(#fg-clippath-116);
+      }
+
+      .cls-48 {
+        clip-path:url(#fg-clippath-41);
+      }
+
+      .cls-49 {
+        clip-path:url(#fg-clippath-32);
+      }
+
+      .cls-50 {
+        clip-path:url(#fg-clippath-108);
+      }
+
+      .cls-51 {
+        clip-path:url(#fg-clippath-112);
+      }
+
+      .cls-52 {
+        clip-path:url(#fg-clippath-87);
+      }
+
+      .cls-53 {
+        clip-path:url(#fg-clippath-83);
+      }
+
+      .cls-19 {
+        fill:#d8d9da;
+      }
+
+      .cls-54 {
+        clip-path:url(#fg-clippath-119);
+      }
+
+      .cls-55 {
+        clip-path:url(#fg-clippath-114);
+      }
+
+      .cls-56 {
+        clip-path:url(#fg-clippath-105);
+      }
+
+      .cls-57 {
+        clip-path:url(#fg-clippath-2);
+      }
+
+      .cls-58 {
+        clip-path:url(#fg-clippath-13);
+      }
+
+      .cls-59 {
+        clip-path:url(#fg-clippath-88);
+      }
+
+      .cls-60 {
+        clip-path:url(#fg-clippath-115);
+      }
+
+      .cls-61 {
+        clip-path:url(#fg-clippath-37);
+      }
+
+      .cls-62 {
+        clip-path:url(#fg-clippath-46);
+      }
+
+      .cls-63 {
+        clip-path:url(#fg-clippath-25);
+      }
+
+      .cls-64 {
+        clip-path:url(#fg-clippath-98);
+      }
+
+      .cls-65 {
+        clip-path:url(#fg-clippath-107);
+      }
+
+      .cls-20 {
+        fill:#f4b810;
+      }
+
+      .cls-21 {
+        fill:#fec00f;
+      }
+
+      .cls-66 {
+        clip-path:url(#fg-clippath-15);
+      }
+
+      .cls-67 {
+        clip-path:url(#fg-clippath-6);
+      }
+
+      .cls-68 {
+        clip-path:url(#fg-clippath-104);
+      }
+
+      .cls-69 {
+        clip-path:url(#fg-clippath-76);
+      }
+
+      .cls-70 {
+        clip-path:url(#fg-clippath-40);
+      }
+
+      .cls-71 {
+        clip-path:url(#fg-clippath-117);
+      }
+
+      .cls-72 {
+        clip-path:url(#fg-clippath-26);
+      }
+
+      .cls-73 {
+        clip-path:url(#fg-clippath-81);
+      }
+
+      .cls-22 {
+        fill:#fc0;
+      }
+
+      .cls-74 {
+        clip-path:url(#fg-clippath-111);
+      }
+
+      .cls-75 {
+        clip-path:url(#fg-clippath-75);
+      }
+
+      .cls-76 {
+        clip-path:url(#fg-clippath-7);
+      }
+
+      .cls-77 {
+        clip-path:url(#fg-clippath-21);
+      }
+
+      .cls-78 {
+        clip-path:url(#fg-clippath-34);
+      }
+
+      .cls-79 {
+        clip-path:url(#fg-clippath-57);
+      }
+
+      .cls-80 {
+        clip-path:url(#fg-clippath-102);
+      }
+
+      .cls-81 {
+        clip-path:url(#fg-clippath-1);
+      }
+
+      .cls-23 {
+        fill:#6c2b00;
+      }
+
+      .cls-82 {
+        clip-path:url(#fg-clippath-4);
+      }
+
+      .cls-83 {
+        clip-path:url(#fg-clippath-38);
+      }
+
+      .cls-84 {
+        clip-path:url(#fg-clippath-36);
+      }
+
+      .cls-85 {
+        clip-path:url(#fg-clippath-27);
+      }
+
+      .cls-86 {
+        clip-path:url(#fg-clippath-109);
+      }
+
+      .cls-87 {
+        clip-path:url(#fg-clippath-101);
+      }
+
+      .cls-88 {
+        clip-path:url(#fg-clippath-60);
+      }
+
+      .cls-24 {
+        fill:#4c4c4c;
+      }
+
+      .cls-89 {
+        clip-path:url(#fg-clippath-44);
+      }
+
+      .cls-3, .cls-6 {
+        stroke:#fff;
+      }
+
+      .cls-90 {
+        clip-path:url(#fg-clippath-12);
+      }
+
+      .cls-91 {
+        clip-path:url(#fg-clippath-113);
+      }
+
+      .cls-25 {
+        fill:#be9821;
+      }
+
+      .cls-92 {
+        clip-path:url(#fg-clippath-95);
+      }
+
+      .cls-93 {
+        clip-path:url(#fg-clippath-80);
+      }
+
+      .cls-4 {
+        stroke:#c90;
+      }
+
+      .cls-4, .cls-6, .cls-7 {
+        stroke-width: 2px;
+      }
+
+      .cls-94 {
+        clip-path:url(#fg-clippath-120);
+      }
+
+      .cls-95 {
+        clip-path:url(#fg-clippath-24);
+      }
+
+      .cls-96 {
+        clip-path:url(#fg-clippath-99);
+      }
+
+      .cls-97 {
+        clip-path:url(#fg-clippath-30);
+      }
+
+      .cls-98 {
+        clip-path:url(#fg-clippath-79);
+      }
+
+      .cls-99 {
+        clip-path:url(#fg-clippath-22);
+      }
+
+      .cls-100 {
+        clip-path:url(#fg-clippath-96);
+      }
+
+      .cls-101 {
+        clip-path:url(#fg-clippath-103);
+      }
+
+      .cls-102 {
+        clip-path:url(#fg-clippath-9);
+      }
+
+      .cls-103 {
+        clip-path:url(#fg-clippath-82);
+      }
+
+      .cls-104 {
+        clip-path:url(#fg-clippath-52);
+      }
+
+      .cls-105 {
+        clip-path:url(#fg-clippath);
+      }
+
+      .cls-106 {
+        clip-path:url(#fg-clippath-50);
+      }
+
+      .cls-107 {
+        clip-path:url(#fg-clippath-48);
+      }
+
+      .cls-26 {
+        fill:#171616;
+      }
+
+      .cls-108 {
+        clip-path:url(#fg-clippath-61);
+      }
+
+      .cls-27 {
+        fill:#3c3c3a;
+      }
+
+      .cls-109 {
+        clip-path:url(#fg-clippath-39);
+      }
+
+      .cls-28 {
+        fill:#c7a700;
+      }
+
+      .cls-110 {
+        clip-path:url(#fg-clippath-19);
+      }
+
+      .cls-111 {
+        clip-path:url(#fg-clippath-31);
+      }
+
+      .cls-112 {
+        clip-path:url(#fg-clippath-86);
+      }
+
+      .cls-29 {
+        fill:#bb9800;
+      }
+
+      .cls-113 {
+        clip-path:url(#fg-clippath-54);
+      }
+
+      .cls-114 {
+        clip-path:url(#fg-clippath-3);
+      }
+
+      .cls-115 {
+        clip-path:url(#fg-clippath-91);
+      }
+
+      .cls-30 {
+        fill:#0e1604;
+      }
+
+      .cls-116 {
+        clip-path:url(#fg-clippath-43);
+      }
+
+      .cls-117 {
+        clip-path:url(#fg-clippath-70);
+      }
+
+      .cls-118 {
+        clip-path:url(#fg-clippath-8);
+      }
+
+      .cls-31 {
+        fill:#8c8c8c;
+      }
+
+      .cls-119 {
+        clip-path:url(#fg-clippath-55);
+      }
+
+      .cls-120 {
+        clip-path:url(#fg-clippath-69);
+      }
+
+      .cls-32 {
+        fill:#fff;
+      }
+
+      .cls-121 {
+        clip-path:url(#fg-clippath-29);
+      }
+
+      .cls-122 {
+        clip-path:url(#fg-clippath-18);
+      }
+
+      .cls-123 {
+        clip-path:url(#fg-clippath-90);
+      }
+
+      .cls-124 {
+        clip-path:url(#fg-clippath-14);
+      }
+
+      .cls-125 {
+        clip-path:url(#fg-clippath-17);
+      }
+
+      .cls-126 {
+        clip-path:url(#fg-clippath-97);
+      }
+
+      .cls-127 {
+        clip-path:url(#fg-clippath-5);
+      }
+
+      .cls-5, .cls-7 {
+        stroke:#fc0;
+      }
+
+      .cls-128 {
+        clip-path:url(#fg-clippath-58);
+      }
+
+      .cls-129 {
+        clip-path:url(#fg-clippath-84);
+      }
+
+      .cls-130 {
+        clip-path:url(#fg-clippath-42);
+      }
+
+      .cls-131 {
+        clip-path:url(#fg-clippath-65);
+      }
+
+      .cls-132 {
+        clip-path:url(#fg-clippath-10);
+      }
+
+      .cls-33 {
+        fill:#f8f8f8;
+      }
+
+      .cls-133 {
+        clip-path:url(#fg-clippath-118);
+      }
+
+      .cls-134 {
+        clip-path:url(#fg-clippath-23);
+      }
+
+      .cls-135 {
+        clip-path:url(#fg-clippath-100);
+      }
+
+      .cls-136 {
+        clip-path:url(#fg-clippath-92);
+      }
+
+      .cls-137 {
+        clip-path:url(#fg-clippath-74);
+      }
+
+      .cls-138 {
+        clip-path:url(#fg-clippath-56);
+      }
+
+      .cls-139 {
+        clip-path:url(#fg-clippath-53);
+      }
+
+      .cls-140 {
+        clip-path:url(#fg-clippath-49);
+      }
+
+      .cls-34 {
+        fill:#a79f9a;
+      }
+
+      .cls-35 {
+        fill:#fb0;
+      }
+
+      .cls-141 {
+        clip-path:url(#fg-clippath-110);
+      }
+
+      .cls-142 {
+        clip-path:url(#fg-clippath-67);
+      }
+
+      .cls-143 {
+        clip-path:url(#fg-clippath-51);
+      }
+
+      .cls-144 {
+        clip-path:url(#fg-clippath-28);
+      }
+
+      .cls-36 {
+        fill:#393939;
+      }
+
+      .cls-145 {
+        clip-path:url(#fg-clippath-71);
+      }
+
+      .cls-146 {
+        clip-path:url(#fg-clippath-85);
+      }
+
+      .cls-147 {
+        clip-path:url(#fg-clippath-106);
+      }
+
+      .cls-148 {
+        clip-path:url(#fg-clippath-68);
+      }
+
+      .cls-8 {
+        stroke:#fec00f;
+        stroke-width: 6px;
+      }
+
+      .cls-149 {
+        clip-path:url(#fg-clippath-35);
+      }
+
+      .cls-150 {
+        clip-path:url(#fg-clippath-66);
+      }
+    </style>
+    <clipPath id="fg-clippath">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-1">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-2">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-3">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-4">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-5">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-6">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-7">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-8">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-9">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-10">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-11">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-12">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-13">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-14">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-15">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-16">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-17">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-18">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-19">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-20">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-21">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-22">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-23">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-24">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-25">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-26">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-27">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-28">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-29">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-30">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-31">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-32">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-33">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-34">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-35">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-36">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-37">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-38">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-39">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-40">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-41">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-42">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-43">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-44">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-45">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-46">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-47">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-48">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-49">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-50">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-51">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-52">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-53">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-54">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-55">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-56">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-57">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-58">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-59">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-60">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-61">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-62">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-63">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-64">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-65">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-66">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-67">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-68">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-69">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-70">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-71">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-72">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-73">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-74">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-75">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-76">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-77">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-78">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-79">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-80">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-81">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-82">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-83">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-84">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-85">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-86">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-87">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-88">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-89">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-90">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-91">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-92">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-93">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-94">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-95">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-96">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-97">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-98">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-99">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-100">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-101">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-102">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-103">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-104">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-105">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-106">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-107">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-108">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-109">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-110">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-111">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-112">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-113">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-114">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-115">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-116">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-117">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-118">
+      <rect class="cls-2" width="800" height="600" />
+    </clipPath>
+    <clipPath id="fg-clippath-119">
+      <path class="cls-2" d="M431,6.2c0,0-.1-.2-.2-.2h-7.7c-.1,0-.2,0-.2.2v1.7c0,0,.1.2.2.2h7.7c.1,0,.2,0,.2-.2v-1.7h0ZM431,.2c0-.1-.1-.2-.2-.2h-7.7c-.1,0-.2.1-.2.2v1.7c0,0,.1.2.2.2h7.7c.1,0,.2,0,.2-.2V.2h0ZM431,3.2c0,0-.1-.2-.2-.2h-7.7c-.1,0-.2,0-.2.2v1.7c0,0,.1.2.2.2h7.7c.1,0,.2,0,.2-.2v-1.7h0Z" />
+    </clipPath>
+    <clipPath id="fg-clippath-120">
+      <rect class="cls-2" x="341.5" y="106.7" width="8" height="2" transform="translate(25.1 275.9) rotate(-45)" />
+    </clipPath>
+    <clipPath id="fg-clippath-121">
+      <rect class="cls-2" x="344.5" y="103.7" width="2" height="8" transform="translate(25.1 275.9) rotate(-45)" />
+    </clipPath>
+  </defs><g>
+        <g>
+          <g>
+            <path class="cls-27" d="M1151.1,179.5c0,5.7-3.7,9.4-9.1,9.4s-9.1-3.6-9.1-9.4,3.7-9.3,9.1-9.3,9.1,3.5,9.1,9.3M1147.1,179.5c0-3.7-2-6.1-5-6.1s-5,2.5-5,6.1,2,6.3,5,6.3c3.1-.1,5-2.6,5-6.3" />
+            <polygon class="cls-27" points="1164.7 179.3 1160.7 188.5 1157.7 188.5 1152.4 170.5 1156.6 170.5 1159.9 182.9 1163.4 175.1 1162 170.5 1166 170.5 1169.6 182.9 1173.5 170.5 1177.1 170.5 1170.8 188.5 1167.6 188.5 1164.7 179.3" />
+            <path class="cls-27" d="M1178,184.2c1.3.9,3.2,1.7,5.4,1.7s2.7-.8,2.7-2-.7-1.6-1.8-2.1l-2.6-1.2c-2.5-1.2-3.3-2.9-3.3-4.9,0-3.4,2.8-5.4,6.6-5.4s3.5.6,4.5,1.1v3.6c-1.3-1-2.8-1.7-4.6-1.7s-2.7.8-2.7,2,.8,1.9,1.9,2.4l2.5,1.1c2,.9,3.5,2.2,3.5,4.8s-2.9,5.4-6.6,5.4-3.7-.4-5-1l-.5-3.8h0Z" />
+            <path class="cls-27" d="M1210.5,179.5c0,5.7-3.7,9.4-9.1,9.4s-9.1-3.6-9.1-9.4,3.7-9.3,9.1-9.3,9.1,3.5,9.1,9.3M1206.5,179.5c0-3.7-2-6.1-5-6.1s-5,2.5-5,6.1,2,6.3,5,6.3c3.1-.1,5-2.6,5-6.3" />
+            <polygon class="cls-27" points="1216.6 177.2 1216.6 188.5 1213.3 188.5 1213.3 172.9 1211.4 170.5 1216.2 170.5 1224.4 181.1 1224.4 170.5 1227.8 170.5 1227.8 188.5 1225.7 188.5 1216.6 177.2" />
+            <polygon class="cls-27" points="1118.1 170.5 1132.6 170.5 1131.5 173.7 1126.9 173.7 1126.9 188.5 1123.1 188.5 1123.1 173.7 1118.1 173.7 1118.1 170.5" />
+          </g>
+          <g>
+            <path class="cls-27" d="M1124.9,208.2c-3.6,0-5.3-1.8-5.3-5.3v-8.2h3.1v8.1c0,1.9.7,2.9,2.2,2.9s2.4-.9,2.4-2.5v-8.4h2.8v8.2c0,3.2-1.9,5.2-5.2,5.2Z" />
+            <polygon class="cls-27" points="1142.3 208 1136.1 200.2 1136.1 208 1133.3 208 1133.3 196.6 1131.7 194.6 1135.7 194.6 1141.3 201.9 1141.3 194.6 1144.1 194.6 1144.1 208 1142.3 208" />
+            <rect class="cls-27" x="1147.4" y="194.6" width="3.1" height="13.3" />
+            <polygon class="cls-27" points="1157 208 1152.6 194.6 1156.1 194.6 1158.7 203.1 1161.6 194.6 1164.6 194.6 1159.7 208 1157 208" />
+            <polygon class="cls-27" points="1166.7 208 1166.7 194.6 1175 194.6 1174.1 197.3 1169.9 197.3 1169.9 199.9 1174.1 199.9 1173.2 202.6 1169.9 202.6 1169.9 205.3 1175.3 205.3 1174.3 208 1166.7 208" />
+            <path class="cls-27" d="M1185,208l-2.9-4.7h-1.2v4.7h-3.1v-13.1h.2c1.1-.2,2.3-.5,4-.5,3.3,0,5.3,1.6,5.3,4.1s-1.1,3.1-2.2,3.8l3.7,5.6h-3.8q0,.1,0,0ZM1182.9,200.9c.5-.4,1.1-1.2,1.1-2.2s-.3-1.7-2.4-1.7h-.7v3.9h2Z" />
+            <path class="cls-27" d="M1193.6,208.2c-1.3,0-2.5-.2-3.7-.7h0c0-.1-.3-3.3-.3-3.3l.3.2c.7.4,2,1.2,3.7,1.2s1.7-.5,1.7-1.2-.4-1-1.2-1.3l-1.8-.9c-1.7-.8-2.5-2-2.5-3.7s2-4.1,4.9-4.1,2.6.4,3.3.8h0v3.2l-.3-.2c-1.1-.8-2.1-1.2-3.2-1.2s-1.7.5-1.7,1.2.4,1.1,1.2,1.5l1.8.8c1.1.5,2.6,1.4,2.6,3.6.2,2.5-1.8,4.1-4.8,4.1h0Z" />
+            <rect class="cls-27" x="1201" y="194.6" width="3.1" height="13.3" />
+            <polygon class="cls-27" points="1209.5 208 1209.5 197.3 1205.9 197.3 1205.9 194.6 1216.9 194.6 1215.9 197.3 1212.7 197.3 1212.7 208 1209.5 208" />
+            <polygon class="cls-27" points="1221.7 208 1221.7 202.5 1217.3 194.6 1220.8 194.6 1223.6 199.5 1226.2 194.6 1229.4 194.6 1224.9 202.4 1224.9 208 1221.7 208" />
+          </g>
+        </g>
+        <g>
+          <path class="cls-21" d="M1094.5,167.1v27.5c0,4.3-1.8,6-5.9,6s-5.9-1.7-5.9-6v-19.6l-11.8-7.9v27.8c0,15.1,13.6,16.3,17.7,16.3s17.7-1.2,17.7-16.3v-19.9l-11.8-7.9h0Z" />
+          <polygon class="cls-27" points="1035.4 167.1 1035.4 177.3 1047.3 177.3 1047.3 203.3 1059.1 211.2 1059.1 177.3 1070.9 177.3 1070.9 167.1 1035.4 167.1" />
+          <polygon class="cls-30" points="1070.9 167.1 1070.9 177.3 1066.5 177.3 1070.9 167.1" />
+        </g>
+      </g></svg></g></svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3525" height="1303" viewBox="0 0 3525 1303"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.6","method":"native-brand-rectangle-svg-1","rankId":16616,"sourceId":"f99928f4789efa3f74cf0c6f2e38d4caf7de5953bbbb103a5e26e122506a534b","sourceSha256":"e3689b6f80ee516e65fa8d1d045dc69ffff3e5fafca5da34be8e10ed382e4900","sourceSlot":"lockup.horizontal","generationId":"207bce40b1d80e180f09b7717fb0a1c5a0ccfbd63f16048fd8f73e10f33769f4","generatedAt":"2026-11-23T04:49:00.828Z","paintFallback":null,"optionsSha256":"8994d05a713ab1ffa5b6f3e3eafebce3b8f932eae477c4ad79f1476e01c01407","surface":"rectangle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><g transform="matrix(6.583092253 0 0 6.583092253 139 139)"><svg x="0" y="0" width="493.1" height="155.55" viewBox="0 0 493.1 155.55" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-brand-Capa_1">
+  
+  <defs>
+    <style>
+      .st0 {
+        fill:#039;
+      }
+
+      .st1 {
+        fill:#009ee2;
+      }
+    </style>
+  </defs>
+  <rect class="st0" x="118.91" y="13.97" width="28.35" height="141.73" />
+  <rect class="st0" x="164.22" y="13.98" width="56.69" height="28.35" />
+  <rect class="st0" x="164.25" y="127.36" width="56.69" height="28.35" />
+  <rect class="st0" x="164.25" y="70.67" width="56.69" height="28.35" />
+  <rect class="st0" x="254.96" y="13.95" width="28.35" height="141.73" />
+  <g>
+    <path class="st0" d="M314.59,70.65h-14.32l.03,28.36h14.36c23.62,0,42.75-18.19,42.75-41.81s-19.13-43.28-42.75-43.28h-14.39s0,28.49,0,28.49h14.39c8.09.02,14.26,6,14.26,14.26s-6.17,13.98-14.26,13.98H314.59Z" />
+    <polygon class="st1" points="0 127.22 84.8 84.75 0 42.29 0 127.22" />
+    <polygon class="st0" points="493.1 155.55 415.18 0 399.33 31.65 433.03 98.91 417.6 98.91 403.34 127.27 447.22 127.25 461.4 155.55 493.1 155.55" />
+    <polygon class="st0" points="370.11 155.54 406.2 83.65 389.75 50.8 337.3 155.55 370.11 155.54" />
+  </g>
+</svg></g></svg>

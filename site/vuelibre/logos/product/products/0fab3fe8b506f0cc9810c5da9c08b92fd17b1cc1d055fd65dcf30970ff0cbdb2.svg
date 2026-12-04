@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"413a7c99b8b49c302a2c7dbef8221e65c8796129ec2ce6b18e83a30174008193","sourceSha256":"fbde4cf1d8ffa2dd954eb104506784877e9cd1660adc6a0f45c54123d4664fce","acceptedPngSha256":"937513546682911a0aa8ad60ddd02fefe6408a788c54e6a18388877f70b09138","manufactureRunId":"cec951e7b821ea30f61aada2462a90aa87ea46d332219a92920ccba54a394ca3","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(5.598308215 0 0 5.598308215 183.9530133 174.147441838)"><svg x="-0.02" y="-0.02" width="115.940009155" height="121.139998474" viewBox="-0.02 -0.02 115.940009155 121.139998474" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs>
+    <style>
+      .cls-1 {
+        fill: #e6001e;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs><g>
+      <polygon class="cls-1" points="70.1 121.1 115.9 42.9 90.1 0 19.2 121.1 70.1 121.1" />
+      <polygon class="cls-1" points="0 0 25.3 42.9 61.5 42.9 86.6 0 0 0" />
+    </g></svg></g></g></svg>

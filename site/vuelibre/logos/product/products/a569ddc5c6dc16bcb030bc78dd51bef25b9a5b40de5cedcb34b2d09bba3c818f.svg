@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"499e69d76daafc8aa8b7882c9a31775965898b5e8edd41c6d984daeac31071e7","sourceSha256":"db00f85af958ef395cd330fcddc3a756faee1d172e107e67da11b5abfba77bb6","acceptedPngSha256":"ea7f3a5646f8297d37853ba58ff0822c215897ba051b15c6ef91a65796f5a025","manufactureRunId":"94fde8420a78242705532d2c2a31e58c90860af3ab5b1cfbda08da22596698ad"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(2.493579835 0 0 2.493579835 -183.32858829 364.50410315)"><svg x="126.991198547" y="-0.608799927" width="305.617563232" height="119.317605957" viewBox="126.991198547 -0.608799927 305.617563232 119.317605957" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Layer_1" style="enable-background:new 0 0 559.5 198.3;">
+<style type="text/css">
+	.st0{fill-rule:evenodd;clip-rule:evenodd;}
+	.st1{filter:url(#fg-Adobe_OpacityMaskFilter);}
+	.st2{fill-rule:evenodd;clip-rule:evenodd;fill:#FFFFFF;}
+	.st3{mask:url(#fg-mask-2_1_);fill-rule:evenodd;clip-rule:evenodd;}
+	.st4{filter:url(#fg-Adobe_OpacityMaskFilter_1_);}
+	.st5{mask:url(#fg-mask-4_1_);fill-rule:evenodd;clip-rule:evenodd;}
+</style>
+
+<g>
+	<polygon id="fg-Fill-1" class="st0" points="292.1,1.9 274.9,1.9 274.9,52.2 212.5,52.2 212.5,1.9 195.4,1.9 195.4,116.2 212.5,116.2 &#10;&#09;&#09;212.5,64 274.9,64 274.9,116.2 292.1,116.2 &#09;" />
+	<polygon id="fg-Fill-2" class="st0" points="127.6,116.2 144.6,116.2 144.6,1.9 127.6,1.9 &#09;" />
+	<g id="fg-Group-5">
+		<g id="fg-Clip-4">
+		</g>
+		<defs>
+			<filter id="fg-Adobe_OpacityMaskFilter" filterUnits="userSpaceOnUse" x="328.5" y="0" width="103.5" height="118.1">
+				<feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0" />
+			</filter>
+		</defs>
+		<mask maskUnits="userSpaceOnUse" x="328.5" y="0" width="103.5" height="118.1" id="fg-mask-2_1_">
+			<g class="st1">
+				<polygon id="fg-path-1_1_" class="st2" points="328.5,0 432,0 432,118.1 328.5,118.1 &#09;&#09;&#09;&#09;" />
+			</g>
+		</mask>
+		<path id="fg-Fill-3" class="st3" d="M414.7,61.2v44.3c-4.8,3.3-13,5.9-22.1,5.9c-26.8,0-45.1-23.7-45.1-53.5&#10;&#09;&#09;&#09;c0-28.2,16.1-51.3,42.8-51.3c18.5,0,29,8.6,36.8,18.3h0.9V5c-5.5-1.4-20.9-5-37-5c-38.9,0-62.5,28.3-62.5,59.4&#10;&#09;&#09;&#09;c0,34,25.6,58.7,62.9,58.7c18.5,0,32.8-7.1,40.6-9.3V61.2H414.7z" />
+	</g>
+	
+</g>
+<g>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	<g id="fg-Group-36" transform="translate(162.333333, 0.666667)">
+		<g id="fg-Clip-35">
+		</g>
+		<defs>
+			<filter id="fg-Adobe_OpacityMaskFilter_1_" filterUnits="userSpaceOnUse" x="79.5" y="165.2" width="29.8" height="32.2">
+				<feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0" />
+			</filter>
+		</defs>
+		<mask maskUnits="userSpaceOnUse" x="79.5" y="165.2" width="29.8" height="32.2" id="fg-mask-4_1_">
+			<g class="st4">
+				<polygon id="fg-path-3_1_" class="st2" points="79.5,165.2 109.3,165.2 109.3,197.5 79.5,197.5 &#09;&#09;&#09;&#09;" />
+			</g>
+		</mask>
+		
+	</g>
+</g>
+</svg></g></g></svg>

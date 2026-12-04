@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.4","generatedAt":"2026-11-20T03:32:52.545Z","generationId":"1fe44ea331c35b20576c496d2727567e54204e30881b76a946f1acc0e010b913","method":"native-pictorial-svg-1","optionsSha256":"5ac9fd68b3fbd7a0243a9da9ce9d7257278bc0240c827185be73fb37a69352ba","protocol":"workspace-svg-only-v1","rankId":7819,"sourceId":"26d4cb0bf8c45a3a597da6ebf7a0ccbb542a38c541b33bfe89e36173d20dc12e","sourceSha256":"519b6738e0310b9825ba424e9442a7e8be8c7f88fc0d761d57c2ac79089d7b23","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(21.876949176 0 0 21.876949176 66.094114273 77.162458071)"><svg x="2.101400108" y="0.018399925" width="36.563200531" height="36.563200531" viewBox="2.101400108 0.018399925 36.563200531 36.563200531" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-Layer_1" data-name="Layer 1">
+  <defs>
+    <style>
+      .cls-1 {
+        fill-rule: evenodd;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        stroke-width: 0px;
+      }
+
+      .cls-1, .cls-4 {
+        fill:#003974;
+      }
+
+      .cls-2 {
+        fill:#fff;
+      }
+
+      .cls-3 {
+        fill:#97144d;
+      }
+    </style>
+  </defs>
+  
+  <g>
+    <g>
+      <polygon class="cls-3" points="36.143 31.959 26.337 31.959 20.385 21.58 30.187 21.58 36.143 31.959" />
+      <polygon class="cls-3" points="20.351 4.641 25.265 13.094 14.406 31.959 4.623 31.959 20.351 4.641" />
+      
+    </g>
+    
+    <g>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+    </g>
+  </g>
+</svg></g></g></svg>

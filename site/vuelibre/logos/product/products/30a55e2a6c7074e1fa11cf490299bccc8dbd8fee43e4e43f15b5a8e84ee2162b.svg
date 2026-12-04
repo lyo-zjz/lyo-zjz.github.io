@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"1a6f7a0055de794e5f4332311963f8f71554e47edc79a0177046ca87b97152a9","sourceSha256":"9f54d854542264dbcf5205f608e770fe09f7683189e26c5a62a50fa5f7809135","acceptedPngSha256":"e666f3fc615ba047ba67177f22876cad9a803f50cd8fa9d5a2af31543af239a4","manufactureRunId":"5ead209885b789d0edaa23ef420cd7e256fe7172684e9a98564ef57373426456"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(23.695995383 0 0 23.695995383 219.493109299 203.95206002)"><svg x="0" y="0" width="26" height="26" viewBox="0 0 26 26" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+<clipPath id="fg-mask0_8225_32434" clipPathUnits="userSpaceOnUse">
+<path d="M26 0H0V26H26V0Z" fill="white" clip-rule="nonzero" />
+</clipPath>
+<g clip-path="url(#fg-mask0_8225_32434)"><g clip-path="url(#fg-mask0_8225_32434-region)"><g>
+<clipPath id="fg-mask1_8225_32434" clipPathUnits="userSpaceOnUse">
+<path d="M13.0003 6.89007C16.3746 6.89007 19.1059 9.82838 18.9746 13.2319C18.8522 16.4691 16.0918 19.1099 12.8516 19.1099H8.57756C8.29175 19.1099 8.05698 18.8766 8.05698 18.5893V7.41066C8.05698 7.12485 8.29029 6.89007 8.57756 6.89007H12.9974M13.0003 0H2.60033C1.73998 0 1.04004 0.699944 1.04004 1.56029V24.4412C1.04004 25.3015 1.73998 26.0015 2.60033 26.0015H13.0003C20.1791 26.0015 26.0003 20.1803 26.0003 13.0015C26.0003 5.82266 20.1791 0 13.0003 0Z" fill="white" clip-rule="nonzero" />
+</clipPath>
+<g clip-path="url(#fg-mask1_8225_32434)"><g clip-path="url(#fg-mask1_8225_32434-region)"><g>
+<path d="M26.0003 0H1.04004V26H26.0003V0Z" fill="url(#fg-paint0_radial_8225_32434)" />
+<path d="M26.0003 0H1.04004V26H26.0003V0Z" fill="url(#fg-paint1_radial_8225_32434)" />
+<path d="M26.0003 0H1.04004V26H26.0003V0Z" fill="url(#fg-paint2_radial_8225_32434)" />
+<path d="M26.0003 0H1.04004V26H26.0003V0Z" fill="url(#fg-paint3_radial_8225_32434)" />
+<path d="M26.0003 0H1.04004V26H26.0003V0Z" fill="url(#fg-paint4_radial_8225_32434)" />
+</g>
+</g></g></g>
+</g></g><defs>
+<radialGradient id="fg-paint0_radial_8225_32434" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1.45722 0.585921) rotate(47.9943) scale(29.8658 19.753)">
+<stop stop-color="#1E83FF" />
+<stop offset="1" stop-color="#1E83FF" />
+</radialGradient>
+<radialGradient id="fg-paint1_radial_8225_32434" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(7.76508 25.9461) rotate(-90) scale(35.4303 126.232)">
+<stop offset="0.07" stop-color="#F85F65" />
+<stop offset="0.26" stop-color="#F85F96" stop-opacity="0.85" />
+<stop offset="0.49" stop-color="#E852BD" stop-opacity="0.3" />
+<stop offset="0.65" stop-color="#1E83FF" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="fg-paint2_radial_8225_32434" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(22.8659 4.31483) rotate(133.452) scale(13.5868 14.4254)">
+<stop stop-color="#22BA64" />
+<stop offset="0.6" stop-color="#22BAA3" stop-opacity="0.5" />
+<stop offset="1" stop-color="#61B9C9" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="fg-paint3_radial_8225_32434" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(26.0302 15.0911) rotate(-170.538) scale(12.6309 15.2623)">
+<stop stop-color="#2FD700" />
+<stop offset="1" stop-color="#12EA1A" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="fg-paint4_radial_8225_32434" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(20.9333 23.5512) rotate(-126.545) scale(13.7311 18.9539)">
+<stop stop-color="#FFC522" />
+<stop offset="0.52" stop-color="#FFC522" stop-opacity="0.6" />
+<stop offset="1" stop-color="#FFC522" stop-opacity="0" />
+</radialGradient>
+</defs>
+<clipPath id="fg-mask0_8225_32434-region" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="26" height="26" /></clipPath><clipPath id="fg-mask1_8225_32434-region" clipPathUnits="userSpaceOnUse"><rect x="1" y="0" width="26" height="27" /></clipPath></svg></g></g></svg>

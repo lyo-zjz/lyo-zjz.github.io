@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"d64342a746810e61c060cb05e69c63192c30148dd610f5fa88aa8643f65306e7","sourceSha256":"1166e9d438bf9df635e10c4e6b1d3aead4b4cd5e0587f8e0599fcb24278aede0","acceptedPngSha256":"06014c68100c35f105471de1b87d5c9a39bc9b87106c2098ec9c8bac4141d505","manufactureRunId":"a592cfe07d57f68a1dbc23ab637058c03194f901821701a9c324e92322cab128","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(4.053031585 0 0 4.053031585 33.927879344 -80.272914498)"><svg x="0" y="0" width="235.6" height="292.2" viewBox="0 0 235.6 292.2" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Слой_1" style="enable-background:new 0 0 235.6 292.2;">
+<style type="text/css">
+	.st0{fill:url(#fg-SVGID_1_);}
+</style>
+<g id="fg-b_1_">
+	<linearGradient id="fg-SVGID_1_" gradientUnits="userSpaceOnUse" x1="145.0777" y1="76.148" x2="80.5868" y2="296.0785">
+		<stop offset="0" style="stop-color:#EF7829" />
+		<stop offset="5.189538e-02" style="stop-color:#F07529" />
+		<stop offset="0.3551" style="stop-color:#F0672B" />
+		<stop offset="0.6673" style="stop-color:#F15E2C" />
+		<stop offset="1" style="stop-color:#F15A2C" />
+	</linearGradient>
+	<path class="st0" d="M44.3,164.5L76.9,51.6H127l-10.1,35c-0.1,0.2-0.2,0.4-0.3,0.6L90,179.6h24.8c-10.4,25.9-18.5,46.2-24.3,60.9   c-45.8-0.5-58.6-33.3-47.4-72.1 M90.7,240.6l60.4-86.9h-25.6l22.3-55.7c38.2,4,56.2,34.1,45.6,70.5   c-11.3,39.1-57.1,72.1-101.7,72.1C91.3,240.6,91,240.6,90.7,240.6z" />
+</g>
+</svg></g></g></svg>

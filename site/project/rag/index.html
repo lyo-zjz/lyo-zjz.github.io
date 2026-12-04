@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="An archived experiment in tenant-scoped retrieval, asynchronous memory capture and evidence-driven revision of what agents recall.">
+  <title>Junze - Projects - Agentic Memory System</title>
+  <link rel="canonical" href="https://lyo-zjz.github.io/projects/rag/">
+  <link rel="icon" href="/project-homepage/favicon.svg?ui=670d323b81723abcae6d" type="image/svg+xml">
+  <link rel="preload" href="/project-homepage/openai-sans-v2-medium.woff2?v=eedca9d3e2e3" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/project-homepage/openai-sans-v2-semibold.woff2?v=fee91812b249" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/project-homepage/detail.css?ui=670d323b81723abcae6d">
+  <link rel="stylesheet" href="/project-homepage/wave-one-detail.css?ui=670d323b81723abcae6d">
+  <script type="module" src="/project-homepage/wave-one-detail.mjs?ui=670d323b81723abcae6d"></script>
+  <meta name="zjz-homepage-ui-revision" content="670d323b81723abcae6d">
+</head>
+<body class="editorial-page wave-one-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="top-bar" aria-label="Sections">
+    <div class="top-bar-glass-mask" aria-hidden="true"><div class="top-bar-glass"></div></div>
+    <div class="top-bar-group">
+      <a href="#overview"><span class="top-bar-label"><span>Overview</span><span aria-hidden="true">Overview</span></span></a>
+      <a href="#architecture"><span class="top-bar-label"><span>Architecture</span><span aria-hidden="true">Architecture</span></span></a>
+    </div>
+    <div class="top-bar-group">
+      <a href="#systems"><span class="top-bar-label"><span>Systems</span><span aria-hidden="true">Systems</span></span></a>
+      <a href="#philosophy"><span class="top-bar-label"><span>Insight</span><span aria-hidden="true">Insight</span></span></a>
+    </div>
+  </nav>
+  <main id="main">
+    <section class="editorial-hero editorial-surface" aria-labelledby="project-name">
+      <div class="editorial-container">
+        <nav class="editorial-breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Homepage</a><span aria-hidden="true">/</span>
+          <a href="/projects/">Projects</a><span aria-hidden="true">/</span>
+          <span aria-current="page">Agentic Memory System</span>
+        </nav>
+        <div class="editorial-title-lockup">
+          
+          <h1 id="project-name">Agentic Memory System</h1>
+        </div>
+        <p class="editorial-hero-lead">An archived experiment in tenant-scoped retrieval, asynchronous memory capture and evidence-driven revision of what agents recall.</p>
+        <div class="editorial-hero-actions">
+          <a class="editorial-btn editorial-btn-primary" href="#architecture">Inspect architecture <span aria-hidden="true">↓</span></a>
+          <a class="editorial-btn editorial-btn-secondary" href="#systems">Explore systems <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="editorial-section editorial-band-tinted editorial-surface" id="overview" aria-labelledby="overview-title">
+      <div class="editorial-container editorial-editorial-grid">
+        <div><p class="editorial-eyebrow">01 · Motivation</p><h2 class="editorial-section-title" id="overview-title">A memory system has to decide what to forget</h2></div>
+        <div class="editorial-editorial-body">
+          <ul class="editorial-bullets"><li>A useful context pack must fit the current tenant, workspace and task.</li><li>Recording a turn must leave the agent free to continue working.</li><li>A recovered engineering fix can become stale even when retrieval continues to rank it highly.</li></ul>
+          <p class="editorial-thesis"><strong>Evaluate the entire loop, from what was captured to what was recalled, selected, used and later contradicted.</strong></p></div>
+      </div>
+    </section>
+    <section class="editorial-section editorial-surface" id="architecture" aria-labelledby="architecture-title">
+      <div class="editorial-container editorial-section-header">
+        <div><p class="editorial-eyebrow">02 · System Architecture</p><h2 class="editorial-section-title" id="architecture-title">Five layers from context request to redecision</h2></div>
+      </div>
+      
+      <div data-diagram-track>
+    <div data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="Agentic Memory System architecture">
+      <img class="flowchart-image" src="/project-homepage/project-rag.svg?v=76c899f59021" width="2480" height="960"
+        alt="Follow the gateway into three-tier retrieval, or follow a turn into the asynchronous archive. Workers promote reviewed evidence, and recall telemetry feeds a governance loop that can revise earlier decisions." draggable="false" decoding="async">
+    </div>
+  </div>
+      <div class="editorial-container"><div class="editorial-arch-footnotes">
+        <div><strong>Read path</strong><p>Context Pack v3 returns selected material from memory, knowledge and skill under the requesting scope.</p></div><div><strong>Write path</strong><p>An asynchronous buffer and log backfill feed the runtime archive. Six workers exchange durable operations.</p></div><div><strong>Archived result</strong><p>The project retrospective reports Top-3 recall above 90%. It is a historical project result without a published evaluation set here.</p></div>
+      </div></div>
+    </section>
+    <div id="systems" class="editorial-parts-root">
+      
+      <section class="editorial-section editorial-surface editorial-band-tinted" aria-labelledby="system-0">
+        <div class="editorial-container editorial-editorial-grid">
+          <div class="">
+            <div>
+              <p class="editorial-eyebrow">01 · Gateway</p>
+              <h2 class="editorial-section-title" id="system-0">Build Context Pack v3 for the requesting scope</h2>
+            </div>
+          </div>
+          <div class="editorial-editorial-body"><p class="editorial-section-desc">The multi-tenant MCP gateway connects an agent request to retrieval. Selected items from three semantic domains form Context Pack v3, which returns to the agent and generates selection telemetry.</p></div>
+          
+          
+        </div>
+        
+      </section>
+      <section class="editorial-section editorial-surface" aria-labelledby="system-1">
+        <div class="editorial-container">
+          <div class="editorial-section-header">
+            <div>
+              <p class="editorial-eyebrow">02 · Retrieval</p>
+              <h2 class="editorial-section-title" id="system-1">Move from abstract to overview to vector index</h2>
+            </div>
+          </div>
+          
+          <div class="editorial-specs">
+    <div role="tablist" aria-label="Technical specifications" class="editorial-tablist">
+      <button role="tab" type="button" id="spec-tab-0" aria-selected="true" tabindex="0" aria-controls="spec-panel-0">Gateway</button><button role="tab" type="button" id="spec-tab-1" aria-selected="false" tabindex="-1" aria-controls="spec-panel-1">Retrieval</button><button role="tab" type="button" id="spec-tab-2" aria-selected="false" tabindex="-1" aria-controls="spec-panel-2">Capture</button><button role="tab" type="button" id="spec-tab-3" aria-selected="false" tabindex="-1" aria-controls="spec-panel-3">Workers</button><button role="tab" type="button" id="spec-tab-4" aria-selected="false" tabindex="-1" aria-controls="spec-panel-4">Governance</button>
+    </div>
+    <div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-0" aria-labelledby="spec-tab-0" >
+      <dl><div><dt>Entry</dt><dd>Agent runtime → multi-tenant MCP gateway.</dd></div><div><dt>Return</dt><dd>Selected items → Context Pack v3 → agent.</dd></div><div><dt>Evidence</dt><dd>The selection feeds the evaluation loop.</dd></div></dl>
+    </div><div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-1" aria-labelledby="spec-tab-1" hidden>
+      <dl><div><dt>L0 / L1</dt><dd>Abstract and overview narrow the search.</dd></div><div><dt>L2</dt><dd>Vector lookup supplies candidates.</dd></div><div><dt>Domains</dt><dd>Memory, knowledge and skill feed the context pack.</dd></div></dl>
+    </div><div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-2" aria-labelledby="spec-tab-2" hidden>
+      <dl><div><dt>Admission</dt><dd>Capture enters an asynchronous buffer.</dd></div><div><dt>Enrichment</dt><dd>Raw logs support completion and backfill.</dd></div><div><dt>Archive</dt><dd>Runtime sessions, messages, turns and events support review.</dd></div></dl>
+    </div><div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-3" aria-labelledby="spec-tab-3" hidden>
+      <dl><div><dt>Write / review</dt><dd>Persist runtime evidence and derive candidates.</dd></div><div><dt>Promote / ingest</dt><dd>Publish formal items and update the searchable projection.</dd></div><div><dt>Audit / loop</dt><dd>Produce findings, redecision jobs and queued follow-up work.</dd></div></dl>
+    </div><div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-4" aria-labelledby="spec-tab-4" hidden>
+      <dl><div><dt>Observe</dt><dd>Recall, selection and downstream usage.</dd></div><div><dt>Challenge</dt><dd>Audit and falsification rollups identify contradictory evidence.</dd></div><div><dt>Revise</dt><dd>Adaptive decay and redecision update domain items and promotion.</dd></div></dl>
+    </div>
+  </div>
+          
+        </div>
+        
+      </section>
+      <section class="editorial-section editorial-surface editorial-band-tinted" aria-labelledby="system-2">
+        <div class="editorial-container editorial-editorial-grid">
+          <div class="">
+            <div>
+              <p class="editorial-eyebrow">03 · Capture</p>
+              <h2 class="editorial-section-title" id="system-2">Archive turns without blocking the agent</h2>
+            </div>
+          </div>
+          <div class="editorial-editorial-body"><p class="editorial-section-desc">The gateway writes into an async buffer. CLI and session logs enrich incomplete records across devices. The writer materializes runtime history for later review.</p></div>
+          
+          
+        </div>
+        
+      </section>
+      <section class="editorial-section editorial-surface" aria-labelledby="system-3">
+        <div class="editorial-container editorial-editorial-grid">
+          <div class="">
+            <div>
+              <p class="editorial-eyebrow">04 · Workers</p>
+              <h2 class="editorial-section-title" id="system-3">Separate capture, promotion and governance</h2>
+            </div>
+          </div>
+          <div class="editorial-editorial-body"><p class="editorial-section-desc">write-worker records completed turns. review-worker produces candidates. promotion-worker publishes formal items. ingest-worker maintains the vector projection. audit-worker records findings, and loop-worker consumes recall and usage evidence. The runtime-ops queue carries follow-up work back to the writer.</p></div>
+          
+          
+        </div>
+        
+      </section>
+      <section class="editorial-section editorial-surface editorial-band-tinted" aria-labelledby="system-4">
+        <div class="editorial-container">
+          <div class="editorial-section-header">
+            <div>
+              <p class="editorial-eyebrow">05 · Governance</p>
+              <h2 class="editorial-section-title" id="system-4">Feed falsification and usage back into retention</h2>
+            </div>
+          </div>
+          
+          
+          <div class="editorial-highlights"><article><h3>Tenant scope</h3><p>Context begins at a scoped gateway.</p></article><article><h3>Non-blocking capture</h3><p>The archive can be enriched after the turn.</p></article><article><h3>Six worker roles</h3><p>Review, promotion and indexing have separate ownership.</p></article><article><h3>Measured outcome</h3><p>The retrospective reports historical Top-3 recall above 90%.</p></article></div>
+        </div>
+        
+      </section>
+    </div>
+    <section class="project-philosophy editorial-surface" id="philosophy" aria-labelledby="philosophy-title">
+    <div class="project-philosophy-inner">
+      <h2 id="philosophy-title">My Insight</h2>
+      <p>In the author’s production experience, frontier models could navigate a clean, modular Git repository directly. Maintaining recalled fixes introduced stale advice even after Top-3 recall exceeded 90%. That tradeoff led to the decision to archive the project.</p>
+    </div>
+  </section>
+  </main>
+  <footer class="footer editorial-footer">
+    <a class="brand" href="/">Homepage</a>
+    <div class="editorial-footer-links"><a class="nav-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a></div>
+  </footer>
+</body>
+</html>

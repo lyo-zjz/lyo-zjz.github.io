@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"a31257b4314b8866819c03340306aa2bfe5a5b8023e27cf7e8ceb4662a654d54","sourceSha256":"d8079931d18f158cb066c38d302088304c8476ad703c3b693205752672c566d9","sourcePngSha256":"94ee334119b36e2ddda432c480c94da4f337f619d7ae17b0b3ac7404c68a108f","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="rgb(237,165,102)"/><g transform="matrix(35.850696219 0 0 35.850696219 -65.752225839 -74.428549013)"><svg x="0" y="0" width="32" height="32" viewBox="0 0 32 32" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <g id="fg-brand-logo-coin--nlnl">
+    <g id="fg-Union">
+      <path d="M14.8351 5.84619L21.3945 12.1846C22.5592 13.3539 22.5592 15.2615 21.3945 16.4923L17.042 20.6769C15.8772 21.8462 13.9156 21.8462 12.6895 20.6769L19.1876 14.2769L14.8351 10.0923C13.609 8.92311 13.609 7.01542 14.8351 5.84619Z" fill="#2D3C4D" />
+      <path d="M22.1301 22.6462C22.1301 24.3078 20.7814 25.6616 19.065 25.6616H9.93091C9.93091 24.0001 11.2795 22.6462 12.996 22.6462H22.1301Z" fill="#2D3C4D" />
+    </g>
+  </g>
+</svg></g></g></svg>

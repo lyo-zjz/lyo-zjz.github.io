@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.0","generatedAt":"2026-11-09T10:53:29.351Z","generationId":"0651024a9e2b8380ffcce36aebbc634649a2d44dd0ccd174ae7384f25d57f6a9","method":"native-contained-svg-1","optionsSha256":"c14ea4226d80d42d7f6b8ebea2952f155ddcf0cea1663620ffa2a920cc4589fe","protocol":"workspace-svg-only-v1","rankId":237,"sourceId":"ea24313c6477e4d5fa1305d56e223d6322619db5528b3916dbbe099a354c19ee","sourceSha256":"7a2c03a8e391e8045972ef3956e5334b9262a72801fa0632466c1ebe5eeacf65","sourceSlot":"variant.contained-large","surface":"circle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(1.358901201 0 0 3.710144928 0 0)"><svg x="0" y="0" width="753.55" height="276" viewBox="0 0 753.55 276" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="contained-bg-Layer_1" data-name="Layer 1">
+  <defs>
+    <style>
+      .cls-1 {
+        fill:url(#contained-bg-linear-gradient);
+      }
+
+      .cls-2 {
+        fill:#fff;
+      }
+    </style>
+    <linearGradient id="contained-bg-linear-gradient" x1="376.77" y1="-616.11" x2="376.77" y2="-892.11" gradientTransform="translate(0 -616.11) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="red" />
+      <stop offset="1" stop-color="#b40000" />
+    </linearGradient>
+  </defs>
+  <rect class="cls-1" x="0" y="0" width="753.55" height="276" />
+  <g>
+    </g>
+</svg></g><g transform="matrix(1.231621091 0 0 1.231621091 61.06296138 342.288666907)"><svg x="0" y="0" width="753.55" height="276" viewBox="0 0 753.55 276" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="contained-fg-Layer_1" data-name="Layer 1">
+  <defs>
+    <style>
+      .cls-1 {
+        fill:url(#contained-fg-linear-gradient);
+      }
+
+      .cls-2 {
+        fill:#fff;
+      }
+    </style>
+    <linearGradient id="contained-fg-linear-gradient" x1="376.77" y1="-616.11" x2="376.77" y2="-892.11" gradientTransform="translate(0 -616.11) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="red" />
+      <stop offset="1" stop-color="#b40000" />
+    </linearGradient>
+  </defs>
+  <g>
+    <path class="cls-2" d="M657.53,75h0l-46.64,93.84-49.95-93.55H233.54v39.71c10.33,2.98,17.86,12.26,17.86,23.25s-7.54,20.28-17.86,23.25v39.5h105.02c36.41,0,53.56-21.92,53.56-57.88v-13.74c0-4.1,0-14.33-3.01-24.56h57.78v95.89h37.01v-96.18h51.76l51.46,96.18h46.64l63.79-125.71h-40.02,0ZM354.51,151.3c0,12.87-6.32,19.88-21.06,19.59h-62.29v-66.36h61.99c14.44,0,21.36,7.6,21.36,19.29v27.48Z" />
+    <path class="cls-2" d="M201.44,138.25c0-11.24,7.87-20.7,18.56-23.45v-39.8h-38.52v89.75h-1.5c-8.43,0-13.24-8.78-15.35-12.58l-21.06-44.14c-9.93-20.75-27.68-33.03-47.54-33.03h-40.02v125.72h39.13v-89.75h1.2c8.73,0,14.15,9.65,15.35,12.57l21.36,44.14c9.32,20.46,27.08,33.03,47.24,33.03h39.72v-39.01c-10.69-2.75-18.56-12.2-18.56-23.45h0Z" />
+  </g>
+</svg></g></g></svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"606ae6dec88825b9eecac971b327e51a0bf7ae1246fe7b53849cab2c600988bc","sourceSha256":"7f08648453a8ee5daafcf2ec1aa130862a3077faaacb4bd013d5a21a7c817c14","sourcePngSha256":"e4e15d6e4f27120857f6711fbc61ac9f60785ffa4e13d5a93b029294136adc1a","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="#E32213"/><g transform="matrix(7.719892478 0 0 7.719892478 -273.828019573 -112.097280881)"><svg x="51.587585449" y="52.487586975" width="100.280517578" height="58.912414551" viewBox="51.587585449 52.487586975 100.280517578 58.912414551" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-圖層_1" style="enable-background:new 0 0 460 162;">
+<style type="text/css">
+	.st0{fill:#E32213;}
+	.st1{fill:#FFFFFF;}
+</style>
+
+<g>
+	<path class="st1" d="M81.5,110.9L53.5,66.8c-2.7-4.2-1.4-9.8,2.8-12.4c4.2-2.7,9.8-1.4,12.4,2.8l12.7,20.1l12.7-20.1   c2.7-4.2,8.2-5.4,12.4-2.8c4.2,2.7,5.4,8.2,2.8,12.4L81.5,110.9z" />
+</g>
+<g>
+	<path class="st1" d="M122.2,110.9L94.2,66.8c-2.7-4.2-1.4-9.8,2.8-12.4c4.2-2.7,9.8-1.4,12.4,2.8l12.7,20.1l12.7-20.1   c2.7-4.2,8.2-5.4,12.4-2.8c4.2,2.7,5.4,8.2,2.8,12.4L122.2,110.9z" />
+</g>
+
+<g>
+	
+</g>
+
+
+<g>
+	
+</g>
+</svg></g></g></svg>

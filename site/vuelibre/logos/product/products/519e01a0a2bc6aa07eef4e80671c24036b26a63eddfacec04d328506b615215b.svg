@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.2","method":"native-adaptive-pictorial-svg-1","rankId":3960,"sourceId":"4c1be47d586b8fca5def37178067adc8eb4daaa7fce3bbae8ab32393497e2578","generationId":"ac00f0d85af839a11e2d1362d72fe5a72ce7eab2fa64b142b6072259b32f4fe0","generatedAt":"2026-11-15T04:32:18.705Z","sourceSlot":"symbol.pictorial","surface":"circle","sourceSha256":"50ab3b398287d83d5138c374538fc3ed8eb133368b6927bc06fe55299325e873","optionsSha256":"8faf3ff3d66b55f14efe25eb1509d66ef249f6c0c34440abdd295870c9b6f056","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(20.248166241 0 0 20.248166241 -747.703133565 130.327992247)"><svg x="43.645616531" y="-0.613999963" width="37.019943237" height="37.019943237" viewBox="43.645616531 -0.613999963 37.019943237 37.019943237" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    
+    <defs>
+        <linearGradient x1="85.3890075%" y1="86.2777298%" x2="46.3520896%" y2="46.4135126%" id="native-fit-linearGradient-1">
+            <stop stop-color="#B57B31" offset="0%" />
+            <stop stop-color="#F6BC2C" offset="100%" />
+        </linearGradient>
+    </defs>
+    <g id="native-fit-Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="native-fit-Logo-Vinmec-International-Hospital" fill-rule="nonzero">
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            <path d="M78.736,0.431 C69.473,1.612 60.141,4.786 59.515,14.118 L59.515,14.118 C59.218,18.552 60.567,21.882 62.092,25.091 L62.092,25.091 C58.269,21.288 52.751,18.243 45.009,18.984 L45.009,18.984 C49.72,20.334 55.285,22.916 58.274,26.332 L58.274,26.332 C58.906,27.056 59.827,28.309 59.608,29.386 L59.608,29.386 C59.249,31.188 55.967,30.82 53.98,30.913 L53.98,30.913 C58.102,32.583 62.706,35.591 68.579,35.397 L68.579,35.397 C71.519,35.301 73.677,33.496 73.446,30.15 L73.446,30.15 C73.039,24.138 68.656,19.003 68.199,12.209 L68.199,12.209 C67.69,4.65 72.867,1.808 78.746,0.523 L78.746,0.523 C78.777,0.515 79.363,0.401 79.297,0.387 L79.297,0.387 C79.295,0.387 79.291,0.386 79.285,0.386 L79.285,0.386 C79.204,0.386 78.795,0.423 78.736,0.431" id="native-fit-Fill-37" fill="url(#native-fit-linearGradient-1)" />
+        </g>
+    </g>
+</svg></g></g></svg>

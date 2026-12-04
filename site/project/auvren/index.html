@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Zero-Exposure Credential Vault &amp; Agent Access Layer">
+  <title>Junze - Projects - Auvren</title>
+  <link rel="canonical" href="https://lyo-zjz.github.io/projects/auvren/">
+  <link rel="icon" href="/project-homepage/favicon.svg?ui=670d323b81723abcae6d" type="image/svg+xml">
+  <link rel="preload" href="/project-homepage/openai-sans-v2-medium.woff2?v=eedca9d3e2e3" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/project-homepage/openai-sans-v2-semibold.woff2?v=fee91812b249" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/project-homepage/detail.css?ui=670d323b81723abcae6d">
+  <link rel="stylesheet" href="/project-homepage/auvren-detail.css?ui=670d323b81723abcae6d">
+  <script type="module" src="/project-homepage/auvren-detail.mjs?ui=670d323b81723abcae6d"></script>
+  <meta name="zjz-homepage-ui-revision" content="670d323b81723abcae6d">
+</head>
+<body class="auvren-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="top-bar" aria-label="Sections">
+    <div class="top-bar-glass-mask" aria-hidden="true"><div class="top-bar-glass"></div></div>
+    <div class="top-bar-group">
+      <a href="#overview"><span class="top-bar-label"><span>Overview</span><span aria-hidden="true">Overview</span></span></a>
+      <a href="#architecture"><span class="top-bar-label"><span>Architecture</span><span aria-hidden="true">Architecture</span></span></a>
+    </div>
+    <div class="top-bar-group">
+      <a href="#systems"><span class="top-bar-label"><span>Systems</span><span aria-hidden="true">Systems</span></span></a>
+      <a href="#philosophy"><span class="top-bar-label"><span>Insight</span><span aria-hidden="true">Insight</span></span></a>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section class="auvren-hero auvren-surface" aria-labelledby="project-name">
+      <div class="auvren-container">
+        <nav class="auvren-breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Homepage</a>
+          <span aria-hidden="true">/</span>
+          <a href="/projects/">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Auvren</span>
+        </nav>
+
+        <div class="auvren-title-lockup">
+          <img class="auvren-hero-icon" src="/project-homepage/auvren/app-icon.png?v=ebfec2bc04f2" alt="Auvren app icon" width="512" height="512" decoding="async">
+          <h1 id="project-name">Auvren</h1>
+        </div>
+        <p class="auvren-hero-lead">A personal vault for credentials and everyday spending. Give an agent permission to use a saved credential for a specific action. The secret stays out of the conversation.</p>
+
+        <div class="auvren-hero-actions">
+          <a class="auvren-btn auvren-btn-primary" href="#architecture">Inspect architecture <span aria-hidden="true">↓</span></a>
+          <a class="auvren-btn auvren-btn-secondary" href="#systems">Explore systems <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="auvren-section auvren-band-tinted auvren-surface" id="overview" aria-labelledby="overview-title">
+      <div class="auvren-container">
+        <div class="auvren-editorial-grid">
+          <div class="auvren-editorial-head">
+            <p class="auvren-eyebrow">01 · Motivation</p>
+            <h2 id="overview-title" class="auvren-section-title">Built because personal credential managers never evolved for craft or agents</h2>
+          </div>
+          <div class="auvren-editorial-body">
+            <ul class="auvren-bullets">
+              <li><strong>Enterprise IAM ignores individuals.</strong> Okta, AWS IAM, and corporate secret managers are engineered for B2B IT teams. Consumer credential products that genuinely serve personal digital life remain underwhelming.</li>
+              <li><strong>Dated UI and broken brand favicons.</strong> Existing consumer vaults lag behind native platform craft and render blurry, stale, mismatched icons—the exact frustration that led me to build <a href="/projects/logos/">Logos</a> as a unified vector brand system.</li>
+              <li><strong>Unready for the agentic era—and blind to relationships.</strong> Consumer vaults offer unsafe or clunky agent integration, and no app connects <code>accounts</code>, <code>keys</code>, <code>wallets</code>, <code>cards</code>, and <code>bills</code> into a coherent personal graph.</li>
+            </ul>
+            <p class="auvren-thesis"><strong>It is just a credential manager—it shouldn’t be flashy, noisy, or blind to how your accounts connect.</strong> I built Auvren to connect those records and let me decide when an agent can use them.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="auvren-section auvren-surface auvren-arch-section" id="architecture" aria-labelledby="arch-title">
+      <div class="auvren-container">
+        <div class="auvren-section-header">
+          <div>
+            <p class="auvren-eyebrow">02 · Agent Access Architecture</p>
+            <h2 id="arch-title" class="auvren-section-title">How the Decrypt and Inject workers isolate credentials</h2>
+          </div>
+        </div>
+      </div>
+
+      <div data-diagram-track>
+    <div data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="Auvren system architecture">
+      <img class="flowchart-image" src="/project-homepage/project-auvren-arch.svg?v=01ceb37d3dc6" width="2092" height="774"
+        alt="The MCP gateway receives the agent’s request. The Decrypt Worker checks approval, opens the encrypted record, and releases the approved fields. The Inject Worker applies provider authentication, checks the destination, and calls the API. The response passes through two redaction steps before the agent receives a receipt and the outcome is recorded." draggable="false" decoding="async">
+    </div>
+  </div>
+
+      <div class="auvren-container">
+        <div class="auvren-arch-footnotes">
+          <div>
+            <strong>Separate worker privileges</strong>
+            <p>The Decrypt Worker unwraps the owner’s vault key and opens the AES-256-GCM record. Only the approved fields pass to the Inject Worker over private RPC. Inject has no public route or access to the vault database. It makes the provider call.</p>
+          </div>
+          <div>
+            <strong>Authenticated provider requests</strong>
+            <p>The catalog covers 1,500 providers and 17,000 actions. The Inject Worker loads the action template on demand and isolates each operation with AsyncLocalStorage. It checks the approved origin, method, and path, resolves the host with DNS over HTTPS, and rejects non-public addresses and redirects.</p>
+          </div>
+          <div>
+            <strong>Two-pass redaction and audit</strong>
+            <p>The Inject Worker removes credentials and derived tokens from the provider’s response. The Decrypt Worker checks the result again and writes a redacted audit entry. The default response is a receipt. Supported actions can also return selected JSON fields through a bounded JSONPath projection.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="systems" class="auvren-parts-root">
+      <!-- 01: Live Agent Access Biometric Approval Flow (Demo Asset 1: Video) -->
+      <section class="auvren-section auvren-band-tinted auvren-surface auvren-part" id="part-access" aria-labelledby="part-1-title">
+        <div class="auvren-container">
+          <div class="auvren-split-demo">
+            <div class="auvren-split-copy">
+              <p class="auvren-eyebrow">01 · Agent Access in Practice</p>
+              <h2 id="part-1-title" class="auvren-section-title">Approve an agent’s request</h2>
+              <dl class="auvren-spec-list">
+                <div><dt>MCP Tools</dt><dd>Discover credentials and provider actions, execute an approved request, and look up its receipt by operation ID.</dd></div>
+                <div><dt>Limited Window</dt><dd>Face ID approval applies to the reviewed credential, action scope, and destination for a limited time.</dd></div>
+                <div><dt>Protected Credentials</dt><dd>Each use needs a new approval.</dd></div>
+                <div><dt>Fresh Database Admission</dt><dd>Before dispatch, Auvren checks the current grant, credential revision, and approval in the database.</dd></div>
+                <div><dt>Operation Receipt</dt><dd>The same operation ID returns the existing outcome. An uncertain result can be checked without replaying the request.</dd></div>
+              </dl>
+            </div>
+            <div class="auvren-split-media">
+              <div class="phone-demo">
+                <video data-src="/project-homepage/auvren/demo-agent-access.mp4?v=ace553fabcdd" poster="/project-homepage/auvren/demo-agent-access.webp?v=46aa11725f26" width="660" height="1434" muted loop playsinline preload="none" aria-label="Live Auvren Agent Access demo showing a Google OAuth Desktop Client request sheet opening on iPhone and confirming with Face ID"></video>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02: Unified 5-Entity Credential Graph -->
+      <section class="auvren-section auvren-surface auvren-part" id="part-graph" aria-labelledby="part-2-title">
+        <div class="auvren-container">
+          <div class="auvren-section-header">
+            <div>
+              <p class="auvren-eyebrow">02 · Credential Graph</p>
+              <h2 id="part-2-title" class="auvren-section-title">How your records connect</h2>
+            </div>
+          </div>
+
+          <div id="auvren-graph-explorer">
+    <div class="graph-scroll">
+      <div class="graph-map" role="group" aria-label="Credential relationships">
+        <svg viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path d="M100 60 V38 H300 V60 M100 38 V25 H500 V60 M100 25 V12 H700 V60 M100 12 V1 H900 V60 M700 87 V108 H900 V87"/>
+        </svg>
+        <div class="graph-nodes"><button type="button" aria-controls="record-description-0" aria-pressed="true">Logins</button><button type="button" aria-controls="record-description-1" aria-pressed="false">API Keys</button><button type="button" aria-controls="record-description-2" aria-pressed="false">Digital Wallets</button><button type="button" aria-controls="record-description-3" aria-pressed="false">Bank Cards</button><button type="button" aria-controls="record-description-4" aria-pressed="false">Subscriptions &amp; Bills</button></div>
+      </div>
+    </div>
+    <p id="record-description-0">A login connects the credentials, wallets, cards, and bills that belong to an account. Accounts can also share a sign-in.</p><p id="record-description-1" hidden>A key can link to its account. An agent can use it for an approved provider action without seeing the key.</p><p id="record-description-2" hidden>A wallet links a public address to an account so you can check its balance. Signing keys stay outside Auvren.</p><p id="record-description-3" hidden>A card links to its issuing account and shows which subscriptions and bills it pays.</p><p id="record-description-4" hidden>A recurring payment links the account where you manage it to the card that pays for it.</p>
+  </div>
+        </div>
+      </section>
+
+      <!-- 03: User Interface -->
+      <section class="auvren-section auvren-band-tinted auvren-surface auvren-part" id="part-ui" aria-labelledby="part-3-title">
+        <div class="auvren-container">
+          <div class="auvren-section-header">
+            <div>
+              <p class="auvren-eyebrow">03</p>
+              <h2 id="part-3-title" class="auvren-section-title">User Interface</h2>
+            </div>
+          </div>
+        </div>
+
+        <div class="auvren-demo-pair">
+          <article class="auvren-phone-tile">
+            <div class="phone-demo">
+              <img src="/project-homepage/auvren/ui-logins.webp?v=3b05f010f191" alt="Login list with service icons and one-time verification codes" width="660" height="1434" loading="lazy" decoding="async">
+            </div>
+            <div class="auvren-tile-meta">
+              <h3>Logins</h3>
+              <p>See each account and its verification code at a glance.</p>
+            </div>
+          </article>
+
+          <article class="auvren-phone-tile">
+            <div class="phone-demo">
+              <img src="/project-homepage/auvren/ui-chexy.webp?v=172bdcd4efe3" alt="Login details for Chexy with username, password, and website controls" width="660" height="1434" loading="lazy" decoding="async">
+            </div>
+            <div class="auvren-tile-meta">
+              <h3>Login Detail</h3>
+              <p>Open an account to copy a username or password, or visit its website.</p>
+            </div>
+          </article>
+        </div>
+
+      </section>
+
+      <section class="auvren-section auvren-surface auvren-part" id="part-spending" aria-labelledby="part-4-title">
+    <header class="auvren-container ex-heading"><p class="auvren-eyebrow">04 · Personal Expenditure</p>
+      <h2 class="auvren-section-title" id="part-4-title">Expenditure Tracker</h2></header>
+    <div class="ex-report" id="ex-report">
+      <section class="ex-taxonomy" aria-labelledby="ex-taxonomy-title">
+        <h3 id="ex-taxonomy-title">Category &amp; Class</h3>
+        <svg class="ex-tree" viewBox="-296 -292 562 546" role="img" aria-labelledby="ex-taxonomy-title ex-taxonomy-desc">
+    <desc id="ex-taxonomy-desc">Food: Snack, Western fast food, Chinese fast food, Healthy light meal, Casual dining, Boutique, Fine dining, Coffee, Beverage. Groceries: Convenience, Chain store, Supermarket. Shopping: Clothes, Electronics, Subscriptions, Other shopping. Finance: Mortgage, Rent, Loans. Commute: Bus, Métro, Taxi. Utilities: Electricity, Water, Mobile. Travel: Train, Avion, Hôtel. Healthcare: Medicine, Médical, Dental. Entertainment: Movie, Show, Party, Other entertainment. High-end: Bijoux, Luxe, Auto. Fitness: Workout, Sports activities. Les autres: Les autres</desc><g color="#52D6FC" data-ex-branch="Food"><line x1="5.479550848724559" y1="-10.675885091936966" x2="49.31595763852103" y2="-96.0829658274327" stroke="currentColor" stroke-width="1.4"/>
+      <g class="ex-node"><circle cx="49.31595763852103" cy="-96.0829658274327" r="4" fill="currentColor"/><text transform="translate(30.594158905378784 -59.607025096648066) rotate(-62.83018867924528)"
+    text-anchor="middle" y="-6" dominant-baseline="auto"
+    font-size="14" font-weight="600" fill="#171717">Food</text></g><line x1="49.31595763852103" y1="-96.0829658274327" x2="1.0838124172454076e-14" y2="-177" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Snack"><circle cx="1.0838124172454076e-14" cy="-177" r="2.8" fill="currentColor"/><text transform="translate(1.1205518212198282e-14 -183) rotate(-90)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Snack</text></g><line x1="49.31595763852103" y1="-96.0829658274327" x2="20.93435125308174" y2="-175.75765399439248" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Western fast food"><circle cx="20.93435125308174" cy="-175.75765399439248" r="2.8" fill="currentColor"/><text transform="translate(21.643990278609937 -181.7155405704736) rotate(-83.20754716981132)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Western fast food</text></g><line x1="49.31595763852103" y1="-96.0829658274327" x2="41.57483010323413" y2="-172.0480557922327" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Chinese fast food"><circle cx="41.57483010323413" cy="-172.0480557922327" r="2.8" fill="currentColor"/><text transform="translate(42.98414637792003 -177.88019327671518) rotate(-76.41509433962264)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Chinese fast food</text></g><line x1="49.31595763852103" y1="-96.0829658274327" x2="61.631689471888585" y2="-165.9232800207394" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Healthy light meal"><circle cx="61.631689471888585" cy="-165.9232800207394" r="2.8" fill="currentColor"/><text transform="translate(63.72089928449498 -171.54779798754413) rotate(-69.62264150943396)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Healthy light meal</text></g><line x1="49.31595763852103" y1="-96.0829658274327" x2="80.82337501868723" y2="-157.46930510607027" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Casual dining"><circle cx="80.82337501868723" cy="-157.46930510607027" r="2.8" fill="currentColor"/><text transform="translate(83.56315044304951 -162.80724765203874) rotate(-62.83018867924528)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Casual dining</text></g><line x1="49.31595763852103" y1="-96.0829658274327" x2="98.88047754724649" y2="-146.8048063246857" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Boutique"><circle cx="98.88047754724649" cy="-146.8048063246857" r="2.8" fill="currentColor"/><text transform="translate(102.2323581420684 -151.7812404373869) rotate(-56.0377358490566)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Boutique</text></g><line x1="49.31595763852103" y1="-96.0829658274327" x2="115.54951491972233" y2="-134.07948986260675" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Fine dining"><circle cx="115.54951491972233" cy="-134.07948986260675" r="2.8" fill="currentColor"/><text transform="translate(119.46644762886545 -138.62455731557645) rotate(-49.24528301886792)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Fine dining</text></g><line x1="49.31595763852103" y1="-96.0829658274327" x2="130.59649039038575" y2="-119.47199126872324" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Coffee"><circle cx="130.59649039038575" cy="-119.47199126872324" r="2.8" fill="currentColor"/><text transform="translate(135.0234900646361 -123.52188927783251) rotate(-42.45283018867924)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Coffee</text></g><line x1="49.31595763852103" y1="-96.0829658274327" x2="143.8101774070056" y2="-103.18736780326155" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Beverage"><circle cx="143.8101774070056" cy="-103.18736780326155" r="2.8" fill="currentColor"/><text transform="translate(148.68509867503968 -106.68524467794838) rotate(-35.660377358490564)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Beverage</text></g></g><g color="#74A7FF" data-ex-branch="Groceries"><line x1="11.575626982900303" y1="-3.1630459928288115" x2="104.18064284610273" y2="-28.467413935459305" stroke="currentColor" stroke-width="1.4"/>
+      <g class="ex-node"><circle cx="104.18064284610273" cy="-28.467413935459305" r="4" fill="currentColor"/><text transform="translate(64.63058398786004 -17.66034012662753) rotate(-15.283018867924529)"
+    text-anchor="middle" y="-6" dominant-baseline="auto"
+    font-size="14" font-weight="600" fill="#171717">Groceries</text></g><line x1="104.18064284610273" y1="-28.467413935459305" x2="164.0240605154345" y2="-66.52148203422016" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Convenience"><circle cx="164.0240605154345" cy="-66.52148203422016" r="2.8" fill="currentColor"/><text transform="translate(169.58419816002552 -68.77644752690559) rotate(-22.07547169811321)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Convenience</text></g><line x1="104.18064284610273" y1="-28.467413935459305" x2="170.74049799777947" y2="-46.65492839422497" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Chain store"><circle cx="170.74049799777947" cy="-46.65492839422497" r="2.8" fill="currentColor"/><text transform="translate(176.52831148922962 -48.236451390639374) rotate(-15.283018867924529)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Chain store</text></g><line x1="104.18064284610273" y1="-28.467413935459305" x2="175.06011315602302" y2="-26.13344182843918" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Supermarket"><circle cx="175.06011315602302" cy="-26.13344182843918" r="2.8" fill="currentColor"/><text transform="translate(180.99435427995599 -27.019321212454066) rotate(-8.49056603773585)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Supermarket</text></g></g><g color="#864FFE" data-ex-branch="Shopping"><line x1="11.575626982900303" y1="3.1630459928288115" x2="104.18064284610273" y2="28.467413935459305" stroke="currentColor" stroke-width="1.4"/>
+      <g class="ex-node"><circle cx="104.18064284610273" cy="28.467413935459305" r="4" fill="currentColor"/><text transform="translate(64.63058398786004 17.66034012662753) rotate(15.283018867924529)"
+    text-anchor="middle" y="-6" dominant-baseline="auto"
+    font-size="14" font-weight="600" fill="#171717">Shopping</text></g><line x1="104.18064284610273" y1="28.467413935459305" x2="176.3008221428934" y2="15.716873472159456" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Clothes"><circle cx="176.3008221428934" cy="15.716873472159456" r="2.8" fill="currentColor"/><text transform="translate(182.2771211985847 16.249648844097063) rotate(5.094339622641509)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Clothes</text></g><line x1="104.18064284610273" y1="28.467413935459305" x2="173.20449913701222" y2="36.458215517174416" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Electronics"><circle cx="173.20449913701222" cy="36.458215517174416" r="2.8" fill="currentColor"/><text transform="translate(179.07583809080924 37.694087229621005) rotate(11.88679245283019)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Electronics</text></g><line x1="104.18064284610273" y1="28.467413935459305" x2="167.6767646321919" y2="56.68776413372225" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Subscriptions"><circle cx="167.6767646321919" cy="56.68776413372225" r="2.8" fill="currentColor"/><text transform="translate(173.36072275531703 58.60938325689928) rotate(18.67924528301887)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Subscriptions</text></g><line x1="104.18064284610273" y1="28.467413935459305" x2="159.7952159039366" y2="76.12154080294412" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Other shopping"><circle cx="159.7952159039366" cy="76.12154080294412" r="2.8" fill="currentColor"/><text transform="translate(165.21200288373106 78.70193201660324) rotate(25.471698113207548)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Other shopping</text></g></g><g color="#D357FE" data-ex-branch="Finance"><line x1="8.358612348755965" y1="8.610087084531974" x2="75.22751113880368" y2="77.49078376078776" stroke="currentColor" stroke-width="1.4"/>
+      <g class="ex-node"><circle cx="75.22751113880368" cy="77.49078376078776" r="4" fill="currentColor"/><text transform="translate(46.6689189472208 48.07298622197019) rotate(45.84905660377358)"
+    text-anchor="middle" y="-6" dominant-baseline="auto"
+    font-size="14" font-weight="600" fill="#171717">Finance</text></g><line x1="75.22751113880368" y1="77.49078376078776" x2="137.4447237010935" y2="111.52554831396287" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Mortgage"><circle cx="137.4447237010935" cy="111.52554831396287" r="2.8" fill="currentColor"/><text transform="translate(142.10386687740177 115.30607537545313) rotate(39.05660377358491)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Mortgage</text></g><line x1="75.22751113880368" y1="77.49078376078776" x2="123.28953214415047" y2="126.99878449684661" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Rent"><circle cx="123.28953214415047" cy="126.99878449684661" r="2.8" fill="currentColor"/><text transform="translate(127.46883831852846 131.3038280391126) rotate(45.84905660377358)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Rent</text></g><line x1="75.22751113880368" y1="77.49078376078776" x2="107.40362580989101" y2="140.68923613016352" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Loans"><circle cx="107.40362580989101" cy="140.68923613016352" r="2.8" fill="currentColor"/><text transform="translate(111.04442668480257 145.45836277864365) rotate(52.64150943396227)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Loans</text></g></g><g color="#EE719E" data-ex-branch="Commute"><line x1="3.5046812476437106" y1="11.476811811318269" x2="31.542131228793394" y2="103.29130630186442" stroke="currentColor" stroke-width="1.4"/>
+      <g class="ex-node"><circle cx="31.542131228793394" cy="103.29130630186442" r="4" fill="currentColor"/><text transform="translate(19.567803632677386 64.078865946527) rotate(73.01886792452831)"
+    text-anchor="middle" y="-6" dominant-baseline="auto"
+    font-size="14" font-weight="600" fill="#171717">Commute</text></g><line x1="31.542131228793394" y1="103.29130630186442" x2="71.35284698397108" y2="161.98077425201427" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Bus"><circle cx="71.35284698397108" cy="161.98077425201427" r="2.8" fill="currentColor"/><text transform="translate(73.77158755969892 167.47164795547238) rotate(66.22641509433963)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Bus</text></g><line x1="31.542131228793394" y1="103.29130630186442" x2="51.694048402744734" y2="169.28297421694447" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Métro"><circle cx="51.694048402744734" cy="169.28297421694447" r="2.8" fill="currentColor"/><text transform="translate(53.446389026566585 175.0213801226036) rotate(73.01886792452831)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Métro</text></g><line x1="31.542131228793394" y1="103.29130630186442" x2="31.3095786966954" y2="174.20881229672463" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Taxi"><circle cx="31.3095786966954" cy="174.20881229672463" r="2.8" fill="currentColor"/><text transform="translate(32.37092034743084 180.11419576441023) rotate(79.81132075471699)"
+    text-anchor="start" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Taxi</text></g></g><g color="#FF8C82" data-ex-branch="Utilities"><line x1="-2.1226833014708757" y1="11.810766935371163" x2="-19.10414971323788" y2="106.29690241834045" stroke="currentColor" stroke-width="1.4"/>
+      <g class="ex-node"><circle cx="-19.10414971323788" cy="106.29690241834045" r="4" fill="currentColor"/><text transform="translate(-11.85164843321239 65.94344872248898) rotate(280.188679245283)"
+    text-anchor="middle" y="-6" dominant-baseline="auto"
+    font-size="14" font-weight="600" fill="#171717">Utilities</text></g><line x1="-19.10414971323788" y1="106.29690241834045" x2="-10.485591137187448" y2="176.68914052228487" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Electricity"><circle cx="-10.485591137187448" cy="176.68914052228487" r="2.8" fill="currentColor"/><text transform="translate(-10.841034904549735 182.67860291287082) rotate(273.39622641509436)"
+    text-anchor="end" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Electricity</text></g><line x1="-19.10414971323788" y1="106.29690241834045" x2="-31.309578696695414" y2="174.20881229672463" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Water"><circle cx="-31.309578696695414" cy="174.20881229672463" r="2.8" fill="currentColor"/><text transform="translate(-32.370920347430854 180.11419576441023) rotate(280.188679245283)"
+    text-anchor="end" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Water</text></g><line x1="-19.10414971323788" y1="106.29690241834045" x2="-51.69404840274474" y2="169.28297421694447" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Mobile"><circle cx="-51.69404840274474" cy="169.28297421694447" r="2.8" fill="currentColor"/><text transform="translate(-53.4463890265666 175.0213801226036) rotate(286.9811320754717)"
+    text-anchor="end" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Mobile</text></g></g><g color="#FFA57D" data-ex-branch="Travel"><line x1="-7.281601749823121" y1="9.538253296960239" x2="-65.5344157484081" y2="85.84427967264214" stroke="currentColor" stroke-width="1.4"/>
+      <g class="ex-node"><circle cx="-65.5344157484081" cy="85.84427967264214" r="4" fill="currentColor"/><text transform="translate(-40.65560976984576 53.255247574694664) rotate(307.35849056603774)"
+    text-anchor="middle" y="-6" dominant-baseline="auto"
+    font-size="14" font-weight="600" fill="#171717">Travel</text></g><line x1="-65.5344157484081" y1="85.84427967264214" x2="-90.01000800091205" y2="152.4047192828219" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Train"><circle cx="-90.01000800091205" cy="152.4047192828219" r="2.8" fill="currentColor"/><text transform="translate(-93.06119471280738 157.57098095342604) rotate(300.5660377358491)"
+    text-anchor="end" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Train</text></g><line x1="-65.5344157484081" y1="85.84427967264214" x2="-107.40362580989104" y2="140.68923613016352" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Avion"><circle cx="-107.40362580989104" cy="140.68923613016352" r="2.8" fill="currentColor"/><text transform="translate(-111.0444266848026 145.45836277864362) rotate(307.35849056603774)"
+    text-anchor="end" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Avion</text></g><line x1="-65.5344157484081" y1="85.84427967264214" x2="-123.28953214415047" y2="126.99878449684661" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Hôtel"><circle cx="-123.28953214415047" cy="126.99878449684661" r="2.8" fill="currentColor"/><text transform="translate(-127.46883831852846 131.3038280391126) rotate(314.1509433962264)"
+    text-anchor="end" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Hôtel</text></g></g><g color="#FFC777" data-ex-branch="Healthcare"><line x1="-10.833573959588922" y1="5.160782427318244" x2="-97.5021656363003" y2="46.4470418458642" stroke="currentColor" stroke-width="1.4"/>
+      <g class="ex-node"><circle cx="-97.5021656363003" cy="46.4470418458642" r="4" fill="currentColor"/><text transform="translate(-60.48745460770482 28.81436855252686) rotate(334.52830188679246)"
+    text-anchor="middle" y="-6" dominant-baseline="auto"
+    font-size="14" font-weight="600" fill="#171717">Healthcare</text></g><line x1="-97.5021656363003" y1="46.4470418458642" x2="-149.67049261982322" y2="94.48673789976792" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Medicine"><circle cx="-149.67049261982322" cy="94.48673789976792" r="2.8" fill="currentColor"/><text transform="translate(-154.7440686408342 97.68967816755666) rotate(327.7358490566038)"
+    text-anchor="end" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Medicine</text></g><line x1="-97.5021656363003" y1="46.4470418458642" x2="-159.7952159039366" y2="76.1215408029441" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Médical"><circle cx="-159.7952159039366" cy="76.1215408029441" r="2.8" fill="currentColor"/><text transform="translate(-165.21200288373106 78.70193201660322) rotate(334.52830188679246)"
+    text-anchor="end" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Médical</text></g><line x1="-97.5021656363003" y1="46.4470418458642" x2="-167.6767646321919" y2="56.68776413372225" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Dental"><circle cx="-167.6767646321919" cy="56.68776413372225" r="2.8" fill="currentColor"/><text transform="translate(-173.36072275531703 58.60938325689928) rotate(341.3207547169811)"
+    text-anchor="end" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Dental</text></g></g><g color="#FFD977" data-ex-branch="Entertainment"><line x1="-11.952598111382603" y1="-1.0655507438752219" x2="-107.57338300244342" y2="-9.589956694876996" stroke="currentColor" stroke-width="1.4"/>
+      <g class="ex-node"><circle cx="-107.57338300244342" cy="-9.589956694876996" r="4" fill="currentColor"/><text transform="translate(-66.73533945521953 -5.949324986636655) rotate(365.09433962264154)"
+    text-anchor="middle" y="-6" dominant-baseline="auto"
+    font-size="14" font-weight="600" fill="#171717">Entertainment</text></g><line x1="-107.57338300244342" y1="-9.589956694876996" x2="-176.3008221428934" y2="15.716873472159408" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Movie"><circle cx="-176.3008221428934" cy="15.716873472159408" r="2.8" fill="currentColor"/><text transform="translate(-182.2771211985847 16.249648844097017) rotate(354.9056603773585)"
+    text-anchor="end" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Movie</text></g><line x1="-107.57338300244342" y1="-9.589956694876996" x2="-176.9222680620566" y2="-5.245099024593107" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Show"><circle cx="-176.9222680620566" cy="-5.245099024593107" r="2.8" fill="currentColor"/><text transform="translate(-182.91963308110937 -5.422898991528466) rotate(361.6981132075472)"
+    text-anchor="end" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Show</text></g><line x1="-107.57338300244342" y1="-9.589956694876996" x2="-175.06011315602302" y2="-26.133441828439196" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Party"><circle cx="-175.06011315602302" cy="-26.133441828439196" r="2.8" fill="currentColor"/><text transform="translate(-180.99435427995599 -27.019321212454084) rotate(368.49056603773585)"
+    text-anchor="end" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Party</text></g><line x1="-107.57338300244342" y1="-9.589956694876996" x2="-170.74049799777947" y2="-46.654928394225045" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Other entertainment"><circle cx="-170.74049799777947" cy="-46.654928394225045" r="2.8" fill="currentColor"/><text transform="translate(-176.52831148922962 -48.23645139063946) rotate(375.28301886792457)"
+    text-anchor="end" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Other entertainment</text></g></g><g color="#FFF994" data-ex-branch="High-end"><line x1="-9.749842536068174" y1="-6.995753749373667" x2="-87.74858282461356" y2="-62.961783744363004" stroke="currentColor" stroke-width="1.4"/>
+      <g class="ex-node"><circle cx="-87.74858282461356" cy="-62.961783744363004" r="4" fill="currentColor"/><text transform="translate(-54.43662082638064 -39.05962510066964) rotate(395.66037735849056)"
+    text-anchor="middle" y="-6" dominant-baseline="auto"
+    font-size="14" font-weight="600" fill="#171717">High-end</text></g><line x1="-87.74858282461356" y1="-62.961783744363004" x2="-155.00508476862768" y2="-85.45421988334188" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Bijoux"><circle cx="-155.00508476862768" cy="-85.45421988334188" r="2.8" fill="currentColor"/><text transform="translate(-160.2594944218015 -88.35097309972635) rotate(388.86792452830196)"
+    text-anchor="end" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Bijoux</text></g><line x1="-87.74858282461356" y1="-62.961783744363004" x2="-143.81017740700557" y2="-103.18736780326158" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Luxe"><circle cx="-143.81017740700557" cy="-103.18736780326158" r="2.8" fill="currentColor"/><text transform="translate(-148.68509867503965 -106.68524467794842) rotate(395.66037735849056)"
+    text-anchor="end" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Luxe</text></g><line x1="-87.74858282461356" y1="-62.961783744363004" x2="-130.59649039038572" y2="-119.47199126872327" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Auto"><circle cx="-130.59649039038572" cy="-119.47199126872327" r="2.8" fill="currentColor"/><text transform="translate(-135.0234900646361 -123.52188927783253) rotate(402.45283018867923)"
+    text-anchor="end" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Auto</text></g></g><g color="#EAF28F" data-ex-branch="Fitness"><line x1="-6.102373423790651" y1="-10.332523341208264" x2="-54.92136081411585" y2="-92.99271007087438" stroke="currentColor" stroke-width="1.4"/>
+      <g class="ex-node"><circle cx="-54.92136081411585" cy="-92.99271007087438" r="4" fill="currentColor"/><text transform="translate(-34.0715849494978 -57.689921988412806) rotate(419.4339622641509)"
+    text-anchor="middle" y="-6" dominant-baseline="auto"
+    font-size="14" font-weight="600" fill="#171717">Fitness</text></g><line x1="-54.92136081411585" y1="-92.99271007087438" x2="-98.8804775472465" y2="-146.8048063246857" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Workout"><circle cx="-98.8804775472465" cy="-146.8048063246857" r="2.8" fill="currentColor"/><text transform="translate(-102.23235814206842 -151.7812404373869) rotate(416.0377358490566)"
+    text-anchor="end" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Workout</text></g><line x1="-54.92136081411585" y1="-92.99271007087438" x2="-80.82337501868717" y2="-157.46930510607027" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Sports activities"><circle cx="-80.82337501868717" cy="-157.46930510607027" r="2.8" fill="currentColor"/><text transform="translate(-83.56315044304945 -162.80724765203877) rotate(422.83018867924534)"
+    text-anchor="end" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Sports activities</text></g></g><g color="#B1DD8B" data-ex-branch="Les autres"><line x1="-2.818632549371804" y1="-11.664274968964929" x2="-25.36769294434624" y2="-104.97847472068436" stroke="currentColor" stroke-width="1.4"/>
+      <g class="ex-node"><circle cx="-25.36769294434624" cy="-104.97847472068436" r="4" fill="currentColor"/><text transform="translate(-15.737365067325907 -65.12553524338752) rotate(436.4150943396226)"
+    text-anchor="middle" y="-6" dominant-baseline="auto"
+    font-size="14" font-weight="600" fill="#171717">Les autres</text></g><line x1="-25.36769294434624" y1="-104.97847472068436" x2="-41.57483010323411" y2="-172.0480557922327" stroke="currentColor" stroke-width="1.4"/><g class="ex-node" data-ex-class="Les autres"><circle cx="-41.57483010323411" cy="-172.0480557922327" r="2.8" fill="currentColor"/><text transform="translate(-42.98414637792001 -177.88019327671518) rotate(436.4150943396226)"
+    text-anchor="end" y="0" dominant-baseline="middle"
+    font-size="12" font-weight="400" fill="#171717">Les autres</text></g></g><circle cx="0" cy="0" r="6" fill="currentColor"/></svg>
+      </section>
+      <p class="ex-sample">Sample amounts · $</p>
+      <div class="ex-charts"><figure class="ex-amount" data-ex-chart="doughnut">
+    <figcaption><strong>Expenditure</strong><span>$3,454.00</span></figcaption>
+    <svg viewBox="-228 -180 456 360" role="img" aria-label="Expenditure: Food $521.00, Groceries $250.00, Shopping $224.00, Finance $1,600.00, Commute $71.00, Utilities $127.00, Travel $318.00, Healthcare $92.00, Entertainment $132.00, High-end $0.00, Fitness $101.00, Les autres $18.00">
+      <path d="M 0.000 -160.000 A 160 160 0 0 1 129.937 -93.361 L 87.058 -62.552 A 107.2 107.2 0 0 0 0.000 -107.200 Z" fill="#52D6FC"><title>Food · $521.00</title></path><path d="M 129.937 -93.361 A 160 160 0 0 1 157.740 -26.796 L 105.686 -17.953 A 107.2 107.2 0 0 0 87.058 -62.552 Z" fill="#74A7FF"><title>Groceries · $250.00</title></path><path d="M 157.740 -26.796 A 160 160 0 0 1 155.444 37.910 L 104.147 25.400 A 107.2 107.2 0 0 0 105.686 -17.953 Z" fill="#864FFE"><title>Shopping · $224.00</title></path><path d="M 155.444 37.910 A 160 160 0 0 1 -159.995 -1.310 L -107.196 -0.878 A 107.2 107.2 0 0 0 104.147 25.400 Z" fill="#D357FE"><title>Finance · $1,600.00</title></path><path d="M -159.995 -1.310 A 160 160 0 0 1 -158.493 -21.906 L -106.191 -14.677 A 107.2 107.2 0 0 0 -107.196 -0.878 Z" fill="#EE719E"><title>Commute · $71.00</title></path><path d="M -158.493 -21.906 A 160 160 0 0 1 -149.267 -57.615 L -100.009 -38.602 A 107.2 107.2 0 0 0 -106.191 -14.677 Z" fill="#FF8C82"><title>Utilities · $127.00</title></path><path d="M -149.267 -57.615 A 160 160 0 0 1 -93.480 -129.852 L -62.631 -87.001 A 107.2 107.2 0 0 0 -100.009 -38.602 Z" fill="#FFA57D"><title>Travel · $318.00</title></path><path d="M -93.480 -129.852 A 160 160 0 0 1 -70.543 -143.609 L -47.264 -96.218 A 107.2 107.2 0 0 0 -62.631 -87.001 Z" fill="#FFC777"><title>Healthcare · $92.00</title></path><path d="M -70.543 -143.609 A 160 160 0 0 1 -34.366 -156.266 L -23.025 -104.698 A 107.2 107.2 0 0 0 -47.264 -96.218 Z" fill="#FFD977"><title>Entertainment · $132.00</title></path><path d="M -34.366 -156.266 A 160 160 0 0 1 -5.238 -159.914 L -3.510 -107.143 A 107.2 107.2 0 0 0 -23.025 -104.698 Z" fill="#EAF28F"><title>Fitness · $101.00</title></path><path d="M -5.238 -159.914 A 160 160 0 0 1 -0.000 -160.000 L -0.000 -107.200 A 107.2 107.2 0 0 0 -3.510 -107.143 Z" fill="#B1DD8B"><title>Les autres · $18.00</title></path><polyline points="-2.6193927772182386,-159.978557255273 -6.619392777218239,-160 -13.619392777218238,-160" fill="none" stroke="#888" stroke-width=".65"/>
+        <text x="-15.619392777218238" y="-161" text-anchor="end">Les autres<tspan x="-15.619392777218238" dy="10">0.5%</tspan></text><polyline points="-19.885824525864727,-158.75942171388292 -77.72923436466705,-142 -84.72923436466705,-142" fill="none" stroke="#888" stroke-width=".65"/>
+        <text x="-86.72923436466705" y="-143" text-anchor="end">Fitness<tspan x="-86.72923436466705" dy="10">2.9%</tspan></text><polyline points="-52.83483824721433,-151.0247657418832 -105.11379727811631,-124 -112.11379727811631,-124" fill="none" stroke="#888" stroke-width=".65"/>
+        <text x="-114.11379727811631" y="-125" text-anchor="end">Entertainment<tspan x="-114.11379727811631" dy="10">3.8%</tspan></text><polyline points="-82.29934323283358,-137.21085271742993 -123.84990613262907,-106 -130.8499061326291,-106" fill="none" stroke="#888" stroke-width=".65"/>
+        <text x="-132.8499061326291" y="-107" text-anchor="end">Healthcare<tspan x="-132.8499061326291" dy="10">2.7%</tspan></text><polyline points="-126.63323256218777,-97.79583023243305 -137.62634470792054,-88 -144.62634470792054,-88" fill="none" stroke="#888" stroke-width=".65"/>
+        <text x="-146.62634470792054" y="-89" text-anchor="end">Travel<tspan x="-146.62634470792054" dy="10">9.2%</tspan></text><polyline points="-154.91232328949093,-40.0271419545819 -158.91232328949093,-41.77832941509486 -165.91232328949093,-41.77832941509486" fill="none" stroke="#888" stroke-width=".65"/>
+        <text x="-167.91232328949093" y="-42.77832941509486" text-anchor="end">Utilities<tspan x="-167.91232328949093" dy="10">3.7%</tspan></text><polyline points="-159.57661700318027,-11.631994920060578 -163.57661700318027,-12.140894697813227 -170.57661700318027,-12.140894697813227" fill="none" stroke="#888" stroke-width=".65"/>
+        <text x="-172.57661700318027" y="-13.140894697813227" text-anchor="end">Commute<tspan x="-172.57661700318027" dy="10">2.1%</tspan></text><polyline points="-19.74141636852026,158.77744323349185 -23.74141636852026,165.7239563749571 -30.74141636852026,165.7239563749571" fill="none" stroke="#888" stroke-width=".65"/>
+        <text x="-32.74141636852026" y="164.7239563749571" text-anchor="end">Finance<tspan x="-32.74141636852026" dy="10">46.3%</tspan></text><polyline points="73.01426021748938,-142.36894958133513 77.01426021748938,-148.59759112551853 84.01426021748938,-148.59759112551853" fill="none" stroke="#888" stroke-width=".65"/>
+        <text x="86.01426021748938" y="-149.59759112551853" text-anchor="start">Food<tspan x="86.01426021748938" dy="10">15.1%</tspan></text><polyline points="147.63908296972093,-61.66604559933981 151.63908296972093,-64.36393509431093 158.63908296972093,-64.36393509431093" fill="none" stroke="#888" stroke-width=".65"/>
+        <text x="160.63908296972093" y="-65.36393509431093" text-anchor="start">Groceries<tspan x="160.63908296972093" dy="10">7.2%</tspan></text><polyline points="159.89934653268276,5.674414368111854 163.89934653268276,5.922669996716748 170.89934653268276,5.922669996716748" fill="none" stroke="#888" stroke-width=".65"/>
+        <text x="172.89934653268276" y="4.922669996716748" text-anchor="start">Shopping<tspan x="172.89934653268276" dy="10">6.5%</tspan></text></svg>
+  </figure><figure class="ex-amount" data-ex-chart="pie">
+    <figcaption><strong>Dining</strong><span>$470.00</span></figcaption>
+    <svg viewBox="-228 -180 456 360" role="img" aria-label="Dining: Snack $18.00, Western fast food $56.00, Chinese fast food $48.00, Healthy light meal $72.00, Casual dining $96.00, Boutique $52.00, Fine dining $128.00">
+      <path d="M 0.000 -98.880 A 98.88 98.88 0 0 1 23.565 -96.031 L 0 0 Z" fill="#FFF056"><title>Snack · $18.00</title></path><path d="M 23.565 -96.031 A 98.88 98.88 0 0 1 82.626 -54.315 L 0 0 Z" fill="#61D836"><title>Western fast food · $56.00</title></path><path d="M 82.626 -54.315 A 98.88 98.88 0 0 1 98.701 5.945 L 0 0 Z" fill="#929292"><title>Chinese fast food · $48.00</title></path><path d="M 98.701 5.945 A 98.88 98.88 0 0 1 51.524 84.395 L 0 0 Z" fill="#F8BA00"><title>Healthy light meal · $72.00</title></path><path d="M 51.524 84.395 A 98.88 98.88 0 0 1 -66.327 73.335 L 0 0 Z" fill="#FF2600"><title>Casual dining · $96.00</title></path><path d="M -66.327 73.335 A 98.88 98.88 0 0 1 -97.907 13.834 L 0 0 Z" fill="#D41876"><title>Boutique · $52.00</title></path><path d="M -97.907 13.834 A 98.88 98.88 0 0 1 -0.000 -98.880 L 0 0 Z" fill="#01C7FC"><title>Fine dining · $128.00</title></path><text x="37.07965601010027" y="-52.49751512379071" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="10">12%</text><text x="62.10047803032143" y="-16.565645547504783" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="10">10%</text><text x="55.07956043992835" y="33.122983044168585" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="10">15%</text><text x="-6.005757882449587" y="63.99078727643061" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="10">20%</text><text x="-56.77120197074949" y="30.131721006214853" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="10">11%</text><text x="-48.52234908193034" y="-42.148210206025276" text-anchor="middle" dominant-baseline="middle" fill="white" font-size="10">27%</text><polyline points="-74.64976781835436,-64.84340031696196 -78.64976781835436,-69.43385139118055 -85.64976781835436,-69.43385139118055" fill="none" stroke="#888" stroke-width=".65"/>
+        <text x="-87.64976781835436" y="-70.43385139118055" text-anchor="end">Fine dining</text><polyline points="-87.34031072422998,46.35649385571516 -91.34031072422998,49.638203574465216 -98.34031072422998,49.638203574465216" fill="none" stroke="#888" stroke-width=".65"/>
+        <text x="-100.34031072422998" y="48.638203574465216" text-anchor="end">Boutique</text><polyline points="-9.239627511460903,98.44736504066248 -13.239627511460903,105.41673756579029 -20.239627511460903,105.41673756579029" fill="none" stroke="#888" stroke-width=".65"/>
+        <text x="-22.239627511460903" y="104.41673756579029" text-anchor="end">Casual dining</text><polyline points="11.868194705690684,-98.1651687434388 15.868194705690684,-105.11456377988775 22.868194705690684,-105.11456377988775" fill="none" stroke="#888" stroke-width=".65"/>
+        <text x="24.868194705690684" y="-106.11456377988775" text-anchor="start">Snack</text><polyline points="57.0456246309235,-80.76540788275494 61.0456246309235,-86.48302373206 68.0456246309235,-86.48302373206" fill="none" stroke="#888" stroke-width=".65"/>
+        <text x="70.0456246309235" y="-87.48302373206" text-anchor="start">Western<tspan x="70.0456246309235" dy="10">fast food</tspan></text><polyline points="95.53919696972528,-25.48560853462274 99.53919696972528,-27.28980816793948 106.53919696972528,-27.28980816793948" fill="none" stroke="#888" stroke-width=".65"/>
+        <text x="108.53919696972528" y="-28.28980816793948" text-anchor="start">Chinese<tspan x="108.53919696972528" dy="10">fast food</tspan></text><polyline points="84.73778529219746,50.95843545256705 88.73778529219746,54.5659298717415 95.73778529219746,54.5659298717415" fill="none" stroke="#888" stroke-width=".65"/>
+        <text x="97.73778529219746" y="53.5659298717415" text-anchor="start">Healthy<tspan x="97.73778529219746" dy="10">light meal</tspan></text></svg>
+  </figure></div>
+    </div>
+  </section>
+    </div>
+
+    <section class="project-philosophy auvren-surface auvren-band-tinted" id="philosophy" aria-labelledby="philosophy-title">
+    <div class="project-philosophy-inner">
+      <h2 id="philosophy-title">My Insight</h2>
+      <p>A lot of the software we use every day could work better. Managing personal credentials, bills, and everyday expenses matters, yet people still keep track of what they spend by hand. With Auvren, I want to automate as much of that work as possible and make it accessible to any agent a person chooses to authorize. I think credential and expense management get overlooked because they don’t look especially profitable. I’ve never chosen what to build based on what it might earn. I care about whether a tool can genuinely help people in their daily lives. That’s the kind of project I want to keep building.</p>
+      <p>Android is highly customizable, so a custom build can integrate with payment services at the system level and send transaction details directly to an expense tracker. I’ve built a comprehensive expense tracker and spending rating system, but unfortunately I can’t automatically log every payment on iOS. For now, the tracker is an experimental feature mainly for my own use.</p>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer auvren-footer">
+    <a class="brand" href="/">Homepage</a>
+    <div class="auvren-footer-links">
+      <a class="nav-link" href="/projects/logos/">Logos <span aria-hidden="true">↗</span></a>
+      <a class="nav-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>

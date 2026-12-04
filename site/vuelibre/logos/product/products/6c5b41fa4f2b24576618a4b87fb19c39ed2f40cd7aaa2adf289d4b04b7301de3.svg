@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.0","generatedAt":"2026-11-11T14:26:53.423Z","generationId":"26b12a91ff32d51fb286b72bbbb91f1d4880dc45c65a7d486820d9ecc24f53c1","method":"native-contained-svg-1","optionsSha256":"ef8eb2b40a874f43816daabc841dc12c59947ef506bb57f9044d792c585ee223","protocol":"workspace-svg-only-v1","rankId":840,"sourceId":"808ed74f7987ddb908a70dcc90ce303cffc76ae05f2069be2ed9edc60d5c707e","sourceSha256":"75bc8afe55c24fb0ffbd85744e8acb3ea328ebd24f531210a9954646891ada1b","sourceSlot":"variant.contained","surface":"circle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(64 0 0 64 0 0)"><svg x="0" y="0" width="16" height="16" viewBox="0 0 16 16" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+<g id="contained-bg-kontur-16">
+<g id="contained-bg-Base">
+<rect id="contained-bg-Rectangle Rounded" width="16" height="16" fill="#222222" />
+</g>
+<g id="contained-bg-K">
+
+</g>
+</g>
+</svg></g><g transform="matrix(56.304559271 0 0 56.304559271 77.796456714 62.204257763)"><svg x="0" y="0" width="16" height="16" viewBox="0 0 16 16" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+<g id="contained-fg-kontur-16">
+<g id="contained-fg-Base">
+
+</g>
+<g id="contained-fg-K">
+<path id="contained-fg-K custom" d="M4.2315 4.88571H2.57578L3.87566 3L6.01413 3.00009V6.986H7.59096L10.5898 3.00009H12.6929L9.09788 7.73231L12.8497 13H10.7466L7.57697 8.53503H6.01413V13H4.2315V4.88571Z" fill="white" />
+</g>
+</g>
+</svg></g></g></svg>

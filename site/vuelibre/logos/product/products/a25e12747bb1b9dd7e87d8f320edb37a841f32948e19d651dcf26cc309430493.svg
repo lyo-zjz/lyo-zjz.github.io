@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"1cf4b7130fac3a7323f0c38d97c31d8a5c1d9f193e8e4763e60ebdc3b039133c","sourceSha256":"8b50b9522355e968db88420ce16a3b3af31443362942b9dd06c6a6832f4d56fb","sourcePngSha256":"f30685a77de34aa930eb04688e9d0b1354eb4418901019fb59566de3fa5fe3b7","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(12.97019946 0 0 12.97019946 53.261524475 81.663536818)"><svg x="0" y="0" width="66" height="60.16" viewBox="0 0 66 60.16" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><style type="text/css">
+	.st0{fill:#CC4102;}
+</style><g>
+	
+		<rect x="46.82" y="38.81" transform="matrix(1 -2.736260e-03 2.736260e-03 1 -0.1224 0.1322)" class="st0" width="2.86" height="11.96" />
+	
+		<rect x="40.23" y="38.83" transform="matrix(1 -2.744768e-03 2.744768e-03 1 -0.1228 0.1145)" class="st0" width="2.85" height="11.96" />
+	<path class="st0" d="M48.29,32.79H21.13c-0.28,0-0.5,0.22-0.5,0.5s0.22,0.5,0.5,0.5h27.16c0.28,0,0.5-0.22,0.5-0.5   S48.56,32.79,48.29,32.79z" />
+	<path class="st0" d="M14.89,52.52l0.51,0c-0.03-0.1-0.06-0.2-0.06-0.31l0-0.03c0-0.72,0.58-1.31,1.3-1.31l0.2,0L16.8,38.9l-0.15,0   c-0.72,0-1.31-0.58-1.31-1.3l-0.01-3.33c0-0.72,0.58-1.31,1.3-1.31l0.47,0l16.75-11.13L33.81,9.88c0-0.41,0.26-0.75,0.57-0.75   l0.45,0c0.28,0,0.5,0.26,0.56,0.6l3.71,1.38l3.97,1.48l-3.96,1.49l-3.68,1.39l0.02,6.34l17.54,11.04l0.61,0   c0.72,0,1.31,0.58,1.31,1.3l0.01,3.33c0,0.72-0.58,1.31-1.3,1.31l-0.23,0l0.04,11.96l0.18,0c0.72,0,1.31,0.58,1.31,1.3l0,0.03   c0,0.11-0.04,0.21-0.06,0.32l0.49,0c0.56,0,1.02,0.35,1.22,0.84c4.94-5.23,7.98-12.28,7.98-20.04c0-16.12-13.06-29.18-29.18-29.18   c-16.12,0-29.18,13.06-29.18,29.18c0,7.63,2.93,14.57,7.72,19.77C14.16,52.7,14.5,52.52,14.89,52.52z" />
+	
+		<rect x="20.35" y="38.89" transform="matrix(1 -2.733135e-03 2.733135e-03 1 -0.1225 0.0598)" class="st0" width="2.95" height="11.96" />
+	
+		<rect x="27.04" y="38.87" transform="matrix(1 -2.744768e-03 2.744768e-03 1 -0.123 0.0783)" class="st0" width="2.85" height="11.96" />
+	
+		<rect x="33.64" y="38.85" transform="matrix(1 -2.744768e-03 2.744768e-03 1 -0.1229 0.0964)" class="st0" width="2.85" height="11.96" />
+</g></svg></g></g></svg>

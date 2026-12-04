@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"77b067677068e63744618d08cbac147d961542af17bdc9ead67234cd3dc981b2","sourceSha256":"72333681bba23ec5da4bb930d8c73e7d4df2373375f311bf4b0664850eb3a7f4","acceptedPngSha256":"0bfbc7891885d348dc4323f849c6ce688a388e16913146136d8008255633483f","manufactureRunId":"08a295f8ff7c098a0634dcb094f2f1d3dd4fd913c0531de79f8a65d68c1fed2a","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(10.584927839 0 0 10.584927839 219.909703429 131.192600313)"><svg x="-11.260000238" y="-5.760000238" width="83.52" height="83.52" viewBox="-11.260000238 -5.760000238 83.52 83.52" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient x1="28.1955124%" y1="55.8038589%" x2="77.5086329%" y2="29.4493358%" id="fg-linearGradient-1">
+            <stop stop-color="#FF8000" offset="0%" />
+            <stop stop-color="#FF6400" offset="100%" />
+        </linearGradient>
+        <linearGradient x1="18.2549194%" y1="32.1265847%" x2="96.4207553%" y2="71.9157027%" id="fg-linearGradient-2">
+            <stop stop-color="#00C1FF" offset="0%" />
+            <stop stop-color="#09B2FF" offset="39.7530163%" />
+            <stop stop-color="#2C78FF" offset="100%" />
+        </linearGradient>
+    </defs>
+    <g id="fg-左上角" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="fg-编组-3备份" transform="translate(-0, 0)">
+            <g id="fg-编组" transform="translate(76.2684, 3.8948)" fill="#FFFFFF">
+                
+            </g>
+            <g id="fg-icon/这就是街舞备份" fill-rule="nonzero">
+                <g id="fg-Group">
+                    <path d="M21.0937069,34.6649495 L23.392,35.9999495 L51.6000007,52.3910911 L21.1541299,70.0953337 C14.4083441,74.015598 5.78419185,71.6908538 1.89134535,64.8975567 C-2.00150115,58.1042595 0.306984046,49.4193663 7.05276981,45.499102 L21.0544784,37.3590502 C21.5170507,37.085324 21.8275398,36.5791591 21.8275398,36 C21.8275398,35.4373694 21.5345198,34.9436261 21.0937069,34.6649495 Z" id="fg-形状结合" fill="url(#fg-linearGradient-1)" />
+                    <path d="M51.6000007,19.603426 L21.1541299,1.90466633 C14.4083441,-2.01559797 5.78419185,0.309146172 1.89134535,7.10244334 C-2.00150115,13.8957405 0.306984046,22.5806337 7.05276981,26.500898 L23.3972806,36.0027414 L51.6000007,52.396574 L51.6000007,52.396574 C64.1333331,45.109817 64.1333331,26.890183 51.6000007,19.603426 L51.6000007,19.603426 Z" id="fg-Path" fill="url(#fg-linearGradient-2)" />
+                </g>
+            </g>
+        </g>
+    </g>
+</svg></g></g></svg>

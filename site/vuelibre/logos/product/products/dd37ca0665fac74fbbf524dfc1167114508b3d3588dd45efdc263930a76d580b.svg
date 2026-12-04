@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"7d449416d29bda7f05b0adc44eda1d0cc88391228fe93f1e0ec24f2528297449","sourceSha256":"df60bcf6d4886e75750ace35653e3d6b9963931c4e8f9d5210c799db0dcd303b","sourcePngSha256":"b0803e9cb040b347262592b42e62d2293b9ca9fabfc9257bad9cd3a0cc89d116","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(1.063514439 0 0 1.063514439 191.064581643 176.915725707)"><svg x="0" y="0" width="612" height="599.11603" viewBox="0 0 612 599.11603" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-svg6">
+  <defs id="fg-defs10" />
+  <g id="fg-g4" style="fill:#395AA9" transform="translate(0,-90)">
+    <path d="m 0,660.126 v 28.99 H 164.274 V 453.98 L 0,511.957 M 0,396 164.274,338.02 V 189.854 L 0,251.053 M 447.726,234.947 V 90 l -164.274,57.98 v 264.125 l -61.2,19.327 V 579.6 l 61.2,-22.547 V 689.116 H 447.726 V 499.073 L 612,441.095 V 296.147 l -164.274,57.98 M 164.274,511.958 Z" id="fg-path2" />
+  </g>
+</svg></g></g></svg>

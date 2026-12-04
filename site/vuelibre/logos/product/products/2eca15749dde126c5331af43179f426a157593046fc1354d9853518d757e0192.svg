@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"79325e839633815416edb3701ebe6fccfb07c1a5926f37ca9904342fb2e7299f","sourceSha256":"7aeec14de1b03f4da3973bde2c517ebd1367ee5a7c41c601cb00c52d1626eb9f","acceptedPngSha256":"850ea1056a9786ec6d1231fbb6bb66468494f2f063f9c651d3ea39db5ea999d1","manufactureRunId":"31f34e16c5ca5a4d713aa365f9554e34720287d422eb8b51448a8a90bb028070"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(12.8 0 0 12.8 0 0)"><svg x="0" y="0" width="80" height="80" viewBox="0 0 80 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+	<rect width="80" height="80" fill="url(#bg-paint0_linear)" />
+	
+	<defs>
+		<linearGradient id="bg-paint0_linear" x1="39.9854" y1="80.0088" x2="39.9854" y2="0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#E6A70C" />
+			<stop offset="1" stop-color="#F4BB2E" />
+		</linearGradient>
+	</defs>
+</svg></g><g transform="matrix(12.064422442 0 0 12.064422442 34.371400578 10.217574257)"><svg x="0" y="0" width="80" height="80" viewBox="0 0 80 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+	<path d="M65.5104 22.587C63.5093 22.587 61.8561 24.2401 61.8561 26.3283C61.8561 27.8944 62.8132 29.2865 64.2053 29.8086L52.1114 47.645C52.1114 47.558 44.5418 34.0719 41.8445 29.1995C42.6276 28.5035 43.2367 27.4594 43.2367 26.2413C43.2367 24.1531 41.5835 22.5 39.5824 22.5C37.5812 22.5 35.9281 24.1531 35.9281 26.2413C35.9281 27.4594 36.5371 28.5905 37.4072 29.2865L27.2274 47.558L15.3074 29.8956C16.5255 29.2865 17.3956 27.9814 17.3956 26.4153C17.3956 24.3271 15.7425 22.587 13.7413 22.587C11.6531 22.587 10 24.3271 10 26.4153C10 28.1555 11.0441 29.5476 12.4362 30.0696V60H27.3144H34.71V52.6044C34.71 49.8202 36.9722 47.558 39.6694 47.558C42.3666 47.558 44.6288 49.8202 44.6288 52.6044V60H52.0244H66.9026V29.8086C68.2947 29.1995 69.1647 27.8944 69.1647 26.3283C69.1647 24.2401 67.5116 22.587 65.5104 22.587Z" fill="black" />
+	<defs>
+		<linearGradient id="fg-paint0_linear" x1="39.9854" y1="80.0088" x2="39.9854" y2="0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#E6A70C" />
+			<stop offset="1" stop-color="#F4BB2E" />
+		</linearGradient>
+	</defs>
+</svg></g></g></svg>

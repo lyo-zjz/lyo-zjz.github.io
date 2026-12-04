@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.3","generatedAt":"2026-11-17T17:34:44.579Z","generationId":"d090c0f3429c4fb102657a968c67f38e4361f8ca864ef5483d7b6f4df80eb19d","method":"native-contained-svg-1","optionsSha256":"c9a0bc2aa62ac27d0a82563fbbfc3d6f660ff481823c4ad5b5ddd6b8cb64b6d0","protocol":"workspace-svg-only-v1","rankId":5370,"sourceId":"1b8fe43a94d7469e142857f0d7ba50c618bd0119aa52896c9105110d2185cb80","sourceSha256":"72c1754b08fcd301192bc71560bbe77cc4540a7ce1b5a9e6cade0af314600a73","sourceSlot":"variant.contained","surface":"circle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(16 0 0 16 0 0)"><svg x="0" y="0" width="64" height="64" viewBox="0 0 64 64" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none"><rect x="0" y="0" width="64" height="64" fill="#88BE44" /></svg></g><g transform="matrix(14.634029851 0 0 14.634029851 48.046292985 36.419029851)"><svg x="0" y="0" width="64" height="64" viewBox="0 0 64 64" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+
+<g clip-path="url(#contained-fg-clip0_3383_1291)">
+
+<path d="M38.548 22.2724V16.3585H29.9992L32.7096 11.5722H25.913L23.1994 16.3585H11.1791V22.2724H19.8492L11.1266 37.6658L16.2727 40.5817L26.6469 22.2724H38.548Z" fill="white" />
+<path d="M38.4759 34.4567C36.5892 33.9263 34.7933 33.6452 33.1504 33.6452C27.8337 33.6452 23.1689 38.3089 23.1689 43.6245C23.1689 49.3963 27.1983 53.4267 32.97 53.4267C38.7417 53.4267 43.5465 49.0014 44.2914 43.4758C46.6287 44.8605 49.0809 46.6553 51.5112 48.8264V41.1975C49.164 39.4595 46.76 37.9666 44.392 36.7864V30.5553H51.8744V24.6392H38.4759V34.4556V34.4567ZM38.4759 42.0069C38.4759 44.9906 35.9526 47.5117 32.9689 47.5117C29.587 47.5117 29.0828 45.077 29.0828 43.6256C29.0828 41.5748 31.0975 39.5623 33.1494 39.5623C34.557 39.5623 36.3858 39.9277 38.4748 40.6823V42.0069H38.4759Z" fill="white" />
+</g>
+<defs>
+<clipPath id="contained-fg-clip0_3383_1291">
+<rect width="56" height="56" fill="white" transform="translate(3.5 4.5)" />
+</clipPath>
+</defs>
+</svg></g></g></svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"19671a8ffa1a53690e66cfb2937d1a8ac227a12d06a04d1ef16036b354fa6141","sourceSha256":"1d261ee4b80df9360f186b9b0cfc5eade2ba43b0060f0a14f46b0b8a0ed5f0fb","acceptedPngSha256":"b9946240fc9f932e4b7356c14d89eee65db0857420814c525a9e0366fb685e7d","manufactureRunId":"4b32a5aa07ad40563086d2cdf82f46233394cb42d201f489737720086d86a672","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="rgb(8.62745098%,70.58823529%,67.05882353%)"/><g transform="matrix(34.599274529 0 0 34.599274529 -4.985705286 -8.739117942)"><svg x="0" y="0" width="30" height="30" viewBox="0 0 30 30" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <filter id="fg-prefix__a" width="170%" height="170%" x="-35%" y="-35%" filterUnits="objectBoundingBox">
+            <feOffset in="SourceAlpha" result="shadowOffsetOuter1" />
+            <feGaussianBlur in="shadowOffsetOuter1" result="shadowBlurOuter1" stdDeviation="2.5" />
+            <feColorMatrix in="shadowBlurOuter1" result="shadowMatrixOuter1" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0" />
+            <feMerge>
+                <feMergeNode in="shadowMatrixOuter1" />
+                <feMergeNode in="SourceGraphic" />
+            </feMerge>
+        </filter>
+    </defs>
+    <g fill="none" fill-rule="evenodd">
+        <path fill="#29293A" d="M9.976 19.716C8.719 19.184 8.61 19.12 7 17.99l-1.652 1.676.432.414.766-.776c1.812 1.205 3.883 1.89 6.178 1.369 1.127-.277 2.183-1.371 2.385-2.521.166-.909-.054-1.763-.665-2.391C13.379 14.58 9.9 13.514 9.9 13.514s-2.547-.714-2.517-1.97c.032-.702.778-1.185 1.333-1.37 2.056-.586 4.051.522 5.692 1.644.003.002.678-.648.678-.648 1.194-1.199 3.326-1.123 4.572-1.166l2.22.035-6.55 10.84h8.294l.602-1.467c-1.154.69-4.586.754-5.937.697l6.364-10.812-8.673.009-1.244 1.184c-1.829-1.219-4.135-1.816-6.313-.95-1.085.385-2.221 1.425-2.332 2.594-.166 1.223.517 2.243 1.48 2.93 1.832 1.28 4.326 1.005 5.822 2.786.897 1.195-.168 3.093-3.416 1.866" />
+    </g>
+</svg></g></g></svg>

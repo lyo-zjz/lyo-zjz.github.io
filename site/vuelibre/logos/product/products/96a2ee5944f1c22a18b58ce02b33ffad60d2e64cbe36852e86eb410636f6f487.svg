@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"2faee58269cd4a3719511bda12b2954fb9404feec65b822933cf9aa7dd882d30","sourceSha256":"5ee5aca4ad5da67df5e51d5d6f4c3e2a455866388f0c14327be6b5e55d52cc05","acceptedPngSha256":"cff935b9d586284b8433185859ccd0f06ffee90bf428185d5d903f4bd4c75179","manufactureRunId":"0c96f2196fffee7086259e4177c6c74968b232dd185c6ffa2bbdb38966605609"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="rgb(255,244,141)"/><g transform="matrix(3.865673687 0 0 3.865673687 -51.30051503 159.837791912)"><svg x="0" y="0" width="295" height="295" viewBox="0 0 295 295" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Layer_1" data-name="Layer 1">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#fg-linear-gradient);
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9 {
+        stroke-width: 0px;
+      }
+
+      .cls-2, .cls-3 {
+        fill-rule: evenodd;
+      }
+
+      .cls-2, .cls-6 {
+        fill: #232323;
+      }
+
+      .cls-3, .cls-8 {
+        fill: #fff;
+      }
+
+      .cls-4 {
+        fill: url(#fg-linear-gradient-2);
+      }
+
+      .cls-5 {
+        fill: #1d1c1c;
+      }
+
+      .cls-7 {
+        fill: #c06;
+      }
+
+      .cls-9 {
+        fill: #fff48d;
+      }
+    </style>
+    <linearGradient id="fg-linear-gradient" x1="152.7" y1="50.16" x2="130.19" y2="22.59" gradientTransform="translate(0 296) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset=".02" stop-color="#1d1c1c" stop-opacity="0" />
+      <stop offset=".68" stop-color="#1d1c1c" />
+    </linearGradient>
+    <linearGradient id="fg-linear-gradient-2" x1="113.43" y1="44.31" x2="136.51" y2="67.12" gradientTransform="translate(0 296) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset=".02" stop-color="#1d1c1c" stop-opacity="0" />
+      <stop offset=".68" stop-color="#1d1c1c" />
+    </linearGradient>
+  </defs>
+  <g>
+    <path class="cls-8" d="M56.51,22.87v136.4c0,6.53,5.37,11.87,11.93,11.87h81.89c61.91,0,88.74-34.49,88.74-80.25S212.23,11,150.32,11h-81.89c-6.56,0-11.93,5.34-11.93,11.87Z" />
+    <path class="cls-7" d="M111.32,44.48v100.79h44.07c40.02,0,57.37-22.5,57.37-54.31s-17.36-54.07-57.37-54.07h-36.44c-4.23,0-7.63,3.44-7.63,7.6Z" />
+    <path class="cls-2" d="M79.11,160.28h71.21c50.04,0,77.65-24.63,77.65-69.33,0-25.76-10.08-69.03-77.65-69.03h-71.21c-6.32,0-11.45,5.1-11.45,11.4v115.57c0,6.29,5.13,11.4,11.45,11.4ZM71.47,33.32c0-4.21,3.4-7.6,7.63-7.6h71.21c27.55,0,73.83,8.49,73.83,65.23,0,42.26-26.24,65.53-73.83,65.53h-71.21c-4.23,0-7.63-3.38-7.63-7.6V33.32Z" />
+    <path class="cls-3" d="M133.01,76.3c-1.34-.48-2.74-.72-4.26-.72v-.06h-10.09v24.34h10.21c1.81,0,3.38-.36,4.72-.96,1.34-.66,2.45-1.5,3.33-2.58.88-1.08,1.52-2.4,1.98-3.9.41-1.5.64-3.12.64-4.92,0-2.04-.29-3.78-.82-5.28-.58-1.44-1.34-2.7-2.27-3.72-.99-.96-2.1-1.74-3.44-2.22ZM130.61,95.07c-.76.24-1.46.36-2.22.36v.06h-4.61v-15.35h3.73c1.28,0,2.33.18,3.21.54.88.36,1.57.96,2.1,1.62.53.66.93,1.56,1.17,2.52.23.96.35,2.1.35,3.3,0,1.38-.18,2.46-.52,3.42-.35.96-.82,1.68-1.34,2.28-.53.6-1.17,1.02-1.87,1.26Z" />
+    <path class="cls-8" d="M160.6,75.59v4.5h-12.49v5.22h11.49v4.14h-11.49v5.94h12.78v4.5h-17.97v-24.34h17.68v.06Z" />
+    <path class="cls-3" d="M187.32,99.93l-8.87-24.34h-5.43l-8.93,24.34h5.25l1.87-5.4h8.87l1.81,5.4h5.43ZM175.77,81.58l2.98,8.93h-6.13l3.09-8.93h.06Z" />
+    <path class="cls-8" d="M195.78,75.58v19.85h11.55v4.5h-16.74v-24.34h5.19Z" />
+    <path class="cls-6" d="M90.84,100.29c6.32,0,11.44-5.12,11.44-11.45s-5.12-11.45-11.44-11.45-11.44,5.12-11.44,11.45,5.12,11.45,11.44,11.45Z" />
+    <path class="cls-6" d="M97.65,146.08c-8.86,0-15.96-7.65-15.96-17.05v-13.31c0-4.7,3.55-8.56,8.01-8.56s8.01,3.8,8.01,8.56v30.36h-.06Z" />
+  </g>
+  
+  
+</svg></g></g></svg>

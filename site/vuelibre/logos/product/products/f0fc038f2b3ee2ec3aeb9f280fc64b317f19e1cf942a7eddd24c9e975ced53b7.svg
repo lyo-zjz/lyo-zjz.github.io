@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"1d68e4a050fa94cd24d9af5b9dac75ad903ec0be2f315d3e2574855c87158eb5","sourceSha256":"304351ac9d3e894aae0aa14e84877766efdd24046d6d2fef02a16d1ca1900221","acceptedPngSha256":"c4488253d6f6af8c9618cd001f13b935fb7e9d587b07346c320d02502468380f","manufactureRunId":"1a12ab2a84931a988a92673585761f0c2299891ce46208830ddb0b612166987d","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(8.533333333 0 0 8.533333333 0 0)"><svg x="0" y="0" width="120" height="120" viewBox="0 0 120 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="bg-eYeSm2sJj0z1" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" project-id="d4ea1bd6d1214f8082fd788af50b40c3" export-id="38a932836985491eaf23144b4bd14760" cached="false"><rect width="120" height="60" rx="0" ry="0" fill="#333" /><rect x="0" y="60" width="120" height="60" fill="#fff" /></svg></g><g transform="matrix(6.758739842 0 0 6.758739842 105.090099507 111.331828502)"><svg x="0" y="0" width="120" height="120" viewBox="0 0 120 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <defs />
+    <g transform="matrix(1.3 0 0 1 36.17805 50.756725)">
+        <g>
+            <path fill="#ffffff" stroke="none" d="M 14.033203 0 L 14.033203 -35.683594 L 1.2890625 -35.683594 L 1.2890625 -42.94922 L 35.41992 -42.94922 L 35.41992 -35.683594 L 22.705078 -35.683594 L 22.705078 0 L 14.033203 0 Z" />
+        </g>
+    </g>
+    <g transform="matrix(1.3 0 0 1 33.988224 110.89795)">
+        <g>
+            <path fill="#333333" stroke="none" d="M 4.3652344 0 L 4.3652344 -42.94922 L 36.210938 -42.94922 L 36.210938 -35.683594 L 13.037109 -35.683594 L 13.037109 -26.16211 L 34.59961 -26.16211 L 34.59961 -18.925781 L 13.037109 -18.925781 L 13.037109 -7.236328 L 37.03125 -7.236328 L 37.03125 0 L 4.3652344 0 Z" />
+        </g>
+    </g>
+</svg></g></g></svg>

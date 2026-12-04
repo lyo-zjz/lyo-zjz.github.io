@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"f4db7ede87f1862d6f99828b1eae37e2addea37368162f315f8d8e0169ca7201","sourceSha256":"d1948b53eab81e3a12a910ef5299767cc2dba13b85fdb0ed15dc09d615d01e14","sourcePngSha256":"13b94228804c740095e6602c38c84c213daf1d622b00ba460a9b078b800477e0","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="rgb(190,255,150)"/><g transform="matrix(4.024243031 0 0 4.024243031 295.696937091 84.424177971)"><svg x="-49.1865" y="3.3135" width="205.873" height="205.873" viewBox="-49.1865 3.3135 205.873 205.873" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><g id="fg-Group_417" data-name="Group 417" transform="translate(-385 -447)">
+    
+    <g id="fg-Group_408" data-name="Group 408" transform="translate(235 297)">
+      <path id="fg-Path_422" data-name="Path 422" d="M87.5,80h-25V51.25a8.75,8.75,0,0,0-17.5,0v110a8.75,8.75,0,0,0,17.5,0V122.5H55v-25H87.5v63.75a33.75,33.75,0,0,1-67.5,0v-110a33.75,33.75,0,0,1,67.5,0Z" transform="translate(150 150)" />
+      
+      
+      
+      
+      
+      
+      
+      
+    </g>
+  </g>
+</svg></g></g></svg>

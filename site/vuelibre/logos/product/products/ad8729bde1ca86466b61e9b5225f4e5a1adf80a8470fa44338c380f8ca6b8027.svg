@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.0","generatedAt":"2026-11-09T10:50:15.639Z","generationId":"6fb4376f4218240aff8b7de75c164a127b4e85a3e96bf93f98662660441a5716","method":"native-pictorial-svg-1","optionsSha256":"1d87a03246639f8692584e17fe5c0fab9d04c6a77cef55185d80a371d43a5316","protocol":"workspace-svg-only-v1","rankId":198,"sourceId":"c0af2736735af5b7f8a5d8ce302df4fb3748d8f3264831159679e7346394d9cd","sourceSha256":"4bde9a5f2253655b939847e8df0434bb718bd979922e2f13008a4ffe750c361d","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(19.190636957 0 0 19.190636957 44.840395003 71.194224294)"><svg x="0" y="0" width="48" height="48" viewBox="0 0 48 48" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+<g clip-path="url(#native-fit-clip0_459_65346)">
+<g clip-path="url(#native-fit-clip1_459_65346)">
+<path d="M41.3175 36.5672L25.4402 4.81262C25.1276 4.12502 24.8151 4 24.44 4C24.1275 4 23.7524 4.12502 23.3774 4.75011C21.127 8.31312 20.1269 12.4387 20.1269 16.7518C20.1269 22.7527 23.1898 28.3785 27.6905 37.4423C28.1906 38.4425 28.5656 38.63 29.4407 38.63H40.4423C41.2549 38.63 41.6925 38.3175 41.6925 37.6924C41.6925 37.3798 41.63 37.1923 41.3175 36.5672ZM18.2516 21.565C17.0014 19.6898 16.6264 19.5647 16.3138 19.5647C16.0013 19.5647 15.8138 19.6898 15.2512 20.8149L7.31255 36.6922C7.06251 37.1923 7 37.3798 7 37.6299C7 38.1299 7.43756 38.63 8.3752 38.63H19.5643C20.3144 38.63 20.877 38.0049 21.1895 36.8172C21.5646 35.317 21.6896 34.0043 21.6896 32.4416C21.6896 28.066 19.7518 23.8154 18.2516 21.565Z" fill="#1868DB" />
+</g>
+</g>
+<defs>
+<clipPath id="native-fit-clip0_459_65346">
+<rect width="48" height="48" fill="white" />
+</clipPath>
+<clipPath id="native-fit-clip1_459_65346">
+<rect width="34.6925" height="34.63" fill="white" transform="translate(7 4)" />
+</clipPath>
+</defs>
+</svg></g></g></svg>

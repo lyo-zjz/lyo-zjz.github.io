@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"48b6e95cbdc639167cab6785a4cd8df6159423bbb78f2d9c2b8d9d6b8ec61f3a","sourceSha256":"8201fbd292c53faa31fb020f07a6ff65c47c5fddf039bdab2a359b94de3d28bc","sourcePngSha256":"e59280dad8fe348755fa739e73179d5d4d46535d56d52a5672497eaff5b9103d","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(0.948571239 0 0 0.948571239 301.676044864 91.462903213)"><svg x="-63.849643555" y="-63.849643555" width="570.099281006" height="925.819831543" viewBox="-63.849643555 -63.849643555 570.099281006 925.819831543" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Layer_1" style="enable-background:new 0 0 4063 809.4;">
+    <style type="text/css"> 	.st0{fill:#EF3737;} 	.st1{fill:#19181C;} </style>
+    <g>
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <path class="st0" d="M349.1,332.9c81.9,94.9-137.5,194.8-17.2,309.5c-9.7-25.2,20.9-60.3,45.7-101.8 &#09;&#09;C419.2,471,447.2,394.2,349.1,332.9z" />
+        <path class="st0" d="M197.4,0c60,165.9-316.7,286.5-104.8,523.8C24.8,353.8,346.2,220.3,197.4,0z" />
+        <path class="st0" d="M259.3,138.4c109.8,156.1-298.4,310.3-42.7,528.7C141.2,505,492,310.2,259.3,138.4z" />
+        <path class="st1" d="M442.4,703.6H0C201.3,898.3,431.9,737.3,442.4,703.6z" />
+    </g>
+</svg></g></g></svg>

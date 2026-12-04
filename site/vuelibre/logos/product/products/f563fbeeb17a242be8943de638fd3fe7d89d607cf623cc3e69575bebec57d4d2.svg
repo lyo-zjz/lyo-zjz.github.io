@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"a45342666a21c5021c8a1baf4fe0400d4d84f9c3a96dee8f6028fb046d58ceaa","sourceSha256":"9d2dbd7d81c6006fff3c55a51895aee0cb61d9ca635ffa700115428a2af0b56a","sourcePngSha256":"5750a621a9f6c22790409e9fd68c6b3ebd734572a95b81f0aea16d60e71aa6fd","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(1 0 0 1 0 0)"><svg x="0" y="0" width="1024" height="1024" viewBox="0 0 1024 1024" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="bg-delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z" /></clipPath></defs><g transform="matrix(3.413333333 0 0 3.413333333 0 0)"><svg x="0" y="0" width="300" height="300" viewBox="0 0 300 300" preserveAspectRatio="none" fill="none">
+<rect width="300" height="300" fill="url(#bg-native-bg-paint0_linear_23_1921)" />
+<defs>
+<linearGradient id="bg-native-bg-paint0_linear_23_1921" x1="17.0024" y1="3.86658e-07" x2="330.49" y2="435.497" gradientUnits="userSpaceOnUse">
+<stop offset="0.142546" stop-color="#28FFF2" />
+<stop offset="0.789429" stop-color="#4B52FF" />
+</linearGradient>
+</defs>
+</svg></g></svg></g><g transform="matrix(1.001544832 0 0 1.001544832 -0.291726565 -0.290181732)"><svg x="0" y="0" width="1024" height="1024" viewBox="0 0 1024 1024" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="fg-delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z" /></clipPath></defs><g transform="matrix(3.323875945 0 0 3.323875945 13.918608226 12.918608226)"><svg x="0" y="0" width="300" height="300" viewBox="0 0 300 300" preserveAspectRatio="none" fill="none">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M250.624 69.2479L199.901 55.6642L191.719 92.4607L207.313 96.6441L179.051 211.331H147.435L152.702 232.385H210.069L250.624 69.2479ZM145.146 211.329L137.271 157.844L123.177 211.271L94.11 203.473L122.394 88.695L156.286 88.695L164.142 142.182L178.244 88.8455L188.289 91.5405L182.415 65.1213H118.775L108.296 112.254L99.6962 72.5867L49.375 86.3997L85.9549 244.336H136.89L145.146 211.329Z" fill="black" />
+<defs>
+<linearGradient id="fg-fg-paint0_linear_23_1921" x1="17.0024" y1="3.86658e-07" x2="330.49" y2="435.497" gradientUnits="userSpaceOnUse">
+<stop offset="0.142546" stop-color="#28FFF2" />
+<stop offset="0.789429" stop-color="#4B52FF" />
+</linearGradient>
+</defs>
+</svg></g></svg></g></g></svg>

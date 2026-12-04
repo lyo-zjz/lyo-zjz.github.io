@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"52651449ca53b3d8961d1f75de0bced78dc6c6f0f749794ee4633f21e8a1c9c0","sourceSha256":"e185feada35f3cbbd09ba41e8fb48c8fc6b427e2fcfd15053ff92304567cf660","sourcePngSha256":"4361dff3d8c7619446b48b06744c70a05a2fd8e00d8c2a7aaf9ff4ae7f4a10a8","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(17.469277193 0 0 17.469277193 148.614956071 173.155468352)"><svg x="-1.17" y="-3.92" width="44" height="44" viewBox="-1.17 -3.92 44 44" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-svg8">
+  <defs id="fg-defs2">
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath21790">
+      <path d="m 71.657,698.383 h 265.308 v 50.314 H 71.657 Z" id="fg-path21788" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath26815">
+      <path d="m 28.346,29.055 h 152.07 V 60.818 H 28.346 Z" id="fg-path26813" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath26799">
+      <path d="M 28.346,29.055 H 180.413 V 60.818 H 28.346 Z" id="fg-path26797" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath26783">
+      <path d="m 28.346,29.055 h 152.07 V 60.818 H 28.346 Z" id="fg-path26781" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath28457">
+      <path d="M 0,0 H 595.276 V 841.89 H 0 Z" id="fg-path28455" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath28413">
+      <path d="M 0,0 H 595.276 V 841.89 H 0 Z" id="fg-path28411" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath54499">
+      <path d="M 0,0 H 419.517 V 595.275 H 0 Z" id="fg-path54497" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath54479">
+      <path d="M 0,0 H 419.517 V 595.275 H 0 Z" id="fg-path54477" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath54459">
+      <path d="M 0,0 H 419.517 V 595.275 H 0 Z" id="fg-path54457" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath54439">
+      <path d="M 0,0 H 419.517 V 595.275 H 0 Z" id="fg-path54437" />
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="fg-clipPath54363">
+      <path d="M 0,0 H 419.517 V 595.275 H 0 Z" id="fg-path54361" />
+    </clipPath>
+  </defs>
+  <g id="fg-layer1" transform="translate(-80.265008,964.73351)">
+    <path d="M 113.62283,-928.57509 H 88.427754 c -2.924375,0 -5.295031,-2.47682 -5.295031,-5.53223 v -18.18146 h -2.534936 c -0.18377,0 -0.332779,-0.1556 -0.332779,-0.3476 v -1.39077 c 0,-0.192 0.148957,-0.3476 0.332779,-0.3476 h 2.534936 v -2.90407 c 0,-0.192 0.149009,-0.3476 0.332778,-0.3476 h 35.119569 c 0.18388,0 0.33278,0.1556 0.33278,0.3476 v 2.90407 h 2.67364 c 0.18372,0 0.33278,0.1556 0.33278,0.3476 v 1.39077 c 0,0.192 -0.14901,0.3476 -0.33278,0.3476 h -2.67364 v 18.18146 c 0,3.05541 -2.37069,5.53223 -5.29502,5.53223" id="fg-path11416" style="vector-effect:none;fill:#26b7c5;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.09571028;stroke-linecap:square;stroke-linejoin:bevel" />
+    <path d="m 97.365771,-964.73351 c -0.183769,0 -0.332779,0.15561 -0.332779,0.3476 v 1.39072 c 0,0.192 0.14901,0.3476 0.332779,0.3476 h 1.331073 c 0.551355,0 0.998404,0.46681 0.998404,1.04302 v 0.52799 H 83.389493 c -0.183769,0 -0.332778,0.1556 -0.332778,0.3476 v 1.39072 c 0,0.192 0.148956,0.3476 0.332778,0.3476 h 35.120527 c 0.18377,0 0.33278,-0.1556 0.33278,-0.3476 v -1.39072 c 0,-0.192 -0.14901,-0.3476 -0.33278,-0.3476 h -16.15263 v -0.52799 c 0,-0.57605 0.44692,-1.04302 0.99831,-1.04302 h 1.33107 c 0.18376,0 0.33277,-0.1556 0.33277,-0.3476 v -1.39072 c 0,-0.19199 -0.14901,-0.3476 -0.33277,-0.3476 h -7.320999" id="fg-path11422" style="vector-effect:none;fill:#26b7c5;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.09571028;stroke-linecap:square;stroke-linejoin:bevel" />
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </g>
+</svg></g></g></svg>

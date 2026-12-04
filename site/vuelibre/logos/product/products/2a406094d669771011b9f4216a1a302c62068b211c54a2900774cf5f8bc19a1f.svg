@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.0","generatedAt":"2026-11-09T10:40:52.947Z","generationId":"c6c8a4d21ca24711ecc43b34dad1e121c108cf895e45eb7c1fd39480fc472f89","method":"native-contained-svg-1","optionsSha256":"a210908c87fb0524d9dbf2be2e78eb4dc37ce4af63227f496255d92e794210e2","protocol":"workspace-svg-only-v1","rankId":203,"sourceId":"c2992e6298940539f5a0dfdff5cd4092e1ace6e693a4f57dfad404cf01c24913","sourceSha256":"bcc1987d58cb8ec777cfea26c9a4ffdfa9cc5f01b18152766ed4e592e981eea4","sourceSlot":"variant.contained-large","surface":"circle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(1 0 0 1 0 0)"><svg x="0" y="0" width="1024" height="1024" viewBox="0 0 1024 1024" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><rect fill="#2346ff" x="0" y="0" width="1024" height="1024" /><g>
+	<defs>
+		<clipPath clipPathUnits="userSpaceOnUse" id="contained-bg-cp1">
+			<path d="m0-587.73h1550v1549.46h-1550z" />
+		</clipPath>
+	</defs>
+	<style>
+		.s0 { fill:#ffb400 } 
+		.s1 { fill:#ffffff } 
+	</style>
+	<g id="contained-bg-Layer">
+		<g id="contained-bg-Layer-1">
+			<g id="contained-bg-Clip-Path">
+				<g>
+					</g>
+			</g>
+		</g>
+	</g>
+</g></svg></g><g transform="matrix(0.998059361 0 0 0.998059361 1.249372146 12.154220359)"><svg x="0" y="0" width="1024" height="1024" viewBox="0 0 1024 1024" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><g transform="translate(128.72658467360452 332.47452131717887) scale(0.960029297769097)">
+	<defs>
+		<clipPath clipPathUnits="userSpaceOnUse" id="contained-fg-cp1">
+			<path d="m0-587.73h1550v1549.46h-1550z" />
+		</clipPath>
+	</defs>
+	<style>
+		.s0 { fill:#ffb400 } 
+		.s1 { fill:#ffffff } 
+	</style>
+	<g id="contained-fg-Layer">
+		<g id="contained-fg-Layer-1">
+			<g id="contained-fg-Clip-Path" clip-path="url(#contained-fg-cp1)">
+				<g>
+					<path class="s0" d="m759.9 295.5c-21 0-37.9-16.9-37.9-37.9 0-20.9 16.9-37.9 37.9-37.9 21 0 37.9 17 37.9 37.9 0 21-16.9 37.9-37.9 37.9z" />
+					<path class="s1" d="m226.6 8.7v52.6h-81.9v224.7h-62.8v-224.7h-81.9v-52.6z" />
+					
+					<path fill-rule="evenodd" class="s1" d="m693.6 190.4q0 0.3 0 0.5 0 0.2 0 0.4c-0.5 57.3-45.1 103.4-100.8 103.4-19.8 0-37.1-6.9-50.9-18.1v97.3h-62.9v-277.3h56.9v17.2c13.8-16.4 34.5-26.7 56.9-26.7 40 0 74.3 23.7 90.6 58.4 6.5 13.6 10.2 28.9 10.2 44.9zm-63.8 1.8c0-25.3-19.6-45.7-43.9-45.7-24.3 0-44 20.4-44 45.7 0 25.2 19.7 45.6 44 45.6 24.3 0 43.9-20.4 43.9-45.6zm-226.6-121.5c-19.5 0-35.3-15.8-35.3-35.3 0-19.5 15.8-35.3 35.3-35.3 19.6 0 35.3 15.8 35.3 35.3 0 19.5-15.7 35.3-35.3 35.3zm-31 25.9h62.9v189.4h-62.9zm1177.8 59.5v130h-62.9v-118c0-16.3-12.1-29.3-27.6-29.3-15.5 0-27.6 13-27.6 29.3v118h-59.4v-118c0-16.3-12.1-29.3-27.6-29.3-15.5 0-27.5 13-27.5 29.3v117.2h-62.9v-188.7h56.8v21.6c12.1-19.8 30.2-31 55.2-31 25 0 45.6 11.2 56.8 31 12.1-21.6 32.8-31 58.6-31 42.2 0 68.9 26.7 68.1 68.9zm-430.8 139.5c-57.7 0-104.3-46.6-104.3-104.2 0-57.6 46.6-104.2 104.3-104.2 57.6 0 104.2 46.6 104.2 104.2 0 57.6-46.6 104.2-104.2 104.2zm43.9-103.4c0-25.2-19.6-45.6-43.9-45.6-24.3 0-44 20.4-44 45.6 0 25.3 19.7 45.7 44 45.7 24.3 0 43.9-20.4 43.9-45.7zm-824.5-94.7v57.7c-2.6 0-6-0.8-9.5-0.8-28.4 0-52.5 19.8-52.5 52.5v79.2h-62.9v-189.5h56.8v30.2c12.1-19 32.8-31 56.9-31 4.3 0 8.6 0.8 11.2 1.7z" />
+				</g>
+			</g>
+		</g>
+	</g>
+</g></svg></g></g></svg>

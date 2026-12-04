@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.0","method":"native-adaptive-pictorial-svg-1","rankId":2096,"sourceId":"e34d1a6b57974f1a334c0f20476c2655ee03bfbe1104d7c6d71c932b72fa28f5","generationId":"db566c61e58e921e06fc61dcf0734301d199efa85b0ee1182331528d52c859b2","generatedAt":"2026-11-11T23:39:20.538Z","sourceSlot":"symbol.pictorial","surface":"circle","sourceSha256":"10ccde84a45d0c31889a83d5cda322b3166b54d16bd169fdf2326c40d052637a","optionsSha256":"1a49aa14dc66b9dbe9941d232686f9f8e9e539811893c5ea644db2f5eb7925f2","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(0.488949443 0 0 0.488949443 132.388404001 133.379518484)"><svg x="0" y="0" width="1552" height="1548" viewBox="0 0 1552 1548" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+	<style>
+		.s0 { fill:#f4de28 } 
+		.s1 { fill:#29964c } 
+	</style>
+	<path fill-rule="evenodd" class="s0" d="m776.2 1548c-427.9 0-773.7-345.7-773.7-773.5 0-427.7 345.8-773.4 773.7-773.4 427.8 0 773.7 345.7 773.7 773.4 0 427.8-345.9 773.5-773.7 773.5z" />
+	<path fill-rule="evenodd" class="s1" d="m1091.3 387.9c-76.9-93.8-455.3-427-922-93.1 141.8-178.8 360.8-293.7 606.7-293.7 273.4 0 513.6 141.7 651.1 355.4 9.6 38.8 8.5 77.2-14.4 108.6-77.3 107.2-237.8 24-321.4-77.2zm-630.6 773.3c77.2 93.8 455.3 427 922.3 93.1-141.8 178.7-361.1 293.7-606.6 293.7-273.4 0-513.6-141.8-651.2-355.4-9.9-38.8-8.4-77.3 14.1-108.6 77.3-107.2 238.1-24 321.4 77.2z" />
+	<path class="s1" d="m784.1 1131.6h-15.9c-51.5 0-93.4-42-93.4-93.5v-527.2c0-51.4 41.9-93.4 93.4-93.4h15.9c51.5 0 93.1 42 93.1 93.4v527.2c0 51.5-41.6 93.5-93.1 93.5z" />
+	<path class="s1" d="m419 782.5v-15.9c0-51.5 41.7-93.4 93.5-93.4h527.3c51.5 0 93.2 41.9 93.2 93.4v15.9c0 51.4-41.7 93.1-93.2 93.1h-527.3c-51.8 0-93.5-41.7-93.5-93.1z" />
+</svg></g></g></svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-11-21T07:56:17.783Z","generationId":"fcd171a2f5d735042b5992e1a5cd2d34ba2717b02a0ec327ed7a7f592c277e68","method":"native-pictorial-svg-1","optionsSha256":"4c62c07e12e4abaaf77d5c71c6b1013c01a664b75ee94700df507a5911dc33de","protocol":"workspace-svg-only-v1","rankId":5480,"sourceId":"2252102b65090e7ff7bf700a4d27089cc40d737e98555c4937e794e08e3b90fd","sourceSha256":"70d7775e77d04ceddd440538158496a1a02e9f662c18e3493fa5e2f5f61461f9","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(12.828133411 0 0 12.828133411 209.332743488 210.574984106)"><svg x="-3.774263916" y="-3.774263916" width="54.726826782" height="54.548527832" viewBox="-3.774263916 -3.774263916 54.726826782 54.548527832" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+<g clip-path="url(#native-fit-clip0_2069_49)">
+
+
+
+
+
+
+
+
+<path d="M12.2122 7.42264L23.5913 5.00577L0 0V47L23.5913 41.9942L12.2122 39.5774V7.42264Z" fill="url(#native-fit-paint0_linear_2069_49)" />
+<path d="M47.1783 0L23.5913 5.00577L34.9661 7.42264V39.5774L23.5913 41.9942L47.1783 47V0Z" fill="url(#native-fit-paint1_linear_2069_49)" />
+<path d="M34.966 7.42267L23.5912 5.0058L12.2122 7.42267V39.5774L23.5912 41.9943L34.966 39.5774V7.42267Z" fill="url(#native-fit-paint2_linear_2069_49)" />
+<path d="M34.966 7.42267L23.5912 5.0058L12.2122 7.42267V39.5774L23.5912 41.9943L34.966 39.5774V7.42267Z" fill="url(#native-fit-paint3_linear_2069_49)" />
+</g>
+<defs>
+<linearGradient id="native-fit-paint0_linear_2069_49" x1="11.7935" y1="0" x2="11.7935" y2="47" gradientUnits="userSpaceOnUse">
+<stop stop-color="#7ECEF4" />
+<stop offset="1" stop-color="#00A3DF" />
+</linearGradient>
+<linearGradient id="native-fit-paint1_linear_2069_49" x1="35.3848" y1="47" x2="35.3848" y2="0" gradientUnits="userSpaceOnUse">
+<stop stop-color="#7ECEF4" />
+<stop offset="1" stop-color="#00A3DF" />
+</linearGradient>
+<linearGradient id="native-fit-paint2_linear_2069_49" x1="23.5912" y1="3.53224e-05" x2="23.5912" y2="47" gradientUnits="userSpaceOnUse">
+<stop stop-color="#7ECEF4" />
+<stop offset="0.41" stop-color="#23AAE0" />
+<stop offset="0.56" stop-color="#009CD9" />
+<stop offset="0.99" stop-color="#007FC7" />
+</linearGradient>
+<linearGradient id="native-fit-paint3_linear_2069_49" x1="23.5912" y1="47" x2="23.5912" y2="3.49722e-05" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0099D9" />
+<stop offset="1" stop-color="#0C7BC9" />
+</linearGradient>
+<clipPath id="native-fit-clip0_2069_49">
+<rect width="300" height="47" fill="white" />
+</clipPath>
+</defs>
+</svg></g></g></svg>

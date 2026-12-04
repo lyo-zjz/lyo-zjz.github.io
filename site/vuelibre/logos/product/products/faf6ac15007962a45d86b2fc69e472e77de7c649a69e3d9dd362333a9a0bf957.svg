@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.0","generatedAt":"2026-11-13T18:36:13.518Z","generationId":"b7de21c3bc1cfa2f2ad0adec23e7834f0a457a29dc90a09deaa4723e2e241320","method":"native-pictorial-svg-1","optionsSha256":"1d87a03246639f8692584e17fe5c0fab9d04c6a77cef55185d80a371d43a5316","protocol":"workspace-svg-only-v1","rankId":3117,"sourceId":"22adaef6cb1be7c65f37be06e629716f97b90a77933359df09bbe2a7c7e523ec","sourceSha256":"278a51769b0ceccbe99f0c84af312e1b6fb534596410128623ae069dbe72f376","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(14.43423944 0 0 14.43423944 140.949760243 135.990418693)"><svg x="-0.259453621" y="-0.165535774" width="51.92764061" height="52.425042801" viewBox="-0.259453621 -0.165535774 51.92764061 52.425042801" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    
+    <defs>
+        <polygon id="native-fit-path-1" points="7.65607335e-05 0.094 51.4086571 0.094 51.4086571 51.9999723 7.65607335e-05 51.9999723" />
+    </defs>
+    <g id="native-fit-Official-" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="native-fit-BrandPage1" transform="translate(-75.000000, -80.000000)">
+            <g id="native-fit-Labcorp_Logo_Horizontal_Color_RGB" transform="translate(75.000000, 80.000000)">
+                <g id="native-fit-Group-3">
+                    <mask id="native-fit-mask-2" fill="white">
+                        <use xlink:href="#native-fit-path-1" />
+                    </mask>
+                    <g id="native-fit-Clip-2" />
+                    <path d="M42.306,6.202 C53.022,14.8455 54.474,30.691 45.6105,42.01 C36.782,53.57 20.6615,55.459 9.538,45.7775 C-1.624,35.837 -3.234,18.9165 6.006,8.423 C15.279,-1.845 31.558,-2.659 42.306,6.202" id="native-fit-Fill-1" fill="#4CD5F7" mask="url(#native-fit-mask-2)" />
+                </g>
+                
+                
+                
+                
+                
+                
+                
+                <path d="M41.9225,8.7235 C49.8145,15.089 50.884,26.7585 44.356,35.0945 C37.854,43.6075 25.9825,45.2325 17.7905,38.102 C9.57,30.782 8.3845,18.087 15.189,10.359 C22.0185,2.7975 34.007,2.1975 41.9225,8.7235" id="native-fit-Fill-11" fill="#2998E3" />
+                <path d="M41.238,11.1225 C47.2215,15.96 48.032,24.828 43.0825,31.163 C38.153,37.6325 29.1515,38.69 22.9405,33.271 C16.708,27.708 15.8085,18.2385 20.968,12.3655 C26.146,6.619 35.236,6.1635 41.238,11.1225" id="native-fit-Fill-12" fill="#3A5CE9" />
+            </g>
+        </g>
+    </g>
+</svg></g></g></svg>

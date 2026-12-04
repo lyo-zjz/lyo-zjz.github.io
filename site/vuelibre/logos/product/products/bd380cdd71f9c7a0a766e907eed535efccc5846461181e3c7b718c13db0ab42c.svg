@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"e9af823e8e786b2b787084ae278582c0965e26e33f04862175fbd6e75d04fea5","sourceSha256":"09b5da221a23c46e4efb2af695e0078d8bbbd1fb15ca6e82773b2f6f671c0ebe","sourcePngSha256":"d870cf478dd2e66c76888dda281b89e707cf4592f2ceefc57e7e6850ce1b82f1","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(6.70469855 0 0 6.70469855 204.242427575 203.757188945)"><svg x="0" y="0" width="91.55" height="91.65" viewBox="0 0 91.55 91.65" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs>
+    <style>
+      .cls-1 {
+        fill:#50c3ff;
+      }
+
+      .cls-2 {
+        fill:#96dcff;
+      }
+
+      .cls-3 {
+        fill:#009bff;
+      }
+    </style>
+  </defs>
+  <path class="cls-2" d="M80.1,0h-4.75c-6.3,0-11.4,5.12-11.4,11.42h0v4.76c0,6.3,5.1,11.41,11.4,11.42h4.75c6.3,0,11.4-5.12,11.4-11.42h0v-4.76c0-6.3-5.1-11.41-11.4-11.41ZM48.12,32.02h-4.75c-6.3,0-11.4,5.12-11.4,11.42h0v4.76c0,6.3,5.1,11.41,11.4,11.42h4.75c6.3,0,11.4-5.12,11.4-11.42h0v-4.76c0-6.3-5.1-11.41-11.4-11.42,0,0,0,0,0,0Z" />
+  <path class="cls-1" d="M80.1,32.02h-4.75c-6.3,0-11.4,5.12-11.4,11.42h0v4.76c0,6.3,5.1,11.41,11.4,11.42h4.75c6.3,0,11.4-5.12,11.4-11.42h0v-4.76c0-6.3-5.1-11.41-11.4-11.42,0,0,0,0,0,0Z" />
+  <path class="cls-2" d="M16.15,64.04h-4.75C5.1,64.04,0,69.15,0,75.45c0,0,0,0,0,0v4.76c0,6.3,5.1,11.41,11.4,11.41h4.75c6.3,0,11.4-5.12,11.4-11.42h0v-4.76c0-6.3-5.1-11.41-11.4-11.42h0Z" />
+  <path class="cls-1" d="M48.12,64.04h-4.75c-6.3,0-11.4,5.12-11.4,11.42h0v4.76c0,6.3,5.1,11.41,11.4,11.41h4.75c6.3,0,11.4-5.12,11.4-11.42h0v-4.76c0-6.3-5.1-11.41-11.4-11.42h0Z" />
+  <path class="cls-3" d="M80.1,64.04h-4.75c-6.3,0-11.4,5.12-11.4,11.42h0v4.76c0,6.3,5.1,11.41,11.4,11.41h4.75c6.3,0,11.4-5.12,11.4-11.42h0v-4.76c0-6.3-5.1-11.41-11.4-11.42h0Z" />
+  </svg></g></g></svg>

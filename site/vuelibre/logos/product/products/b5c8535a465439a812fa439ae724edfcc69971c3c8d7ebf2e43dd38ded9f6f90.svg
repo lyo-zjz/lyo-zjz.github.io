@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.0","generatedAt":"2026-11-11T19:27:30.527Z","generationId":"9da0355aaacf2731aba75306908cefcf1c1fbcc3e6548aaf18dbb85c6210b4e2","method":"native-lettermark-svg-1","optionsSha256":"ba83d43c4f6a4d282b12faf38cfa8b2c4e753ce74d4ae9068d6409d27e228bc7","protocol":"workspace-svg-only-v1","rankId":1363,"sourceId":"88733419fc97cc4009ffd40751f2ab26b2037133e6792ded96990633e3c75686","sourceSha256":"792da861d541b0dc703bbf11cdf7c700db226008a1e31695e5ee5b24f42ee746","sourceSlot":"symbol.lettermark","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(0.68731154 0 0 0.68731154 130.258178484 305.183362389)"><svg x="0" y="0" width="1109.274" height="600.39" viewBox="0 0 1109.274 600.39" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-图层_1" style="enable-background:new 0 0 1109.274 600.39;">
+<style type="text/css">
+	.st0{fill:#00833E;}
+</style>
+<g>
+	<path class="st0" d="M965.184,185.054c0,9.596-1.454,54.823-34.351,54.823H647.317l273.29,343.194h188.667L941.252,371.466h58.11   c93.205,0,109.741-156.764,109.741-191.898C1109.103,142.79,1091.21,0,991.124,0H431.965v412.507   c0,52.089-130.213,53.541-153.514,53.541c-23.321,0-126.103-1.376-126.103-42.569V239.877H1.547v209.713   c0,113.869,178.211,150.8,287.875,150.8c79.482,0,290.59-26.054,290.59-160.377V135.699H932.21   C963.731,135.699,965.184,175.459,965.184,185.054" />
+</g>
+</svg></g></g></svg>

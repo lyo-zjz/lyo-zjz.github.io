@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"authorization":"1.563","operation":"source-bound-reapproval-delivery","sourceAssetId":"5df97ac8e4628ffb5d3833c9d87a135baff4188ba9712aba7160665dec4d89d3","sourceSha256":"44b4ae5e182b8801dc0ffc0c0323fbeb241bea46175357a1db4d38e9582e6566","sourcePngSha256":"3fc873de6df6519092890f37048942004aa9904f5d8d191829a66433248c4308","engineStandard":"5.171","exportVersion":"1","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(1.234677729 0 0 1.234677729 85.418844581 171.791654036)"><svg x="35" y="41" width="621" height="413" viewBox="35 41 621 413" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="fg-Capa_1" style="enable-background:new 0 0 2146.9 487.6;">
+<style type="text/css">
+	.st0{fill:#222222;}
+	.st1{fill:#23AAE6;}
+</style>
+
+
+
+
+
+
+<path class="st0" d="M188.2,146.3c-84,0-152.2,68.9-152.2,153.2c0,84.7,68.2,153.2,152.2,153.2s152.2-68.5,152.2-153.2  C340.4,215.2,272.2,146.3,188.2,146.3z M188.2,391.5c-50.6,0-91.2-41.3-91.2-91.9s41-91.9,91.2-91.9s91.2,41.3,91.2,91.9  S238.8,391.5,188.2,391.5L188.2,391.5z" />
+<polygon class="st0" points="383.8,257.5 426.8,214.2 432,209.3 432,41.7 371,41.7 371,270.6 " />
+<polygon class="st0" points="426.8,326.8 383.8,283.7 371,270.6 371,443.8 432,443.8 432,331.9 " />
+<polygon class="st0" points="539,326.8 495.6,370.1 495.6,370.1 569,443.8 655.1,443.8 " />
+<polygon class="st1" points="612,140.5 482.9,270.6 439.9,227.2 396.8,270.6 439.9,314 482.9,357.4 512.5,327.4 655.1,183.9 " />
+</svg></g></g></svg>

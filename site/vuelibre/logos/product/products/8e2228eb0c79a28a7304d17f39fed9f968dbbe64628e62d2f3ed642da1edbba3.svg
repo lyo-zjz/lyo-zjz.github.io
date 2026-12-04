@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"ff76dff387fc59c7fda816de091265a03b08468f5a61ac9a1dd49e467e3d1fed","sourceSha256":"3565250e66ecee228f821b2f0e951b4657c6cc513b2a288ff0d181dc949ef03a","acceptedPngSha256":"10f7591fa9e2882eae29e3fdbf5be76117daece2732a281fef743787f5633532","manufactureRunId":"fc665adbb10043911d475f70f550a4f53cc2159199ed6b8304845dfb8b80c7de","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(6.202608771 0 0 6.202608771 -84.472909449 -1.963872493)"><svg x="32.36000061" y="18.935325623" width="127.649993896" height="127.649993896" viewBox="32.36000061 18.935325623 127.649993896 127.649993896" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><g>
+    <circle fill="#000091" class="fr-artwork-major" cx="39.04" cy="98.23" r="6.68" />
+    <g>
+      <rect fill="#000091" class="fr-artwork-major" x="62.48" y="50.09" width="66.06" height="11.72" rx="5.86" ry="5.86" transform="translate(202.03 86.04) rotate(165.41)" />
+      <circle fill="#000091" class="fr-artwork-major" cx="137.35" cy="45.06" r="5.86" />
+    </g>
+    <g>
+      <rect fill="#000091" class="fr-artwork-major" x="47.71" y="72.56" width="69.84" height="11.72" rx="5.86" ry="5.86" transform="translate(182.35 133.5) rotate(165.41)" />
+      <circle fill="#000091" class="fr-artwork-major" cx="126.41" cy="67.03" r="5.86" />
+    </g>
+    <g>
+      <rect fill="#7ab1e8" x="51.98" y="87.45" width="93.79" height="11.72" rx="5.86" ry="5.86" transform="translate(218.07 158.71) rotate(165.41)" />
+      <circle fill="#7ab1e8" cx="154.15" cy="78.92" r="5.86" />
+    </g>
+    <g>
+      <rect fill="#e1000f" class="fr-artwork-minor" x="66.26" y="106.67" width="64.43" height="11.72" rx="5.86" ry="5.86" transform="translate(222.13 196.63) rotate(165.41)" />
+      <circle fill="#e1000f" class="fr-artwork-minor" cx="139.18" cy="101.94" r="5.86" />
+    </g>
+  </g></svg></g></g></svg>

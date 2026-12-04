@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"b043e551f7e92211d9c624956fccbf731812b9b2e1b074be0c39b879a7a70800","sourceSha256":"b3e60e1959b97c403cd2eeeb43e1cf04c7d82502028ef65cfc92cd0b5c31e781","acceptedPngSha256":"9b5d8e4892f82c2d2a5efd4c54301a3f2886e6b63ee09ad3d9826f97b94d1153","manufactureRunId":"49e7312cff03815c37b77931affe7f59bb2d37e7ba66c04ef12a9e0883cd8838","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(28.849421514 0 0 28.849421514 130.776026898 251.605206374)"><svg x="0.589844" y="0" width="25.82" height="18" viewBox="0.589844 0 25.82 18" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none"><g clip-path="url(#fg-clip1_11382_3150)">
+<g clip-path="url(#fg-clip2_11382_3150)">
+<g clip-path="url(#fg-clip3_11382_3150)">
+<g clip-path="url(#fg-clip4_11382_3150)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M14.7045 0C14.0272 0 13.4783 0.539089 13.4783 1.2041V16.7714C13.4783 17.4365 14.0272 17.9755 14.7045 17.9755H18.2079C18.8851 17.9755 19.4341 17.4365 19.4341 16.7714V1.2041C19.4341 0.539089 18.8851 0 18.2079 0H14.7045ZM8.09718 0.0859747C7.77873 0.085022 7.47234 0.207683 7.24252 0.428127C7.241 0.429646 7.23857 0.428127 7.23926 0.426076C7.24002 0.424025 7.23713 0.422506 7.23576 0.424329L7.19931 0.471797C7.14386 0.530771 7.09452 0.5952 7.05204 0.664101C6.93602 0.815503 6.83408 0.977188 6.74749 1.14714L1.20523 12.0289L0.891258 12.7205C0.885637 12.7324 0.880169 12.7444 0.874928 12.7565L0.840903 12.8314C0.840371 12.8325 0.841587 12.8335 0.842574 12.8329C0.843561 12.8324 0.844776 12.8333 0.844397 12.8344C0.800542 12.9593 0.778199 13.0907 0.778321 13.223V16.8058C0.778321 17.4653 1.3244 18 1.99807 18H5.65761C6.33128 18 6.87736 17.4653 6.87736 16.8057V10.8343C6.87743 8.19608 9.06197 6.05734 11.7566 6.05734C12.4303 6.05734 12.9765 5.52266 12.9765 4.86304V1.28028C12.9765 0.620734 12.4303 0.0859747 11.7566 0.0859747H8.09718ZM20.091 15.0144C20.091 13.3655 21.4564 12.0287 23.1405 12.0287C24.8247 12.0287 26.1901 13.3655 26.1901 15.0144C26.1901 16.6634 24.8247 18 23.1405 18C21.4564 18 20.091 16.6633 20.091 15.0144V15.0144Z" fill="#222222" />
+</g>
+</g>
+</g>
+</g><defs>
+<clipPath id="fg-clip0_11382_3150">
+<rect width="97" height="18" fill="white" />
+</clipPath>
+<clipPath id="fg-clip1_11382_3150">
+<rect width="25.82" height="18" fill="white" transform="translate(0.589844)" />
+</clipPath>
+<clipPath id="fg-clip2_11382_3150">
+<rect width="25.82" height="18" fill="white" transform="translate(0.589844)" />
+</clipPath>
+<clipPath id="fg-clip3_11382_3150">
+<rect width="25.82" height="18" fill="white" transform="translate(0.589844)" />
+</clipPath>
+<clipPath id="fg-clip4_11382_3150">
+<rect width="25.443" height="18" fill="white" transform="translate(0.77832)" />
+</clipPath>
+<clipPath id="fg-clip5_11382_3150">
+<rect width="66" height="18" fill="white" transform="translate(30.4102)" />
+</clipPath>
+<clipPath id="fg-clip6_11382_3150">
+<rect width="66" height="18" fill="white" transform="translate(30.4102)" />
+</clipPath>
+<clipPath id="fg-clip7_11382_3150">
+<rect width="66" height="18" fill="white" transform="translate(30.4102)" />
+</clipPath>
+<clipPath id="fg-clip8_11382_3150">
+<rect width="65.5385" height="18" fill="white" transform="translate(30.6406)" />
+</clipPath>
+</defs></svg></g></g></svg>

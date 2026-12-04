@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.4","generatedAt":"2026-11-19T18:20:09.291Z","generationId":"9363af8c4ef6ed7592bf9555f9936f37244f6680799faa9c34d46daf4ab80bd9","method":"native-contained-svg-1","optionsSha256":"01abbc8dab5ac326754c7f42d0b6d36361eff2a5842d068ef944d7c70f45e37a","protocol":"workspace-svg-only-v1","rankId":5186,"sourceId":"5a9d76b2d04fb426c1df18893528301bf0b1a4dee45c103f50e0ec27b00be73b","sourceSha256":"07efbae267bce6d93afe32c1f38f14b5a8f55fdc24e2f9a202ba5a028b01c8bb","sourceSlot":"variant.contained-large","surface":"circle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(11.673006663 0 0 9.594965941 0 0)"><svg x="0" y="0" width="87.723757" height="106.72263" viewBox="0 0 87.723757 106.72263" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="#ffffff" id="contained-bg-svg5"><rect x="0" y="0" width="87.723757" height="106.72263" fill="#cd2c32" /></svg></g><g transform="matrix(6.80653145 0 0 6.80653145 211.485574088 112.810072056)"><svg x="0" y="0" width="87.723757" height="106.72263" viewBox="0 0 87.723757 106.72263" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="#ffffff" id="contained-fg-svg5">
+  
+  <defs id="contained-fg-defs2" />
+  <g id="contained-fg-layer1" transform="translate(-51.444846,-74.580561)">
+    <g id="contained-fg-g876" transform="matrix(0.4327763,0,0,0.4327763,-39.308344,73.238954)">
+	<g id="contained-fg-g840">
+		<g id="contained-fg-g834">
+			<path d="m 364.2,155.6 c 0,0 12.1,-41.8 37.8,-82.9 0,0 -30.6,23.3 -48.3,43.5 0,0 -24.9,-82.9 -40.2,-98.2 0,0 -21.7,12.9 -39.4,99.8 0,0 -19.3,-24.1 -52.3,-45.1 0,0 28.2,43.5 41,83.7 h 25.8 c 0,0 12.1,-62 24.1,-89.3 0,0 8.9,17.7 24.1,88.5 z" id="contained-fg-path826" />
+
+			<path d="m 224.1,68.7 c 0,4 -3.2,7.2 -7.2,7.2 -4,0 -7.2,-3.2 -7.2,-7.2 0,-4 3.2,-7.2 7.2,-7.2 4,0 7.2,3.2 7.2,7.2 z" id="contained-fg-path828" />
+
+			<path d="m 321.1,10.3 c 0,4 -3.2,7.2 -7.2,7.2 -4,0 -7.2,-3.2 -7.2,-7.2 0,-4 3.2,-7.2 7.2,-7.2 4,0 7.2,3.2 7.2,7.2 z" id="contained-fg-path830" />
+
+			<path d="m 412.4,69.5 c 0,4 -3.2,7.2 -7.2,7.2 -4,0 -7.2,-3.2 -7.2,-7.2 0,-4 3.2,-7.2 7.2,-7.2 4,0 7.2,3.2 7.2,7.2 z" id="contained-fg-path832" />
+
+		</g>
+
+		<rect x="249.89999" y="162.10001" width="123.9" height="8" id="contained-fg-rect836" />
+
+		<path d="M 370.1,176.3 V 196 l -97.3,0.7 -0.5,11.3 h 91.1 c 0,0 6.1,0.9 6.1,7 v 29.9 c 0,0 -2,4.8 -6.8,4.8 h -107 V 229 h 97.5 v -11.1 h -91.1 c 0,0 -5,0 -6.1,-5.2 v -30.5 c 0,0 0.5,-5.9 6.3,-5.9 z" id="contained-fg-path838" />
+
+	</g>
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+</g>
+  </g>
+  <style type="text/css" id="contained-fg-style824">
+	.st0{fill:#ED1C24;}
+</style>
+</svg></g></g></svg>

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="A native SDK handbook where a declaration, a compiled example and its observed iPhone states can be inspected together.">
+  <title>Junze - Projects - SwiftUI iOS</title>
+  <link rel="canonical" href="https://lyo-zjz.github.io/projects/swiftui-ios/">
+  <link rel="icon" href="/project-homepage/favicon.svg?ui=670d323b81723abcae6d" type="image/svg+xml">
+  <link rel="preload" href="/project-homepage/openai-sans-v2-medium.woff2?v=eedca9d3e2e3" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/project-homepage/openai-sans-v2-semibold.woff2?v=fee91812b249" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/project-homepage/detail.css?ui=670d323b81723abcae6d">
+  <link rel="stylesheet" href="/project-homepage/wave-one-detail.css?ui=670d323b81723abcae6d">
+  <script type="module" src="/project-homepage/wave-one-detail.mjs?ui=670d323b81723abcae6d"></script>
+  <meta name="zjz-homepage-ui-revision" content="670d323b81723abcae6d">
+</head>
+<body class="editorial-page wave-one-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="top-bar" aria-label="Sections">
+    <div class="top-bar-glass-mask" aria-hidden="true"><div class="top-bar-glass"></div></div>
+    <div class="top-bar-group">
+      <a href="#overview"><span class="top-bar-label"><span>Overview</span><span aria-hidden="true">Overview</span></span></a>
+      <a href="#architecture"><span class="top-bar-label"><span>Architecture</span><span aria-hidden="true">Architecture</span></span></a>
+    </div>
+    <div class="top-bar-group">
+      <a href="#systems"><span class="top-bar-label"><span>Systems</span><span aria-hidden="true">Systems</span></span></a>
+      <a href="#philosophy"><span class="top-bar-label"><span>Insight</span><span aria-hidden="true">Insight</span></span></a>
+    </div>
+  </nav>
+  <main id="main">
+    <section class="editorial-hero editorial-surface" aria-labelledby="project-name">
+      <div class="editorial-container">
+        <nav class="editorial-breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Homepage</a><span aria-hidden="true">/</span>
+          <a href="/projects/">Projects</a><span aria-hidden="true">/</span>
+          <span aria-current="page">SwiftUI iOS</span>
+        </nav>
+        <div class="editorial-title-lockup">
+          <img class="editorial-hero-icon" src="/project-homepage/swiftui-ios/app-icon.png?v=4358a9a12ef2" alt="" width="512" height="512">
+          <h1 id="project-name">SwiftUI iOS</h1>
+        </div>
+        <p class="editorial-hero-lead">A native SDK handbook where a declaration, a compiled example and its observed iPhone states can be inspected together.</p>
+        <div class="editorial-hero-actions">
+          <a class="editorial-btn editorial-btn-primary" href="#architecture">Inspect architecture <span aria-hidden="true">↓</span></a>
+          <a class="editorial-btn editorial-btn-secondary" href="#systems">Explore systems <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="editorial-section editorial-band-tinted editorial-surface" id="overview" aria-labelledby="overview-title">
+      <div class="editorial-container editorial-editorial-grid">
+        <div><p class="editorial-eyebrow">01 · Motivation</p><h2 class="editorial-section-title" id="overview-title">Finding an API is only the first step</h2></div>
+        <div class="editorial-editorial-body">
+          <ul class="editorial-bullets"><li>An API name rarely explains how its native interaction feels on a phone.</li><li>Design concepts cut across SwiftUI, UIKit, MapKit, Swift Charts and other framework boundaries.</li><li>A coding agent needs a stable symbol and implementation reference that a human can also inspect.</li></ul>
+          <p class="editorial-thesis"><strong>Tie discovery to the SDK declaration, the renderer that compiles, and the states a reader can actually inspect.</strong></p></div>
+      </div>
+    </section>
+    <section class="editorial-section editorial-surface" id="architecture" aria-labelledby="architecture-title">
+      <div class="editorial-container editorial-section-header">
+        <div><p class="editorial-eyebrow">02 · System Architecture</p><h2 class="editorial-section-title" id="architecture-title">From SDK symbol to interactive handbook</h2></div>
+      </div>
+      
+      <div data-diagram-track>
+    <div data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="SwiftUI iOS architecture">
+      <img class="flowchart-image" src="/project-homepage/project-swiftui-ios-architecture.svg?v=c8962f0ceb88" width="2120" height="860"
+        alt="The installed SDK feeds extraction and audit. Example manifests connect declarations to native renderers. The same catalog supports framework browsing, design browsing and source-based lookup." draggable="false" decoding="async">
+    </div>
+  </div>
+      <div class="editorial-container"><div class="editorial-arch-footnotes">
+        <div><strong>Declaration inventory</strong><p>The audited inventory retains 8,358 SwiftUI and SwiftUICore declarations. Framework registrations have distinct coverage.</p></div><div><strong>Visible examples</strong><p>The documented UI inventory contains 475 examples and 1,101 states. Implementation-only references are filtered from both browsing indexes.</p></div><div><strong>Completion estimate</strong><p>Roughly 80% is the author’s estimate for native-app implementation with this reference. It is separate from catalog coverage and has no controlled benchmark here.</p></div>
+      </div></div>
+    </section>
+    <div id="systems" class="editorial-parts-root">
+      
+      <section class="editorial-section editorial-surface editorial-band-tinted" aria-labelledby="system-0">
+        <div class="editorial-container">
+          <div class="editorial-section-header">
+            <div>
+              <p class="editorial-eyebrow">01 · SDK catalog</p>
+              <h2 class="editorial-section-title" id="system-0">Keep framework ownership attached to each declaration</h2>
+            </div>
+          </div>
+          
+          
+          
+        </div>
+        <div class="wave-one-demo"><video data-src="/project-homepage/project-swiftui-ios.mp4?v=911b54289da7" data-hd="/project-homepage/project-swiftui-ios-1080p.mp4?v=35b0553b2f10" data-av1="/project-homepage/project-swiftui-ios-1080p-av1.mp4?v=3e70c857ec5c"
+    poster="/project-homepage/project-swiftui-ios.webp?v=c61fdc93f1f7" width="1280" height="720" muted loop playsinline preload="none" aria-label="SwiftUI iOS recorded demo"></video></div>
+      </section>
+      <section class="editorial-section editorial-surface" aria-labelledby="system-1">
+        <div class="editorial-container">
+          <div class="editorial-section-header">
+            <div>
+              <p class="editorial-eyebrow">02 · Discovery</p>
+              <h2 class="editorial-section-title" id="system-1">Let a designer and an agent find the same example</h2>
+            </div>
+          </div>
+          
+          <div class="editorial-specs">
+    <div role="tablist" aria-label="Technical specifications" class="editorial-tablist">
+      <button role="tab" type="button" id="spec-tab-0" aria-selected="true" tabindex="0" aria-controls="spec-panel-0">SDK catalog</button><button role="tab" type="button" id="spec-tab-1" aria-selected="false" tabindex="-1" aria-controls="spec-panel-1">Discovery</button><button role="tab" type="button" id="spec-tab-2" aria-selected="false" tabindex="-1" aria-controls="spec-panel-2">Native preview</button>
+    </div>
+    <div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-0" aria-labelledby="spec-tab-0" >
+      <dl><div><dt>SDK baseline</dt><dd>Xcode 27 and iOS 27.</dd></div><div><dt>Inventory</dt><dd>8,358 retained SwiftUI and SwiftUICore declarations.</dd></div><div><dt>Ownership</dt><dd>SwiftUICore declarations belong to the SwiftUI handbook.</dd></div></dl>
+    </div><div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-1" aria-labelledby="spec-tab-1" hidden>
+      <dl><div><dt>Human lookup</dt><dd>Framework index, design index and transient Search.</dd></div><div><dt>Agent lookup</dt><dd>Stable catalog identities and versioned implementation references.</dd></div><div><dt>Scope</dt><dd>Implementation-only references stay out of the visible gallery.</dd></div></dl>
+    </div><div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-2" aria-labelledby="spec-tab-2" hidden>
+      <dl><div><dt>Preview</dt><dd>Compiled framework renderer owns its interaction and layout.</dd></div><div><dt>Evidence</dt><dd>Device-state captures are distinct from live rendering.</dd></div><div><dt>Project choices</dt><dd>SwiftData stores tenant, project ID and example ID.</dd></div></dl>
+    </div>
+  </div>
+          
+        </div>
+        
+      </section>
+      <section class="editorial-section editorial-surface editorial-band-tinted" aria-labelledby="system-2">
+        <div class="editorial-container">
+          <div class="editorial-section-header">
+            <div>
+              <p class="editorial-eyebrow">03 · Native preview</p>
+              <h2 class="editorial-section-title" id="system-2">Open the compiled interaction and inspect recorded states</h2>
+            </div>
+          </div>
+          
+          
+          <div class="editorial-highlights"><article><h3>Two paths to one example</h3><p>Framework and design menus share the same underlying identity.</p></article><article><h3>Visible coverage</h3><p>The recorded publication checkpoint covers 231 examples and 517 states.</p></article><article><h3>Native interaction</h3><p>Live examples retain their own navigation and layout.</p></article><article><h3>Inspectable evidence</h3><p>An agent can follow the manifest back to source and the SDK declaration.</p></article></div>
+        </div>
+        
+      </section>
+    </div>
+    <section class="project-philosophy editorial-surface" id="philosophy" aria-labelledby="philosophy-title">
+    <div class="project-philosophy-inner">
+      <h2 id="philosophy-title">My Insight</h2>
+      <p>A compiled native example gives humans a behavior to try and agents a concrete implementation to inspect.</p>
+    </div>
+  </section>
+  </main>
+  <footer class="footer editorial-footer">
+    <a class="brand" href="/">Homepage</a>
+    <div class="editorial-footer-links"><a class="nav-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a></div>
+  </footer>
+</body>
+</html>

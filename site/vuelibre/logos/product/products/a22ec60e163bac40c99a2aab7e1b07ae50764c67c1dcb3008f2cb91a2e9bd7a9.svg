@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"exportVersion":"1","sourceAssetId":"e7942826fd149aab848df697d175322fe937cdf597e712eb7bf644cb59f931d6","sourceSha256":"6b2fe09cbd292740cee5e2cf014a2a4fa31074a2e112f077e257cfffecded7d1","acceptedPngSha256":"5d251b6954008b3c55e1d55b9424f9ecf84a553dc281d41185acb20bba05b72d","manufactureRunId":"e9d63e32c29272a97e91e439bcb6318fc799310c52043cfc1d56de144a047b01","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="rgb(86.66666667%,0.00000000%,0.00000000%)"/><g transform="matrix(0.833878406 0 0 0.833878406 -139.711732803 -125.60448043)"><svg x="0" y="0" width="1530" height="1530" viewBox="0 0 1530 1530" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+	<defs>
+		<clipPath clipPathUnits="userSpaceOnUse" id="fg-cp1">
+			<path d="m-58-58h1646v1646h-1646z" />
+		</clipPath>
+	</defs>
+	<style>
+		.s0 { fill: #dd0000 } 
+		.s1 { fill: #ffffff } 
+	</style>
+	<g id="fg-Page 1" clip-path="url(#fg-cp1)">
+		<path id="fg-Path 2" class="s1" d="m616.7 1158.3c-50.4-21.8-96.3-52.8-135.3-91.8-40.1-38.9-71.1-84.8-91.7-136.4-22.9-52.4-34.4-107.4-34.4-165.9 0-235 192.6-426.1 427.3-426.1 66.1 0 132.6 16.1 191.1 45.9 58.4 28.6 111.2 73.4 150.2 126.1l18.3 22.9-122.7 90.6-17.2-22.9c-51.6-70-131.4-110.1-219.7-110.1-151 0-274.8 122.3-274.8 273.6 0 152.1 123.4 276 274.8 276 86.7 0 167-40.2 219.7-110.1l17.2-21.8 121.6 89.4-18.4 23c-40.1 53.9-90.6 96.3-150.2 126.1-58.1 29.8-123.4 44.7-189.9 44.7-57.3 0-113.5-11.5-165.9-33.2z" />
+	</g>
+</svg></g></g></svg>

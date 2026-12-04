@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.2","generatedAt":"2026-11-15T05:18:00.036Z","generationId":"6ab7cf9015425b35f49a4453f254a453fa20adf60d24966b4af3b05537fe443f","method":"native-pictorial-svg-1","optionsSha256":"1d87a03246639f8692584e17fe5c0fab9d04c6a77cef55185d80a371d43a5316","protocol":"workspace-svg-only-v1","rankId":4296,"sourceId":"6e12eafbcdb7dba2c023ec75b1a02064fab0486d3fab55b96557f1ba4f2132a6","sourceSha256":"40222350b155c01a1b346c3dc96ec95a299f716ff99a45f8e480dce25e749e14","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(1.630157924 0 0 1.630157924 138.360224533 145.323724181)"><svg x="-40.122407093" y="-35.993657722" width="522.095368652" height="522.095368652" viewBox="-40.122407093 -35.993657722 522.095368652 522.095368652" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-Layer_1" style="enable-background:new 0 0 1163.1 450;">
+<style type="text/css">
+	.st0{fill:#ED0000;}
+	.st1{fill:url(#native-fit-SVGID_1_);}
+	
+</style>
+<g>
+	<path class="st0" d="M439.5,317.2l-74.5-93.3l74.5-93.3c4.5-5.6,2.2-10.1-4.5-10.1h-28.2c-1.1,0-3.4,1.1-4.5,2.2l-97.1,101.1h-5.7   l74.5-93.3c4.5-5.6,2.2-10.1-4.5-10.1h-28.2c-1.1,0-3.4,1.1-4.5,2.2l-97.1,101.1h-5.7l81.3-101.1c1.1-1.1,1.1-3.4,1.1-4.5   L288.3,5.9c-1.1-6.8-6.8-7.9-11.3-2.3l-74.5,93.3L95.3,45.2c-6.8-3.4-10.2,0-9,6.8l26,115.8L5.1,219.4c-6.8,3.4-6.8,7.9,0,11.2   l107.2,51.7l-26,115.8c-1.1,6.8,2.2,10.1,9,6.8l107.2-51.7l74.5,93.3c4.5,5.6,9,4.5,11.3-2.2l26-115.8h119.6   C441.8,327.3,444.1,322.8,439.5,317.2L439.5,317.2z" />
+	<g>
+		<linearGradient id="native-fit-SVGID_1_" gradientUnits="userSpaceOnUse" x1="234.1502" y1="285.2446" x2="441.8933" y2="285.2446">
+			<stop offset="0" style="stop-color:#ED0000" />
+			<stop offset="7.730000e-02" style="stop-color:#E90000" />
+			<stop offset="0.6486" style="stop-color:#D10000" />
+			<stop offset="1" style="stop-color:#C80000" />
+		</linearGradient>
+		
+	</g>
+	
+		<linearGradient id="native-fit-SVGID_00000176012526128460204300000001197920089260042889_" gradientUnits="userSpaceOnUse" x1="340.8493" y1="228.1563" x2="340.8493" y2="70.9439">
+		<stop offset="0" style="stop-color:#A50000;stop-opacity:0" />
+		<stop offset="1" style="stop-color:#A50000" />
+	</linearGradient>
+	
+</g>
+<g>
+	<g>
+		
+	</g>
+	
+	
+</g>
+</svg></g></g></svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.0","generatedAt":"2026-11-09T10:33:12.335Z","generationId":"9f508b6bc1e896ffec158a6354a6972df9d6241347dee2efd785ac6c1c7c87fc","method":"native-lettermark-svg-1","optionsSha256":"e22401ce2a66968b411868bfd0d7fdedf4a945e3165202b49bfa9395af27d777","protocol":"workspace-svg-only-v1","rankId":148,"sourceId":"c5da6175a342f6bece6ffc647338e7e4f92a7ca1ef42b84649e8c60c36f9259a","sourceSha256":"8656f44ab52bdcfd23e3e70a9ec85d8144f7de7fd832b17a55d32477a0e8fd0b","sourceSlot":"symbol.lettermark","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(35.535521351 0 0 35.535521351 -1569.053444081 121.084265138)"><svg x="46.370001144" y="-1.18" width="24.36" height="24.36" viewBox="46.370001144 -1.18 24.36 24.36" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+                     <g clip-path="url(#native-fit-clip0_2410_2499)">
+                         
+                         
+                         
+                         <path d="M61.9 12.8L64 15C62.9 16.2 61.3 16.9 59.1 16.9C55 16.9 52.3 14.4 52.3 10.9C52.3 7.4 55 4.9 58.7 4.9C62 4.9 64.8 7 64.8 10.8L56.5 12.4C56.9 13.3 57.8 13.8 59.1 13.8C60.3 13.8 61.1 13.5 61.9 12.8ZM56.8 3.7H54.1L56.9 0.5H60.4L63.2 3.7H60.5L58.7 2.1L56.8 3.7ZM56.3 10.3L61 9.4C60.7 8.4 59.9 7.8 58.8 7.8C57.3 7.8 56.4 8.7 56.3 10.3Z" fill="#A4D65E" />
+                         
+                         
+                         
+                         <path d="M58.8 19.9L60.6 18.3H63.3L60.5 21.5H57L54.2 18.3H56.9L58.8 19.9Z" fill="#A4D65E" />
+                     </g>
+                     <defs>
+                         <clipPath id="native-fit-clip0_2410_2499">
+                             <rect width="104" height="22" fill="white" />
+                         </clipPath>
+                     </defs>
+                 </svg></g></g></svg>
