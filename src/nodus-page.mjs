@@ -351,21 +351,8 @@ export function renderNodusDetail(project) {
       </section>
     </div>
 
-    <section class="nodus-section nodus-band-tinted" id="app-architecture" aria-labelledby="app-architecture-title">
-      <div class="nodus-container">
-        <div class="nodus-section-header">
-          <div>
-            <h2 class="nodus-section-title" id="app-architecture-title">Inside the Nodus app</h2>
-          </div>
-        </div>
-      </div>
-      ${projectFlowchart({
-        title: 'App architecture overview', src: nodusAppPreview, width: 1097, height: 800, lazy: true,
-        alt: 'Nodus for iOS connects Device and Files to Nodus Core on the selected machine. Core dispatches to agent runtimes and file sources. The iPhone caches thread history in SQLite. Hub and Usage read the Event and Usage APIs and Orvia. Fleet supplies scoped access.',
-      })}
-    </section>
     ${projectPhilosophy(
-      `More than a feature set, Nodus reflects a way of building shaped across <strong>$175,000+ in equivalent token consumption</strong>—breaking complex software into tokenized, plugin-scale units (<code>Modules → Components → Atoms</code>), refusing to let a desk define where engineering happens, and knowing when to trust native harnesses versus when to build clean personal infrastructure from first principles.`,
+      `Nodus is my core project. I spend about 80% of my phone time in it. The individual parts are fairly simple. Putting them together draws on my strengths in systems design and engineering across the stack. Plenty of people are building tools for vibe coding. My approach is to let the backend handle everything it can, so the app stays simple and I can focus on what I’m building.`,
       'nodus-surface'
     )}
   </main>

@@ -271,8 +271,7 @@ html:has(.nodus-page) {
   gap: 1.5rem 2rem;
   margin-bottom: clamp(2rem, 4vw, 3rem);
 }
-.nodus-section code,
-.project-philosophy code {
+.nodus-section code {
   font-family: inherit;
   font-size: 0.86em;
   padding: 0.08rem 0.35rem;

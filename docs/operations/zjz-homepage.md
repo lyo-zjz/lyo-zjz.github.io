@@ -1,9 +1,9 @@
 # ZJZ Homepage
 
-Document version: 3.40.1
+Document version: 3.41.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
-All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
+All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. On Nodus it follows Systems. On Logos it follows the live catalog link.
 
 All project flowcharts embed subsets of the site's OpenAI Sans fonts. SVG images
 load independently of page fonts. Keep labels at natural width and size their
@@ -496,10 +496,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   from third-party and model-vendor apps alike) plus the desk-free thesis
   statement. Incorporate all six system introductions directly into their
   corresponding `#systems` modules rather than under Motivation.
-- **Nodus app architecture**. The section immediately before My Philosophy on
-  `/projects/nodus/` is anchored at
-  `#app-architecture`. It presents the native app's runtime architecture as a
-  responsive vector overview with natural-width OpenAI Sans labels.
+- **Standalone Nodus app architecture**. The HTML viewer and SVG are available at their direct asset URLs.
   The map identifies the iPhone, the selected execution host, and account
   services. Edit `docs/operations/nodus-app.architecture.json`. It records the
   exact Nodus source revision and the source ranges for each component.
@@ -511,7 +508,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   from that public path to `src/public/project-homepage/nodus/` and checking
   the manifest in that directory. When the Archify runtime changes, update
   its two script hashes in `src/handler.mjs`. The diagram opens
-  without third-party assets. The page loads its vector preview lazily.
+  without third-party assets.
 - **Nodus system architecture**. The full-width diagram preserves the direct
   device control and cloud service paths. Core's Files System exposes local volumes, S3 object storage and Cloud Drive.
   The host shows four peer journals by owner: Core Action Journal, Event WAL,
@@ -583,10 +580,12 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
      the 28-column append-only financial ledger, `Pulse` heatmap, 25-model
      breakdown, per-event `Detail` cost rows with thread drilldown, and live
      provider `Account` quotas.
-- **Closing Philosophy (`#philosophy`)**: Summarize the overarching capability
-  behind Nodus—full-lifecycle systems engineering, tokenized plugin-level
-  decomposition, and desk-free mobile control forged across `$175,000+` in
-  equivalent token consumption—above the `Homepage` and `All projects ↗` footer.
+- **My Philosophy** follows the fifth Systems demo directly. In the first
+  person, the author describes Nodus as his core project and about 80% of
+  his phone use. The individual parts are straightforward. Connecting them
+  draws on systems design and engineering across the stack. His approach to
+  vibe coding puts as much work as possible on the backend so the interface
+  stays simple and he can focus on what he is building.
 
 ### Auvren project detail page
 

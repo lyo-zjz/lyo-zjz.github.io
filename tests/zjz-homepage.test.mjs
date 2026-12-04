@@ -262,7 +262,7 @@ test('detail pages render full-scale diagrams and images without click-to-enlarg
 
 test('detail flowcharts and Nodus demo galleries use focusable timeline tracks', async () => {
   const tracks = {
-    logos: 1, nodus: 5, auvren: 1, 'manitoba-student-archives': 4,
+    logos: 1, nodus: 4, auvren: 1, 'manitoba-student-archives': 4,
     viarc: 1, 'ios-ota': 1, cartofolio: 1, 'swiftui-ios': 1, cards: 1, rag: 1,
   };
   for (const [slug, count] of Object.entries(tracks)) {
@@ -516,7 +516,6 @@ test('Nodus detail serves five Systems sections, the captioned UI gallery, the E
   assert.equal(systemScriptHashes.length, 2);
   assert.ok(systemViewer.headers.get('content-security-policy').includes('script-src ' + systemScriptHashes.join(' ') + ';'));
   assert.ok(html.includes('class="nodus-hero-icon"'), 'hero includes Nodus app icon PNG');
-  assert.ok(html.includes('$175,000+'));
   assert.ok(html.includes('id="architecture"'));
   assert.ok(html.includes('id="systems"'));
   for (const partId of ['part-sync', 'part-ui', 'part-events-project', 'part-files', 'part-usage']) {
@@ -769,15 +768,14 @@ test('project diagrams ship OpenAI Sans and natural-width labels', async () => {
   assert.deepEqual(['files', 'drive', 'archives'].map(id => nodes.get(id).label), ['Files System', 'Cloud Drive', 'Session Archive']);
 });
 
-test('the Nodus app architecture section loads its inline overview and retains a standalone direct route', async () => {
+test('Nodus closes Systems with My Philosophy and serves the standalone app map', async () => {
   for (const alias of ['/projects/nodus/', '/project/nodus']) {
     const html = await (await fetchPage(alias)).text();
-    const archSection = html.match(/id="app-architecture"([\s\S]*?)<\/section>/)?.[1];
-    assert.ok(archSection);
-    assert.doesNotMatch(archSection, /<section\b/);
-    assert.ok(!archSection.includes(mapRoot + '.html'));
-    assert.ok(archSection.includes(mapRoot + '.svg?v=' + mediaVersions.get(mapRoot + '.svg')));
-    assert.match(archSection, /loading="lazy"/);
+    assert.doesNotMatch(html, /Inside the Nodus app|id="app-architecture"|nodus\/app-architecture\.(svg|html)/);
+    const endOfUsage = html.indexOf('</section>', html.indexOf('id="part-usage"'));
+    assert.match(html.slice(endOfUsage), /^<\/section>\s*<\/div>\s*<section[^>]* id="philosophy"/);
+    const paragraph = html.match(/<h2 id="philosophy-title">My Philosophy<\/h2>\s*<p>([^<]+)<\/p>/)[1];
+    assert.match(paragraph, /my core project[\s\S]*80%[\s\S]*systems design[\s\S]*vibe coding[\s\S]*backend[\s\S]*focus/);
   }
   const viewer = await fetchPage(mapRoot + '.html');
   assert.equal(viewer.status, 200);
