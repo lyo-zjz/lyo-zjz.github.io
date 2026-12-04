@@ -7,7 +7,7 @@ import { prepareUIAssets } from '../src/ui-assets.mjs';
 import { staticAssetResponse } from '../src/static-asset.mjs';
 
 const uiFiles = [
-  'index.html', 'projects.html', 'directory.mjs', 'media-loader.mjs', 'project-viewer.mjs', 'style.css',
+  'master-resume.html', 'master-resume.css', 'index.html', 'projects.html', 'directory.mjs', 'media-loader.mjs', 'project-viewer.mjs', 'style.css',
   'detail.css', 'logos-detail.css', 'diagram-scroll.mjs', 'nodus-detail.css', 'auvren-detail.css', 'auvren-detail.mjs', 'wave-one-detail.css', 'wave-one-detail.mjs', 'editorial-detail.mjs', 'app.mjs', 'lenis.mjs', 'top-bar.mjs', 'bar-backdrop.mjs',
   'glasswork/material.css', 'glasswork/lens.mjs', 'glasswork/refract.mjs',
 ];
@@ -162,6 +162,24 @@ const details = [
   ['rag', 'Agentic Memory System'],
   ['roven', 'Roven'],
 ];
+
+test('homepage Index opens the readable master résumé and both route spellings serve its complete edition', async () => {
+  const home = await (await fetchPage('/')).text();
+  assert.match(home, /href="https:\/\/zjz\.one\/master-resume\/"/);
+  const response = await fetchPage('/master-resume/');
+  assert.equal(response.status, 200);
+  const html = await response.text();
+  assert.equal(await (await fetchPage('/master-resume')).text(), html);
+  assert.equal((await fetchPage('/master-resume/', 'HEAD')).status, 200);
+  assert.match(html, /<title>Junze - Master Resume<\/title>/);
+  for (const id of ['profile', 'skills', 'education', 'experience', 'research', 'projects']) {
+    assert.ok(html.includes('href="#' + id + '"') && html.includes('<section id="' + id + '"'));
+  }
+  assert.equal([...html.matchAll(/<article>/g)].length, 18);
+  assert.ok(html.includes('Government of Manitoba') && html.includes('Additional personal software experiments'));
+  assert.match(html, /master-resume\.css\?ui=[a-f0-9]{20}/);
+  assert.equal((await fetchPage('/project-homepage/master-resume.css')).status, 200);
+});
 
 test('all Homepage paths serve the same document with synced project demos and self-contained assets', async () => {
   for (const path of pages.flatMap((p) => [p, p + '?from=homepage'])) {

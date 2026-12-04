@@ -1,6 +1,10 @@
 # ZJZ Homepage
 
-Document version: 3.46.0
+Document version: 3.47.0
+
+## Master Resume
+
+The homepage Index links to `https://zjz.one/master-resume/`. Both slash spellings serve the same English HTML résumé. The source edition is the five-page *Lyo_Master_Resume.pdf* dated December 4, 2026. The web edition preserves the résumé's entries, dates, qualifications, bullet text and link destinations. Its section navigation covers the profile, skills, education, experience, research and engineering projects. Desktop readers get a side index. On narrow screens the index stays in the reading flow. The print stylesheet omits navigation. The source HTML and CSS live under `src/public/project-homepage/master-resume.*`. The public tunnel must admit `^/master-resume/?$` to the existing homepage origin.
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Insight” heading and project-specific prose. The existing section anchor is `#philosophy`. Personal notes in the Black Hole and Saved Paper Files sections retain their text and formatting without an inline label. On Nodus it follows Systems. On Logos it follows the live catalog link.

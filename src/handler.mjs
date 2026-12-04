@@ -6,6 +6,8 @@ import { detailSlugs, projectMediaPaths } from './project-pages.mjs';
 const files = new Set([
   '/project-homepage/favicon.svg',
   '/project-homepage/projects.html',
+  '/project-homepage/master-resume.html',
+  '/project-homepage/master-resume.css',
   '/project-homepage/directory.mjs',
   '/project-homepage/media-loader.mjs',
   '/project-homepage/project-viewer.mjs',
@@ -59,6 +61,7 @@ export function createHandler() {
         return Response.redirect('https://zjz.one/projects/manitoba-student-archives/' + url.search, 308);
       }
       if (url.pathname === '/favicon.svg') url.pathname = '/project-homepage/favicon.svg';
+      else if (page === '/master-resume') url.pathname = '/project-homepage/master-resume.html';
       else if (page === '/project' || page === '/projects') url.pathname = '/project-homepage/projects.html';
       else if (detail && detailSlugs.includes(detail[1])) url.pathname = `/project-homepage/detail-${detail[1]}.html`;
       else if (homepagePaths.has(page)) url.pathname = '/project-homepage/index.html';
