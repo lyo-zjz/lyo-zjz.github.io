@@ -83,13 +83,27 @@ export function mountLazyVideos(root = document) {
   }
 
   function update(entries) {
-    for (const { target, isIntersecting } of entries) {
-      if (isIntersecting) visible.add(target);
+    const affected = new Set();
+    for (const { target, isIntersecting, intersectionRatio } of entries) {
+      const sequence = sequenceFor.get(target);
+      if (isIntersecting && (!sequence || intersectionRatio >= .5)) visible.add(target);
       else visible.delete(target);
-      sync(target);
+      if (sequence) affected.add(sequence);
+      else sync(target);
+    }
+    for (const sequence of affected) {
+      if (!visible.has(sequence.active)) {
+        const next = sequence.members.find(member => visible.has(member));
+        if (next) {
+          sequence.active = next;
+          if (next.ended) next.currentTime = 0;
+        }
+      }
+      for (const member of sequence.members) sync(member);
     }
   }
   const projects = new IntersectionObserver(update, { threshold: .01 });
+  const scenes = new IntersectionObserver(update, { rootMargin: '-10% 0px', threshold: [0, .5] });
   const vision = new IntersectionObserver(update, { rootMargin: '250px 0px', threshold: .01 });
   const resize = new ResizeObserver(entries => {
     for (const { target } of entries) if (visible.has(target)) sync(target);
@@ -103,7 +117,8 @@ export function mountLazyVideos(root = document) {
   for (const video of videos) {
     if (sequenceFor.has(video)) video.addEventListener('ended', advance);
     if (video.dataset.av1) video.addEventListener('error', onMediaError);
-    if (video.dataset.hd) {
+    if (sequenceFor.has(video)) scenes.observe(video);
+    else if (video.dataset.hd) {
       projects.observe(video);
       resize.observe(video);
     } else vision.observe(video);
@@ -118,6 +133,7 @@ export function mountLazyVideos(root = document) {
     reduced.removeEventListener('change', refresh);
     document.removeEventListener('visibilitychange', refresh);
     projects.disconnect();
+    scenes.disconnect();
     vision.disconnect();
     resize.disconnect();
     visible.clear();

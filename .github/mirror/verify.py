@@ -30,6 +30,18 @@ for doc in site.rglob("index.html"):
 for route in ("index.html", "projects/index.html", "projects/logos/index.html"):
     html = (site / route).read_text()
     assert 'src="' + prefix in html, route
+carto = '/vuelibre/cartofolio/chinois/'
+project = (site / 'projects/cartofolio/index.html').read_text()
+assert 'src="' + carto + '"' in project and 'href="' + carto + '"' in project
+explorer = site / carto.strip('/')
+assert (explorer / 'index.html').is_file()
+for guide in ('restaurants','black-pearl/restaurants'):
+    feed = json.loads((explorer / ('api/'+guide+'.json')).read_text())
+    assert feed['count'] == len(feed['restaurants']) > 0
+for section in ('hotels', 'culture'):
+    feed = json.loads((explorer / ('api/'+section+'.json')).read_text())
+    assert (feed.get('error') == 'Catalogue temporarily unavailable' or
+            feed['count'] == len(feed['places']) > 0)
 for svg in (site / "vuelibre/logos/product/products").glob("*.svg"):
     tree = ET.parse(svg)
     for elem in tree.iter():

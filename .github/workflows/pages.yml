@@ -35,6 +35,9 @@ jobs:
             git push origin HEAD:main
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+      - name: Include the published AMap browser configuration in the deployment artifact
+        if: github.event_name != 'schedule' || steps.edition.outputs.changed == 'true'
+        run: node .github/mirror/map-config.mjs
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'schedule' || steps.edition.outputs.changed == 'true'
         with:

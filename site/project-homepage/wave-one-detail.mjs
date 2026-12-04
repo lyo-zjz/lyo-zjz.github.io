@@ -1,21 +1,34 @@
-import '/project-homepage/editorial-detail.mjs?ui=0b9ac67c45c9bb9f0b83';
+import '/project-homepage/editorial-detail.mjs?ui=fdd5ca84f5577cb6e9d8';
 
-const tabs = [...document.querySelectorAll('[role="tab"]')];
-function selectTab(active) {
-  for (const tab of tabs) {
-    const selected = tab === active;
-    tab.setAttribute('aria-selected', String(selected));
-    tab.tabIndex = selected ? 0 : -1;
-    document.getElementById(tab.getAttribute('aria-controls')).hidden = !selected;
+// Scrub the editorial camera with the real playhead, including after an offscreen pause or seek.
+for (const video of document.querySelectorAll('video[data-calculator-camera]')) {
+  const camera = video.closest('.phone-demo').animate([
+    { transform: 'scale(1)', offset: 0 },
+    { transform: 'scale(1)', offset: .10 },
+    { transform: 'translateY(-3%) scale(1.14)', offset: .36 },
+    { transform: 'translateY(-6%) scale(1.20)', offset: .66 },
+    { transform: 'translateY(4%) scale(1.17)', offset: .89 },
+    { transform: 'translateY(4%) scale(1.17)', offset: 1 },
+  ], { duration: 1000, fill: 'both', easing: 'ease-in-out' });
+  camera.pause();
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  function follow() {
+    camera.currentTime = !motion.matches && video.duration ? 1000 * video.currentTime / video.duration : 0;
   }
-}
-for (const [i, tab] of tabs.entries()) {
-  tab.addEventListener('click', () => selectTab(tab));
-  tab.addEventListener('keydown', event => {
-    const next = { ArrowRight: (i+1)%tabs.length, ArrowLeft: (i+tabs.length-1)%tabs.length, Home: 0, End: tabs.length-1 }[event.key];
-    if (next === undefined) return;
-    event.preventDefault();
-    selectTab(tabs[next]);
-    tabs[next].focus();
+  let frame;
+  function track() {
+    follow();
+    if (!video.paused && !video.ended && frame === undefined) {
+      frame = video.requestVideoFrameCallback?.(() => { frame = undefined; track(); });
+    }
+  }
+  video.addEventListener('playing', track);
+  video.addEventListener('pause', () => {
+    if (frame !== undefined) video.cancelVideoFrameCallback(frame);
+    frame = undefined;
+    follow();
   });
+  video.addEventListener('timeupdate', follow);
+  video.addEventListener('seeked', follow);
+  motion.addEventListener('change', follow);
 }

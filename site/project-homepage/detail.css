@@ -294,3 +294,23 @@ html { scroll-behavior: smooth; }
   height: auto;
   margin-inline: auto;
 }
+
+/* Leave page-scroll gutters alongside the interactive catalog. */
+.live-demo-gutters { padding-inline: clamp(.875rem, 4vw, 5rem); }
+.live-demo-shell { width: min(100%, 150svh); margin: 0 auto; }
+.live-demo-frame { width: 100%; border: 1px solid var(--hairline); border-radius: .75rem; corner-shape: round; }
+@media (max-width: 42rem) and (orientation: portrait) {
+  .live-demo-frame { aspect-ratio: auto; height: min(80svh, 34rem); }
+}
+.live-demo-caption {
+  margin-top: 0.9rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+.live-demo-caption a { font-weight: 500; color: var(--ink); }
+.live-demo-caption a:hover { opacity: 0.6; }

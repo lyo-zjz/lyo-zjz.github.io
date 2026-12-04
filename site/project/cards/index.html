@@ -7,13 +7,13 @@
   <meta name="description" content="An issuer-sourced bank card atlas that separates reference evidence, reusable face components and the artwork approved for release.">
   <title>Junze - Projects - Cards</title>
   <link rel="canonical" href="https://lyo-zjz.github.io/projects/cards/">
-  <link rel="icon" href="/project-homepage/favicon.svg?ui=0b9ac67c45c9bb9f0b83" type="image/svg+xml">
+  <link rel="icon" href="/project-homepage/favicon.svg?ui=fdd5ca84f5577cb6e9d8" type="image/svg+xml">
   <link rel="preload" href="/project-homepage/openai-sans-v2-medium.woff2?v=eedca9d3e2e3" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/project-homepage/openai-sans-v2-semibold.woff2?v=fee91812b249" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/project-homepage/detail.css?ui=0b9ac67c45c9bb9f0b83">
-  <link rel="stylesheet" href="/project-homepage/wave-one-detail.css?ui=0b9ac67c45c9bb9f0b83">
-  <script type="module" src="/project-homepage/wave-one-detail.mjs?ui=0b9ac67c45c9bb9f0b83"></script>
-  <meta name="zjz-homepage-ui-revision" content="0b9ac67c45c9bb9f0b83">
+  <link rel="stylesheet" href="/project-homepage/detail.css?ui=fdd5ca84f5577cb6e9d8">
+  <link rel="stylesheet" href="/project-homepage/wave-one-detail.css?ui=fdd5ca84f5577cb6e9d8">
+  <script type="module" src="/project-homepage/wave-one-detail.mjs?ui=fdd5ca84f5577cb6e9d8"></script>
+  <meta name="zjz-homepage-ui-revision" content="fdd5ca84f5577cb6e9d8">
 </head>
 <body class="editorial-page wave-one-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -82,32 +82,19 @@
           </div>
           
           
-          
         </div>
         <div class="wave-one-demo"><video data-src="/project-homepage/project-cards.mp4?v=ded1337ee71e" data-hd="/project-homepage/project-cards-1080p.mp4?v=9d433f6bd495" data-av1="/project-homepage/project-cards-1080p-av1.mp4?v=f4e0e0e73d83"
     poster="/project-homepage/project-cards.webp?v=22fa96c28c0e" width="1280" height="720" muted loop playsinline preload="none" aria-label="Cards recorded demo"></video></div>
       </section>
       <section class="editorial-section editorial-surface" aria-labelledby="system-1">
-        <div class="editorial-container">
-          <div class="editorial-section-header">
+        <div class="editorial-container editorial-editorial-grid">
+          <div class="">
             <div>
               <p class="editorial-eyebrow">02 · Token assembly</p>
               <h2 class="editorial-section-title" id="system-1">Compose a face from a background and ordered elements</h2>
             </div>
           </div>
-          
-          <div class="editorial-specs">
-    <div role="tablist" aria-label="Technical specifications" class="editorial-tablist">
-      <button role="tab" type="button" id="spec-tab-0" aria-selected="true" tabindex="0" aria-controls="spec-panel-0">Workflow</button><button role="tab" type="button" id="spec-tab-1" aria-selected="false" tabindex="-1" aria-controls="spec-panel-1">Token assembly</button><button role="tab" type="button" id="spec-tab-2" aria-selected="false" tabindex="-1" aria-controls="spec-panel-2">Authoring & delivery</button>
-    </div>
-    <div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-0" aria-labelledby="spec-tab-0" >
-      <dl><div><dt>Acquisition</dt><dd>Bank MJS, raw and clean catalog data, and reference candidates.</dd></div><div><dt>Review gate</dt><dd>Accepted bank review admits production and establishes maintenance.</dd></div><div><dt>QA gate</dt><dd>Only the exact approved assembly becomes the current release.</dd></div></dl>
-    </div><div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-1" aria-labelledby="spec-tab-1" hidden>
-      <dl><div><dt>Background</dt><dd>background-* identifies a background component.</dd></div><div><dt>Elements</dt><dd>elements-* identifies reusable face elements.</dd></div><div><dt>Placement</dt><dd>x, y, width, height and z_index belong to the face-to-element relationship.</dd></div></dl>
-    </div><div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-2" aria-labelledby="spec-tab-2" hidden>
-      <dl><div><dt>Firefly input</dt><dd>A prompt with up to six optional reference images.</dd></div><div><dt>Production identity</dt><dd>The reviewed bank, product and variant name identify a background; exact bytes identify the candidate.</dd></div><div><dt>Consumer boundary</dt><dd>Auvren persists selectedCardFaceID. Approval and artwork distribution have separate evidence.</dd></div></dl>
-    </div>
-  </div>
+          <div class="editorial-editorial-body"><p class="editorial-section-desc">Background tokens and element tokens have distinct ID prefixes. Face relationships select backgrounds by size class. Reusable vector marks or other component assets are placed with explicit geometry and layer order. A variant can reuse an element and change its placement without reproducing the source asset.</p></div>
           
         </div>
         
@@ -120,7 +107,6 @@
               <h2 class="editorial-section-title" id="system-2">Keep candidate generation, presentation and wallet use distinct</h2>
             </div>
           </div>
-          
           
           <div class="editorial-highlights"><article><h3>Reusable components</h3><p>One valid component may serve multiple faces and products.</p></article><article><h3>Traceable color review</h3><p>Compare candidate appearance with issuer references before accepting the assembly.</p></article><article><h3>Review loop</h3><p>A maintenance change goes back to bank-scoped review.</p></article><article><h3>2D to 3D presentation</h3><p>The studio demo shows card artwork in depth while QA evaluates the assembled face.</p></article></div>
         </div>

@@ -1,3 +1,4 @@
+import {cartofolio, cartofolioPath} from './cartofolio.mjs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {mkdir, readFile, writeFile, mkdtemp, rm, rename, lstat} from 'node:fs/promises';
@@ -65,7 +66,7 @@ async function homepage() {
     assert(name.startsWith('/project-homepage/'));
     let body = await verified(home + name + (name.endsWith('.html') ? '?mirror=' : '?v=') + digest,name,digest);
     if (name.endsWith('.html')) {
-      body = body.toString().replaceAll(logos + '/logos/',prefix)
+      body = body.toString().replaceAll(logos + '/logos/',prefix).replaceAll(logos + '/cartofolio/chinois/',cartofolioPath)
         .replaceAll(home + '/',mirror + '/');
     }
     await save(name,body);
@@ -136,6 +137,7 @@ async function catalogue() {
 try {
   await homepage();
   await catalogue();
+  await cartofolio({bytes,save,pool,current,mirror});
   execFileSync('python3',[fileURLToPath(new URL('./verify.py',import.meta.url)),next],{stdio:'inherit'});
   let exists=true;
   try { await lstat(current); } catch(e) { if(e.code!=='ENOENT')throw e; exists=false; }
