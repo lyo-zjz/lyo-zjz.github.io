@@ -7,11 +7,19 @@ import pymupdf as fitz
 from fontTools.ttLib import TTFont
 
 HOME = "https://lyo-zjz.github.io/"
-LEFT, RIGHT, LEADING = 41.85, 570.25, 15.0
+LEFT, RIGHT = 42, 570
+ENTRY_INSET, BULLET_INSET = 8, 19
 INK = fitz.sRGB_to_pdf(0x1B2127)
-BLUE = fitz.sRGB_to_pdf(0x1A2BC3)
+BLUE = fitz.sRGB_to_pdf(0x2A5275)
 SHADE = fitz.sRGB_to_pdf(0xF1F2F2)
-SIZES = {"name":16, "identity":9, "heading":10.5, "role":10, "text":9, "details":9.25, "bullet":9.25}
+MUTED = fitz.sRGB_to_pdf(0x50565B)
+# Point size, baseline distance inside the paragraph, space before its ink box.
+METRICS = {
+    "name": (22, 26, 0), "identity": (9.25, 13, 3),
+    "heading": (13, 17, 14), "role": (11.5, 15, 10),
+    "school": (10.5, 14, 7), "text": (9, 12.5, 4),
+    "details": (9.5, 13, 3), "bullet": (10, 15.5, 6.5),
+}
 
 
 def font_bytes(public, weight):
@@ -72,18 +80,21 @@ def typeset(source, public):
     fonts = {bold: fitz.Font(fontbuffer=buf) for bold, buf in data.items()}
     out = fitz.open()
     out.set_metadata({"title":"Junze Zhou (Lyo) — Master Resume", "author":"Junze Zhou"})
-    projects = {}
+    projects, semantics = {}, []
     for page_number, content in enumerate(source.findall("page"), 1):
         page = out.new_page(width=612, height=792)
         for bold, buf in data.items():
             page.insert_font(fontname="OpenAIBold" if bold else "OpenAIRegular", fontbuffer=buf)
-        y, title = 0, ""
+        y, previous_size, title = 0, 0, ""
+        line_roles = []
+        semantics.append(line_roles)
         for element in content:
             kind = element.tag
-            size = SIZES[kind]
-            parts = list(rich_text(element, kind in {"role", "heading", "name"}))
-            if kind == "role":
-                title = element.text.split(" | ")[0]
+            size, leading, before = METRICS[kind]
+            parts = list(rich_text(element, kind in {"heading", "name"}))
+            if kind in {"role", "school"}:
+                title, separator, description = element.text.partition(" | ")
+                parts = [(title, True, None), (separator + description, False, None)]
             elif kind == "details":
                 url = HOME + "projects/" + element.attrib["project"] + "/"
                 if not title or title in projects:
@@ -92,23 +103,27 @@ def typeset(source, public):
                 parts = [("Project details ↗", True, url)]
             elif kind == "bullet":
                 parts.insert(0, ("• ", False, None))
-            first_x = LEFT + (6 if kind == "role" else 0)
-            next_x = LEFT + (8 if kind == "bullet" else 0)
+            next_x = LEFT + (ENTRY_INSET if kind in {"role", "school", "text", "details"} else 0)
+            first_x = next_x
+            if kind == "bullet":
+                next_x = LEFT + BULLET_INSET
+                first_x = next_x - fonts[False].text_length("• ", fontsize=size)
             lines = wrap(parts, fonts, size, RIGHT-first_x, RIGHT-next_x)
             if not lines:
                 raise ValueError(f"Missing text in {kind}")
-            gap = {"bullet":2.5, "heading":6, "role":3}.get(kind, 0)
-            y = y + LEADING + gap if y else (48.9 if kind == "name" else 45.2)
-            bottom = y + (len(lines)-1)*LEADING
+            y = y + .241 * previous_size + before + .952 * size if y else 38 + .952 * size
+            previous_size = size
+            bottom = y + (len(lines)-1)*leading
             if bottom+3 > 761:
                 raise ValueError(f"Page {page_number} overflows at {bottom:.1f} pt: {element.text}")
             if kind == "role":
-                page.draw_rect((LEFT, y-10, RIGHT, bottom+3), color=None, fill=SHADE)
-                page.draw_rect((LEFT, y-8, LEFT+2.9, y+1.2), color=None, fill=INK)
+                page.draw_rect((LEFT, y-size, RIGHT, bottom+3), color=None, fill=SHADE)
+                page.draw_rect((LEFT, y-size*.8, LEFT+2, y+1.2), color=None, fill=INK)
             if kind == "heading":
-                page.draw_line((LEFT,y+2.7), (RIGHT,y+2.7), color=(.545,)*3, width=.6)
+                page.draw_line((LEFT,y+2.7), (RIGHT,y+2.7), color=(.69,)*3, width=.5)
             for i,line in enumerate(lines):
-                baseline = y + i*LEADING
+                baseline = y + i*leading
+                line_roles.append((baseline, kind, i > 0))
                 x = next_x if i else first_x
                 if kind in {"name", "identity"}:
                     width = sum(fonts[b].text_length(t,fontsize=size) for t,b,_ in line)
@@ -119,11 +134,11 @@ def typeset(source, public):
                     if end > RIGHT+.05:
                         raise ValueError(f"Line exceeds right margin: {text}")
                     page.insert_text((x,baseline), text, fontname="OpenAIBold" if bold else "OpenAIRegular",
-                                     fontsize=size, color=BLUE if link else INK)
+                                     fontsize=size, color=BLUE if link else (MUTED if kind in {"text", "identity"} else INK))
                     if link:
                         page.draw_line((x,baseline+1), (end,baseline+1), color=BLUE, width=.5)
                         rect = fitz.Rect(x,baseline-size*font.ascender,end,baseline-size*font.descender)
                         page.insert_link({"kind":fitz.LINK_URI,"from":rect,"uri":link})
                     x = end
             y = bottom
-    return out.tobytes(garbage=4, deflate=True, no_new_id=True), projects
+    return out.tobytes(garbage=4, deflate=True, no_new_id=True), projects, semantics

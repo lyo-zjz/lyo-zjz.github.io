@@ -15,14 +15,14 @@ from resume_web import render_web
 ops = Path(__file__).resolve().parent
 public = ops.parents[1] / "src/public/project-homepage"
 source = ElementTree.parse(ops / "master-resume.xml").getroot()
-edition, projects = typeset(source, public)
+edition, projects, semantics = typeset(source, public)
 pdf = pymupdf.open(stream=edition, filetype="pdf")
 if len(pdf) != 5 or any(p.rect != pymupdf.Rect(0, 0, 612, 792) for p in pdf):
     raise ValueError("Review layout for a new page count or paper size")
 destinations = [link["uri"] for page in pdf for link in page.get_links() if "/projects/" in link["uri"]]
 if sorted(destinations) != sorted(set(projects.values())):
     raise ValueError("Expected one link per project detail page")
-render_web(pdf, public, projects)
+render_web(pdf, public, projects, semantics)
 filename = "resume/Lyo_Master_Resume.pdf"
 (public / "resume").mkdir(exist_ok=True)
 (public / filename).write_bytes(edition)

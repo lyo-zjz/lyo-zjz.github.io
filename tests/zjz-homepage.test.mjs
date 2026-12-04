@@ -184,9 +184,16 @@ test('homepage Index opens the readable master résumé and both route spellings
   const content = await readFile(new URL('../docs/operations/master-resume.xml', import.meta.url), 'utf8');
   assert.equal([...html.matchAll(/class="bullet"/g)].length, [...content.matchAll(/<bullet>/g)].length);
   assert.doesNotMatch(html, /quantitative market research|additional business &amp; quantitative research|\(in development\)/i);
-  assert.match(html, /Agentic Memory System[^<]*\(archived\)/);
-  assert.match(html, /formal artwork releases are pending/);
-  assert.match(html, /231 examples and 517 states/);
+  const visibleText = html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ');
+  assert.doesNotMatch(visibleText, /additional systems|additional personal software experiments|200K-budget/i);
+  for (const term of ['Rust', 'Kubernetes', 'Retrieval-augmented generation (RAG)', '800K budget',
+    '2023 – 2024', '2025 – Present', '18,951 unique airport pairs']) assert.ok(visibleText.includes(term), term);
+  assert.match(visibleText, /Agentic Memory System[^•]*?\(archived\)/);
+  assert.match(visibleText, /Roven[^•]*?\(in progress\)/);
+  assert.match([...html.matchAll(/<h3 class="role-title">([\s\S]*?)<\/h3>/g)].at(-1)[1], /Cloudflare iOS/);
+  assert.match(html, /class="bullet-mark"/);
+  assert.match(visibleText, /formal artwork releases are pending/);
+  assert.match(visibleText, /231 examples and 517 states/);
   assert.ok(html.includes('PROFESSIONAL EXPERIENCE (CONTINUED)'));
   assert.ok(html.includes('ENGINEERING PROJECTS — IDENTITY &amp; ACCESS'));
   assert.doesNotMatch(html, /class="(?:contents|masthead)"/);
@@ -203,7 +210,7 @@ test('homepage Index opens the readable master résumé and both route spellings
   assert.equal(download.headers.get('content-type'), 'application/pdf');
   assert.match(download.headers.get('content-disposition'), /attachment/);
   assert.equal(createHash('sha256').update(Buffer.from(await download.arrayBuffer())).digest('hex'),
-    '25b30e643feb1543162ed61d4860b50ea92fdf11580eaa829d320260ab230b36');
+    'a40426a3cd72962430c06f1107eafd4c213041747da01660347a252c2edeb5de');
   assert.match(html, /master-resume\.css\?ui=[a-f0-9]{20}/);
   assert.equal((await fetchPage('/project-homepage/master-resume.css')).status, 200);
 });

@@ -8,59 +8,70 @@
     <bullet>Systems-oriented independent engineer combining <b>AI-assisted software delivery, deterministic automation, data engineering and secure distributed infrastructure</b> with public-sector and commercial experience.</bullet>
     <bullet>Focus on <b>horizontal engineering integration</b>: translate business requirements into maintainable architectures, validate implementation, and connect diverse tools into reliable systems.</bullet>
     <heading>TECHNICAL SKILLS</heading>
-    <bullet><b>Languages:</b> Python, JavaScript / TypeScript, Go, Swift, SQL; HTML/CSS and application integration.</bullet>
-    <bullet><b>AI &amp; Agent Systems:</b> Codex, Claude Code, Antigravity, MCP, tool integrations, agent instructions, orchestration, structured workflows, human approval, evaluation gates, audit and recovery.</bullet>
-    <bullet><b>Data &amp; Analytics:</b> PostgreSQL, SQLite, ETL, data modeling, validation, reconciliation, Excel, Power BI, statistical analysis, classification and anomaly detection.</bullet>
-    <bullet><b>Infrastructure &amp; Security:</b> Linux, macOS, Windows, iOS, Oracle-hosted services, Cloudflare Workers, S3-compatible object storage, Tailscale, TLS, identity, authorization and secret isolation.</bullet>
-    <bullet><b>Application &amp; Delivery:</b> SwiftUI, Qt/PySide6, Electron, Node.js, REST APIs, Git/GitHub, automated testing, signed release verification, technical documentation.</bullet>
-    <bullet><b>Business Platforms:</b> Microsoft Power Automate, Power Apps, AI Builder, SharePoint, OneDrive; executive reporting, SOP development and stakeholder coordination.</bullet>
+    <bullet><b>Languages:</b> Python, Rust, Go, Swift, SQL, JavaScript and TypeScript.</bullet>
+    <bullet><b>AI and retrieval:</b> Retrieval-augmented generation (RAG), vector indexing, recall evaluation, MCP tools and multi-agent orchestration.</bullet>
+    <bullet><b>Data engineering:</b> PostgreSQL, SQLite, ETL, source reconciliation, cosine similarity and spatial indexing.</bullet>
+    <bullet><b>Infrastructure and security:</b> Kubernetes, Linux, Cloudflare Workers, S3-compatible storage, Tailscale, OAuth and credential isolation.</bullet>
+    <bullet><b>Applications and delivery:</b> SwiftUI, MapKit, Qt/PySide6, Electron, Node.js, REST APIs, Git, XCTest and signed iOS deployment.</bullet>
+    <bullet><b>Business automation:</b> Power Automate, Power Apps, SharePoint, Document Intelligence, Power BI and Excel.</bullet>
     <heading>EDUCATION</heading>
-    <text>University of Manitoba | B.A., Economics &amp; Statistics | Sep 2024 – Dec 2026 (expected)</text>
+    <school>University of Manitoba | B.A., Economics &amp; Statistics</school>
+    <text>2024 – Present · Expected Dec 2026</text>
     <bullet>Relevant coursework: econometrics, quantitative methods, mathematical economics, statistics and computing.</bullet>
-    <text>University of Alberta, School of Business | Commerce / Finance studies | Sep 2014 – Apr 2018 (not completed)</text>
+    <school>University of Alberta, School of Business | Commerce / Finance studies</school>
+    <text>2014 – 2018 · Left before graduation</text>
     <bullet>Relevant coursework: finance, management information systems, marketing, organization and entrepreneurship.</bullet>
     <heading>PROFESSIONAL EXPERIENCE</heading>
-    <role>Government of Manitoba — Education and Early Childhood Learning | Data &amp; Automation Specialist (Student) | Sep 2025 – Present</role>
-    <text>Student Archives · Python · JavaScript · Qt · Power Platform · Document Intelligence</text>
+    <role>Government of Manitoba | Data &amp; Automation Specialist (Student)</role>
+    <text>2025 – Present · Education and Early Childhood Learning · Student Archives</text>
     <details project="manitoba-student-archives"/>
-    <bullet>Built four tools for three student-record collections, working with a policy analyst to turn archival records into transcripts and portal data.</bullet>
+    <bullet>Joined through the STEP program. Built four tools for three archival collections with a policy analyst.</bullet>
     <bullet>Decoded <b>1.2M+ student-course rows</b> from legacy DAT files using ten school-specific parsers. Reconciled birth dates, misplaced course codes and shifted fields against the original lines.</bullet>
     <bullet>Delivered Word transcripts and per-school CSVs from the same decoder. A second team imported the CSVs into Power Platform without reprocessing.</bullet>
     <bullet>Flagged about <b>4,500 suspect pages in over one million microfiche scans</b>. Measured frame width inside dark borders and built a Qt workbench to preview crops before OCR.</bullet>
-    <bullet>Classified <b>300,000 scanned pages across 300+ layouts</b> using 4,230-value fingerprints and cosine distance. Routed close matches for review and surfaced groups of five unfamiliar pages for template study.</bullet>
-    <bullet>Built the Power Automate flow from SharePoint intake through Document Intelligence extraction and human review to the Student Records Portal.</bullet>
   </page>
   <page>
     <heading>PROFESSIONAL EXPERIENCE (CONTINUED)</heading>
-    <role>AVIS China | Account Manager, Apple Client | Aug 2023 – May 2024</role>
-    <text>SQL · Excel · Power BI · Executive Reporting · SOP Development</text>
-    <bullet>Promoted from Call Center Team Leader to <b>Account Manager</b>; managed corporate mobility service delivery for Apple across Greater China.</bullet>
-    <bullet>Coordinated Apple executive offices, administrative teams and AVIS management; resolved escalations and aligned service priorities across organizations.</bullet>
+    <role>Government of Manitoba | Student Records (continued)</role>
+    <bullet>Classified <b>300,000 scanned pages across 300+ layouts</b> using 4,230-value fingerprints and cosine distance. Routed close matches for review and surfaced groups of five unfamiliar pages for template study.</bullet>
+    <bullet>Built the Power Automate flow from SharePoint intake through Document Intelligence extraction and human review to the Student Records Portal.</bullet>
+    <role>AVIS China | Account Manager, Apple Client</role>
+    <text>2023 – 2024 · SQL · Excel · Power BI · Executive Reporting</text>
+    <bullet>Managed corporate mobility services for Apple across Greater China, working with Apple’s executive offices and the AVIS operations team.</bullet>
+    <bullet>Resolved service escalations across Apple’s administrative teams and AVIS management.</bullet>
     <bullet>Analyzed historical orders and regional travel demand using <b>SQL and Excel</b>, optimizing vehicle allocation and employee shuttle arrangements.</bullet>
     <bullet>Prepared biweekly, monthly and quarterly <b>executive performance reports</b> with Excel, Power BI, Keynote and PowerPoint for Apple and AVIS senior management.</bullet>
     <bullet>Undertook a <b>comprehensive revision of the service SOP</b>, including complaint handling, incident documentation and joint issue logs, translating Apple requirements into operational procedures.</bullet>
     <bullet>Investigated payment failures, order-system defects and app malfunctions; coordinated corrective actions and monitored service performance.</bullet>
     <bullet>Increased monthly Apple order volume by 10% and improved Apple iSurvey service satisfaction by 15%; achieved 100% satisfaction during the 2024 Apple Global VPs annual conference in China.</bullet>
-    <role>PIXI | E-commerce Operations Manager | May 2021 – Mar 2022</role>
-    <text>Market Research · Power BI · ROI · Cross-Functional Management</text>
-    <bullet>Promoted from Marketing Specialist to <b>E-commerce Operations Manager</b>; coordinated platform strategy with headquarters teams in Singapore and London.</bullet>
+    <role>IELTS Instructor | Weekend Teaching</role>
+    <text>2023 · Concurrent with AVIS</text>
+    <bullet>Taught IELTS classes on weekends while managing the Apple account at AVIS.</bullet>
+    <role>PIXI | E-commerce Operations Manager</role>
+    <text>2022 · Market Research · Power BI · Cross-Functional Management</text>
+    <bullet>Led China e-commerce operations and coordinated platform strategy with headquarters teams in Singapore and London.</bullet>
     <bullet>Optimized traffic acquisition and SEO through search bidding, Alibaba advertising and influencer partnerships; maintained reported campaign ROI of 2:1.</bullet>
-    <bullet>Managed a 200K-budget TikTok influencer campaign, building a structured influencer database and screening inflated engagement to identify suitable partners.</bullet>
+    <bullet>Managed an <b>800K budget</b> for a TikTok campaign. Built a creator database and screened engagement data to select partners.</bullet>
     <bullet>Designed campaigns spanning top, mid-tier and long-tail influencers; managed creative and delivery workflows, supporting a reported 300% sales increase during major 618 and 11-11 sales events.</bullet>
     <bullet>Conducted audience and cross-platform market research and built <b>Power BI visualizations</b> to guide integrated WeChat, TikTok, RED and BiliBili marketing strategy.</bullet>
   </page>
   <page>
     <heading>ENGINEERING PROJECTS — AI INFRASTRUCTURE</heading>
+    <text>Independent engineering · 2025 – Present</text>
     <role>Nodus | Distributed AI Control Plane &amp; Agent Observability</role>
     <text>Swift · Python · Go · SQLite · MCP</text>
     <details project="nodus"/>
     <bullet>Built an iPhone client that connects directly to the selected Mac, Windows or Linux host to run <b>Codex, Claude or Antigravity</b>. Each host retains its own agent runtime and tools.</bullet>
-    <bullet>Made long conversations usable on mobile by loading the latest turn first, then backfilling older turns. Prioritized interactive updates over bulk history transfers.</bullet>
-    <bullet>Used sequence and hash checks, durable cursors and atomic SQLite writes to resume verified transfers after a disconnect.</bullet>
+    <bullet>Loaded the latest turn first, then backfilled verified history using durable cursors and atomic SQLite writes.</bullet>
     <bullet>Built a three-level event view for users, agents and subagents. An event opens its source thread; the project tracker records progress by module, component and acceptance item.</bullet>
     <bullet>Added a remote file browser for local volumes, S3 and cloud drives, with on-demand thumbnails, native document previews and remote editing.</bullet>
-    <bullet>Unified usage records from live harnesses and archived sessions. Separated cache reads, writes, reasoning and output tokens, with per-request costs linked back to the thread.</bullet>
-    <bullet>Checkpointed usage observations before advancing each source cursor. The collector retries unacknowledged batches without double-counting tokens.</bullet>
+    <bullet>Linked per-request token costs to each thread. Checkpointed usage records before advancing cursors so retries could not double-count tokens.</bullet>
+    <role>Agentic Memory System | Multi-Tenant Retrieval &amp; Evaluation (archived)</role>
+    <text>MCP · OpenViking · SQLite · Retrieval evaluation</text>
+    <details project="rag"/>
+    <bullet>Built a scoped context pack across memory, knowledge and skills using three retrieval levels, asynchronous capture and six workers for review, promotion, indexing and audit.</bullet>
+    <bullet>Kept capture off the agent’s response path. Recorded recalls, selections and later corrections so audit and decay workers could revisit stale results.</bullet>
+    <bullet>Recorded <b>Top-3 recall above 90%</b> in the project retrospective. Archived the system after stale fixes made direct navigation of a modular Git repository more useful in practice.</bullet>
     <heading>ENGINEERING PROJECTS — IDENTITY &amp; ACCESS</heading>
     <role>Auvren | Encrypted Credential Vault &amp; Agent Access</role>
     <text>Swift · JavaScript · SQLite · AES-256-GCM · MCP</text>
@@ -98,39 +109,35 @@
     <bullet>Published Circle, Squircle and Brand SVGs in a searchable public catalogue. Independent proof and human approval control which artwork goes live.</bullet>
   </page>
   <page>
-    <heading>ENGINEERING PROJECTS — ADDITIONAL SYSTEMS</heading>
+    <heading>ENGINEERING PROJECTS — NATIVE APPLICATIONS</heading>
     <role>Cards | Issuer-Sourced Card Atlas &amp; Tokenized Artwork</role>
     <text>PostgreSQL · SVG · Object storage · Artwork QA</text>
     <details project="cards"/>
-    <bullet>Built a card-reference and review workflow around an acquisition inventory of <b>313 banks across 12 countries and regions</b>. Preserved issuer references and exact approved candidate bytes.</bullet>
-    <bullet>Separated reusable backgrounds and vector elements from each face’s geometry and stacking order. Auvren stores the selected face ID; formal artwork releases are pending.</bullet>
-    <role>Agentic Memory System | Multi-Tenant Retrieval &amp; Evaluation (archived)</role>
-    <text>MCP · OpenViking · SQLite · Retrieval evaluation</text>
-    <details project="rag"/>
-    <bullet>Built a scoped context pack across memory, knowledge and skills using three retrieval levels, asynchronous capture and six workers for review, promotion, indexing and audit.</bullet>
-    <bullet>Recorded <b>Top-3 recall above 90%</b> in the project retrospective. Archived the system after stale fixes made direct navigation of a modular Git repository more useful in practice.</bullet>
-    <heading>ENGINEERING PROJECTS — NATIVE APPLICATIONS &amp; RESEARCH</heading>
+    <bullet>Tracked issuer references and reviewed artwork for an inventory of <b>313 banks across 12 countries and regions</b>.</bullet>
+    <bullet>Reviewed colors and brand marks against issuer artwork; stored placement and stacking order on each card face.</bullet>
+    <bullet>Tokenized backgrounds and vector elements for reuse. Auvren stores the face ID; formal artwork releases are pending.</bullet>
     <role>Cartofolio | Hospitality &amp; Culture Atlas</role>
     <text>Swift · Spatial indexing · WGS84 / GCJ-02 · Web mapping</text>
     <details project="cartofolio"/>
-    <bullet>Built a map for hotels, dining and culture. Preserved source coordinate systems, hotel-brand filters, dining guide distinctions and cultural tier rankings.</bullet>
+    <bullet>Kept each venue’s source datum. Converted WGS84 coordinates for domestic GCJ-02 maps before placing the pin.</bullet>
+    <bullet>Filtered hotels by chain and brand, preserved guide distinctions for dining, and ranked cultural sites by tier and score.</bullet>
     <bullet>Indexed venues by viewport and applied only the latest camera command. Published <b>Cartofolio Chinois</b>, a web explorer for all three collections.</bullet>
-    <role>Roven | Personal Footprints &amp; Travel Timeline</role>
+    <role>Roven | Personal Footprints &amp; Travel Timeline (in progress)</role>
     <text>Core Location · GPS sampling · Geospatial modeling</text>
     <details project="roven"/>
-    <bullet>Designed accuracy-filtered background GPS sampling and a timeline for flights, rail and everyday travel. Implemented distance-based flight-arc heights calibrated to global route-length percentiles.</bullet>
+    <bullet>Designing an accuracy-filtered travel timeline for flights, rail journeys and everyday movement.</bullet>
+    <bullet>Implemented 3D flight arcs with heights based on great-circle distance and global route percentiles.</bullet>
+    <bullet>Calibrated the model on <b>18,951 unique airport pairs</b> and counted each pair once to avoid overweighting heavily served routes.</bullet>
     <role>SwiftUI iOS | Native SDK Handbook for Humans &amp; Agents</role>
     <text>SwiftUI · UIKit · MapKit · Swift Charts · Xcode 27</text>
     <details project="swiftui-ios"/>
     <bullet>Linked SDK declarations to compiled native examples and device captures. Indexed <b>8,358 SwiftUI and SwiftUICore declarations</b> for framework, design and agent lookup.</bullet>
+    <bullet>Linked design and framework indexes to the same example IDs so agents can locate the renderer running on the phone.</bullet>
     <bullet>Published evidence for <b>231 examples and 517 states</b> from a visible inventory of 475 examples and 1,101 states.</bullet>
-    <role>Cloudflare Native Management App | Multi-Account iPhone Client</role>
+    <role>Cloudflare iOS | Multi-Account iPhone Client</role>
     <text>Swift · Cloudflare APIs · OAuth</text>
-    <bullet>Implemented multi-account OAuth and a native D1 dashboard with database search and typed SQL results. Other product families use schema-derived views.</bullet>
-    <role>Additional personal software experiments</role>
-    <text>JavaScript · Python · APIs</text>
-    <bullet>Integrated ChatGPT with Siri through Apple Shortcuts in 2023 to streamline personal access to high-quality information.</bullet>
-    <bullet>Developed a question-bank tool with configurable self-testing, scoring, mistake review and AI-assisted explanations.</bullet>
-    <bullet>Explored topic-based media screening and information aggregation using open-source projects.</bullet>
+    <bullet>Implemented multi-account OAuth with separate credentials, scopes and account selection for each login.</bullet>
+    <bullet>Built a native D1 dashboard with searchable databases, usage by reporting window and typed SQL results.</bullet>
+    <bullet>Connected the product-family sidebar to direct Cloudflare APIs. Other services use schema-derived views while dedicated workflows are developed.</bullet>
   </page>
 </resume>

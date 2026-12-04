@@ -46,9 +46,10 @@ def marks(page, rules):
     return '<div class="marks" aria-hidden="true">' + "".join(drawings) + "</div>"
 
 
-def page_html(page, rules, names):
+def page_html(page, rules, names, semantics):
     annotations = page.get_links()
     groups = []
+    line_roles = iter(semantics)
     for block in page.get_text("dict")["blocks"]:
         for line in block.get("lines", []):
             spans = line["spans"]
@@ -56,21 +57,11 @@ def page_html(page, rules, names):
             x, y = first["origin"]
             size = first["size"]
             text = "".join(s["text"] for s in spans).strip()
-            if text.startswith("•"):
-                kind = "bullet"
-            elif groups and x > 48 and groups[-1][0] == "bullet" and size < 10:
-                kind = "continuation"
-            elif size == 16:
-                kind = "name"
-            elif size == 10.5:
-                kind = "section-title"
-            elif size == 10:
-                kind = "continuation" if x < 45 and groups and groups[-1][0] == "role-title" else "role-title"
-            elif page.number == 0 and y < 81:
-                kind = "identity"
-            else:
-                kind = "summary"
-
+            baseline, source_kind, continued = next(line_roles)
+            if abs(y - baseline) > .02:
+                raise ValueError(f"PDF and HTML line positions differ at {y}")
+            kind = {"heading":"section-title", "role":"role-title", "school":"school-title",
+                    "text":"summary"}.get(source_kind, source_kind)
             n = len(rules) + 1
             key = ANCHORS.get(text, f"line-{n}")
             # The CSS line box uses the actual embedded face's ascent + descent.
@@ -80,6 +71,8 @@ def page_html(page, rules, names):
             pieces = []
             for span in spans:
                 label = escape(span["text"])
+                if source_kind == "bullet" and not continued and not pieces and label.startswith("• "):
+                    label = '<span class="bullet-mark" aria-hidden="true">• </span>' + label[2:]
                 rect = pymupdf.Rect(span["bbox"])
                 center = pymupdf.Point((rect.x0 + rect.x1) / 2, span["origin"][1] - span["size"] * .3)
                 link = next((a["uri"] for a in annotations if a["from"].contains(center)), None)
@@ -91,7 +84,7 @@ def page_html(page, rules, names):
                     label = f"<strong>{label}</strong>"
                 pieces.append(label)
             markup = f'<span class="line" id="{key}">' + "".join(pieces) + "</span>"
-            if kind == "continuation":
+            if continued:
                 _, lines = groups[-1]
                 # Explicit PDF line wraps become spaces on small screens. A
                 # hyphenated compound keeps the original hyphen without a space.
@@ -99,12 +92,14 @@ def page_html(page, rules, names):
                 lines.append((separator + markup, text))
             else:
                 groups.append((kind, [(markup, text)]))
+    if next(line_roles, None) is not None:
+        raise ValueError("Missing text lines in the PDF transcription")
     body = []
     for is_list, chunk in groupby(groups, key=lambda g: g[0] == "bullet"):
         if is_list:
             body.append('<ul role="list">')
         for kind, lines in chunk:
-            tag = {"bullet":"li", "name":"h1", "section-title":"h2", "role-title":"h3"}.get(kind, "p")
+            tag = {"bullet":"li", "name":"h1", "section-title":"h2", "role-title":"h3", "school-title":"h3"}.get(kind, "p")
             body.append(f'<{tag} class="{kind}">' + "".join(markup for markup, _ in lines) + f"</{tag}>")
         if is_list:
             body.append('</ul>')
@@ -112,10 +107,10 @@ def page_html(page, rules, names):
             + marks(page, rules) + "\n" + "\n".join(body) + "\n</section>")
 
 
-def render_web(pdf, public: Path, projects):
+def render_web(pdf, public: Path, projects, semantics):
     rules = []
     names = {url: name for name, url in projects.items()}
-    sheets = "\n".join(page_html(page, rules, names) for page in pdf)
+    sheets = "\n".join(page_html(page, rules, names, semantics[page.number]) for page in pdf)
     (public / "master-resume-layout.css").write_text(
         "/* Derived from the released PDF, in Letter-page coordinates. */\n"
         "@media print, screen and (min-width: 78rem) {\n" + "\n".join(rules) + "\n}\n")
