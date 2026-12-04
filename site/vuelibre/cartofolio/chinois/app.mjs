@@ -1,8 +1,8 @@
-import { openMap } from '/vuelibre/cartofolio/chinois/map.mjs?ui=64ddd8caad1bbe4bd0e2';
-import { distance } from '/vuelibre/cartofolio/chinois/map-policy.mjs?ui=64ddd8caad1bbe4bd0e2';
-import { brands, brandKey, chainOrder, luxuryOrder, guideArt, distinctionCount } from '/vuelibre/cartofolio/chinois/artwork.mjs?ui=64ddd8caad1bbe4bd0e2';
-import { one, element, photo, openPreview, rate, setupPanelResize, setupMobileBleed, setupSegmentedControls, installFilterMenus } from '/vuelibre/cartofolio/chinois/chrome.mjs?ui=64ddd8caad1bbe4bd0e2';
-import { initGlassChrome, mountGlass, unmountGlassWithin, syncGlassTheme, refreshGlass } from '/vuelibre/cartofolio/chinois/glass.mjs?ui=64ddd8caad1bbe4bd0e2';
+import { openMap } from '/vuelibre/cartofolio/chinois/map.mjs?ui=6697aa853f92f00bb36c';
+import { distance } from '/vuelibre/cartofolio/chinois/map-policy.mjs?ui=6697aa853f92f00bb36c';
+import { brands, brandKey, chainOrder, luxuryOrder, guideArt, distinctionCount } from '/vuelibre/cartofolio/chinois/artwork.mjs?ui=6697aa853f92f00bb36c';
+import { one, element, photo, openPreview, rate, setupPanelResize, setupMobileBleed, setupSegmentedControls, installFilterMenus } from '/vuelibre/cartofolio/chinois/chrome.mjs?ui=6697aa853f92f00bb36c';
+import { initGlassChrome, mountGlass, unmountGlassWithin, syncGlassTheme, refreshGlass } from '/vuelibre/cartofolio/chinois/glass.mjs?ui=6697aa853f92f00bb36c';
 
 const base = '/vuelibre/cartofolio/chinois/';
 const embedShowcase = new URLSearchParams(location.search).get('embed') === 'showcase';
@@ -140,8 +140,6 @@ function remember() {
   regions.set(scope(), controls.city.value);
   if (map) cameras.set(scope(), map.snapshot());
 }
-
-for (const img of document.querySelectorAll('[data-art]')) img.src = guideArt[img.dataset.art];
 
 async function readPlaces(section = tab, edition = guide) {
   const endpoint =
@@ -590,17 +588,14 @@ function makeRow(place) {
     }
   } else {
     price.textContent = place.price ? '¥' + place.price : '—';
-    const id =
-      place.guide === 'black-pearl'
-        ? 'black-pearl-diamond-gold'
-        : place.level === 'bib-gourmand'
-          ? 'michelin-bib-gold'
-          : place.level === 'selected'
-            ? 'restaurant-selected-gray'
-            : 'michelin-star-red';
-    level.setAttribute('aria-label', labelOf(place));
-    level.title = labelOf(place);
-    for (let i = 0; i < distinctionCount(place); i++) level.append(photo(guideArt[id]));
+    const label = labelOf(place);
+    level.setAttribute('aria-label', label);
+    level.title = label;
+    if (place.guide === 'black-pearl') {
+      for (let i = 0; i < distinctionCount(place); i++) level.append(photo(guideArt['black-pearl-diamond-gold']));
+    } else {
+      level.textContent = label;
+    }
     detail.textContent = place.dishes?.join(' / ') || '—';
   }
   const opener = row.querySelector('.open-detail');

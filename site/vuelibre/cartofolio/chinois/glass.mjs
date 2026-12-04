@@ -1,5 +1,5 @@
-import { isLensSupported, liquidGlass, releaseGlassMaps } from '/vuelibre/cartofolio/chinois/glasswork/lens.mjs?ui=64ddd8caad1bbe4bd0e2';
-import { nativeRim, materialOptics } from '/vuelibre/cartofolio/chinois/glasswork/refract.mjs?ui=64ddd8caad1bbe4bd0e2';
+import { isLensSupported, liquidGlass, releaseGlassMaps } from '/vuelibre/cartofolio/chinois/glasswork/lens.mjs?ui=6697aa853f92f00bb36c';
+import { nativeRim, materialOptics } from '/vuelibre/cartofolio/chinois/glasswork/refract.mjs?ui=6697aa853f92f00bb36c';
 
 // Unified Clear Liquid Glass matching the right directory panel across every
 // floating surface (panel, capsules, circles, and transient menus), paired

@@ -269,13 +269,9 @@ body[data-guide="black-pearl"] .masthead h1 { color: #1f1827; }
 @media (prefers-reduced-motion: reduce) {
   .seg-thumb { transition: none !important; }
 }
-.segments img.wordmark { display: block; height: 15px; width: auto; }
 .guides button[data-guide="michelin"] { color: #d3072b; }
 .guides button[data-guide="michelin"]:hover { color: #d3072b; }
 body[data-guide="black-pearl"] .guides button[data-guide="michelin"] { color: #f2556f; }
-body[data-guide="black-pearl"] .segments img.wordmark {
-  filter: brightness(0) invert(1) sepia(.22) saturate(1.1) brightness(.95);
-}
 
 /* Circular Liquid Glass Search Toggle */
 .search-toggle {

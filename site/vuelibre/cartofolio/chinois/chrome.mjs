@@ -1,5 +1,5 @@
-import { detailMap } from '/vuelibre/cartofolio/chinois/map.mjs?ui=64ddd8caad1bbe4bd0e2';
-import { mountGlass, unmountGlass, refreshGlass } from '/vuelibre/cartofolio/chinois/glass.mjs?ui=64ddd8caad1bbe4bd0e2';
+import { detailMap } from '/vuelibre/cartofolio/chinois/map.mjs?ui=6697aa853f92f00bb36c';
+import { mountGlass, unmountGlass, refreshGlass } from '/vuelibre/cartofolio/chinois/glass.mjs?ui=6697aa853f92f00bb36c';
 export const one = (selector) => document.querySelector(selector);
 export function element(tag, text, className) {
   const node = document.createElement(tag);

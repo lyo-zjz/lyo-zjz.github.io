@@ -390,14 +390,7 @@ export const luxuryOrder = [
   "Aman"
 ];
 export const guideArt = {
-  "michelin-guide-red": "https://assets.zjz.one/omni-carte/dining/logos/michelin-guide-red.png?v=1998ff2deba7",
-  "michelin-star-red": "https://assets.zjz.one/omni-carte/dining/logos/michelin-star-red.png?v=800a047303f6",
-  "michelin-star-white": "https://assets.zjz.one/omni-carte/dining/logos/michelin-star-white.png?v=188588228a0f",
-  "michelin-bib-gold": "https://assets.zjz.one/omni-carte/dining/logos/michelin-bib-gold.png?v=dfbae24c9f77",
-  "black-pearl-wordmark-cn": "https://assets.zjz.one/omni-carte/dining/logos/black-pearl-wordmark-cn.png?v=4a3a1cab7a30",
-  "black-pearl-diamond-gold": "/vuelibre/cartofolio/chinois/art/brands/black-pearl-diamond-gold.png?v=921ff013e372",
-  "restaurant-selected-white": "https://assets.zjz.one/omni-carte/dining/logos/restaurant-selected-white.png?v=28328a797b93",
-  "restaurant-selected-gray": "https://assets.zjz.one/omni-carte/dining/logos/restaurant-selected-gray.png?v=51d2f10e5731"
+  "black-pearl-diamond-gold": "/vuelibre/cartofolio/chinois/art/brands/black-pearl-diamond-gold.png?v=921ff013e372"
 };
 
 export function brandKey(name) {
@@ -424,9 +417,9 @@ export function markerArt(place, mode) {
       : { color: '#e00e82', symbol: 'pin-event', scale: 0.72, dy: 0 };
   }
   if (place.guide === 'black-pearl') return { color: '#493d54', scale: .72, src: guideArt['black-pearl-diamond-gold'] };
-  if (place.level === 'selected') return { color: '#7b7673', scale: .51530, dx: .02577, dy: .05153, src: guideArt['restaurant-selected-white'] };
-  if (place.level === 'bib-gourmand') return { color: '#a2793d', scale: .57394, dy: -.04592, src: guideArt['michelin-bib-gold'], white: true };
-  return { color: '#d3072b', scale: .58342, src: guideArt['michelin-star-white'] };
+  if (place.level === 'selected') return { color: '#7b7673', scale: .51530, dx: .02577, dy: .05153 };
+  if (place.level === 'bib-gourmand') return { color: '#a2793d', scale: .57394, dy: -.04592, white: true };
+  return { color: '#d3072b', scale: .58342 };
 }
 
 export function distinctionCount(place) {
