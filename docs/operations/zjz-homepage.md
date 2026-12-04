@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.45.1
+Document version: 3.45.2
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and project-specific prose. This section has no eyebrow or tag list. On Nodus it follows Systems. On Logos it follows the live catalog link.
@@ -669,12 +669,10 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   building Auvren: everyday credential and expense management, automating manual
   bookkeeping, access for authorized agents, and the value of a useful tool even
   when its commercial prospects are modest.
-  A second first-person paragraph describes recording expenses directly from
-  payments in a customized Android system, the manual step in the author's iOS
-  shortcut, the stability he values in iOS, and his spending rating system.
-  The tracker is a personal experiment. The limitation concerns coverage
-  across his payment methods. Apple provides authorized access to some
-  financial data through [FinanceKit](https://developer.apple.com/documentation/financekit).
+  The second paragraph says Android is customizable and the author has built
+  a comprehensive expense tracker and spending rating system. He cannot log
+  every payment automatically on iOS, so the feature is experimental and
+  mainly for his own use.
 This presentation has no invented project descriptions.
 Unknown project paths stay 404. Do not change Workspace or VueLibre catalogue data,
 Selection, manufacture, publication, artwork, or running worker state.

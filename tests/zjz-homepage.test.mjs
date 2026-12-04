@@ -589,7 +589,7 @@ test('Auvren detail serves full-bleed Agent Access dual-worker architecture, 3 d
   const paragraphs = [...closing.matchAll(/<p>([^<]+)<\/p>/g)].map(match => match[1]);
   assert.equal(paragraphs.length, 2);
   assert.match(paragraphs[0], /^A lot of the software.*the kind of project I want to keep building\.$/);
-  assert.match(paragraphs[1], /Android.*shortcut I built.*stability.*rating my spending.*experimental feature I use for myself/);
+  assert.match(paragraphs[1], /^Android is customizable\..*expense tracker and spending rating system.*automatically log every payment on iOS.*experimental feature mainly for my own use\.$/);
   const report = html.slice(html.indexOf('<div class="ex-report"'), html.indexOf('id="philosophy"'));
   assert.match(report, /^<div class="ex-report" id="ex-report">\s*<section class="ex-taxonomy"[\s\S]*?class="ex-tree"[\s\S]*?<\/section>\s*<p class="ex-sample">[\s\S]*?data-ex-chart="doughnut"[\s\S]*?data-ex-chart="pie"/);
   assert.doesNotMatch(html, /Open Expenditure Tracker|All categories|ex-sheet|ex-open|ex-category|\bCNY\b/);
