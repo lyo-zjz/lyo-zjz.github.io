@@ -6,6 +6,7 @@ node_modules/
 # Release media hydrated from project object storage
 /src/public/project-homepage/project-auvren*.mp4
 /src/public/project-homepage/project-auvren.webp
+/src/public/project-homepage/nodus/demo-*-av1.mp4
 /src/public/project-homepage/nodus/app-architecture.html
 /src/public/project-homepage/nodus/app-architecture.svg
 /src/public/project-homepage/nodus/system-architecture.html

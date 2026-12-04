@@ -24,12 +24,16 @@ export const nodusMediaPaths = [
   '/project-homepage/nodus/ui-settings.webp',
   '/project-homepage/nodus/ui-projects.webp',
   '/project-homepage/nodus/demo-ui-motion.mp4',
+  '/project-homepage/nodus/demo-ui-motion-av1.mp4',
   '/project-homepage/nodus/demo-ui-motion.webp',
   '/project-homepage/nodus/demo-events.mp4',
+  '/project-homepage/nodus/demo-events-av1.mp4',
   '/project-homepage/nodus/demo-events.webp',
   '/project-homepage/nodus/demo-files.mp4',
+  '/project-homepage/nodus/demo-files-av1.mp4',
   '/project-homepage/nodus/demo-files.webp',
   '/project-homepage/nodus/demo-usage.mp4',
+  '/project-homepage/nodus/demo-usage-av1.mp4',
   '/project-homepage/nodus/demo-usage.webp',
 ];
 
@@ -223,7 +227,7 @@ export function renderNodusDetail(project) {
             <div class="nodus-h-rail">
               <figure class="nodus-ui-demo">
                 <div class="nodus-phone-bezel">
-                  <video data-src="/project-homepage/nodus/demo-ui-motion.mp4" poster="/project-homepage/nodus/demo-ui-motion.webp" width="828" height="1800" muted loop playsinline preload="none" aria-label="Live interaction demo of Nodus conversation and discrete model and reasoning slider"></video>
+                  <video data-src="/project-homepage/nodus/demo-ui-motion.mp4" data-av1="/project-homepage/nodus/demo-ui-motion-av1.mp4" poster="/project-homepage/nodus/demo-ui-motion.webp" width="828" height="1800" muted loop playsinline preload="none" aria-label="Live interaction demo of Nodus conversation and discrete model and reasoning slider"></video>
                 </div>
                 <figcaption>Fluid Liquid Glass transitions between transcript review and tactile effort controls.</figcaption>
               </figure>
@@ -278,20 +282,20 @@ export function renderNodusDetail(project) {
             <div class="nodus-hub-demos">
               <figure class="nodus-hub-figure">
                 <div class="nodus-phone-bezel">
-                  <video data-src="/project-homepage/nodus/demo-events.mp4" poster="/project-homepage/nodus/demo-events.webp" width="828" height="1800" muted loop playsinline preload="none" aria-label="Live Nodus Event Hub stream showing 3-tier User, Agent, and Subagent progress across Auvren, Nodus, and Viarc with long-press Thread Focus"></video>
+                  <video data-src="/project-homepage/nodus/demo-events.mp4" data-av1="/project-homepage/nodus/demo-events-av1.mp4" poster="/project-homepage/nodus/demo-events.webp" width="828" height="1800" muted loop playsinline preload="none" aria-label="Live Nodus Event Hub stream showing 3-tier User, Agent, and Subagent progress across Auvren, Nodus, and Viarc with long-press Thread Focus"></video>
                 </div>
                 <figcaption>
                   <h3>Refined 3-Tier Event Hub</h3>
-                  <p>Filters out shell noise, tool calls, and diffs—showing clear progress milestones with long-press Turn Focus and direct deep-jumps into chat.</p>
+                  <p>Follow user, agent and subagent milestones without tool-call noise. Long-press to focus on a thread or jump into its chat.</p>
                 </figcaption>
               </figure>
               <figure class="nodus-hub-figure">
                 <div class="nodus-phone-bezel">
                   <img src="/project-homepage/nodus/ui-projects.webp" width="1320" height="2868" loading="lazy" decoding="async" alt="Auvren’s Projects view with completion rings for modules, components and atoms, a Git Pulse commit calendar and recent activity">
                 </div>
-                <figcaption class="nodus-projects-caption">
+                <figcaption>
                   <h3>Projects</h3>
-                  <p>Completion rings track modules, components and atoms. Git Pulse and recent activity show what changed.</p>
+                  <p>Read completion rings for modules, components and atoms. Git Pulse shows commits alongside recent project activity.</p>
                 </figcaption>
               </figure>
             </div>
@@ -316,7 +320,7 @@ export function renderNodusDetail(project) {
             </div>
             <div class="nodus-split-media">
               <div class="nodus-phone-bezel nodus-phone-bezel-feature">
-                <video data-src="/project-homepage/nodus/demo-files.mp4" poster="/project-homepage/nodus/demo-files.webp" width="660" height="1434" muted loop playsinline preload="none" aria-label="Nodus Files recording navigating Oracle Chicago directories in Miller columns and rendering live WebP image thumbnails"></video>
+                <video data-src="/project-homepage/nodus/demo-files.mp4" data-av1="/project-homepage/nodus/demo-files-av1.mp4" poster="/project-homepage/nodus/demo-files.webp" width="660" height="1434" muted loop playsinline preload="none" aria-label="Nodus Files recording navigating Oracle Chicago directories in Miller columns and rendering live WebP image thumbnails"></video>
               </div>
             </div>
           </div>
@@ -329,7 +333,7 @@ export function renderNodusDetail(project) {
           <div class="nodus-split-demo nodus-split-demo-reverse">
             <div class="nodus-split-media">
               <div class="nodus-phone-bezel nodus-phone-bezel-feature">
-                <video data-src="/project-homepage/nodus/demo-usage.mp4" poster="/project-homepage/nodus/demo-usage.webp" width="660" height="1434" muted loop playsinline preload="none" aria-label="Nodus Usage recording exploring activity bar charts, Pulse request heatmap, 25-model breakdown, and per-event financial cost log"></video>
+                <video data-src="/project-homepage/nodus/demo-usage.mp4" data-av1="/project-homepage/nodus/demo-usage-av1.mp4" poster="/project-homepage/nodus/demo-usage.webp" width="660" height="1434" muted loop playsinline preload="none" aria-label="Nodus Usage recording exploring activity bar charts, Pulse request heatmap, 25-model breakdown, and per-event financial cost log"></video>
               </div>
             </div>
             <div class="nodus-split-copy">

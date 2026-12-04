@@ -1,15 +1,17 @@
 // A player only gets a src when it can play. All URLs are revisioned by the server.
-let av1Capability;
-function smoothAV1() {
-  if (!av1Capability) {
+const av1Capabilities = new Map();
+function smoothAV1(width, height) {
+  const size = width + 'x' + height;
+  if (!av1Capabilities.has(size)) {
     const configuration = { type: 'file', video: {
       contentType: 'video/mp4; codecs="av01.0.08M.08"',
-      width: 1920, height: 1080, framerate: 30, bitrate: 2000000,
+      width, height, framerate: 30, bitrate: 2000000,
     } };
-    av1Capability = navigator.mediaCapabilities?.decodingInfo(configuration)
+    const supported = navigator.mediaCapabilities?.decodingInfo(configuration)
       .then(info => info.supported && info.smooth).catch(() => false) ?? Promise.resolve(false);
+    av1Capabilities.set(size, supported);
   }
-  return av1Capability;
+  return av1Capabilities.get(size);
 }
 
 export function mountLazyVideos(root = document) {
@@ -18,6 +20,7 @@ export function mountLazyVideos(root = document) {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const reducedData = matchMedia('(prefers-reduced-data: reduce)');
   const visible = new Set();
+  const failedAV1 = new WeakSet();
   let loaded = document.readyState === 'complete';
 
   function needsHD(video) {
@@ -38,11 +41,13 @@ export function mountLazyVideos(root = document) {
     const { src: compact, hd, av1 } = video.dataset;
     if (hd && !loaded) return;
     let source = video.getAttribute('src');
-    if (hd && (!source || source === compact) && needsHD(video)) {
-      const useAV1 = await smoothAV1();
-      if (!visible.has(video) || reduced.matches || (video.ended && !video.loop)) return;
+    if (!hd && av1 && !source && !failedAV1.has(video)) {
+      if (await smoothAV1(video.width, video.height)) source = av1;
+    } else if (hd && (!source || source === compact) && needsHD(video)) {
+      const useAV1 = !failedAV1.has(video) && await smoothAV1(1920, 1080);
       source = needsHD(video) ? (useAV1 ? av1 : hd) : video.getAttribute('src');
     }
+    if (!visible.has(video) || reduced.matches || (video.ended && !video.loop)) return;
     source ||= compact;
     if (source !== video.getAttribute('src')) {
       const resumeAt = video.currentTime;
@@ -68,7 +73,14 @@ export function mountLazyVideos(root = document) {
   const resize = new ResizeObserver(entries => {
     for (const { target } of entries) if (visible.has(target)) sync(target);
   });
+  function onMediaError({ currentTarget: video }) {
+    if (video.getAttribute('src') !== video.dataset.av1) return;
+    failedAV1.add(video);
+    video.removeAttribute('src');
+    sync(video);
+  }
   for (const video of videos) {
+    if (video.dataset.av1) video.addEventListener('error', onMediaError);
     if (video.dataset.hd) {
       projects.observe(video);
       resize.observe(video);
@@ -85,7 +97,10 @@ export function mountLazyVideos(root = document) {
     vision.disconnect();
     resize.disconnect();
     visible.clear();
-    videos.forEach(video => video.pause());
+    for (const video of videos) {
+      video.removeEventListener('error', onMediaError);
+      video.pause();
+    }
   };
 }
 

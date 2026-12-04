@@ -466,8 +466,6 @@ html:has(.nodus-page) {
   line-height: 1.1;
 }
 .nodus-hub-figure p { margin: .75rem 0 0; }
-.nodus-projects-caption h3 { font-size: 1.25rem; }
-.nodus-projects-caption p { max-width: 34ch; font-size: 1rem; }
 
 /* ==========================================================================
    PART 04 (Files) & PART 05 (Usage) Split Video Demos

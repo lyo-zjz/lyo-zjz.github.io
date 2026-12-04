@@ -65,7 +65,7 @@ const nodusDetailMedia = [
     'demo-ui-motion', 'demo-events', 'demo-files', 'demo-usage',
   ].map((name) => [`/project-homepage/nodus/${name}.webp`, 'image/webp']),
   ...['demo-ui-motion', 'demo-events', 'demo-files', 'demo-usage']
-    .map((name) => [`/project-homepage/nodus/${name}.mp4`, 'video/mp4']),
+    .flatMap(name => ['', '-av1'].map(suffix => [`/project-homepage/nodus/${name}${suffix}.mp4`, 'video/mp4'])),
 ];
 const auvrenSystemArchDiagram = '/project-homepage/project-auvren-arch.svg';
 const auvrenSystemMapPath = '/project-homepage/auvren/system-architecture.html';
@@ -524,10 +524,12 @@ test('Nodus detail serves five Systems sections, the captioned UI gallery, the E
   }
   assert.equal((ui.match(/<figcaption>/g) || []).length, 6);
   const events = html.match(/<section[^>]+id="part-events-project"[\s\S]*?<\/section>/)[0];
+  assert.match(events, /03 · Event &amp; Projects<\/p>/);
+  assert.match(events, /<h2[^>]+>Follow agent activity and project progress<\/h2>/);
   assert.equal((events.match(/<video /g) || []).length, 1);
   assert.match(events, /demo-events\.mp4[\s\S]*<figcaption>\s*<h3>Refined 3-Tier Event Hub<\/h3>/);
   assert.equal((events.match(/class="nodus-hub-figure"/g) || []).length, 2);
-  assert.match(events, /ui-projects\.webp[^>]+loading="lazy"[^>]*>[\s\S]*?<figcaption class="nodus-projects-caption">\s*<h3>Projects<\/h3>/);
+  assert.match(events, /ui-projects\.webp[^>]+loading="lazy"[^>]*>[\s\S]*?<figcaption>\s*<h3>Projects<\/h3>/);
   assert.doesNotMatch(events, /nodus-project-sim|data-tok-tab/);
   const filesystem = html.match(/<section[^>]+id="part-files"[\s\S]*?<\/section>/)[0];
   assert.deepEqual([...filesystem.matchAll(/<dt>([^<]+)<\/dt>/g)].map(m => m[1]),
@@ -536,6 +538,22 @@ test('Nodus detail serves five Systems sections, the captioned UI gallery, the E
   assert.doesNotMatch(filesystem, /61\.8%|60\.8%/);
   assert.ok(html.includes('>Homepage</a>'));
   assert.doesNotMatch(html, /<video[^>]*\bautoplay\b/, 'all Nodus videos lazy-load');
+  const recordings = [...html.matchAll(/<video data-src="([^"]+)" data-av1="([^"]+)"[^>]* width="(\d+)" height="(\d+)"[^>]*>/g)];
+  assert.deepEqual(recordings.map(([, , , w, h]) => [Number(w), Number(h)]),
+    [[828, 1800], [828, 1800], [660, 1434], [660, 1434]]);
+  for (const [, h264, av1, width, height] of recordings) {
+    const base = h264.split('?')[0];
+    const alternate = av1.split('?')[0];
+    assert.equal(alternate, base.replace('.mp4', '-av1.mp4'));
+    for (const [path, codec] of [[base, 'avc1'], [alternate, 'av01']]) {
+      const bytes = mediaBytes.get(path).body;
+      const entry = bytes.indexOf(codec, bytes.indexOf('stsd') + 4, 'ascii');
+      assert.ok(entry > 0, path);
+      assert.deepEqual([bytes.readUInt16BE(entry + 28), bytes.readUInt16BE(entry + 30)],
+        [Number(width), Number(height)], path);
+      assert.ok(bytes.indexOf('moov') < bytes.indexOf('mdat'), path);
+    }
+  }
   for (const [mediaPath] of nodusDetailMedia) {
     assert.ok(html.includes(`${mediaPath}?v=${mediaVersions.get(mediaPath)}`), `HTML includes hashed ${mediaPath}`);
     assert.equal((await fetchPage(mediaPath)).status, 200, mediaPath);

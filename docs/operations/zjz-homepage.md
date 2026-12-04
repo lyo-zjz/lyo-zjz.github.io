@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.39.0
+Document version: 3.40.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -277,7 +277,7 @@ the Safari window card in the Windows grid, a brief ~0.45 s connecting
 transition, and an enlarged close-up of per-window vertical remote control
 before returning smoothly to the opening two-phone frame.
 
-For a fresh checkout, restore the Auvren and Student Archives media before running the site or its
+For a fresh checkout, restore the Auvren, Nodus and Student Archives media before running the site or its
 integration tests. From the repository root, use the published assets and the
 release digests in Git:
 
@@ -286,7 +286,7 @@ release digests in Git:
   set -eu
   cd src/public/project-homepage
   mkdir -p student-archives
-  for manifest in ../../../docs/operations/auvren-demo.sha256 ../../../docs/operations/black-hole-demo.sha256 ../../../docs/operations/student-archives-systems.sha256; do
+  for manifest in ../../../docs/operations/auvren-demo.sha256 ../../../docs/operations/black-hole-demo.sha256 ../../../docs/operations/student-archives-systems.sha256 ../../../docs/operations/nodus-recordings.sha256; do
     while read -r digest file; do
       version=$(printf '%.12s' "$digest")
       curl -fsSL "https://zjz.one/project-homepage/$file?v=$version" -o "$file"
@@ -536,8 +536,17 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   content overflows, with wheel, swipe and keyboard panning. Display complete captures at their
   native aspect with one proportional corner mask. The UI and Event clips use
   fixed-camera captures (828 × 1800 at 30 fps). Remove the Dynamic Island from
-  the encoded frames, matching the background through transitions. Rebuild both clips
-  with `uv run docs/operations/prepare-nodus-recordings.py <raw-directory>`. Each WebP poster
+  the encoded frames, matching the background through transitions. Files and Usage
+  retain their 660 × 1434 frames at 30 fps. All four recordings use silent,
+  faststart MP4 with a constant-quality AV1 encode at the same resolution as the
+  H.264 version. AV1 uses libaom constant quality (CRF 30) tuned for screen content.
+  The two repaired captures feed both encoders directly. Files and Usage use their
+  approved H.264 clips as source. The player checks smooth AV1 decoding for those pixel dimensions
+  upon entering view and requests one rendition. H.264 serves devices without
+  smooth AV1 decoding. Encode to preserve interface detail at native dimensions;
+  file size is a measurement, not a target. Rebuild the UI and Event captures
+  and refresh all four AV1 renditions with
+  `uv run docs/operations/prepare-nodus-recordings.py <raw-directory>`. Each WebP poster
   is taken from its opening frame. Apply one normalized continuous-corner clip
   to the media and cast the shadow from that clipped outline. The Files and Usage
   split layouts reserve exactly the shared phone width.
@@ -561,8 +570,10 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   3. **Part 03 — Event & Projects**: Two figures use the shared phone frame on
      the horizontal track. First comes the Event recording, followed by the real
      Projects screenshot from the supplied IMG_1576.PNG. Both have their own
-     caption to the right. The Projects caption briefly identifies completion
-     rings, Git Pulse and recent activity.
+     caption to the right. “Refined 3-Tier Event Hub” and “Projects” share the same
+     heading style, paragraph measure, and spacing. Each pairs two short sentences
+     with its capture. Event covers the activity tiers and thread focus. Projects
+     covers completion rings, Git Pulse and recent activity.
   4. **Part 04 — Remote Filesystem**: The recording is paired with five short
      descriptions: File Sources, Miller Columns, On-Demand Thumbnails, Native
      Readers and Safe Remote Editing. Describe text read/write and copy/paste

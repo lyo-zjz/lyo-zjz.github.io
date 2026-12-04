@@ -2,7 +2,7 @@
 # requires-python = ">=3.10"
 # dependencies = ["imageio-ffmpeg", "numpy", "pillow"]
 # ///
-"""Build the fixed-camera UI and Event clips and matching stills from Nodus raw captures."""
+"""Build Nodus phone recordings at their native delivery dimensions."""
 from pathlib import Path
 import argparse
 import io
@@ -46,6 +46,14 @@ def capsule_repair(bounds, subsampling):
     return repair
 
 
+def av1_output(dest):
+    # Constant quality keeps fine text and motion independent of a transfer budget.
+    return ["-map", "0:v:0", "-an", "-vf", "scale=iw:ih:out_range=tv,format=yuv420p,setsar=1",
+            "-color_range", "tv", "-colorspace", "bt709", "-color_trc", "bt709", "-color_primaries", "bt709",
+            "-c:v", "libaom-av1", "-cpu-used", "4", "-threads", "4", "-row-mt", "1",
+            "-crf", "30", "-b:v", "0", "-aom-params", "tune-content=screen", "-movflags", "+faststart", str(dest)]
+
+
 def build(source, dest, poster, duration, bounds):
     y_size = WIDTH * HEIGHT
     luma = capsule_repair(bounds, 1)
@@ -53,9 +61,12 @@ def build(source, dest, poster, duration, bounds):
     raw = ["-f", "rawvideo", "-pix_fmt", "yuv420p"]
     decode = [FFMPEG, "-v", "error", "-i", str(source), "-t", duration, "-an",
               "-vf", f"fps=30,scale={WIDTH}:{HEIGHT}:flags=lanczos,setsar=1", *raw, "-"]
-    encode = [FFMPEG, "-v", "error", "-y", *raw, "-s", f"{WIDTH}x{HEIGHT}", "-r", "30", "-i", "-",
+    encode = [FFMPEG, "-v", "error", "-y", *raw, "-s", f"{WIDTH}x{HEIGHT}", "-r", "30",
+              "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+              "-i", "-", "-map", "0:v:0",
               "-vf", "setparams=range=limited:color_primaries=bt709:color_trc=bt709:colorspace=bt709,setsar=1",
-              "-c:v", "libx264", "-preset", "slow", "-crf", "19", "-movflags", "+faststart", str(dest)]
+              "-c:v", "libx264", "-preset", "slow", "-crf", "19", "-movflags", "+faststart", str(dest),
+              *av1_output(dest.with_stem(dest.stem + "-av1"))]
     with subprocess.Popen(decode, stdout=subprocess.PIPE) as reader, subprocess.Popen(encode, stdin=subprocess.PIPE) as writer:
         while frame := reader.stdout.read(y_size * 3 // 2):
             pixels = np.frombuffer(bytearray(frame), dtype=np.uint8)
@@ -79,5 +90,9 @@ if __name__ == "__main__":
         for name, filename, duration, bounds in CLIPS:
             video = Path(temp) / f"demo-{name}.mp4"
             build(args.raw_directory / filename, video, video.with_suffix(".webp"), duration, bounds)
+        for name in ("files", "usage"):
+            source = PUBLIC / f"demo-{name}.mp4"
+            output = Path(temp) / f"demo-{name}-av1.mp4"
+            subprocess.run([FFMPEG, "-v", "error", "-i", str(source), *av1_output(output)], check=True)
         for asset in Path(temp).iterdir():
             asset.replace(PUBLIC / asset.name)
