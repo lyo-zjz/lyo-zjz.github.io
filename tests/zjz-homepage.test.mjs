@@ -61,7 +61,7 @@ const nodusDetailMedia = [
   [nodusSystemArchDiagram, 'image/svg+xml'],
   ...nodusDiagrams.map(([, path]) => [path, 'image/svg+xml']),
   ['/project-homepage/nodus/app-icon.png', 'image/png'],
-  ...['ui-thread', 'ui-sidebar', 'ui-model-slider', 'ui-context-menu', 'ui-devices', 'ui-settings',
+  ...['ui-thread', 'ui-sidebar', 'ui-model-slider', 'ui-context-menu', 'ui-devices', 'ui-settings', 'ui-projects',
     'demo-ui-motion', 'demo-events', 'demo-files', 'demo-usage',
   ].map((name) => [`/project-homepage/nodus/${name}.webp`, 'image/webp']),
   ...['demo-ui-motion', 'demo-events', 'demo-files', 'demo-usage']
@@ -448,7 +448,7 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   assert.equal((await fetchPage(logosWorkflowDiagram)).status, 200);
 });
 
-test('Nodus detail serves five Systems sections, the captioned UI gallery, the Event demo and the source-backed diagrams', async () => {
+test('Nodus detail serves five Systems sections, the captioned UI gallery, the Event and Projects demos and the source-backed diagrams', async () => {
   for (const [mmdFile, svgPath] of nodusDiagrams) {
     const mermaid = await readFile(new URL(`../docs/operations/${mmdFile}`, import.meta.url), 'utf8');
     const svg = mediaBytes.get(svgPath).body.toString();
@@ -526,7 +526,14 @@ test('Nodus detail serves five Systems sections, the captioned UI gallery, the E
   const events = html.match(/<section[^>]+id="part-events-project"[\s\S]*?<\/section>/)[0];
   assert.equal((events.match(/<video /g) || []).length, 1);
   assert.match(events, /demo-events\.mp4[\s\S]*<figcaption>\s*<h3>Refined 3-Tier Event Hub<\/h3>/);
-  assert.doesNotMatch(events, /Git Pulse|Project Management|Tokenized|nodus-project-sim|data-tok-tab/);
+  assert.equal((events.match(/class="nodus-hub-figure"/g) || []).length, 2);
+  assert.match(events, /ui-projects\.webp[^>]+loading="lazy"[^>]*>[\s\S]*?<figcaption class="nodus-projects-caption">\s*<h3>Projects<\/h3>/);
+  assert.doesNotMatch(events, /nodus-project-sim|data-tok-tab/);
+  const filesystem = html.match(/<section[^>]+id="part-files"[\s\S]*?<\/section>/)[0];
+  assert.deepEqual([...filesystem.matchAll(/<dt>([^<]+)<\/dt>/g)].map(m => m[1]),
+    ['File Sources', 'Miller Columns', 'On-Demand Thumbnails', 'Native Readers', 'Safe Remote Editing']);
+  assert.match(filesystem, /copy and paste text/);
+  assert.doesNotMatch(filesystem, /61\.8%|60\.8%/);
   assert.ok(html.includes('>Homepage</a>'));
   assert.doesNotMatch(html, /<video[^>]*\bautoplay\b/, 'all Nodus videos lazy-load');
   for (const [mediaPath] of nodusDetailMedia) {

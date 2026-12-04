@@ -430,41 +430,44 @@ html:has(.nodus-page) {
   margin-inline: auto;
 }
 .nodus-gallery-track [data-diagram-pan] { background: transparent; }
-.nodus-h-rail, .nodus-event-demo {
+.nodus-h-rail, .nodus-hub-demos {
   width: max-content;
   min-width: 100%;
   display: flex;
+  gap: clamp(5rem, 9vw, 10rem);
   padding-inline: var(--demo-gutter);
 }
-.nodus-h-rail {
-  align-items: flex-start;
-  gap: clamp(5rem, 9vw, 10rem);
-}
+.nodus-h-rail { align-items: flex-start; }
+.nodus-hub-demos { align-items: center; }
 .nodus-ui-demo {
   flex: none;
   width: var(--phone-width);
   margin: 0;
 }
-.nodus-ui-demo figcaption, .nodus-event-demo p {
+.nodus-ui-demo figcaption, .nodus-hub-figure p {
   font-size: clamp(.95rem, 1.15vw, 1.125rem);
   color: var(--muted);
   line-height: 1.45;
 }
 .nodus-ui-demo figcaption { margin-top: .85rem; }
-.nodus-event-demo {
+.nodus-hub-figure {
+  display: flex;
+  flex: none;
   align-items: center;
   gap: var(--demo-gap);
   margin: 0;
 }
-.nodus-event-demo figcaption { width: min(29rem, calc(100vw - 2.5rem)); }
-.nodus-event-demo h3 {
+.nodus-hub-figure figcaption { width: min(29rem, calc(100vw - 2.5rem)); }
+.nodus-hub-figure h3 {
   margin: 0;
   font-size: clamp(1.55rem, 2.7vw, 2.6rem);
   font-weight: 500;
   letter-spacing: -.035em;
   line-height: 1.1;
 }
-.nodus-event-demo p { margin: .75rem 0 0; }
+.nodus-hub-figure p { margin: .75rem 0 0; }
+.nodus-projects-caption h3 { font-size: 1.25rem; }
+.nodus-projects-caption p { max-width: 34ch; font-size: 1rem; }
 
 /* ==========================================================================
    PART 04 (Files) & PART 05 (Usage) Split Video Demos

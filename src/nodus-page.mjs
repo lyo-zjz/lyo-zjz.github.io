@@ -22,6 +22,7 @@ export const nodusMediaPaths = [
   '/project-homepage/nodus/ui-context-menu.webp',
   '/project-homepage/nodus/ui-devices.webp',
   '/project-homepage/nodus/ui-settings.webp',
+  '/project-homepage/nodus/ui-projects.webp',
   '/project-homepage/nodus/demo-ui-motion.mp4',
   '/project-homepage/nodus/demo-ui-motion.webp',
   '/project-homepage/nodus/demo-events.mp4',
@@ -261,28 +262,39 @@ export function renderNodusDetail(project) {
         </div>
       </section>
 
-      <!-- 03: Event Stream -->
+      <!-- 03: Event & Projects -->
       <section class="nodus-section nodus-band-tinted nodus-surface nodus-part" id="part-events-project" aria-labelledby="part-3-title">
         <div class="nodus-container">
           <div class="nodus-section-header">
             <div>
-              <p class="nodus-eyebrow">03 · Event Stream</p>
-              <h2 id="part-3-title" class="nodus-section-title">Follow what every agent is doing—without reading raw code</h2>
+              <p class="nodus-eyebrow">03 · Event &amp; Projects</p>
+              <h2 id="part-3-title" class="nodus-section-title">Follow agent activity and project progress</h2>
             </div>
           </div>
         </div>
 
         <div class="nodus-gallery-track" data-diagram-track>
-          <div id="hub-rail" data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="Event Hub demonstration">
-            <figure class="nodus-event-demo">
-              <div class="nodus-phone-bezel">
-                <video data-src="/project-homepage/nodus/demo-events.mp4" poster="/project-homepage/nodus/demo-events.webp" width="828" height="1800" muted loop playsinline preload="none" aria-label="Live Nodus Event Hub stream showing 3-tier User, Agent, and Subagent progress across Auvren, Nodus, and Viarc with long-press Thread Focus"></video>
-              </div>
-              <figcaption>
-                <h3>Refined 3-Tier Event Hub</h3>
-                <p>Filters out shell noise, tool calls, and diffs—showing clear progress milestones with long-press Turn Focus and direct deep-jumps into chat.</p>
-              </figcaption>
-            </figure>
+          <div id="hub-rail" data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="Event and Projects demonstrations">
+            <div class="nodus-hub-demos">
+              <figure class="nodus-hub-figure">
+                <div class="nodus-phone-bezel">
+                  <video data-src="/project-homepage/nodus/demo-events.mp4" poster="/project-homepage/nodus/demo-events.webp" width="828" height="1800" muted loop playsinline preload="none" aria-label="Live Nodus Event Hub stream showing 3-tier User, Agent, and Subagent progress across Auvren, Nodus, and Viarc with long-press Thread Focus"></video>
+                </div>
+                <figcaption>
+                  <h3>Refined 3-Tier Event Hub</h3>
+                  <p>Filters out shell noise, tool calls, and diffs—showing clear progress milestones with long-press Turn Focus and direct deep-jumps into chat.</p>
+                </figcaption>
+              </figure>
+              <figure class="nodus-hub-figure">
+                <div class="nodus-phone-bezel">
+                  <img src="/project-homepage/nodus/ui-projects.webp" width="1320" height="2868" loading="lazy" decoding="async" alt="Auvren’s Projects view with completion rings for modules, components and atoms, a Git Pulse commit calendar and recent activity">
+                </div>
+                <figcaption class="nodus-projects-caption">
+                  <h3>Projects</h3>
+                  <p>Completion rings track modules, components and atoms. Git Pulse and recent activity show what changed.</p>
+                </figcaption>
+              </figure>
+            </div>
           </div>
         </div>
       </section>
@@ -295,11 +307,11 @@ export function renderNodusDetail(project) {
               <p class="nodus-eyebrow">04 · Remote Filesystem</p>
               <h2 id="part-4-title" class="nodus-section-title">Browse device files, S3 buckets and Cloud Drive</h2>
               <dl class="nodus-spec-list">
-                <div><dt>File Sources</dt><dd>Core opens local volumes, configured S3-compatible buckets and authorized cloud drives through one file browser.</dd></div>
-                <div><dt>61.8% Miller Columns</dt><dd>Keeps the parent column visible on the left; the Liquid Glass path pill switches siblings in one tap</dd></div>
-                <div><dt>On-Demand Thumbnails</dt><dd>128 px / 48 KiB server previews (Quick Look, Windows Shell, PDF, FFmpeg) cached by file revision</dd></div>
-                <div><dt>Native Readers</dt><dd>Quick Look, syntax-highlighted code, MarkdownUI, CSV tables, AVPlayer range streaming, ZIP, and Readium EPUB</dd></div>
-                <div><dt>Safe Remote Editing</dt><dd><code>space/write-v1</code> edits UTF-8 text up to 1 MiB with conditional ETag conflict checks and offline Local Library copies</dd></div>
+                <div><dt>File Sources</dt><dd>Local volumes, S3 buckets and cloud drives.</dd></div>
+                <div><dt>Miller Columns</dt><dd>Browse parent and child folders side by side.</dd></div>
+                <div><dt>On-Demand Thumbnails</dt><dd>Load previews as you browse.</dd></div>
+                <div><dt>Native Readers</dt><dd>Open documents, images, audio and video in the app.</dd></div>
+                <div><dt>Safe Remote Editing</dt><dd>Read, write, copy and paste text in remote files.</dd></div>
               </dl>
             </div>
             <div class="nodus-split-media">

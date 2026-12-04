@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.38.2
+Document version: 3.39.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -532,10 +532,12 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   Every Systems phone uses the opening sync screenshot’s frame: at most 23rem wide,
   82vw and the available viewport height, with a 660:1434 aspect ratio.
   Its five technical notes are set in reading-size type beside the capture. The
-  diagram follows the notes with a single gutter. The UI gallery and the Event figure use the shared scroll track when their
+  diagram follows the notes with a single gutter. The UI gallery and paired Hub figures use the shared scroll track when their
   content overflows, with wheel, swipe and keyboard panning. Display complete captures at their
   native aspect with one proportional corner mask. The UI and Event clips use
-  fixed-camera captures (828 × 1800 at 30 fps), and each recording's WebP poster
+  fixed-camera captures (828 × 1800 at 30 fps). Remove the Dynamic Island from
+  the encoded frames, matching the background through transitions. Rebuild both clips
+  with `uv run docs/operations/prepare-nodus-recordings.py <raw-directory>`. Each WebP poster
   is taken from its opening frame. Apply one normalized continuous-corner clip
   to the media and cast the shadow from that clipped outline. The Files and Usage
   split layouts reserve exactly the shared phone width.
@@ -556,14 +558,15 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
      + `.webp`) with five crisp static iOS 27 captures (`/project-homepage/nodus/ui-sidebar.webp`,
      `ui-model-slider.webp`, `ui-context-menu.webp`, `ui-devices.webp`,
      `ui-settings.webp`).
-  3. **Part 03 — Event Stream**: A single figure pairs the Event Hub recording
-     on the left with the “Refined 3-Tier Event Hub” heading and description on
-     the right. It fits on a wide screen and pans horizontally on narrow screens.
-  4. **Part 04 — Remote Filesystem (`Files`)**: Looping iPhone recording
-     (`/project-homepage/nodus/demo-files.mp4` + `.webp`) showcasing 61.8%
-     golden-ratio Miller columns across physical Cores and Chicago cloud storage
-     (Garage S3, IDrive e2, Google Drive) with on-demand thumbnails and native
-     readers.
+  3. **Part 03 — Event & Projects**: Two figures use the shared phone frame on
+     the horizontal track. First comes the Event recording, followed by the real
+     Projects screenshot from the supplied IMG_1576.PNG. Both have their own
+     caption to the right. The Projects caption briefly identifies completion
+     rings, Git Pulse and recent activity.
+  4. **Part 04 — Remote Filesystem**: The recording is paired with five short
+     descriptions: File Sources, Miller Columns, On-Demand Thumbnails, Native
+     Readers and Safe Remote Editing. Describe text read/write and copy/paste
+     in plain language.
   5. **Part 05 — Full-Lifecycle Usage Telemetry (`Usage`)**: Looping iPhone
      recording (`/project-homepage/nodus/demo-usage.mp4` + `.webp`) showcasing
      the 28-column append-only financial ledger, `Pulse` heatmap, 25-model
