@@ -1,4 +1,4 @@
-import '/project-homepage/editorial-detail.mjs?ui=ce81bf0ff56c424313fb';
+import '/project-homepage/editorial-detail.mjs?ui=c2d915a4772e6ce5d82f';
 
 const tabs = [...document.querySelectorAll('[role="tab"]')];
 function selectTab(active) {

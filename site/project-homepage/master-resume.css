@@ -45,7 +45,7 @@ main { padding-bottom: 1rem; }
 .sheet + .sheet { margin-top: .75rem; }
 
 @media screen and (width < 78rem) {
-  main { max-width: 58rem; font-size: clamp(1.125rem, 1rem + .65vw, 1.35rem); line-height: 1.42; }
+  main { max-width: 58rem; font-size: clamp(1.125rem, 1rem + .65vw, 1.35rem); line-height: 1.65; }
   .sheet { padding: clamp(1.4rem, 4vw, 3rem) clamp(1rem, 4vw, 3.5rem); overflow-wrap: anywhere; }
   .name, .identity { text-align: center; }
   .name { font-size: 1.75em; line-height: 1.12; }
@@ -62,7 +62,7 @@ main { padding-bottom: 1rem; }
   h3 { font-size: 1.09em; line-height: 1.28; margin: .9em 0 .25em; background: #f1f2f2; }
   h3::before { content: ""; display: inline-block; width: .29em; height: .92em; margin-right: .35em; background: currentColor; vertical-align: -.09em; }
   .summary { margin-block: .15em; }
-  .bullet { padding-inline-start: .88em; text-indent: -.88em; margin-block: .33em; }
+  .bullet { padding-inline-start: .88em; text-indent: -.88em; margin-block: .55em; }
 }
 
 @media print, screen and (min-width: 78rem) {
