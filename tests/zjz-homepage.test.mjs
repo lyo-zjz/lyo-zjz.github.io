@@ -779,8 +779,12 @@ test('Nodus closes Systems with My Philosophy and serves the standalone app map'
     assert.doesNotMatch(html, /Inside the Nodus app|id="app-architecture"|nodus\/app-architecture\.(svg|html)/);
     const endOfUsage = html.indexOf('</section>', html.indexOf('id="part-usage"'));
     assert.match(html.slice(endOfUsage), /^<\/section>\s*<\/div>\s*<section[^>]* id="philosophy"/);
-    const paragraph = html.match(/<h2 id="philosophy-title">My Philosophy<\/h2>\s*<p>([^<]+)<\/p>/)[1];
-    assert.match(paragraph, /my core project[\s\S]*80% of my phone time[\s\S]*similar apps[\s\S]*Microsoft[\s\S]*Power Platform and Azure[\s\S]*CLI, an agent[\s\S]*a tangent[\s\S]*attention/);
+    const closing = html.slice(html.indexOf('id="philosophy"'), html.indexOf('</main>'));
+    const paragraphs = [...closing.matchAll(/<p>([^<]+)<\/p>/g)].map(match => match[1]);
+    assert.equal(paragraphs.length, 3);
+    assert.match(paragraphs[0], /^Nodus is my core project\..*80% of my phone time.*similar apps/);
+    assert.match(paragraphs[1], /^I feel the same way about Microsoft.*Power Platform and Azure.*CLI, an agent/);
+    assert.match(paragraphs[2], /^That’s a bit of a tangent.*attention/);
   }
   const viewer = await fetchPage(mapRoot + '.html');
   assert.equal(viewer.status, 200);

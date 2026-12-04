@@ -1,9 +1,9 @@
 # ZJZ Homepage
 
-Document version: 3.42.2
+Document version: 3.42.3
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
-All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. On Nodus it follows Systems. On Logos it follows the live catalog link.
+All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and project-specific prose. This section has no eyebrow or tag list. On Nodus it follows Systems. On Logos it follows the live catalog link.
 
 On project details the breadcrumb and footer link to the Projects directory.
 The shared floating bar links to Overview, Architecture, Systems and Philosophy.
@@ -586,7 +586,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
      the 28-column append-only financial ledger, `Pulse` heatmap, 25-model
      breakdown, per-event `Detail` cost rows with thread drilldown, and live
      provider `Account` quotas.
-- **My Philosophy** follows the fifth Systems demo directly. The author describes
+- **My Philosophy** follows the fifth Systems demo directly. Its three paragraphs cover personal use, the Microsoft aside, and the design principle. The author describes
   Nodus as his core project and says that since building it he spends 80% of his
   phone time using it. He explains his differences with similar apps, including
   a personal aside about the complexity of Microsoft Power Platform and Azure
