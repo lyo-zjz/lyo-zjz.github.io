@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.54.1
+Document version: 3.54.2
 
 ## GitHub Pages mirror
 
@@ -14,11 +14,11 @@ On the iOS OTA detail page, the Remote Control section pairs the signed XCTest w
 
 ## Master Resume
 
-Both spellings of `/master-resume/` serve one selectable HTML transcription of the published five-page Letter PDF. The PDF defines the order and typography, including the centered three-line identification block, ruled uppercase sections, shaded job/project titles, leading bars, indented bullets, bold runs and blue underlined project links under each technology line. On wide screens and in print, native HTML text and CSS decorations use the PDF’s page positions. Smaller screens reflow the same paragraphs at readable sizes. The download link sits outside the document.
+Both spellings of `/master-resume/` serve one selectable HTML transcription of the published five-page Letter PDF. The PDF defines the order and typography, including the centered three-line identification block, ruled uppercase sections, shaded job/project titles, leading bars, indented bullets, bold runs and underlined project links in Auvren Trip Green under each technology line. On wide screens and in print, native HTML text and CSS decorations use the PDF’s page positions. Smaller screens reflow the same paragraphs at readable sizes. The download link sits outside the document.
 
-The versioned content lives in `docs/operations/master-resume.xml`. Its five Letter pages use OpenAI Sans with distinct sizes for the name, section headings, roles, supporting metadata and body text. Body lines, bullet groups, roles and sections have independent spacing. Bullets use hanging indents aligned to their first word. Neutral ink carries document text; a single muted blue identifies links. Mobile reflows the same semantic paragraphs with the corresponding hierarchy.
+The versioned content lives in `docs/operations/master-resume.xml`. Its five Letter pages use OpenAI Sans with distinct sizes for the name, section headings, roles, supporting metadata and body text. Body lines, bullet groups, roles and sections have independent spacing. Bullets use hanging indents aligned to their first word. Neutral ink carries document text; all links use Auvren’s Trip Green (#00EB5B), including web navigation, contact destinations and project links. PDF link text and underlines use the same sRGB color. Mobile reflows the same semantic paragraphs with the corresponding hierarchy.
 
-Résumé dates follow the homepage Story’s year-level chronology. The PIXI role is dated 2022, AVIS spans 2023–2024, weekend IELTS teaching falls in 2023, and STEP and the independent AI infrastructure work begin in 2025. PIXI’s campaign budget is 800K; the source does not specify a currency. Skills distinguish languages, retrieval, infrastructure, application delivery, data and business automation. Cloudflare iOS closes the projects section and has no portfolio link. Roven is in progress; the memory experiment is archived and Cards’ formal artwork releases are pending.
+Résumé dates follow the homepage Story’s year-level chronology. The PIXI role is dated 2022, AVIS spans 2023–2024, weekend IELTS teaching falls in 2023, and STEP and the independent AI infrastructure work begin in 2025. PIXI’s campaign budget is 800K; the source does not specify a currency. Skills distinguish languages, retrieval, infrastructure, application delivery, data and business automation. The Nodus entry leads with recovering active work across mobile disconnects, turn-level priority scheduling, verified cache commits, durable command outcomes and event and usage attribution. Cloudflare iOS closes the projects section and has no portfolio link. Roven is in progress; the memory experiment is archived and Cards’ formal artwork releases are pending.
 
 Run `uv run --script docs/operations/render-master-resume.py` to typeset the source into a downloadable PDF and matching HTML and CSS. Validate margins, five-page pagination, the eleven project destinations and the release digest. Hydrate the release PDF from its public asset URL and verify `docs/operations/master-resume.sha256` when testing a fresh checkout. Both the homepage origin and GitHub mirror serve the same edition.
 

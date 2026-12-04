@@ -58,14 +58,14 @@
   <page>
     <heading>ENGINEERING PROJECTS — AI INFRASTRUCTURE</heading>
     <text>Independent engineering · 2025 – Present</text>
-    <role>Nodus | Distributed AI Control Plane &amp; Agent Observability</role>
+    <role>Nodus | Mobile Control Plane for Distributed Agent Workloads</role>
     <text>Swift · Python · Go · SQLite · MCP</text>
     <details project="nodus"/>
-    <bullet>Built an iPhone client that connects directly to the selected Mac, Windows or Linux host to run <b>Codex, Claude or Antigravity</b>. Each host retains its own agent runtime and tools.</bullet>
-    <bullet>Loaded the latest turn first, then backfilled verified history using durable cursors and atomic SQLite writes.</bullet>
-    <bullet>Built a three-level event view for users, agents and subagents. An event opens its source thread; the project tracker records progress by module, component and acceptance item.</bullet>
-    <bullet>Added a remote file browser for local volumes, S3 and cloud drives, with on-demand thumbnails, native document previews and remote editing.</bullet>
-    <bullet>Linked per-request token costs to each thread. Checkpointed usage records before advancing cursors so retries could not double-count tokens.</bullet>
+    <bullet>Designed an iPhone control plane for agent jobs running on Mac, Windows and Linux. A job keeps running on its host when the phone disconnects; the user can rejoin the same thread.</bullet>
+    <bullet>Built <b>per-turn synchronization</b> that opens the latest exchange first. Live replies take priority over older history so long threads stay usable on a slow connection.</bullet>
+    <bullet>Verified incoming history against <b>SHA-256 digests of canonical JSON</b>. SQLite commits each block and its cursor together so interrupted transfers resume from verified data.</bullet>
+    <bullet>Gave each remote command a stable ID and journaled its outcome on the host. If a reply is lost, the phone checks the saved outcome before retrying.</bullet>
+    <bullet>Made subagent events traceable to their source threads and attributed token usage to individual requests, so users can identify which work incurred a cost.</bullet>
     <role>Agentic Memory System | Multi-Tenant Retrieval &amp; Evaluation (archived)</role>
     <text>MCP · OpenViking · SQLite · Retrieval evaluation</text>
     <details project="rag"/>

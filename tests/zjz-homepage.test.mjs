@@ -190,6 +190,10 @@ test('homepage Index opens the readable master résumé and both route spellings
   assert.doesNotMatch(visibleText, /additional systems|additional personal software experiments|200K-budget/i);
   for (const term of ['Rust', 'Kubernetes', 'Retrieval-augmented generation (RAG)', '800K budget',
     '2023 – 2024', '2025 – Present', '18,951 unique airport pairs']) assert.ok(visibleText.includes(term), term);
+  const nodus = visibleText.slice(visibleText.indexOf('Nodus |'), visibleText.indexOf('Agentic Memory System |'));
+  for (const term of ['per-turn synchronization', 'SHA-256 digests of canonical JSON', 'each block and its cursor together', 'journaled its outcome']) assert.ok(nodus.includes(term), term);
+  const resumeLayout = await (await fetchPage('/project-homepage/master-resume-layout.css')).text();
+  assert.match(resumeLayout, /--resume-link: #00eb5b;/);
   assert.match(visibleText, /Agentic Memory System[^•]*?\(archived\)/);
   assert.match(visibleText, /Roven[^•]*?\(in progress\)/);
   assert.match([...html.matchAll(/<h3 class="role-title">([\s\S]*?)<\/h3>/g)].at(-1)[1], /Cloudflare iOS/);
@@ -211,8 +215,9 @@ test('homepage Index opens the readable master résumé and both route spellings
   const download = await fetchPage(resumePDF);
   assert.equal(download.headers.get('content-type'), 'application/pdf');
   assert.match(download.headers.get('content-disposition'), /attachment/);
-  assert.equal(createHash('sha256').update(Buffer.from(await download.arrayBuffer())).digest('hex'),
-    'a40426a3cd72962430c06f1107eafd4c213041747da01660347a252c2edeb5de');
+  const release = await readFile(new URL('../docs/operations/master-resume.sha256', import.meta.url), 'utf8');
+  const digest = createHash('sha256').update(Buffer.from(await download.arrayBuffer())).digest('hex');
+  assert.equal(release.trim(), digest + '  resume/Lyo_Master_Resume.pdf');
   assert.match(html, /master-resume\.css\?ui=[a-f0-9]{20}/);
   assert.equal((await fetchPage('/project-homepage/master-resume.css')).status, 200);
 });

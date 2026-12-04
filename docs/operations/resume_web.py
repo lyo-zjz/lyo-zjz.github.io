@@ -5,6 +5,8 @@ from pathlib import Path
 
 import pymupdf
 
+from resume_typography import LINK_INK
+
 ANCHORS = {
     "PROFESSIONAL PROFILE": "profile", "TECHNICAL SKILLS": "skills",
     "EDUCATION": "education", "PROFESSIONAL EXPERIENCE": "experience",
@@ -113,6 +115,7 @@ def render_web(pdf, public: Path, projects, semantics):
     sheets = "\n".join(page_html(page, rules, names, semantics[page.number]) for page in pdf)
     (public / "master-resume-layout.css").write_text(
         "/* Derived from the released PDF, in Letter-page coordinates. */\n"
+        f":root {{ --resume-link: {color(LINK_INK)}; }}\n"
         "@media print, screen and (min-width: 78rem) {\n" + "\n".join(rules) + "\n}\n")
     (public / "master-resume.html").write_text(f'''<!doctype html>
 <html lang="en">

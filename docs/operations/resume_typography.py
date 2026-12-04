@@ -10,7 +10,7 @@ HOME = "https://lyo-zjz.github.io/"
 LEFT, RIGHT = 42, 570
 ENTRY_INSET, BULLET_INSET = 8, 19
 INK = fitz.sRGB_to_pdf(0x1B2127)
-BLUE = fitz.sRGB_to_pdf(0x2A5275)
+LINK_INK = fitz.sRGB_to_pdf(0x00EB5B)
 SHADE = fitz.sRGB_to_pdf(0xF1F2F2)
 MUTED = fitz.sRGB_to_pdf(0x50565B)
 # Point size, baseline distance inside the paragraph, space before its ink box.
@@ -134,9 +134,9 @@ def typeset(source, public):
                     if end > RIGHT+.05:
                         raise ValueError(f"Line exceeds right margin: {text}")
                     page.insert_text((x,baseline), text, fontname="OpenAIBold" if bold else "OpenAIRegular",
-                                     fontsize=size, color=BLUE if link else (MUTED if kind in {"text", "identity"} else INK))
+                                     fontsize=size, color=LINK_INK if link else (MUTED if kind in {"text", "identity"} else INK))
                     if link:
-                        page.draw_line((x,baseline+1), (end,baseline+1), color=BLUE, width=.5)
+                        page.draw_line((x,baseline+1), (end,baseline+1), color=LINK_INK, width=.5)
                         rect = fitz.Rect(x,baseline-size*font.ascender,end,baseline-size*font.descender)
                         page.insert_link({"kind":fitz.LINK_URI,"from":rect,"uri":link})
                     x = end
