@@ -585,6 +585,11 @@ test('Auvren detail serves full-bleed Agent Access dual-worker architecture, 3 d
   assert.match(html, /Limited Window[\s\S]*Fresh Database Admission/);
   assert.ok(html.includes('Decrypt Worker') && html.includes('Inject Worker'), 'documents dual-worker Decrypt & Inject separation');
   assert.ok(html.includes('id="auvren-graph-explorer"'), 'includes interactive 5-entity credential graph explorer');
+  const closing = html.slice(html.indexOf('id="philosophy"'), html.indexOf('</main>'));
+  const paragraphs = [...closing.matchAll(/<p>([^<]+)<\/p>/g)].map(match => match[1]);
+  assert.equal(paragraphs.length, 2);
+  assert.match(paragraphs[0], /^A lot of the software.*the kind of project I want to keep building\.$/);
+  assert.match(paragraphs[1], /Android.*shortcut I built.*stability.*rating my spending.*experimental feature I use for myself/);
   const report = html.slice(html.indexOf('<div class="ex-report"'), html.indexOf('id="philosophy"'));
   assert.match(report, /^<div class="ex-report" id="ex-report">\s*<section class="ex-taxonomy"[\s\S]*?class="ex-tree"[\s\S]*?<\/section>\s*<p class="ex-sample">[\s\S]*?data-ex-chart="doughnut"[\s\S]*?data-ex-chart="pie"/);
   assert.doesNotMatch(html, /Open Expenditure Tracker|All categories|ex-sheet|ex-open|ex-category|\bCNY\b/);
