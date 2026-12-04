@@ -7,13 +7,13 @@
   <meta name="description" content="Install signed iOS builds, exercise real UI interactions, and collect live diagnostics through one paired macOS bridge.">
   <title>Junze - Projects - iOS OTA</title>
   <link rel="canonical" href="https://lyo-zjz.github.io/projects/ios-ota/">
-  <link rel="icon" href="/project-homepage/favicon.svg?ui=1c2b4cd6503a1116675d" type="image/svg+xml">
+  <link rel="icon" href="/project-homepage/favicon.svg?ui=0854a77dd5e25d992232" type="image/svg+xml">
   <link rel="preload" href="/project-homepage/openai-sans-v2-medium.woff2?v=eedca9d3e2e3" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/project-homepage/openai-sans-v2-semibold.woff2?v=fee91812b249" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/project-homepage/detail.css?ui=1c2b4cd6503a1116675d">
-  <link rel="stylesheet" href="/project-homepage/wave-one-detail.css?ui=1c2b4cd6503a1116675d">
-  <script type="module" src="/project-homepage/wave-one-detail.mjs?ui=1c2b4cd6503a1116675d"></script>
-  <meta name="zjz-homepage-ui-revision" content="1c2b4cd6503a1116675d">
+  <link rel="stylesheet" href="/project-homepage/detail.css?ui=0854a77dd5e25d992232">
+  <link rel="stylesheet" href="/project-homepage/wave-one-detail.css?ui=0854a77dd5e25d992232">
+  <script type="module" src="/project-homepage/wave-one-detail.mjs?ui=0854a77dd5e25d992232"></script>
+  <meta name="zjz-homepage-ui-revision" content="0854a77dd5e25d992232">
 </head>
 <body class="editorial-page wave-one-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -96,17 +96,23 @@
             </div>
           </div>
           
-          <div class="editorial-specs">
+          <div class="ota-control-spread">
+    <figure>
+      <div class="phone-demo"><video data-src="/project-homepage/ios-ota/instagram-remote-control.mp4?v=6be0c624469d" data-av1="/project-homepage/ios-ota/instagram-remote-control-av1.mp4?v=471de52b59a1" poster="/project-homepage/ios-ota/instagram-remote-control.webp?v=de14968c72de" width="1100" height="2390" muted loop playsinline preload="none" aria-label="Remote App Store control on a paired iPhone"></video></div>
+      <figcaption>From the Home Screen, a signed XCTest opens the App Store, confirms the cellular download, and waits for Instagram to show Open.</figcaption>
+    </figure>
+    <div class="editorial-specs">
     <div role="tablist" aria-label="Technical specifications" class="editorial-tablist">
-      <button role="tab" type="button" id="spec-tab-0" aria-selected="true" tabindex="0" aria-controls="spec-panel-0">Remote installation</button><button role="tab" type="button" id="spec-tab-1" aria-selected="false" tabindex="-1" aria-controls="spec-panel-1">Remote control</button><button role="tab" type="button" id="spec-tab-2" aria-selected="false" tabindex="-1" aria-controls="spec-panel-2">Live debugging</button>
+      <button role="tab" type="button" id="spec-tab-0" aria-selected="false" tabindex="-1" aria-controls="spec-panel-0">Remote installation</button><button role="tab" type="button" id="spec-tab-1" aria-selected="true" tabindex="0" aria-controls="spec-panel-1">Remote control</button><button role="tab" type="button" id="spec-tab-2" aria-selected="false" tabindex="-1" aria-controls="spec-panel-2">Live debugging</button>
     </div>
-    <div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-0" aria-labelledby="spec-tab-0" >
+    <div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-0" aria-labelledby="spec-tab-0" hidden>
       <dl><div><dt>Admission</dt><dd>An owner-only Unix socket accepts CLI requests for the configured device.</dd></div><div><dt>Installation</dt><dd>Stage the signed output and invoke InstallationProxy.</dd></div><div><dt>Acceptance</dt><dd>Read back the requested bundle identifier, version and build.</dd></div></dl>
-    </div><div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-1" aria-labelledby="spec-tab-1" hidden>
+    </div><div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-1" aria-labelledby="spec-tab-1" >
       <dl><div><dt>Selection</dt><dd>Run individual methods, an installed test bundle or an Xcode-generated plan.</dd></div><div><dt>Input ownership</dt><dd>The native XCTest runner executes scoped taps, swipes and scrolls.</dd></div><div><dt>Artifacts</dt><dd>Collect case outcomes, original PNG attachments and JSON or JUnit reports.</dd></div></dl>
     </div><div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-2" aria-labelledby="spec-tab-2" hidden>
       <dl><div><dt>Process observations</dt><dd>Resolve the bundle to a running PID on the same Instruments connection.</dd></div><div><dt>Device observations</dt><dd>FPS and network events have device scope.</dd></div><div><dt>Coverage</dt><dd>Bounded JSON lines carry observations. The summary includes sample count, elapsed coverage and drops.</dd></div></dl>
     </div>
+  </div>
   </div>
           
         </div>
