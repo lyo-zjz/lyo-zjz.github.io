@@ -230,7 +230,7 @@ export function renderAuvrenDetail(project) {
     ${projectPhilosophy(
       `A lot of the software we use every day could work better. Managing personal credentials, bills, and everyday expenses matters, yet people still keep track of what they spend by hand. With Auvren, I want to automate as much of that work as possible and make it accessible to any agent a person chooses to authorize. I think credential and expense management get overlooked because they don’t look especially profitable. I’ve never chosen what to build based on what it might earn. I care about whether a tool can genuinely help people in their daily lives. That’s the kind of project I want to keep building.
 
-Android is customizable. I’ve built a comprehensive expense tracker and spending rating system, but unfortunately I can’t automatically log every payment on iOS. For now, the tracker is an experimental feature mainly for my own use.`,
+Android is highly customizable, so a custom build can integrate with payment services at the system level and send transaction details directly to an expense tracker. I’ve built a comprehensive expense tracker and spending rating system, but unfortunately I can’t automatically log every payment on iOS. For now, the tracker is an experimental feature mainly for my own use.`,
       'auvren-surface auvren-band-tinted'
     )}
   </main>
