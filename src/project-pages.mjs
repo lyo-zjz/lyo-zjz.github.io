@@ -6,7 +6,7 @@ import { nodusMediaPaths, renderNodusDetail } from './nodus-page.mjs';
 
 const projects = [
   {
-    name: "Student Archives", slug: "manitoba-student-archives", homepage: "featured",
+    name: "Manitoba Student Archives", slug: "manitoba-student-archives", homepage: "featured",
     systemsVideo: {
       src: "/project-homepage/project-black-hole.mp4",
       label: "Black Hole decodes student records and finishes on the Template 3 CSV table",
@@ -17,7 +17,7 @@ const projects = [
       poster: "/project-homepage/project-student-archives.webp",
       width: 1280,
       height: 720,
-      label: "Student Archives workflow: Black Hole decoding legacy fixed-width DAT files into DOCX and CSV, followed by Saved Paper Files classifying 18 learned archival templates live"
+      label: "Manitoba Student Archives workflow: Black Hole decoding legacy fixed-width DAT files into DOCX and CSV, followed by Saved Paper Files classifying 18 learned archival templates live"
     },
     subtitle: "Multi-Format Document Digitization Pipeline",
     detail: "I decoded school-specific DAT files into transcript data, isolated and cropped overlapping microfiche scans, and classified paper records across more than 300 layouts. Power Automate routed the classified scans through Document Intelligence and delivered the extracted records to the Power Platform portal."

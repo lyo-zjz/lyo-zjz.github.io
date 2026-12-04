@@ -6,11 +6,10 @@ export function topBarNav() {
     <div class="top-bar-group">
       ${link('#overview', 'Overview')}
       ${link('#architecture', 'Architecture')}
-      ${link('#systems', 'Systems')}
     </div>
     <div class="top-bar-group">
+      ${link('#systems', 'Systems')}
       ${link('#philosophy', 'Philosophy')}
-      ${link('/projects/', 'Projects')}
     </div>
   </nav>`;
 }

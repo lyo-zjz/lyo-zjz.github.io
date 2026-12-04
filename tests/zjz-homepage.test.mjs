@@ -144,7 +144,7 @@ const fetchPage = (path, method = 'GET', origin = 'https://zjz.one') => handler.
 const pages = ['/', '/project/pass-base', '/project/pass-base/'];
 const directories = ['/projects/', '/projects', '/project/', '/project'];
 const details = [
-  ['manitoba-student-archives', 'Student Archives'],
+  ['manitoba-student-archives', 'Manitoba Student Archives'],
   ['nodus', 'Nodus'],
   ['auvren', 'Auvren'],
   ['viarc', 'Viarc'],
@@ -169,6 +169,8 @@ test('all Homepage paths serve the same document with synced project demos and s
     assert.match(csp, /frame-ancestors 'none'/);
     const html = await response.text();
     assert.match(html, /<title>ZJZ<\/title>/);
+    assert.match(html, /<h3 class="project-name">Manitoba <span>Student Archives<\/span><\/h3>/);
+    assert.match(html, /<a href="#projects"><span class="top-bar-label">/);
     assert.match(html, new RegExp(`/project-homepage/style\\.css\\?ui=${revision}`));
     assert.match(html, new RegExp(`/project-homepage/app\\.mjs\\?ui=${revision}`));
     assert.match(html, new RegExp(`<link rel="icon" href="/project-homepage/favicon\\.svg\\?ui=${revision}" type="image/svg\\+xml">`));
@@ -214,6 +216,7 @@ test('Projects aliases deliver the full directory directly with synced demos', a
   }
   assert.match(canonical, /<link rel="canonical" href="https:\/\/zjz\.one\/projects\/">/);
   assert.match(canonical, /<title>ZJZ - Projects<\/title>/);
+  assert.match(canonical, /<h2 class="project-name">Manitoba <span>Student Archives<\/span><\/h2>/);
   assert.equal([...canonical.matchAll(/class="project-preview-embed"/g)].length, 1);
   assert.equal([...canonical.matchAll(/class="project-preview-video"/g)].length, 9);
   for (const [path] of demoMedia('student-archives')) assert.ok(canonical.includes(path + '?v=' + mediaVersions.get(path)));
@@ -646,6 +649,8 @@ test('each project detail has both route prefixes, slash forms, and synced demo'
       const regions = [...expected.matchAll(new RegExp('<' + section + '\\b[^>]*>([\\s\\S]*?)</' + section + '>', 'g'))];
       assert.ok(regions.some(([, body]) => /<a(?: class="brand")? href="\/">Homepage<\/a>/.test(body)), slug + ' ' + section);
     }
+    const floatingBar = expected.match(/<nav class="top-bar"[^>]*>[\s\S]*?<\/nav>/)?.[0];
+    if (floatingBar) assert.doesNotMatch(floatingBar, /href="\/projects?\/?"/, slug);
     const closing = expected.slice(expected.indexOf('id="philosophy"'), expected.indexOf('</main>'));
     assert.equal((expected.match(/id="philosophy"/g) || []).length, 1, slug);
     assert.match(closing, /<h2 id="philosophy-title">My Philosophy<\/h2>\s*<p>[\s\S]+?<\/p>\s*<\/div>\s*<\/section>\s*$/, slug);
@@ -810,7 +815,7 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
     assert.doesNotMatch(html, /<script(?![^>]*\bsrc=)|\bautoplay\b|class="[^"]*diagram-expand|data-lightbox-src|<dialog\b/);
     const sections = html.match(/<nav class="top-bar"[\s\S]*?<\/nav>/)[0];
     assert.deepEqual([...sections.matchAll(/<a href="([^"]+)"/g)].map(([, href]) => href),
-      ['#overview', '#architecture', '#systems', '#philosophy', '/projects/']);
+      ['#overview', '#architecture', '#systems', '#philosophy']);
     const architecture = html.match(/<section[^>]+id="architecture"[\s\S]*?<\/section>/)[0];
     assert.match(architecture, /<\/div>\s*<div data-diagram-track>\s*<div data-diagram-pin data-diagram-pan/);
     const svgPath = `/project-homepage/project-${assetSlug}-architecture.svg`;
