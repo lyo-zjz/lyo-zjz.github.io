@@ -122,29 +122,29 @@ export function renderAuvrenDetail(project) {
         <div class="auvren-section-header">
           <div>
             <p class="auvren-eyebrow">02 · Agent Access Architecture</p>
-            <h2 id="arch-title" class="auvren-section-title">How an agent uses a credential</h2>
+            <h2 id="arch-title" class="auvren-section-title">How the Decrypt and Inject workers isolate credentials</h2>
           </div>
         </div>
       </div>
 
       ${projectFlowchart({
         title: 'Auvren system architecture', src: auvrenSystemArchDiagram, width: 2092, height: 774,
-        alt: 'An agent asks for an action. The owner approves it, the Decrypt Worker releases the required fields, and the Inject Worker authenticates the request to the provider. The agent receives a receipt with sensitive data removed.',
+        alt: 'The MCP gateway receives the agent’s request. The Decrypt Worker checks approval, opens the encrypted record, and releases the approved fields. The Inject Worker applies provider authentication, checks the destination, and calls the API. The response passes through two redaction steps before the agent receives a receipt and the outcome is recorded.',
       })}
 
       <div class="auvren-container">
         <div class="auvren-arch-footnotes">
           <div>
-            <strong>Decrypt Worker</strong>
-            <p>Checks the owner’s approval and unlocks only the fields the action needs.</p>
+            <strong>Separate worker privileges</strong>
+            <p>The Decrypt Worker unwraps the owner’s vault key and opens the AES-256-GCM record. Only the approved fields pass to the Inject Worker over private RPC. Inject has no public route or access to the vault database. It makes the provider call.</p>
           </div>
           <div>
-            <strong>Inject Worker</strong>
-            <p>Uses those fields to authenticate the request to the approved provider. The catalog covers 1,500 providers and 17,000 actions.</p>
+            <strong>Authenticated provider requests</strong>
+            <p>The catalog covers 1,500 providers and 17,000 actions. The Inject Worker loads the action template on demand and isolates each operation with AsyncLocalStorage. It checks the approved origin, method, and path, resolves the host with DNS over HTTPS, and rejects non-public addresses and redirects.</p>
           </div>
           <div>
-            <strong>What the agent sees</strong>
-            <p>The agent receives a receipt. Both workers filter sensitive values before returning a result.</p>
+            <strong>Two-pass redaction and audit</strong>
+            <p>The Inject Worker removes credentials and derived tokens from the provider’s response. The Decrypt Worker checks the result again and writes a redacted audit entry. The default response is a receipt. Supported actions can also return selected JSON fields through a bounded JSONPath projection.</p>
           </div>
         </div>
       </div>
@@ -159,11 +159,11 @@ export function renderAuvrenDetail(project) {
               <p class="auvren-eyebrow">01 · Agent Access in Practice</p>
               <h2 id="part-1-title" class="auvren-section-title">Approve an agent’s request</h2>
               <dl class="auvren-spec-list">
-                <div><dt>MCP Tools</dt><dd>Find a credential, browse actions, send a request, and check its result.</dd></div>
-                <div><dt>Limited Window</dt><dd>Face ID can approve a credential for a limited time.</dd></div>
+                <div><dt>MCP Tools</dt><dd>Discover credentials and provider actions, execute an approved request, and look up its receipt by operation ID.</dd></div>
+                <div><dt>Limited Window</dt><dd>Face ID approval applies to the reviewed credential, action scope, and destination for a limited time.</dd></div>
                 <div><dt>Protected Credentials</dt><dd>Each use needs a new approval.</dd></div>
-                <div><dt>Fresh Database Admission</dt><dd>Before sending a request, Auvren checks that permission still holds.</dd></div>
-                <div><dt>Operation Receipt</dt><dd>Check the outcome without repeating the action.</dd></div>
+                <div><dt>Fresh Database Admission</dt><dd>Before dispatch, Auvren checks the current grant, credential revision, and approval in the database.</dd></div>
+                <div><dt>Operation Receipt</dt><dd>The same operation ID returns the existing outcome. An uncertain result can be checked without replaying the request.</dd></div>
               </dl>
             </div>
             <div class="auvren-split-media">

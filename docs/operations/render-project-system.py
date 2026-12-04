@@ -56,7 +56,7 @@ for node in graph.findall('g[@data-node-id]'):
             face = ImageFont.truetype(io.BytesIO(buf.getvalue()), int(label.get("font-size")) * 4)
             _, top, _, bottom = face.getbbox(label.text, anchor="ls")
             lines.append((label, top / 4, bottom / 4))
-        gap = 10 if len(lines) == 2 else 4
+        gap = 10 if args.project == "auvren" or len(lines) == 2 else 4
         height_used = sum(bottom-top for _, top, bottom in lines) + gap * (len(lines)-1)
         y = float(rect.get("y")) + (float(rect.get("height")) - height_used) / 2
         for label, top, bottom in lines:

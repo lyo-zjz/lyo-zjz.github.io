@@ -626,6 +626,11 @@ test('Auvren detail serves full-bleed Agent Access dual-worker architecture, 3 d
   const systemViewerHtml = await systemViewer.text();
   assert.equal(systemViewerHtml, source.get(auvrenSystemMapPath).body.toString());
   assert.match(systemViewerHtml, /data-theme="light"/, 'interactive Auvren architecture defaults to light theme');
+  for (const diagram of [archSvg, systemViewerHtml]) {
+    for (const label of ['API &amp; MCP Gateway', 'AES-256-GCM', 'Approval &amp; Push Queue',
+      'Egress &amp; SSRF Guard', 'First-Pass Redactor', 'Response Scrubber &amp; Audit',
+      'Receipt or JSONPath projection', 'Audit record']) assert.ok(diagram.includes(label), label);
+  }
   for (const surface of [html, archSvg, systemViewerHtml]) {
     assert.doesNotMatch(surface, /OpenConnector|Cloudflare|1,499|16,921|1,518|first-primary|15[- ]min|2026-07-28|modules\/backend|SSO DAG/i);
     assert.match(surface, /1,500 providers/i);

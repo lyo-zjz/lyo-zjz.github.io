@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.43.0
+Document version: 3.43.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and project-specific prose. This section has no eyebrow or tag list. On Nodus it follows Systems. On Logos it follows the live catalog link.
@@ -622,7 +622,11 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   and the standalone viewer present the same public model. An agent requests an
   action, the owner authorizes access, the Decrypt Worker releases approved
   fields, and the Inject Worker authenticates the provider request. Both workers
-  filter the result before the agent receives a receipt. Use **1,500 providers**
+  filter the result before the agent receives a receipt. Keep the original
+  twelve components and fifteen connections. Label the MCP gateway, biometric
+  approval, envelope decryption, authenticated dispatch, destination checks,
+  SSRF protection, response projection, audit and idempotent receipt handling.
+  Describe each worker’s access boundary. Use **1,500 providers**
   and **17,000 actions** consistently on the homepage, directory and detail page.
   Render the public spec `docs/operations/auvren-architecture.archify.json` with Archify,
   then run `uv run docs/operations/render-project-system.py auvren <rendered-html>`
