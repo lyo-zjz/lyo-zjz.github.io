@@ -23,6 +23,27 @@ export function mountLazyVideos(root = document) {
   const failedAV1 = new WeakSet();
   let loaded = document.readyState === 'complete';
 
+  const sequenceFor = new Map();
+  for (const group of root.querySelectorAll('[data-video-sequence]')) {
+    const members = [...group.querySelectorAll('video[data-src]')];
+    const sequence = { members, active: members[0] };
+    for (const member of members) sequenceFor.set(member, sequence);
+  }
+
+  function canPlay(video) {
+    const sequence = sequenceFor.get(video);
+    return visible.has(video) && !reduced.matches && (!sequence || (!document.hidden && sequence.active === video));
+  }
+
+  function advance({currentTarget: finished}) {
+    const sequence = sequenceFor.get(finished);
+    if (sequence.active !== finished) return;
+    const next = sequence.members[(sequence.members.indexOf(finished) + 1) % sequence.members.length];
+    sequence.active = next;
+    if (next.readyState) next.currentTime = 0;
+    sync(next);
+  }
+
   function needsHD(video) {
     const connection = navigator.connection;
     if (reducedData.matches || connection?.saveData || ['slow-2g', '2g', '3g'].includes(connection?.effectiveType)) return false;
@@ -32,7 +53,7 @@ export function mountLazyVideos(root = document) {
 
   async function sync(video) {
     if (video.ended && !video.loop) return;
-    if (!visible.has(video) || reduced.matches) {
+    if (!canPlay(video)) {
       video.pause();
       if (reduced.matches && video.readyState >= 1) video.currentTime = 0;
       return;
@@ -47,7 +68,7 @@ export function mountLazyVideos(root = document) {
       const useAV1 = !failedAV1.has(video) && await smoothAV1(1920, 1080);
       source = needsHD(video) ? (useAV1 ? av1 : hd) : video.getAttribute('src');
     }
-    if (!visible.has(video) || reduced.matches || (video.ended && !video.loop)) return;
+    if (!canPlay(video) || (video.ended && !video.loop)) return;
     source ||= compact;
     if (source !== video.getAttribute('src')) {
       const resumeAt = video.currentTime;
@@ -80,6 +101,7 @@ export function mountLazyVideos(root = document) {
     sync(video);
   }
   for (const video of videos) {
+    if (sequenceFor.has(video)) video.addEventListener('ended', advance);
     if (video.dataset.av1) video.addEventListener('error', onMediaError);
     if (video.dataset.hd) {
       projects.observe(video);
@@ -90,15 +112,18 @@ export function mountLazyVideos(root = document) {
   function start() { loaded = true; refresh(); }
   if (!loaded) window.addEventListener('load', start, { once: true });
   reduced.addEventListener('change', refresh);
+  if (sequenceFor.size) document.addEventListener('visibilitychange', refresh);
   return () => {
     window.removeEventListener('load', start);
     reduced.removeEventListener('change', refresh);
+    document.removeEventListener('visibilitychange', refresh);
     projects.disconnect();
     vision.disconnect();
     resize.disconnect();
     visible.clear();
     for (const video of videos) {
       video.removeEventListener('error', onMediaError);
+      video.removeEventListener('ended', advance);
       video.pause();
     }
   };

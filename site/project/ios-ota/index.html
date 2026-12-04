@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Install signed iOS builds, exercise real UI interactions, and collect live diagnostics through one paired macOS bridge.">
+  <meta name="description" content="Install signed builds, operate a real iPhone one screen at a time, and bring device evidence back to the Mac over a paired connection.">
   <title>Junze - Projects - iOS OTA</title>
   <link rel="canonical" href="https://lyo-zjz.github.io/projects/ios-ota/">
-  <link rel="icon" href="/project-homepage/favicon.svg?ui=0aba44ee5099e0a2f7af" type="image/svg+xml">
+  <link rel="icon" href="/project-homepage/favicon.svg?ui=0b9ac67c45c9bb9f0b83" type="image/svg+xml">
   <link rel="preload" href="/project-homepage/openai-sans-v2-medium.woff2?v=eedca9d3e2e3" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/project-homepage/openai-sans-v2-semibold.woff2?v=fee91812b249" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/project-homepage/detail.css?ui=0aba44ee5099e0a2f7af">
-  <link rel="stylesheet" href="/project-homepage/wave-one-detail.css?ui=0aba44ee5099e0a2f7af">
-  <script type="module" src="/project-homepage/wave-one-detail.mjs?ui=0aba44ee5099e0a2f7af"></script>
-  <meta name="zjz-homepage-ui-revision" content="0aba44ee5099e0a2f7af">
+  <link rel="stylesheet" href="/project-homepage/detail.css?ui=0b9ac67c45c9bb9f0b83">
+  <link rel="stylesheet" href="/project-homepage/wave-one-detail.css?ui=0b9ac67c45c9bb9f0b83">
+  <script type="module" src="/project-homepage/wave-one-detail.mjs?ui=0b9ac67c45c9bb9f0b83"></script>
+  <meta name="zjz-homepage-ui-revision" content="0b9ac67c45c9bb9f0b83">
 </head>
 <body class="editorial-page wave-one-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -40,7 +40,7 @@
           
           <h1 id="project-name">iOS OTA</h1>
         </div>
-        <p class="editorial-hero-lead">Install signed iOS builds, exercise real UI interactions, and collect live diagnostics through one paired macOS bridge.</p>
+        <p class="editorial-hero-lead">Install signed builds, operate a real iPhone one screen at a time, and bring device evidence back to the Mac over a paired connection.</p>
         <div class="editorial-hero-actions">
           <a class="editorial-btn editorial-btn-primary" href="#architecture">Inspect architecture <span aria-hidden="true">↓</span></a>
           <a class="editorial-btn editorial-btn-secondary" href="#systems">Explore systems <span aria-hidden="true">↓</span></a>
@@ -49,25 +49,25 @@
     </section>
     <section class="editorial-section editorial-band-tinted editorial-surface" id="overview" aria-labelledby="overview-title">
       <div class="editorial-container editorial-editorial-grid">
-        <div><p class="editorial-eyebrow">01 · Motivation</p><h2 class="editorial-section-title" id="overview-title">A persistent bridge for install, control and debugging</h2></div>
+        <div><p class="editorial-eyebrow">01 · Motivation</p><h2 class="editorial-section-title" id="overview-title">Keep a roaming iPhone within reach of its build host</h2></div>
         <div class="editorial-editorial-body">
-          <ul class="editorial-bullets"><li>A signed build on the Mac still needs proof of the version installed on the phone.</li><li>A successful installation says little about a real tap, swipe or scroll.</li><li>Process memory, CPU samples and device-wide frame events have different scopes and coverage.</li></ul>
-          <p class="editorial-thesis"><strong>Use one verified device session, then ask each device service for evidence specific to its operation.</strong></p></div>
+          <ul class="editorial-bullets"><li>A phone on cellular still needs to receive development builds. The Mac needs to know which build the phone installed.</li><li>A prerecorded test can repeat a known path. Exploring an unfamiliar screen requires seeing the result before choosing another gesture.</li><li>A screenshot can confirm a UI change. Diagnosing a slow app also requires samples from the right process or device service.</li></ul>
+          <p class="editorial-thesis"><strong>Keep one paired connection and use the iPhone itself to verify each outcome.</strong></p></div>
       </div>
     </section>
     <section class="editorial-section editorial-surface" id="architecture" aria-labelledby="architecture-title">
       <div class="editorial-container editorial-section-header">
-        <div><p class="editorial-eyebrow">02 · System Architecture</p><h2 class="editorial-section-title" id="architecture-title">Three workflows through one verified device session</h2></div>
+        <div><p class="editorial-eyebrow">02 · System Architecture</p><h2 class="editorial-section-title" id="architecture-title">One paired bridge, four paths through the device</h2></div>
       </div>
       
       <div data-diagram-track>
     <div data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="iOS OTA architecture">
-      <img class="flowchart-image" src="/project-homepage/project-ios-ota-architecture.svg?v=0db72caba32a" width="2120" height="860"
-        alt="Three inputs converge on the macOS bridge. Follow the solid requests to the paired phone and the dashed replies back to installation receipts, XCTest artifacts and diagnostic summaries." draggable="false" decoding="async">
+      <img class="flowchart-image" src="/project-homepage/project-ios-ota-architecture.svg?v=3fcb68984ea4" width="2120" height="940"
+        alt="The paired Mac starts installation, XCTest and Instruments services. Follow the screen and gesture loop in Remote Control or the selected recording back to the Mac." draggable="false" decoding="async">
     </div>
   </div>
       <div class="editorial-container"><div class="editorial-arch-footnotes">
-        <div><strong>One session owner</strong><p>A per-user daemon owns RemotePairing and serializes app lifecycle operations.</p></div><div><strong>Control evidence</strong><p>Signed XCTest methods generate per-case outcomes and can attach original PNG frames.</p></div><div><strong>Metric scope</strong><p>CPU and footprint are tied to a PID. FPS and network observations describe the device.</p></div>
+        <div><strong>Pair once</strong><p>The Mac owns the authenticated RemotePairing tunnel over Tailscale. Local clients share its owner-only socket.</p></div><div><strong>Observe, then act</strong><p>The bridge starts a signed runner. In the interactive experiment, full-screen PNGs and individual commands pass between the runner and the operator during that session.</p></div><div><strong>Bring evidence back</strong><p>InstallationProxy returns installed identity. A separate signed tool uses the system Photos picker to export one selected recording as an XCTest attachment.</p></div>
       </div></div>
     </section>
     <div id="systems" class="editorial-parts-root">
@@ -77,7 +77,7 @@
           <div class="editorial-section-header">
             <div>
               <p class="editorial-eyebrow">01 · Remote installation</p>
-              <h2 class="editorial-section-title" id="system-0">Check the identity the phone actually reports</h2>
+              <h2 class="editorial-section-title" id="system-0">Verify the build on the phone</h2>
             </div>
           </div>
           
@@ -85,34 +85,36 @@
           
         </div>
         <div class="wave-one-demo"><video data-src="/project-homepage/project-ios-ota.mp4?v=2ac3340dc6df" data-hd="/project-homepage/project-ios-ota-1080p.mp4?v=24ac37ffac90" data-av1="/project-homepage/project-ios-ota-1080p-av1.mp4?v=434485f931b8"
-    poster="/project-homepage/project-ios-ota.webp?v=4b28e17e80c5" width="1280" height="720" muted loop playsinline preload="none" aria-label="iOS OTA recorded demo"></video></div>
+    poster="/project-homepage/project-ios-ota.webp?v=4b28e17e80c5" width="1280" height="720" muted loop playsinline preload="none" aria-label="A signed build installed on an iPhone over cellular"></video></div>
       </section>
       <section class="editorial-section editorial-surface" aria-labelledby="system-1">
         <div class="editorial-container">
           <div class="editorial-section-header">
             <div>
               <p class="editorial-eyebrow">02 · Remote control</p>
-              <h2 class="editorial-section-title" id="system-1">Run signed XCTest interactions on the paired phone</h2>
+              <h2 class="editorial-section-title" id="system-1">Choose the next gesture from the current screen</h2>
             </div>
           </div>
           
-          <div class="ota-control-spread">
+          <div class="ota-control-spread" data-video-sequence>
     <figure>
-      <div class="phone-demo"><video data-src="/project-homepage/ios-ota/instagram-remote-control.mp4?v=6be0c624469d" data-av1="/project-homepage/ios-ota/instagram-remote-control-av1.mp4?v=471de52b59a1" poster="/project-homepage/ios-ota/instagram-remote-control.webp?v=de14968c72de" width="1100" height="2390" muted loop playsinline preload="none" aria-label="Remote App Store control on a paired iPhone"></video></div>
-      <figcaption>From the Home Screen, a signed XCTest opens the App Store, confirms the cellular download, and waits for Instagram to show Open.</figcaption>
-    </figure>
-    <div class="editorial-specs">
+        <div class="phone-demo"><video data-src="/project-homepage/ios-ota/instagram-remote-control.mp4?v=6be0c624469d" data-av1="/project-homepage/ios-ota/instagram-remote-control-av1.mp4?v=471de52b59a1" poster="/project-homepage/ios-ota/instagram-remote-control.webp?v=de14968c72de" width="1100" height="2390" muted playsinline preload="none" aria-label="App Store on a paired iPhone"></video></div>
+        <figcaption><strong>App Store</strong>A signed test searches for Instagram, confirms the cellular download and waits for Open.</figcaption>
+      </figure><figure>
+        <div class="phone-demo"><video data-src="/project-homepage/ios-ota/calculator.mp4?v=1cfe3c3ab5c0" data-av1="/project-homepage/ios-ota/calculator-av1.mp4?v=af5d30ac715a" poster="/project-homepage/ios-ota/calculator.webp?v=5450f29396e8" width="1100" height="2390" muted playsinline preload="none" aria-label="Calculator on a paired iPhone"></video></div>
+        <figcaption><strong>Calculator</strong>An operator opens Calculator from Control Center and chooses each key from the latest screen to calculate a cone’s volume.</figcaption>
+      </figure>
+  </div><div class="editorial-specs">
     <div role="tablist" aria-label="Technical specifications" class="editorial-tablist">
       <button role="tab" type="button" id="spec-tab-0" aria-selected="false" tabindex="-1" aria-controls="spec-panel-0">Remote installation</button><button role="tab" type="button" id="spec-tab-1" aria-selected="true" tabindex="0" aria-controls="spec-panel-1">Remote control</button><button role="tab" type="button" id="spec-tab-2" aria-selected="false" tabindex="-1" aria-controls="spec-panel-2">Live debugging</button>
     </div>
     <div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-0" aria-labelledby="spec-tab-0" hidden>
-      <dl><div><dt>Admission</dt><dd>An owner-only Unix socket accepts CLI requests for the configured device.</dd></div><div><dt>Installation</dt><dd>Stage the signed output and invoke InstallationProxy.</dd></div><div><dt>Acceptance</dt><dd>Read back the requested bundle identifier, version and build.</dd></div></dl>
+      <dl><div><dt>Transport</dt><dd>The paired Mac reaches the iPhone over Tailscale, including on cellular.</dd></div><div><dt>Install</dt><dd>Validate and stage the signed bundle, then invoke InstallationProxy.</dd></div><div><dt>Readback</dt><dd>Match the installed identifier, version and build against the requested bundle.</dd></div></dl>
     </div><div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-1" aria-labelledby="spec-tab-1" >
-      <dl><div><dt>Selection</dt><dd>Run individual methods, an installed test bundle or an Xcode-generated plan.</dd></div><div><dt>Input ownership</dt><dd>The native XCTest runner executes scoped taps, swipes and scrolls.</dd></div><div><dt>Artifacts</dt><dd>Collect case outcomes, original PNG attachments and JSON or JUnit reports.</dd></div></dl>
+      <dl><div><dt>Observe</dt><dd>A generic signed runner returns the whole screen as a PNG.</dd></div><div><dt>Act</dt><dd>The operator chooses one input at runtime. The runner uses the current app or SpringBoard as its coordinate reference, then returns a fresh observation.</dd></div><div><dt>Export</dt><dd>Select the native MOV using the system Photos picker and return it to the Mac through a signed XCTest attachment.</dd></div></dl>
     </div><div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-2" aria-labelledby="spec-tab-2" hidden>
-      <dl><div><dt>Process observations</dt><dd>Resolve the bundle to a running PID on the same Instruments connection.</dd></div><div><dt>Device observations</dt><dd>FPS and network events have device scope.</dd></div><div><dt>Coverage</dt><dd>Bounded JSON lines carry observations. The summary includes sample count, elapsed coverage and drops.</dd></div></dl>
+      <dl><div><dt>Process scope</dt><dd>Resolve the running app to a PID to sample its CPU and physical memory.</dd></div><div><dt>Device scope</dt><dd>Frame and network events cover the device.</dd></div><div><dt>Coverage</dt><dd>A bounded trace reports observed samples, elapsed coverage and dropped events.</dd></div></dl>
     </div>
-  </div>
   </div>
           
         </div>
@@ -123,12 +125,12 @@
           <div class="editorial-section-header">
             <div>
               <p class="editorial-eyebrow">03 · Live debugging</p>
-              <h2 class="editorial-section-title" id="system-2">Inspect the running app or sample device metrics</h2>
+              <h2 class="editorial-section-title" id="system-2">Measure the process and the device separately</h2>
             </div>
           </div>
           
           
-          <div class="editorial-highlights"><article><h3>Device-side identity</h3><p>Readback distinguishes the installed build from the one requested.</p></article><article><h3>Scoped interaction</h3><p>A signed test run owns the gestures it executes.</p></article><article><h3>Warm-up handling</h3><p>An initial process observation can report memory before a usable CPU sample.</p></article><article><h3>Independent service lifetime</h3><p>Closing a sampling stream preserves the outer paired session.</p></article></div>
+          <div class="editorial-highlights"><article><h3>Identity after install</h3><p>The receipt identifies the build the phone actually installed.</p></article><article><h3>Visible control outcomes</h3><p>Fresh screen captures show what each gesture changed during an interactive session.</p></article><article><h3>Process attribution</h3><p>Memory and CPU samples belong to the selected process. System-wide counters retain their device scope.</p></article><article><h3>Recording return</h3><p>The iPhone’s native screen recording can be selected on the device and inspected on the Mac at its original resolution.</p></article></div>
         </div>
         
       </section>
