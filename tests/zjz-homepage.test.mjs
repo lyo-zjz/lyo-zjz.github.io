@@ -530,6 +530,7 @@ test('Nodus detail serves five Systems sections, the captioned UI gallery, the E
   assert.match(events, /demo-events\.mp4[\s\S]*<figcaption>\s*<h3>Refined 3-Tier Event Hub<\/h3>/);
   assert.equal((events.match(/class="nodus-hub-figure"/g) || []).length, 2);
   assert.match(events, /ui-projects\.webp[^>]+loading="lazy"[^>]*>[\s\S]*?<figcaption>\s*<h3>Projects<\/h3>/);
+  assert.match(events, /<h3>Projects<\/h3>\s*<p>Each project breaks down into three levels—modules, components, and atoms\.<\/p>/);
   assert.doesNotMatch(events, /nodus-project-sim|data-tok-tab/);
   const filesystem = html.match(/<section[^>]+id="part-files"[\s\S]*?<\/section>/)[0];
   assert.deepEqual([...filesystem.matchAll(/<dt>([^<]+)<\/dt>/g)].map(m => m[1]),

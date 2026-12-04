@@ -295,7 +295,7 @@ export function renderNodusDetail(project) {
                 </div>
                 <figcaption>
                   <h3>Projects</h3>
-                  <p>Read completion rings for modules, components and atoms. Git Pulse shows commits alongside recent project activity.</p>
+                  <p>Each project breaks down into three levels—modules, components, and atoms.</p>
                 </figcaption>
               </figure>
             </div>

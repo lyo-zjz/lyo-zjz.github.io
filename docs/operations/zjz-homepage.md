@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.40.0
+Document version: 3.40.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -571,9 +571,9 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
      the horizontal track. First comes the Event recording, followed by the real
      Projects screenshot from the supplied IMG_1576.PNG. Both have their own
      caption to the right. “Refined 3-Tier Event Hub” and “Projects” share the same
-     heading style, paragraph measure, and spacing. Each pairs two short sentences
-     with its capture. Event covers the activity tiers and thread focus. Projects
-     covers completion rings, Git Pulse and recent activity.
+     heading style, paragraph measure, and spacing. Event covers the activity
+     tiers and thread focus. The Projects caption describes only the three
+     project levels: modules, components, and atoms.
   4. **Part 04 — Remote Filesystem**: The recording is paired with five short
      descriptions: File Sources, Miller Columns, On-Demand Thumbnails, Native
      Readers and Safe Remote Editing. Describe text read/write and copy/paste
