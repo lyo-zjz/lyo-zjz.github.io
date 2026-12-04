@@ -2,7 +2,8 @@ import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHttpServer } from './http.mjs';
-import { createHandler } from './handler.mjs';
+import { createHandler, legacyRoutes, mirrorPath, pageRoutes, publicFiles } from './handler.mjs';
+import { createHash } from 'node:crypto';
 import { prepareUIAssets } from './ui-assets.mjs';
 import { staticAssetResponse } from './static-asset.mjs';
 
@@ -37,6 +38,16 @@ async function walk(relative = '') {
 
 await walk();
 const { assets } = prepareUIAssets(sourceAssets);
+const manifest = {
+  pages: Object.fromEntries(pageRoutes),
+  redirects: Object.fromEntries(legacyRoutes),
+  assets: Object.fromEntries([...publicFiles].sort().map(name => {
+    const asset = assets.get(name);
+    if (!asset) throw new Error('Missing public homepage asset: ' + name);
+    return [name, createHash('sha256').update(asset.body).digest('hex')];
+  })),
+};
+assets.set(mirrorPath, { body: Buffer.from(JSON.stringify(manifest)), type: 'application/json' });
 const handler = createHandler();
 const env = {
   ASSETS: {

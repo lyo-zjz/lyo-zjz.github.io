@@ -3,7 +3,7 @@ import { archifyViewers, isImmutableStatic, isMutableUI } from './ui-assets.mjs'
 import { nodusAppPreview } from './nodus-page.mjs';
 import { detailSlugs, projectMediaPaths } from './project-pages.mjs';
 
-const files = new Set([
+export const publicFiles = new Set([
   '/project-homepage/favicon.svg',
   '/project-homepage/projects.html',
   '/project-homepage/master-resume.html',
@@ -45,7 +45,17 @@ const files = new Set([
   '/project-homepage/openai-sans-v2-bold.woff2',
 ]);
 
-const homepagePaths = new Set(['/', '/project/pass-base']);
+export const mirrorPath = '/project-homepage/mirror.json';
+const htmlAsset = name => '/project-homepage/' + name + '.html';
+export const pageRoutes = new Map([
+  ['/', htmlAsset('index')], ['/project/pass-base/', htmlAsset('index')],
+  ['/project/', htmlAsset('projects')], ['/projects/', htmlAsset('projects')],
+  ['/master-resume/', htmlAsset('master-resume')],
+  ...detailSlugs.flatMap(slug => ['project', 'projects'].map(prefix =>
+    [`/${prefix}/${slug}/`, htmlAsset('detail-' + slug)])),
+]);
+export const legacyRoutes = new Map(['project', 'projects'].map(prefix =>
+  [`/${prefix}/school-records/`, '/projects/manitoba-student-archives/']));
 
 export function createHandler() {
   return {
@@ -56,17 +66,12 @@ export function createHandler() {
         return new Response('Method not allowed', { status: 405, headers: { allow: 'GET, HEAD' } });
       }
       const page = url.pathname.replace(/\/$/, '') || '/';
-      const detail = page.match(/^\/projects?\/([^/]+)$/);
-      if (page === '/project/school-records' || page === '/projects/school-records') {
-        return Response.redirect('https://zjz.one/projects/manitoba-student-archives/' + url.search, 308);
-      }
+      const route = page === '/' ? '/' : page + '/';
+      if (legacyRoutes.has(route)) return Response.redirect('https://zjz.one' + legacyRoutes.get(route) + url.search, 308);
       if (url.pathname === '/favicon.svg') url.pathname = '/project-homepage/favicon.svg';
-      else if (page === '/master-resume') url.pathname = '/project-homepage/master-resume.html';
-      else if (page === '/project' || page === '/projects') url.pathname = '/project-homepage/projects.html';
-      else if (detail && detailSlugs.includes(detail[1])) url.pathname = `/project-homepage/detail-${detail[1]}.html`;
-      else if (homepagePaths.has(page)) url.pathname = '/project-homepage/index.html';
+      else if (pageRoutes.has(route)) url.pathname = pageRoutes.get(route);
 
-      if (!files.has(url.pathname)) return new Response('Not found', { status: 404 });
+      if (url.pathname !== mirrorPath && !publicFiles.has(url.pathname)) return new Response('Not found', { status: 404 });
       const asset = await env.ASSETS.fetch(new Request(url, request));
       const response = new Response(asset.body, asset);
       const cacheControl = isMutableUI(url.pathname)
