@@ -15,7 +15,7 @@ const mirror = 'https://lyo-zjz.github.io';
 const prefix = '/vuelibre/logos/';
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const file = (dir, name) => {
-  assert.match(name, /^\/(?:[\w.-]+\/)*[\w.-]+$/);
+  assert.match(name, /^\/(?:[\w.-]+\/)*[\w.@-]+$/);
   assert(!name.split('/').some(s => s === '..' || s === '.'));
   return path.join(dir, name);
 };

@@ -42,6 +42,12 @@ for section in ('hotels', 'culture'):
     feed = json.loads((explorer / ('api/'+section+'.json')).read_text())
     assert (feed.get('error') == 'Catalogue temporarily unavailable' or
             feed['count'] == len(feed['places']) > 0)
+hotels=json.loads((explorer/'api/hotels.json').read_text()).get('places', [])
+assert len(list((explorer/'api/hotel-detail').glob('*.json'))) == len(hotels)
+for hotel in hotels:
+    detail=json.loads((explorer/'api/hotel-detail'/(hotel['id']+'.json')).read_text())
+    assert detail['id'] == hotel['id'] and isinstance(detail.get('rooms'),list)
+assert (explorer/'api/dining-photos.json').is_file()
 for svg in (site / "vuelibre/logos/product/products").glob("*.svg"):
     tree = ET.parse(svg)
     for elem in tree.iter():

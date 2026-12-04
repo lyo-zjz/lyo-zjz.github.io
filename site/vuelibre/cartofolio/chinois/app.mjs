@@ -1,8 +1,8 @@
-import { openMap } from '/vuelibre/cartofolio/chinois/map.mjs?ui=f20bab06a84464f2b317';
-import { distance } from '/vuelibre/cartofolio/chinois/map-policy.mjs?ui=f20bab06a84464f2b317';
-import { brands, brandKey, chainOrder, luxuryOrder, guideArt, distinctionCount } from '/vuelibre/cartofolio/chinois/artwork.mjs?ui=f20bab06a84464f2b317';
-import { one, element, photo, openPreview, rate, setupPanelResize, setupMobileBleed, setupSegmentedControls, installFilterMenus } from '/vuelibre/cartofolio/chinois/chrome.mjs?ui=f20bab06a84464f2b317';
-import { initGlassChrome, mountGlass, unmountGlassWithin, syncGlassTheme, refreshGlass } from '/vuelibre/cartofolio/chinois/glass.mjs?ui=f20bab06a84464f2b317';
+import { openMap } from '/vuelibre/cartofolio/chinois/map.mjs?ui=64ddd8caad1bbe4bd0e2';
+import { distance } from '/vuelibre/cartofolio/chinois/map-policy.mjs?ui=64ddd8caad1bbe4bd0e2';
+import { brands, brandKey, chainOrder, luxuryOrder, guideArt, distinctionCount } from '/vuelibre/cartofolio/chinois/artwork.mjs?ui=64ddd8caad1bbe4bd0e2';
+import { one, element, photo, openPreview, rate, setupPanelResize, setupMobileBleed, setupSegmentedControls, installFilterMenus } from '/vuelibre/cartofolio/chinois/chrome.mjs?ui=64ddd8caad1bbe4bd0e2';
+import { initGlassChrome, mountGlass, unmountGlassWithin, syncGlassTheme, refreshGlass } from '/vuelibre/cartofolio/chinois/glass.mjs?ui=64ddd8caad1bbe4bd0e2';
 
 const base = '/vuelibre/cartofolio/chinois/';
 const embedShowcase = new URLSearchParams(location.search).get('embed') === 'showcase';
@@ -57,6 +57,7 @@ const results = one('.results'),
   status = one('#result-status');
 const closeMenus = installFilterMenus();
 const feeds = new Map();
+let hotelEdition;
 const regionOf = (p) => p.region || p.city;
 const regionLabel = (p) =>
   p.regionName ||
@@ -156,6 +157,7 @@ async function readPlaces(section = tab, edition = guide) {
         .then(async (response) => {
           if (!response.ok) throw Error('The catalog could not be loaded.');
           const data = await response.json();
+          if (section === 'hotels') hotelEdition = data.edition;
           return (data.places || data.restaurants).map((place) => ({
             ...place,
             tab: section,
@@ -688,6 +690,7 @@ function mapContext() {
   return { tab, mode, guide, city: controls.city.value, saved: cameras.get(scope()) };
 }
 async function activate(city = regions.get(scope()) ?? initialCity(), placeId) {
+  one('#catalog-edition').hidden = true;
   const ticket = ++generation;
   loading = true;
   withinViewport = undefined;
@@ -715,6 +718,12 @@ async function activate(city = regions.get(scope()) ?? initialCity(), placeId) {
     const data = await readPlaces();
     if (ticket !== generation) return;
     loaded = data;
+    const archive = one('#catalog-edition');
+    archive.hidden = !(tab === 'hotels' && hotelEdition?.kind === 'archive');
+    if (!archive.hidden) {
+      const month = new Intl.DateTimeFormat('en', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(hotelEdition.publishedAt));
+      archive.textContent = month + ' hotel archive';
+    }
     loading = false;
     const cities = [...new Map(loaded.map((p) => [regionOf(p), regionLabel(p)])).entries()].sort((a, b) =>
       a[1].localeCompare(b[1], 'en'),
@@ -753,7 +762,7 @@ function restore() {
     return activate('shanghai');
   }
   const p = new URL(location.href).searchParams;
-  tab = sections.includes(p.get('tab')) ? p.get('tab') : 'dining';
+  tab = sections.includes(p.get('tab')) ? p.get('tab') : 'hotels';
   guide = Object.hasOwn(guides, p.get('guide')) ? p.get('guide') : 'michelin';
   mode = p.get('mode') === 'luxury' ? 'luxury' : 'chains';
   return activate(p.get('city') === 'all' ? '' : p.get('city') || initialCity(), p.get('place'));

@@ -2,217 +2,217 @@
 export const brands = {
   "Accor": {
     "color": "#050033",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/accor-pin@3x.png?v=9ff12be88424",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/accor-rail@3x.png?v=5a55bdf82184",
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/accor-pin@3x.png?v=9ff12be88424",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/accor-rail@3x.png?v=5a55bdf82184",
     "railScale": 0.75,
     "pinScale": 0.72
   },
   "Aman": {
     "color": "#000000",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/aman-pin@3x.png?v=031f66d623f1",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/aman-rail@3x.png?v=1f5d4053c267",
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/aman-pin@3x.png?v=031f66d623f1",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/aman-rail@3x.png?v=1f5d4053c267",
     "railScale": 1.0,
     "pinScale": 1.0
   },
   "Banyan Tree": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/banyan-tree-pin@3x.png?v=e58974875a92",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/banyan-tree-rail@3x.png?v=6ad171727da7",
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/banyan-tree-pin@3x.png?v=e58974875a92",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/banyan-tree-rail@3x.png?v=6ad171727da7",
     "pinScale": 0.9
   },
   "Bulgari": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/bulgari-pin@3x.png?v=f10ce4e51eba",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/bulgari-rail@3x.png?v=64b27dea40bf",
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/bulgari-pin@3x.png?v=f10ce4e51eba",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/bulgari-rail@3x.png?v=64b27dea40bf",
     "railScale": 1.1,
     "pinScale": 1.0
   },
   "Capella": {
     "color": "#000000",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/capella-pin@3x.png?v=78bd9829f450",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/capella-rail@3x.png?v=b1a9ddb2496f"
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/capella-pin@3x.png?v=78bd9829f450",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/capella-rail@3x.png?v=b1a9ddb2496f"
   },
   "Conrad Hotels & Resorts": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/conrad-pin@3x.png?v=e7d60f482794",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/conrad-rail@3x.png?v=4653aa459998",
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/conrad-pin@3x.png?v=e7d60f482794",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/conrad-rail@3x.png?v=4653aa459998",
     "railScale": 1.1,
     "pinScale": 1.1
   },
   "EDITION Hotels": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/edition-pin@3x.png?v=4e3014f71132",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/edition-rail@3x.png?v=5c36181e3c3f"
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/edition-pin@3x.png?v=4e3014f71132",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/edition-rail@3x.png?v=5c36181e3c3f"
   },
   "Fairmont": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/fairmont-pin@3x.png?v=53649d20a2fb",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/fairmont-rail@3x.png?v=02a1c7b73aa4",
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/fairmont-pin@3x.png?v=53649d20a2fb",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/fairmont-rail@3x.png?v=02a1c7b73aa4",
     "pinScale": 0.78
   },
   "Four Seasons": {
     "color": "#000000",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/four-seasons-pin@3x.png?v=cde8327f56d6",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/four-seasons-rail@3x.png?v=bb43d9b9d8dc",
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/four-seasons-pin@3x.png?v=cde8327f56d6",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/four-seasons-rail@3x.png?v=bb43d9b9d8dc",
     "pinScale": 0.92
   },
   "Hilton": {
     "color": "#415ab2",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/hilton-pin@3x.png?v=7de4e56e4334",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/hilton-rail@3x.png?v=90b3b8ce43ae",
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/hilton-pin@3x.png?v=7de4e56e4334",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/hilton-rail@3x.png?v=90b3b8ce43ae",
     "railScale": 0.8,
     "pinScale": 0.78
   },
   "Alila": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/hyatt-alila-pin@3x.png?v=fb003b36ab9e",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/hyatt-alila-rail@3x.png?v=27d1fc53c707"
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/hyatt-alila-pin@3x.png?v=fb003b36ab9e",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/hyatt-alila-rail@3x.png?v=27d1fc53c707"
   },
   "Andaz": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/hyatt-andaz-pin@3x.png?v=6933b8fa5906",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/hyatt-andaz-rail@3x.png?v=adb9f3fe8a45"
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/hyatt-andaz-pin@3x.png?v=6933b8fa5906",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/hyatt-andaz-rail@3x.png?v=adb9f3fe8a45"
   },
   "Park Hyatt": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/hyatt-park-hyatt-pin@3x.png?v=a7aa95968d7f",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/hyatt-park-hyatt-rail@3x.png?v=41ae0a1e3ff0",
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/hyatt-park-hyatt-pin@3x.png?v=a7aa95968d7f",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/hyatt-park-hyatt-rail@3x.png?v=41ae0a1e3ff0",
     "railScale": 1.1,
     "pinScale": 1.1
   },
   "Hyatt": {
     "color": "#006fc9",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/hyatt-pin@3x.png?v=df8684da6cbf",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/hyatt-rail@3x.png?v=e9bb37a0fb84",
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/hyatt-pin@3x.png?v=df8684da6cbf",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/hyatt-rail@3x.png?v=e9bb37a0fb84",
     "pinScale": 0.72
   },
   "The Unbound Collection by Hyatt": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/hyatt-unbound-collection-pin@3x.png?v=b59cf0fe5142",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/hyatt-unbound-collection-rail@3x.png?v=ab546456cc8f"
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/hyatt-unbound-collection-pin@3x.png?v=b59cf0fe5142",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/hyatt-unbound-collection-rail@3x.png?v=ab546456cc8f"
   },
   "IHG Hotels & Resorts": {
     "color": "#1f4456",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/ihg-pin@3x.png?v=2c5b2e1bb889",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/ihg-rail@3x.png?v=844ec48bdd1f",
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/ihg-pin@3x.png?v=2c5b2e1bb889",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/ihg-rail@3x.png?v=844ec48bdd1f",
     "railScale": 0.8,
     "pinScale": 0.78
   },
   "InterContinental": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/intercontinental-pin@3x.png?v=cc7c6b06d43c",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/intercontinental-rail@3x.png?v=2914e51d1ec2",
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/intercontinental-pin@3x.png?v=cc7c6b06d43c",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/intercontinental-rail@3x.png?v=2914e51d1ec2",
     "pinScale": 0.86
   },
   "JW Marriott": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/jw-marriott-pin@3x.png?v=999c7eb920a9",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/jw-marriott-rail@3x.png?v=5e7d3e469e1e",
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/jw-marriott-pin@3x.png?v=999c7eb920a9",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/jw-marriott-rail@3x.png?v=5e7d3e469e1e",
     "pinScale": 0.74
   },
   "Kimpton": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/kimpton-pin@3x.png?v=ccc5b5158a80",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/kimpton-rail@3x.png?v=a7c1b16f2210"
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/kimpton-pin@3x.png?v=ccc5b5158a80",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/kimpton-rail@3x.png?v=a7c1b16f2210"
   },
   "The Leading Hotels of the World": {
     "color": "#000000",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/lhw-pin@3x.png?v=f6b4975c7f3c",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/lhw-rail@3x.png?v=64675ff955e0"
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/lhw-pin@3x.png?v=f6b4975c7f3c",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/lhw-rail@3x.png?v=64675ff955e0"
   },
   "The Luxury Collection": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/luxury-collection-pin@3x.png?v=d46ba185ce0d",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/luxury-collection-rail@3x.png?v=3f6453ef28ea",
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/luxury-collection-pin@3x.png?v=d46ba185ce0d",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/luxury-collection-rail@3x.png?v=3f6453ef28ea",
     "railScale": 1.08,
     "pinScale": 1.0
   },
   "Mandarin Oriental": {
     "color": "#000000",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/mandarin-oriental-pin@3x.png?v=1d05dbbdb283",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/mandarin-oriental-rail@3x.png?v=d5367e5cd27e"
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/mandarin-oriental-pin@3x.png?v=1d05dbbdb283",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/mandarin-oriental-rail@3x.png?v=d5367e5cd27e"
   },
   "Marriott": {
     "color": "#ff7842",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/marriott-pin@3x.png?v=2faa70302106",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/marriott-rail@3x.png?v=43e3521b9b63",
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/marriott-pin@3x.png?v=2faa70302106",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/marriott-rail@3x.png?v=43e3521b9b63",
     "pinScale": 0.72
   },
   "MGM": {
     "color": "#000000",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/mgm-pin@3x.png?v=68f4014b8883",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/mgm-rail@3x.png?v=3cb0a9dcef76"
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/mgm-pin@3x.png?v=68f4014b8883",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/mgm-rail@3x.png?v=3cb0a9dcef76"
   },
   "The Peninsula": {
     "color": "#000000",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/peninsula-pin@3x.png?v=19efa7d49246",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/peninsula-rail@3x.png?v=9bbf5891d7ed"
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/peninsula-pin@3x.png?v=19efa7d49246",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/peninsula-rail@3x.png?v=9bbf5891d7ed"
   },
   "Raffles": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/raffles-pin@3x.png?v=1288318347b2",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/raffles-rail@3x.png?v=d18bd8c93cf7"
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/raffles-pin@3x.png?v=1288318347b2",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/raffles-rail@3x.png?v=d18bd8c93cf7"
   },
   "Regent": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/regent-pin@3x.png?v=20d75933bf0c",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/regent-rail@3x.png?v=7f04d1061049"
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/regent-pin@3x.png?v=20d75933bf0c",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/regent-rail@3x.png?v=7f04d1061049"
   },
   "The Ritz-Carlton": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/ritz-carlton-pin@3x.png?v=6a8a3e16283f",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/ritz-carlton-rail@3x.png?v=b89398e70bdf",
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/ritz-carlton-pin@3x.png?v=6a8a3e16283f",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/ritz-carlton-rail@3x.png?v=b89398e70bdf",
     "pinScale": 0.86
   },
   "Rosewood": {
     "color": "#000000",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/rosewood-pin@3x.png?v=af05a17285b2",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/rosewood-rail@3x.png?v=51f3af85a43c"
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/rosewood-pin@3x.png?v=af05a17285b2",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/rosewood-rail@3x.png?v=51f3af85a43c"
   },
   "Shangri-La": {
     "color": "#000000",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/shangri-la-pin@3x.png?v=4237a9ea6777",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/shangri-la-rail@3x.png?v=85af48665f27",
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/shangri-la-pin@3x.png?v=4237a9ea6777",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/shangri-la-rail@3x.png?v=85af48665f27",
     "railScale": 0.8,
     "pinScale": 0.8
   },
   "Six Senses": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/six-senses-pin@3x.png?v=7455f35c7498",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/six-senses-rail@3x.png?v=9620a02077b9",
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/six-senses-pin@3x.png?v=7455f35c7498",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/six-senses-rail@3x.png?v=9620a02077b9",
     "pinScale": 0.9
   },
   "Small Luxury Hotels of the World": {
     "color": "#000000",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/slh-pin@3x.png?v=3deea3c89fb8",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/slh-rail@3x.png?v=8d30cf8a1f13"
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/slh-pin@3x.png?v=3deea3c89fb8",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/slh-rail@3x.png?v=8d30cf8a1f13"
   },
   "Sofitel": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/sofitel-pin@3x.png?v=5618aa84b01b",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/sofitel-rail@3x.png?v=1367f79b8e8d"
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/sofitel-pin@3x.png?v=5618aa84b01b",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/sofitel-rail@3x.png?v=1367f79b8e8d"
   },
   "St. Regis": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/st-regis-pin@3x.png?v=48b492e6cde0",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/st-regis-rail@3x.png?v=cdea9e031eea",
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/st-regis-pin@3x.png?v=48b492e6cde0",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/st-regis-rail@3x.png?v=cdea9e031eea",
     "pinScale": 0.76
   },
   "Swissotel": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/swissotel-pin@3x.png?v=c359e10f6b5e",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/swissotel-rail@3x.png?v=5e5136d2a82a"
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/swissotel-pin@3x.png?v=c359e10f6b5e",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/swissotel-rail@3x.png?v=5e5136d2a82a"
   },
   "W Hotels": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/w-hotels-pin@3x.png?v=c0393d432386",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/w-hotels-rail@3x.png?v=e8a1da2ce862",
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/w-hotels-pin@3x.png?v=c0393d432386",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/w-hotels-rail@3x.png?v=e8a1da2ce862",
     "pinScale": 0.78
   },
   "Waldorf Astoria": {
     "color": "#ffffff",
-    "pin": "https://assets.zjz.one/omni-carte/hotels/logos/waldorf-astoria-pin@3x.png?v=8c9f7fe6c67d",
-    "rail": "https://assets.zjz.one/omni-carte/hotels/logos/waldorf-astoria-rail@3x.png?v=06930e12f53a",
+    "pin": "/vuelibre/cartofolio/chinois/art/brands/waldorf-astoria-pin@3x.png?v=8c9f7fe6c67d",
+    "rail": "/vuelibre/cartofolio/chinois/art/brands/waldorf-astoria-rail@3x.png?v=06930e12f53a",
     "pinScale": 0.86
   }
 };
@@ -395,7 +395,7 @@ export const guideArt = {
   "michelin-star-white": "https://assets.zjz.one/omni-carte/dining/logos/michelin-star-white.png?v=188588228a0f",
   "michelin-bib-gold": "https://assets.zjz.one/omni-carte/dining/logos/michelin-bib-gold.png?v=dfbae24c9f77",
   "black-pearl-wordmark-cn": "https://assets.zjz.one/omni-carte/dining/logos/black-pearl-wordmark-cn.png?v=4a3a1cab7a30",
-  "black-pearl-diamond-gold": "https://assets.zjz.one/omni-carte/dining/logos/black-pearl-diamond-gold.png?v=921ff013e372",
+  "black-pearl-diamond-gold": "/vuelibre/cartofolio/chinois/art/brands/black-pearl-diamond-gold.png?v=921ff013e372",
   "restaurant-selected-white": "https://assets.zjz.one/omni-carte/dining/logos/restaurant-selected-white.png?v=28328a797b93",
   "restaurant-selected-gray": "https://assets.zjz.one/omni-carte/dining/logos/restaurant-selected-gray.png?v=51d2f10e5731"
 };

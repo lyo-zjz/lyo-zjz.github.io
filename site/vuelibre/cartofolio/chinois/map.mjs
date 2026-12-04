@@ -1,4 +1,4 @@
-import { markerArt } from '/vuelibre/cartofolio/chinois/artwork.mjs?ui=f20bab06a84464f2b317';
+import { markerArt } from '/vuelibre/cartofolio/chinois/artwork.mjs?ui=64ddd8caad1bbe4bd0e2';
 
 import {
   pinSize,
@@ -10,7 +10,7 @@ import {
   spatialIndex,
   visiblePins,
   shadowScales,
-} from '/vuelibre/cartofolio/chinois/map-policy.mjs?ui=f20bab06a84464f2b317';
+} from '/vuelibre/cartofolio/chinois/map-policy.mjs?ui=64ddd8caad1bbe4bd0e2';
 
 const style = 'amap://styles/653152ed110317541d8e1dabfa110aae';
 

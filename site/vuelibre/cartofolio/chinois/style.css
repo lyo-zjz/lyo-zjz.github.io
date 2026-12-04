@@ -1063,3 +1063,5 @@ html[data-embed="showcase"] body[data-section="hotels"] .guides {
     animation: none; transition: none;
   }
 }
+
+#catalog-edition { margin: .45rem .65rem; font-size: .72rem; color: var(--ink, #343434); }

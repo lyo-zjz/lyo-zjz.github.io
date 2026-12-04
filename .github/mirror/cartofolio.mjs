@@ -22,6 +22,19 @@ function places(feed) {
 export async function cartofolio({bytes,save,pool,current,mirror}) {
   const available = new Set();
   const artwork = new Map();
+  const media = new Set();
+  const ids = new Map();
+  function localMedia(payload) {
+    return JSON.stringify(payload, (_key,value) => {
+      if (typeof value !== 'string') return value;
+      const prefix = [origin+route, route, cartofolioPath].find(p => value.startsWith(p));
+      if (!prefix) return value;
+      const name=value.slice(prefix.length);
+      if (!/^(?:media\/hotels\/[a-z0-9-]+\/[a-z0-9-]+|thumbs\/[a-f0-9]{24})\.webp$/.test(name)) return value;
+      media.add(name);
+      return cartofolioPath+name;
+    });
+  }
   await pool(feeds,async (name) => {
     const dest=cartofolioPath+'api/'+name+'.json';
     let feed;
@@ -41,10 +54,32 @@ export async function cartofolio({bytes,save,pool,current,mirror}) {
       console.warn('Retaining last valid Cartofolio edition:',name);
     }
     available.add(name);
-    await save(dest,JSON.stringify(feed).replaceAll('"'+route,'"'+origin+route));
+    ids.set(name,new Set(places(feed).map(row=>row.id)));
+    await save(dest,localMedia(feed));
     console.log('Cartofolio',name,feed.count);
   });
   assert(available.size,'No Cartofolio catalogue could be verified');
+  if (ids.has('hotels')) {
+    const batch=JSON.parse(await bytes(origin+route+'api/hotel-details'));
+    const expected=ids.get('hotels');
+    assert.equal(batch.count,batch.details.length);
+    assert.deepEqual(new Set(batch.details.map(row=>row.id)),expected,'Hotel details and list must describe the same edition');
+    await pool(batch.details,async row=>{
+      assert.match(row.id,/^[a-z0-9-]+$/);
+      await save(cartofolioPath+'api/hotel-detail/'+row.id+'.json',localMedia(row));
+    });
+  }
+  const photosPath=cartofolioPath+'api/dining-photos.json';
+  let dishes;
+  try {
+    const batch=JSON.parse(await bytes(origin+route+'api/dining-photos'));
+    assert.equal(batch.count,batch.photos.length);
+    dishes=Object.fromEntries(batch.photos.map(row=>[row.id,row.photos]));
+  } catch {
+    try { dishes=JSON.parse(await readFile(path.join(current,photosPath.slice(1)))); }
+    catch { dishes={}; }
+  }
+  await save(photosPath,localMedia(dishes));
   const home=String(await bytes(origin+route));
   const revision=home.match(/name="vuelibre-ui-revision" content="([a-f0-9]+)"/)[1];
   await pool(assets,async name=>{
@@ -60,23 +95,32 @@ export async function cartofolio({bytes,save,pool,current,mirror}) {
         }
       }
       if (name==='artwork.mjs') {
-        const localArt = /["'](\/vuelibre\/cartofolio\/chinois\/art\/[\w./-]+\.(?:png|webp|svg))(?:\?v=([a-f0-9]+))?["']/g;
+        const localArt = /["'](\/vuelibre\/cartofolio\/chinois\/art\/[\w.@/-]+\.(?:png|webp|svg))(?:\?v=([a-f0-9]+))?["']/g;
         for (const match of s.matchAll(localArt)) {
           artwork.set(match[1].slice(cartofolioPath.length),match[2]);
         }
       }
       if (name==='chrome.mjs') {
-        for (const method of ['hotel-detail','dining-media']) {
-          const local=cartofolioPath+'api/'+method+'?';
-          assert(s.includes(local));
-          s=s.replaceAll(local,origin+route+'api/'+method+'?');
-        }
-        // Resolve server-returned photo URLs against the service where the files live.
-        s=s.replace(/(function photo\(src, [^)]*\) \{)/,'$1\n  if (src?.startsWith("'+route+'")) src = "'+origin+'" + src;');
+        const hotel = "fetch('"+cartofolioPath+"api/hotel-detail?' + new URLSearchParams({ id: place.id }))";
+        const dining = "fetch('"+cartofolioPath+"api/dining-media?' + new URLSearchParams({ id: place.id }))";
+        assert(s.includes(hotel) && s.includes(dining));
+        s=s.replace(hotel,"fetch('"+cartofolioPath+"api/hotel-detail/'+encodeURIComponent(place.id)+'.json')");
+        const position=s.indexOf(dining);
+        const after=s.indexOf('.then((dishes) =>',position);
+        assert(after>position);
+        s=s.slice(0,position)+"fetch('"+photosPath+"').then(r => r.json()).then(byId => byId[place.id] ?? [])\n      "+s.slice(after);
       }
       body=s;
     }
     await save(cartofolioPath+(name||'index.html'),body);
+  });
+  await pool([...media],async name=>{
+    const dest=cartofolioPath+name;
+    let body;
+    try { body=await readFile(path.join(current,dest.slice(1))); }
+    catch(e){ if(e.code!=='ENOENT')throw e; body=await bytes(origin+route+name); }
+    assert(body.subarray(8,12).toString()==='WEBP',name);
+    await save(dest,body);
   });
   await pool([...artwork],async ([name,digest])=>{
     const body=await bytes(origin+route+name+(digest?'?v='+digest:''));

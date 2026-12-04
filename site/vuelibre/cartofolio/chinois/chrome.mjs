@@ -1,5 +1,5 @@
-import { detailMap } from '/vuelibre/cartofolio/chinois/map.mjs?ui=f20bab06a84464f2b317';
-import { mountGlass, unmountGlass, refreshGlass } from '/vuelibre/cartofolio/chinois/glass.mjs?ui=f20bab06a84464f2b317';
+import { detailMap } from '/vuelibre/cartofolio/chinois/map.mjs?ui=64ddd8caad1bbe4bd0e2';
+import { mountGlass, unmountGlass, refreshGlass } from '/vuelibre/cartofolio/chinois/glass.mjs?ui=64ddd8caad1bbe4bd0e2';
 export const one = (selector) => document.querySelector(selector);
 export function element(tag, text, className) {
   const node = document.createElement(tag);
@@ -18,7 +18,6 @@ function symbolIcon(id, className) {
   return svg;
 }
 export function photo(src, className) {
-  if (src?.startsWith("/cartofolio/chinois/")) src = "https://vuelibre.com" + src;
   const img = element('img', '', className);
   img.alt = '';
   img.loading = 'lazy';
@@ -438,8 +437,7 @@ export function openPreview(place, label, url, mode) {
   if (place.tab === 'dining' && place.dishes?.length) {
     const photos = element('div', '', 'gallery-strip');
     body.append(photos);
-    fetch('https://vuelibre.com/cartofolio/chinois/api/dining-media?' + new URLSearchParams({ id: place.id }))
-      .then((response) => (response.ok ? response.json() : []))
+    fetch('/vuelibre/cartofolio/chinois/api/dining-photos.json').then(r => r.json()).then(byId => byId[place.id] ?? [])
       .then((dishes) => {
         if (!photos.isConnected) return;
         for (const dish of dishes) {
@@ -455,7 +453,7 @@ export function openPreview(place, label, url, mode) {
   body.append(detailSlot);
   if (place.tab === 'hotels' && !place._detailLoaded) {
     appendRoomsAndGallery(detailSlot, place, content);
-    fetch('https://vuelibre.com/cartofolio/chinois/api/hotel-detail?' + new URLSearchParams({ id: place.id }))
+    fetch('/vuelibre/cartofolio/chinois/api/hotel-detail/'+encodeURIComponent(place.id)+'.json')
       .then((response) => (response.ok ? response.json() : null))
       .then((detail) => {
         if (!detail || !detailSlot.isConnected) return;
