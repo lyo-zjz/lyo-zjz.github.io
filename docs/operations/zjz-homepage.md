@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.48.1
+Document version: 3.48.2
 
 ## GitHub Pages mirror
 
@@ -1195,7 +1195,7 @@ size, center it between those gutters. Align using the visible bounds of
 the capitals and reserve a gap between the links and signature.
 
 Give each link an upward-right arrow immediately after its label, with a
-nonbreaking space so the arrow stays with the trailing word. Open all four
+nonbreaking space so the arrow stays with the trailing word. Open all three
 destinations in a new tab. Disable text selection on the links. On hover
 use L’Étude’s orange-red #EE382B highlight and beige #F6E9D9 text on the
 inline label and arrow. Shift the label and arrow right by up to 24 px using
@@ -1207,7 +1207,6 @@ focus outline on all devices. For reduced motion, apply the state immediately.
 | Link label | Destination |
 | --- | --- |
 | project deep dives | `https://zjz.one/projects/` |
-| lyo – personal agentic infrastructure | `https://lyo.dev/` |
 | vuelibre logos collection | `https://vuelibre.com/logos/` |
 | master resume | `https://zjz.one/master-resume/` |
 

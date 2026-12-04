@@ -216,7 +216,9 @@ test('all Homepage paths serve the same document with synced project demos and s
     assert.ok(html.includes('src="https://vuelibre.com/logos/?embed=showcase"'), 'homepage syncs Logos live embed');
     const indexBlock = html.match(/<ul class="index-links">([\s\S]*?)<\/ul>/);
     assert.ok(indexBlock, 'homepage renders #index link list');
-    assert.equal([...indexBlock[1].matchAll(/<li>/g)].length, 4, '#index has 4 destination links');
+    assert.deepEqual([...indexBlock[1].matchAll(/<a href="([^"]+)"/g)].map(match => match[1]), [
+      'https://zjz.one/projects/', 'https://vuelibre.com/logos/', 'https://zjz.one/master-resume/',
+    ]);
     assert.ok(!indexBlock[1].includes('https://zjz.one/workspace/logos/'), '#index omits workspace link');
     assert.ok(html.includes(`${closingPaintingPath}?v=${mediaVersions.get(closingPaintingPath)}`), 'homepage includes hashed golden-dusk closing painting');
     assert.ok(html.includes('id="junze-letters"') && html.includes('>JUNZE</text>'), 'homepage closes with JUNZE split-stencil matching ABOUT');
