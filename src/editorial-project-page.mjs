@@ -12,10 +12,15 @@ export const editorialSlugs = Object.keys(content);
 
 const diagramPath = ({ media, diagram }) => diagram ?? `/project-homepage/project-${media}-architecture.svg`;
 export const editorialMediaPaths = Object.values(content)
-  .flatMap(entry => [...(entry.diagrams?.map(figure => figure.src) ?? [diagramPath(entry)]), ...(entry.icon ? [entry.icon] : [])]).concat(studentArchiveMediaPaths, viarcMediaPaths);
+  .flatMap(entry => [
+    ...(entry.diagrams?.map(figure => figure.src) ?? [diagramPath(entry)]),
+    ...(entry.icon ? [entry.icon] : []),
+    ...Object.values(entry.remoteControlDemo ?? {}),
+  ]).concat(studentArchiveMediaPaths, viarcMediaPaths);
 
 export function renderEditorialDetail(project, video) {
   const entry = content[project.slug];
+  const specifications = entry.remoteControlDemo ? renderRemoteControl : renderSpecs;
   const width = entry.diagramWidth ?? 2120;
   const height = entry.diagramHeight ?? 860;
   const figures = entry.diagrams ?? [{
@@ -97,7 +102,7 @@ export function renderEditorialDetail(project, video) {
             </div>
           </div>
           ${hasWidget ? '' : `<div class="editorial-editorial-body"><p class="editorial-section-desc">${copy}</p></div>`}
-          ${hasSpecs ? renderSpecs(entry) : ''}
+          ${hasSpecs ? specifications(entry) : ''}
           ${hasHighlights ? `<div class="editorial-highlights">${entry.highlights.map(([name, body]) =>
             `<article><h3>${name}</h3><p>${body}</p></article>`).join('')}</div>` : ''}
         </div>
@@ -116,12 +121,23 @@ export function renderEditorialDetail(project, video) {
 </html>`;
 }
 
-function renderSpecs(entry) {
+function renderRemoteControl(entry) {
+  const { src, av1, poster } = entry.remoteControlDemo;
+  return `<div class="ota-control-spread">
+    <figure>
+      <div class="phone-demo"><video data-src="${src}" data-av1="${av1}" poster="${poster}" width="1100" height="2390" muted loop playsinline preload="none" aria-label="Remote App Store control on a paired iPhone"></video></div>
+      <figcaption>From the Home Screen, a signed XCTest opens the App Store, confirms the cellular download, and waits for Instagram to show Open.</figcaption>
+    </figure>
+    ${renderSpecs(entry, 1)}
+  </div>`;
+}
+
+function renderSpecs(entry, selected = 0) {
   return `<div class="editorial-specs">
     <div role="tablist" aria-label="Technical specifications" class="editorial-tablist">
-      ${entry.systems.map(([name], i) => `<button role="tab" type="button" id="spec-tab-${i}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}" aria-controls="spec-panel-${i}">${name}</button>`).join('')}
+      ${entry.systems.map(([name], i) => `<button role="tab" type="button" id="spec-tab-${i}" aria-selected="${i === selected}" tabindex="${i === selected ? 0 : -1}" aria-controls="spec-panel-${i}">${name}</button>`).join('')}
     </div>
-    ${entry.specs.map((rows, i) => `<div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-${i}" aria-labelledby="spec-tab-${i}" ${i ? 'hidden' : ''}>
+    ${entry.specs.map((rows, i) => `<div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-${i}" aria-labelledby="spec-tab-${i}" ${i === selected ? '' : 'hidden'}>
       <dl>${rows.map(([key, value]) => `<div><dt>${key}</dt><dd>${value}</dd></div>`).join('')}</dl>
     </div>`).join('')}
   </div>`;

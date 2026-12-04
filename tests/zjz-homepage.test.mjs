@@ -85,10 +85,12 @@ const waveOne = [
 const paperClassifierDiagram = '/project-homepage/project-paper-classifier-architecture.svg';
 const viarcRemoteMedia = ['.mp4', '-1080p.mp4', '-1080p-av1.mp4', '.webp'].map(ext =>
   ['/project-homepage/viarc/remote-control' + ext, ext === '.webp' ? 'image/webp' : 'video/mp4']);
+const otaRemoteMedia = ['.mp4', '-av1.mp4', '.webp'].map(ext =>
+  ['/project-homepage/ios-ota/instagram-remote-control' + ext, ext === '.webp' ? 'image/webp' : 'video/mp4']);
 const phoneFrameMedia = ['silver', 'aperture'].map(part =>
   ['/project-homepage/iphone-18-pro-max-' + part + '.webp', 'image/webp']);
 const waveOneAssets = [
-  ...viarcRemoteMedia, ...phoneFrameMedia,
+  ...viarcRemoteMedia, ...otaRemoteMedia, ...phoneFrameMedia,
   ['/project-homepage/project-microfiche-architecture.svg', 'image/svg+xml'],
   ['/project-homepage/project-saved-paper-files-architecture.svg', 'image/svg+xml'],
   ...waveOne.map(([, name]) => [`/project-homepage/project-${name}-architecture.svg`, 'image/svg+xml']),
@@ -740,7 +742,7 @@ test('each project detail has both route prefixes, slash forms, and synced demo'
       assert.ok(regions.some(([, body]) => /<a(?: class="brand")? href="\/">Homepage<\/a>/.test(body)), slug + ' ' + section);
     }
     const phones = [...expected.matchAll(/<div class="phone-demo">\s*<(?:img|video)\b[^>]*>/g)];
-    assert.equal(phones.length, ({ nodus: 11, auvren: 3, viarc: 2 })[slug] ?? 0, slug);
+    assert.equal(phones.length, ({ nodus: 11, auvren: 3, viarc: 2, 'ios-ota': 1 })[slug] ?? 0, slug);
     const portraitScreens = [...expected.matchAll(/<(?:img|video)\b[^>]*>/g)].filter(([tag]) => {
       const w = Number(tag.match(/\bwidth="(\d+)"/)?.[1]);
       const h = Number(tag.match(/\bheight="(\d+)"/)?.[1]);
@@ -944,6 +946,20 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
     assert.match(video, /\sdata-src=/);
     assert.doesNotMatch(video, /\ssrc=|\bcontrols\b|\bautoplay\b/);
     assert.doesNotMatch(html, /data-lazy-videos|auvren-/);
+    if (assetSlug === 'ios-ota') {
+      const remote = html.match(/<section[^>]*aria-labelledby="system-1"[\s\S]*?<\/section>/)[0];
+      const recording = remote.match(/<div class="phone-demo">(<video\b[^>]*>)/)[1];
+      assert.match(recording, /muted loop playsinline preload="none"/);
+      assert.doesNotMatch(recording, /\ssrc=|\bcontrols\b|\bautoplay\b/);
+      assert.match(remote, /id="spec-tab-1" aria-selected="true"/);
+      assert.doesNotMatch(video, /instagram-remote-control/);
+      for (const [path, type] of otaRemoteMedia) {
+        assert.ok(recording.includes(path + '?v=' + mediaVersions.get(path)), path);
+        const media = await fetchPage(path, 'HEAD');
+        assert.equal(media.status, 200);
+        assert.equal(media.headers.get('content-type'), type);
+      }
+    }
     if (assetSlug === 'student-archives') {
       const overview = html.match(/id="overview"[\s\S]*?<\/section>/)[0];
       assert.match(overview, /01 · Background[\s\S]+Black Hole \(1989–1994\)[\s\S]+Microfiche \(1955–1969\)[\s\S]+Saved Paper Files \(1969–1989\)/);

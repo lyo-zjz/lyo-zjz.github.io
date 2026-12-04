@@ -53,6 +53,11 @@ export const waveOneContent = {
   },
   'ios-ota': {
     media: 'ios-ota',
+    remoteControlDemo: {
+      src: '/project-homepage/ios-ota/instagram-remote-control.mp4',
+      av1: '/project-homepage/ios-ota/instagram-remote-control-av1.mp4',
+      poster: '/project-homepage/ios-ota/instagram-remote-control.webp',
+    },
     motives: [
       "A signed build on the Mac still needs proof of the version installed on the phone.",
       "A successful installation says little about a real tap, swipe or scroll.",
