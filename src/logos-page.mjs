@@ -1,3 +1,4 @@
+import { liveProjectDemo } from './live-project-demo.mjs';
 import { projectPhilosophy } from './project-philosophy.mjs';
 const GOLDEN_RATIO = (1 + Math.sqrt(5)) / 2;
 const TIER_STEP = GOLDEN_RATIO ** (1 / 8);
@@ -245,16 +246,8 @@ export function renderLogosDetail(project) {
       </div>
     </section>
 
-    <section class="logos-demo logos-surface" aria-label="Logos live showcase">
-      <figure class="logos-demo-shell">
-        <div class="detail-demo-frame logos-demo-frame">
-          <iframe id="logos-live-catalog" class="project-preview-embed" src="https://vuelibre.com/logos/" title="Logos live catalog" loading="lazy"></iframe>
-        </div>
-        <figcaption class="logos-demo-caption">
-          <span>Circle, Squircle, and Brand SVGs.</span>
-          <a href="https://vuelibre.com/logos/" target="_blank" rel="noopener noreferrer">Open Live <span aria-hidden="true">↗</span></a>
-        </figcaption>
-      </figure>
+    <section class="logos-demo live-demo-gutters logos-surface" aria-label="Logos live showcase">
+      ${liveProjectDemo({ title: 'Logos live catalog', url: 'https://vuelibre.com/logos/', frameId: 'logos-live-catalog', caption: 'Circle, Squircle, and Brand SVGs.', linkText: 'Open Live' })}
     </section>
 
     <section class="logos-section logos-band-tinted logos-surface" id="overview" aria-labelledby="overview-title">

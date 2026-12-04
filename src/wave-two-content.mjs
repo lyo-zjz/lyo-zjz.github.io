@@ -1,30 +1,24 @@
-// Each system owns its specification rows; the renderer shares Wave 1 navigation and controls.
-function project({ systems, ...entry }) {
-  return {
-    ...entry,
-    specs: systems.map(system => system[3]),
-    systems: systems.map(system => system.slice(0, 3)),
-  };
-}
 export const waveTwoContent = {
-  cartofolio: project({
+  cartofolio: {
     media: 'cartofolio', icon: '/project-homepage/cartofolio/app-icon.png',
-    lead: 'Explore hotels, dining and cultural landmarks through one map that understands where each coordinate came from.',
-    overview: 'A good address can still produce a misplaced pin',
-    motives: ['A latitude and longitude need a coordinate system. Mixing domestic map coordinates with GPS shifts the point on the map.', 'A hotel brand, a restaurant distinction and a cultural tier describe different kinds of evidence.', 'Rebuilding an entire venue list during a pan interrupts the interaction that brought the user to the map.'],
-    thesis: 'Keep the source datum, guide distinction and camera intent with the data until the map can use them.',
-    architecture: 'Three collections share one spatial query path',
-    diagramGuide: 'Follow a collection from a published snapshot to its resident index. Provider coordinates and user input meet at the map, where the latest valid camera request wins.',
-    notes: [['Datum policy','Core Location supplies WGS84. The domestic map uses GCJ-02. Invalid or unsupported projections yield no coordinate.'],['Ranking policy','Hotels use chain and brand filters, dining retains guide distinctions, and culture combines tier order with rank score.'],['Interaction cost','Viewport queries use a spatial index. Only the latest derived result is applied to the interface.']],
-    systems: [
-      ['Coordinates','Project for the selected map provider','The transform checks the coordinate first. Matching coordinate spaces pass through. GPS coordinates can be projected with the domestic map SDK. Reverse GCJ-02 to WGS84 conversion is unsupported in this path.',[['Source','Core Location uses WGS84. Domestic location fixes carry GCJ-02.'],['Projection','WGS84 → GCJ-02 uses the map SDK’s GPS conversion.'],['Invalid input','The projection returns no result.']]],
-      ['Collections','Give each collection its own ordering','Hotel browsing exposes brand and chain facets. Dining keeps Michelin and Black Pearl distinctions attached to the originating guide. The culture list orders tier first and score second, so a score retains meaning within its category.',[['Hotels','Brand and chain selections participate in the filter signature.'],['Dining','Guide membership and its level remain distinct.'],['Culture','Lower tier-rank values sort first, then higher rank scores.']]],
-      ['Interaction','Keep map work bounded while the camera moves','Published JSON snapshots decode into resident indexes. The map queries the visible region, and a selected search result commits the reference point. The camera reducer defers commands while inactive and cancels stale movement when a gesture takes over.',[['Viewport','Use the resident spatial index for visible places.'],['Selection','Commit a reference coordinate after choosing a search result.'],['Camera','Replay only the latest pending command after activation.']]],
+    lead: 'A map of China for comparing hotels across chains, finding restaurants across guides, and exploring cultural destinations.',
+    overview: 'Authentic Hotels and Restaurants in one App',
+    motives: [
+      'Third-party hotel listings are cluttered, and each chain keeps its own catalogue. Comparing the same room and bathroom across hotels means opening site after site.',
+      'Dining apps add more noise. Restaurant rankings live on separate platforms, and I find Michelin’s local listings in China too thin to decide where to eat.',
     ],
-    highlights:[['Source-aware position','The same coordinate stays unchanged on a map using its own datum.'],['Guide fidelity','Restaurant awards retain their issuing guide.'],['Resident indexes','Snapshot decoding is shared across subsequent viewport reads.'],['Gesture priority','A user gesture can cancel a superseded camera animation.']],
-    closing:'Index the collection once, preserve the meaning of its rankings, and let the latest interaction decide what appears.',
-  }),
-  'swiftui-ios': project({
+    thesis: 'I want to condense the useful information onto one map, so I can get straight to what I want to know.',
+    architecture: 'Building a reliable place record for China',
+    diagramGuide: 'Follow the hotel galleries, location evidence and guide distinctions that feed the China map. The resort tier model brings several lists together in a separate editorial ranking.',
+    notes: [
+      ['Five views of a hotel', 'Agents gather and sort photos of the property and shared spaces, guest rooms, guest-room bathrooms, suites and suite bathrooms. The last four stay paired with their room type.'],
+      ['One pin, three sources', 'I cross-check the local map provider’s pin against the property’s own location and independent platform listings. I compare the name, address and coordinates on the same datum, and review conflicts. The app projects WGS84 GPS fixes to GCJ-02 for the China map.'],
+      ['Guide distinctions and resort tiers', 'Michelin and Black Pearl keep their own distinctions for restaurants. For resorts, I match entries across lists and combine their evidence into my own tiers.'],
+    ],
+    demo: { title: 'Cartofolio Chinois', url: 'https://vuelibre.com/cartofolio/chinois/', caption: 'Hotels, dining and culture in China.', linkText: 'Open full map', frameId: 'cartofolio-live-map', allowLocation: true },
+    closing: 'This app is one small part of a bigger problem. As the world gets harder to navigate and information platforms grow noisier, it takes more effort to find something good enough to act on. One of my beliefs is that good information is worth the work it takes to extract it. I judge data by its quality and usefulness. Collecting more, or trying to collect everything, matters much less to me.',
+  },
+  'swiftui-ios': {
     media:'swiftui-ios',icon:'/project-homepage/swiftui-ios/app-icon.png',
     lead:'A native SDK handbook where a declaration, a compiled example and its observed iPhone states can be inspected together.',
     overview:'Finding an API is only the first step',
@@ -34,14 +28,14 @@ export const waveTwoContent = {
     diagramGuide:'The installed SDK feeds extraction and audit. Example manifests connect declarations to native renderers. The same catalog supports framework browsing, design browsing and source-based lookup.',
     notes:[['Declaration inventory','The audited inventory retains 8,358 SwiftUI and SwiftUICore declarations. Framework registrations have distinct coverage.'],['Visible examples','The documented UI inventory contains 475 examples and 1,101 states. Implementation-only references are filtered from both browsing indexes.'],['Completion estimate','Roughly 80% is the author’s estimate for native-app implementation with this reference. It is separate from catalog coverage and has no controlled benchmark here.']],
     systems:[
-      ['SDK catalog','Keep framework ownership attached to each declaration','The generator runs symbol-graph extraction against the installed SDK. Normalized symbols, catalog manifests and explicit coverage decisions keep imported declarations traceable to their framework.',[['SDK baseline','Xcode 27 and iOS 27.'],['Inventory','8,358 retained SwiftUI and SwiftUICore declarations.'],['Ownership','SwiftUICore declarations belong to the SwiftUI handbook.']]],
-      ['Discovery','Let a designer and an agent find the same example','Library offers framework and design indexes over shared examples. Native search narrows the catalog on the phone. An agent can inspect versioned manifests, renderer source and audit decisions using the same identities.',[['Human lookup','Framework index, design index and transient Search.'],['Agent lookup','Stable catalog identities and versioned implementation references.'],['Scope','Implementation-only references stay out of the visible gallery.']]],
-      ['Native preview','Open the compiled interaction and inspect recorded states','A gallery entry links real device-state images to its compiled native example. Tapping opens the full-screen demo. Project selections persist locally, scoped by tenant, registered project and example.',[['Preview','Compiled framework renderer owns its interaction and layout.'],['Evidence','Device-state captures are distinct from live rendering.'],['Project choices','SwiftData stores tenant, project ID and example ID.']]],
+      ['SDK catalog','Keep framework ownership attached to each declaration','The generator runs symbol-graph extraction against the installed SDK. Normalized symbols, catalog manifests and explicit coverage decisions keep imported declarations traceable to their framework.'],
+      ['Discovery','Let a designer and an agent find the same example','Library offers framework and design indexes over shared examples. Native search narrows the catalog on the phone. An agent can inspect versioned manifests, renderer source and audit decisions using the same identities.'],
+      ['Native preview','Open the compiled interaction and inspect recorded states','A gallery entry links real device-state images to its compiled native example. Tapping opens the full-screen demo. Project selections persist locally, scoped by tenant, registered project and example.'],
     ],
     highlights:[['Two paths to one example','Framework and design menus share the same underlying identity.'],['Visible coverage','The recorded publication checkpoint covers 231 examples and 517 states.'],['Native interaction','Live examples retain their own navigation and layout.'],['Inspectable evidence','An agent can follow the manifest back to source and the SDK declaration.']],
     closing:'A compiled native example gives humans a behavior to try and agents a concrete implementation to inspect.',
-  }),
-  cards: project({
+  },
+  cards: {
     media:'cards',icon:'/project-homepage/cards/app-icon.png',
     lead:'An issuer-sourced bank card atlas that separates reference evidence, reusable face components and the artwork approved for release.',
     overview:'A new card variant should not require rebuilding the entire face',
@@ -51,14 +45,14 @@ export const waveTwoContent = {
     diagramGuide:'Follow the issuer reference through review and production. Background and element components converge at Assembly. QA controls the release boundary, while a later issuer change returns to Review.',
     notes:[['Acquisition baseline','The documented inventory starts with 313 banks across twelve countries and regions. Acquisition coverage precedes face approval.'],['Component tokens','Background and element IDs identify reusable assets. Per-face geometry and z-order determine their placement.'],['Delivery boundary','Auvren stores a selected card-face ID. The documented migration had no formal releases. An end-to-end artwork delivery is unverified.']],
     systems:[
-      ['Workflow','Follow one face from issuer evidence to a release decision','Acquisition normalizes the official catalog and captures references. Bank-scoped Review confirms products, variants, exclusions and face evidence. Background production can yield multiple candidates. Human QA reviews the assembled face against the reference, including color and placement, before approval.',[['Acquisition','Bank MJS, raw and clean catalog data, and reference candidates.'],['Review gate','Accepted bank review admits production and establishes maintenance.'],['QA gate','Only the exact approved assembly becomes the current release.']]],
-      ['Token assembly','Compose a face from a background and ordered elements','Background tokens and element tokens have distinct ID prefixes. Face relationships select backgrounds by size class. Reusable vector marks or other component assets are placed with explicit geometry and layer order. A variant can reuse an element and change its placement without reproducing the source asset.',[['Background','background-* identifies a background component.'],['Elements','elements-* identifies reusable face elements.'],['Placement','x, y, width, height and z_index belong to the face-to-element relationship.']]],
-      ['Authoring & delivery','Keep candidate generation, presentation and wallet use distinct','The optional Firefly MCP authoring plugin accepts a prompt and reference images. Downloaded bytes enter candidate selection. The 2D face assembly is the QA unit. The recorded 3D studio showcase presents faces in motion. Auvren persists the chosen face ID; the available repositories establish no automatic delivery of approved bytes to the wallet.',[['Firefly input','A prompt with up to six optional reference images.'],['Production identity','The reviewed bank, product and variant name identify a background; exact bytes identify the candidate.'],['Consumer boundary','Auvren persists selectedCardFaceID. Approval and artwork distribution have separate evidence.']]],
+      ['Workflow','Follow one face from issuer evidence to a release decision','Acquisition normalizes the official catalog and captures references. Bank-scoped Review confirms products, variants, exclusions and face evidence. Background production can yield multiple candidates. Human QA reviews the assembled face against the reference, including color and placement, before approval.'],
+      ['Token assembly','Compose a face from a background and ordered elements','Background tokens and element tokens have distinct ID prefixes. Face relationships select backgrounds by size class. Reusable vector marks or other component assets are placed with explicit geometry and layer order. A variant can reuse an element and change its placement without reproducing the source asset.'],
+      ['Authoring & delivery','Keep candidate generation, presentation and wallet use distinct','The optional Firefly MCP authoring plugin accepts a prompt and reference images. Downloaded bytes enter candidate selection. The 2D face assembly is the QA unit. The recorded 3D studio showcase presents faces in motion. Auvren persists the chosen face ID; the available repositories establish no automatic delivery of approved bytes to the wallet.'],
     ],
     highlights:[['Reusable components','One valid component may serve multiple faces and products.'],['Traceable color review','Compare candidate appearance with issuer references before accepting the assembly.'],['Review loop','A maintenance change goes back to bank-scoped review.'],['2D to 3D presentation','The studio demo shows card artwork in depth while QA evaluates the assembled face.']],
     closing:'A token names an asset. The assembly specifies where it belongs. A human decision identifies exactly which assembled face can ship.',
-  }),
-  rag: project({
+  },
+  rag: {
     media:'rag',diagram:'/project-homepage/project-rag.svg',diagramWidth:2480,diagramHeight:960,
     lead:'An archived experiment in tenant-scoped retrieval, asynchronous memory capture and evidence-driven revision of what agents recall.',
     overview:'A memory system has to decide what to forget',
@@ -68,13 +62,13 @@ export const waveTwoContent = {
     diagramGuide:'Follow the gateway into three-tier retrieval, or follow a turn into the asynchronous archive. Workers promote reviewed evidence, and recall telemetry feeds a governance loop that can revise earlier decisions.',
     notes:[['Read path','Context Pack v3 returns selected material from memory, knowledge and skill under the requesting scope.'],['Write path','An asynchronous buffer and log backfill feed the runtime archive. Six workers exchange durable operations.'],['Archived result','The project retrospective reports Top-3 recall above 90%. It is a historical project result without a published evaluation set here.']],
     systems:[
-      ['Gateway','Build Context Pack v3 for the requesting scope','The multi-tenant MCP gateway connects an agent request to retrieval. Selected items from three semantic domains form Context Pack v3, which returns to the agent and generates selection telemetry.',[['Entry','Agent runtime → multi-tenant MCP gateway.'],['Return','Selected items → Context Pack v3 → agent.'],['Evidence','The selection feeds the evaluation loop.']]],
-      ['Retrieval','Move from abstract to overview to vector index','OpenViking organizes retrieval into L0 Abstract, L1 Overview and L2 Vector Index. Memory, knowledge and skill are separate semantic domains. Promotion and redecision can update each domain.',[['L0 / L1','Abstract and overview narrow the search.'],['L2','Vector lookup supplies candidates.'],['Domains','Memory, knowledge and skill feed the context pack.']]],
-      ['Capture','Archive turns without blocking the agent','The gateway writes into an async buffer. CLI and session logs enrich incomplete records across devices. The writer materializes runtime history for later review.',[['Admission','Capture enters an asynchronous buffer.'],['Enrichment','Raw logs support completion and backfill.'],['Archive','Runtime sessions, messages, turns and events support review.']]],
-      ['Workers','Separate capture, promotion and governance','write-worker records completed turns. review-worker produces candidates. promotion-worker publishes formal items. ingest-worker maintains the vector projection. audit-worker records findings, and loop-worker consumes recall and usage evidence. The runtime-ops queue carries follow-up work back to the writer.',[['Write / review','Persist runtime evidence and derive candidates.'],['Promote / ingest','Publish formal items and update the searchable projection.'],['Audit / loop','Produce findings, redecision jobs and queued follow-up work.']]],
-      ['Governance','Feed falsification and usage back into retention','Recall and selection events, usage evidence and audit findings feed falsification rollups. Adaptive decay and redecision can change future promotion or the standing of formal items.',[['Observe','Recall, selection and downstream usage.'],['Challenge','Audit and falsification rollups identify contradictory evidence.'],['Revise','Adaptive decay and redecision update domain items and promotion.']]],
+      ['Gateway','Build Context Pack v3 for the requesting scope','The multi-tenant MCP gateway connects an agent request to retrieval. Selected items from three semantic domains form Context Pack v3, which returns to the agent and generates selection telemetry.'],
+      ['Retrieval','Move from abstract to overview to vector index','OpenViking organizes retrieval into L0 Abstract, L1 Overview and L2 Vector Index. Memory, knowledge and skill are separate semantic domains. Promotion and redecision can update each domain.'],
+      ['Capture','Archive turns without blocking the agent','The gateway writes into an async buffer. CLI and session logs enrich incomplete records across devices. The writer materializes runtime history for later review.'],
+      ['Workers','Separate capture, promotion and governance','write-worker records completed turns. review-worker produces candidates. promotion-worker publishes formal items. ingest-worker maintains the vector projection. audit-worker records findings, and loop-worker consumes recall and usage evidence. The runtime-ops queue carries follow-up work back to the writer.'],
+      ['Governance','Feed falsification and usage back into retention','Recall and selection events, usage evidence and audit findings feed falsification rollups. Adaptive decay and redecision can change future promotion or the standing of formal items.'],
     ],
     highlights:[['Tenant scope','Context begins at a scoped gateway.'],['Non-blocking capture','The archive can be enriched after the turn.'],['Six worker roles','Review, promotion and indexing have separate ownership.'],['Measured outcome','The retrospective reports historical Top-3 recall above 90%.']],
     closing:'In the author’s production experience, frontier models could navigate a clean, modular Git repository directly. Maintaining recalled fixes introduced stale advice even after Top-3 recall exceeded 90%. That tradeoff led to the decision to archive the project.',
-  }),
+  },
 };

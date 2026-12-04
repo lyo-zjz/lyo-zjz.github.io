@@ -93,7 +93,9 @@ def render(slug, title, groups, nodes, edges, icon=None, pulse=False, size=(WIDT
             lines.append(f'<path d="{path}" pathLength="100" fill="none" stroke="#444444" stroke-width="3" stroke-dasharray="16 125" stroke-dashoffset="16" opacity="0"><animate attributeName="stroke-dashoffset" keyTimes="{times}" values="16;16;-100;-100" dur="18s" repeatCount="indefinite"/><animate attributeName="opacity" keyTimes="{times}" values="0;1;0;0" dur="18s" repeatCount="indefinite"/></path>')
     captions = edge_captions(slug,routed,keep_clear,size)
     name='project-rag.svg' if pulse else f'project-{slug}-architecture.svg'
-    (ASSETS/name).write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title">\n<title id="title">{escape(title)}</title><rect width="{width}" height="{height}" fill="#ffffff"/>\n<defs><marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#444444"/></marker></defs>\n<g font-family="OpenAI Sans" text-anchor="middle" dominant-baseline="central" fill="#222222">\n'+'\n'.join(regions+lines+boxes+captions)+'\n</g></svg>\n')
+    # WebKit centers text runs when the baseline is explicit on each text element.
+    body='\n'.join(regions+lines+boxes+captions).replace('<text ', '<text dominant-baseline="central" ')
+    (ASSETS/name).write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title">\n<title id="title">{escape(title)}</title><rect width="{width}" height="{height}" fill="#ffffff"/>\n<defs><marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#444444"/></marker></defs>\n<g font-family="OpenAI Sans" text-anchor="middle" dominant-baseline="central" fill="#222222">\n'+body+'\n</g></svg>\n')
 
 def port(box, anchor):
     side,offset=anchor
@@ -103,9 +105,10 @@ def port(box, anchor):
 
 
 CAPTIONS = {
-    'cartofolio': {('snap','hotel'):'snapshot',('source','project'):'WGS84 / GCJ-02',
-                   ('project','pins'):'projected coords',('index','viewport'):'viewport query',
-                   ('camera','viewport'):'camera cmd'},
+    'cartofolio': {('assets','sort'):'media',('datum','verify'):'same datum',
+                   ('verify','pin'):'matched',('verify','review'):'conflict',
+                   ('resorts','tiers'):'cross-list match',('fix','project'):'WGS84',
+                   ('project','app'):'GCJ-02'},
     'swiftui-ios': {('extract','manifest'):'symbol graph',('manifest','snapshot'):'manifests',
                     ('snapshot','gallery'):'snapshot',('example','gallery'):'example ID',
                     ('gallery','preview'):'live render',('gallery','capture'):'captures'},
@@ -190,18 +193,41 @@ def connections(spec):
     return [(a,b,op=='~') for a,op,b in re.findall(r'(\w+)([>~])(\w+)',spec)]
 
 def cartofolio():
-    render('cartofolio','Cartofolio · coordinate, collection and camera ownership',[
-        ('data','Published collections',280,30,780,395),('queries','Resident query engine',1100,30,990,395),
-        ('datum','Coordinate policy',280,475,780,330),('map','Map interaction',1100,475,990,330)],[
-        ('app','Cartofolio',130,440,200,''),
-        ('snap','Versioned snapshots',470,220,260,'Decode once per dataset'),
-        ('hotel','Hotel facets',850,130,260,'Chains and brands'),('dine','Dining distinctions',850,230,260,'Michelin and Black Pearl'),
-        ('culture','Culture ordering',850,330,260,'Tier, then rank score'),
-        ('index','Resident indexes',1350,230,300,'Normalized venue records'),('viewport','Viewport query',1820,230,300,'Spatially bounded candidates'),
-        ('source','Source coordinate',470,650,260,'WGS84 or GCJ-02'),('project','Provider projection',850,650,260,'Pass through or convert'),
-        ('pins','Visible annotations',1820,570,300,'Current query result'),('camera','Camera reducer',1400,690,280,'Latest pending command'),
-        ('gesture','Selection or gesture',1820,730,300,'Commit or cancel movement')],
-        connections('app>snap app>source snap>hotel snap>dine snap>culture hotel>index dine>index culture>index index>viewport viewport>pins source>project project>pins gesture>camera camera>viewport pins~gesture'), 'app')
+    render('cartofolio', 'Cartofolio · building a verified China discovery map', [
+        ('media','Hotel photography',20,20,1310,420),
+        ('locations','China location verification',20,460,1310,370),
+        ('lists','Guide distinctions and editorial research',1360,20,740,300),
+        ('map','China discovery map',1360,350,740,480),
+    ], [
+        ('assets','Property media',160,250,235,''),
+        ('sort','Agent curation',470,250,220,'Acquire and sort photos'),
+        ('property','Property and shared spaces',800,100,258,''),
+        ('room','Guest room',800,180,230,''),
+        ('bath','Guest-room bathroom',800,250,230,''),
+        ('suite','Suite',800,320,230,''),
+        ('suitebath','Suite bathroom',800,390,230,''),
+        ('gallery','Property gallery',1150,250,235,'Keep each room with its bath'),
+        ('local','Local map provider',180,550,235,'AMap point of interest'),
+        ('official','First-party location',180,640,235,'Property or venue'),
+        ('third','Third-party platforms',180,740,235,'Independent place listings'),
+        ('datum','Align coordinate systems',500,640,240,'WGS84 and GCJ-02'),
+        ('verify','Reconcile the place',820,640,220,'Name, address and position'),
+        ('pin','Verified venue pin',1150,600,245,'AMap coordinates'),
+        ('review','Review disagreement',1150,760,245,''),
+        ('dining','Michelin and Black Pearl',1540,110,265,'Restaurant listings'),
+        ('awards','Guide distinctions',1920,110,240,'Keep the issuing guide'),
+        ('resorts','Resort lists',1540,240,265,'Match the same destination'),
+        ('tiers','Editorial resort tiers',1920,240,240,'Combine list evidence'),
+        ('records','Published snapshots',1540,540,240,'Hotel, dining and culture'),
+        ('app','Cartofolio',1920,540,250,''),
+        ('fix','Core Location fix',1540,740,240,'Original GPS coordinates'),
+        ('project','AMap GPS conversion',1920,740,250,'Project for display'),
+    ], connections('assets>sort sort>property sort>room sort>bath sort>suite sort>suitebath '
+                   'property>gallery room>gallery bath>gallery suite>gallery suitebath>gallery '
+                   'local>datum official>datum third>datum datum>verify verify>pin verify~review '
+                   'dining>awards resorts>tiers gallery>records pin>records awards>records '
+                   'records>app fix>project project>app'), 'app',
+        routes={('awards','records'):(('R',0),[(2070,110),(2070,330),(1540,330)],('T',0))})
 
 def swift():
     render('swiftui-ios','SwiftUI iOS · declaration evidence, shared lookup and native examples',[

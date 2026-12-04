@@ -193,7 +193,8 @@ test('homepage Index opens the readable master résumé and both route spellings
     '2023 – 2024', '2025 – Present', '18,951 unique airport pairs']) assert.ok(visibleText.includes(term), term);
   const nodus = visibleText.slice(visibleText.indexOf('Nodus |'), visibleText.indexOf('iOS OTA |'));
   const nodusBullets = nodus.split('•').slice(1);
-  const nodusTopics = [/event stream.*user request.*subagent/, /modules, components and atoms.*acceptance evidence/,
+  const nodusTopics = [/control plane.*host.*phone disconnects/, /per-turn synchronization.*latest exchange/, /SHA-256 digests of canonical JSON.*SQLite/,
+    /event stream.*user request.*subagent/, /modules, components and atoms.*acceptance evidence/,
     /usage by request, account and device.*reasoning tokens.*estimated cost/, /write-ahead logs.*replay.*checkpoint/,
     /whole native sessions.*canonical items.*replay/];
   assert.equal(nodusBullets.length, nodusTopics.length);
@@ -207,7 +208,7 @@ test('homepage Index opens the readable master résumé and both route spellings
   assert.match(visibleText, /Roven[^•]*?\(in progress\)/);
   const projects = html.slice(html.indexOf('id="projects"'));
   const titles = [...projects.matchAll(/<h3 class="role-title">(.*?)<\/h3>/g)]
-    .map(([, title]) => title.replace(/<[^>]+>/g, '').split(' | ')[0]);
+    .map(([, title]) => title.replace(/<[^>]+>/g, '')).filter(title => !title.endsWith('(continued)')).map(title => title.split(' | ')[0]);
   assert.deepEqual(titles, [...details.slice(1).map(([, name]) => name), 'Cloudflare iOS']);
   assert.match(html, /class="bullet-mark"/);
   assert.match(visibleText, /formal artwork releases are pending/);
@@ -482,7 +483,7 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   assert.match(workflow, /class="logos-workflow-pin" data-diagram-pin>[\s\S]*id="workflow-title"[\s\S]*class="logos-workflow-frame" data-diagram-pan/);
   assert.match(svg, /Industry · Category · Brand name/);
   assert.match(svg, /Screen all catalog domains/);
-  assert.match(html, /<figure class="logos-demo-shell">/);
+  assert.match(html, /<figure class="live-demo-shell">/);
   const liveCatalog = html.match(/<iframe id="logos-live-catalog"[^>]*>/)[0];
   assert.match(liveCatalog, /src="https:\/\/vuelibre\.com\/logos\/"/);
   assert.doesNotMatch(liveCatalog, /\binert\b|tabindex="-1"|embed=showcase/);
@@ -790,14 +791,16 @@ test('each project detail has both route prefixes, slash forms, and synced demo'
         assert.ok(expected.includes(path + '?v=' + mediaVersions.get(path)), 'Detail rendition ' + path);
       }
     }
-    if (['ios-ota', 'cartofolio', 'swiftui-ios', 'cards', 'roven'].includes(slug)) {
+    if (['ios-ota', 'swiftui-ios', 'cards', 'roven'].includes(slug)) {
       for (const [path] of demoMedia(slug)) {
         assert.ok(expected.includes(path + '?v=' + mediaVersions.get(path)), 'Detail rendition ' + path);
       }
     }
     if (slug === 'cartofolio') {
-      assert.ok(expected.includes('/project-homepage/project-cartofolio.mp4'));
-      assert.ok(expected.includes('/project-homepage/project-cartofolio.webp'));
+      assert.match(expected, /<iframe id="cartofolio-live-map"[^>]+src="https:\/\/vuelibre\.com\/cartofolio\/chinois\/"/);
+      assert.match(expected, /<a href="https:\/\/vuelibre\.com\/cartofolio\/chinois\/" target="_blank" rel="noopener noreferrer">Open full map/);
+      assert.match(expected, /href="#demo"><span class="top-bar-label"><span>Demo<\/span>/);
+      assert.doesNotMatch(expected, /href="#systems"|id="systems"|<video\b/);
     }
     if (slug === 'ios-ota') {
       assert.ok(expected.includes('/project-homepage/project-ios-ota.mp4'));
@@ -944,7 +947,7 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
     assert.doesNotMatch(html, /<script(?![^>]*\bsrc=)|\bautoplay\b|class="[^"]*diagram-expand|data-lightbox-src|<dialog\b/);
     const sections = html.match(/<nav class="top-bar"[\s\S]*?<\/nav>/)[0];
     assert.deepEqual([...sections.matchAll(/<a href="([^"]+)"/g)].map(([, href]) => href),
-      ['#overview', '#architecture', '#systems', '#philosophy']);
+      ['#overview', '#architecture', assetSlug === 'ios-ota' ? '#demo' : '#systems', '#philosophy']);
     const architecture = html.match(/<section[^>]+id="architecture"[\s\S]*?<\/section>/)[0];
     assert.match(architecture, /<\/div>\s*<div data-diagram-track>\s*<div data-diagram-pin data-diagram-pan/);
     const svgPath = `/project-homepage/project-${assetSlug}-architecture.svg`;
@@ -977,7 +980,8 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
         assert.match(recordings[index], /muted playsinline preload="none"/);
         assert.doesNotMatch(recordings[index], /\ssrc=|\bcontrols\b|\bautoplay\b|\bloop\b/);
       }
-      assert.match(remote, /id="spec-tab-1" aria-selected="true"/);
+      assert.match(remote, /Install an app[\s\S]+Solve a problem[\s\S]+These are just two examples/);
+      assert.doesNotMatch(html, /spec-tab-|Technical specifications|<h2[^>]*>Live debugging/i);
       assert.doesNotMatch(video, /instagram-remote-control|paired-control|calculator/);
       for (const [path, type] of otaRemoteMedia) {
         assert.ok(remote.includes(path + '?v=' + mediaVersions.get(path)), path);
@@ -992,9 +996,9 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
       assert.match(overview, /more than 300 distinct layouts/);
     }
     for (const label of [assetSlug === 'student-archives' ? '01 · Background' : '01 · Motivation', '02 · System Architecture', 'My Insight']) assert.ok(html.includes(label));
-    assert.equal((html.match(/role="tab"/g) || []).length, assetSlug === 'ios-ota' ? 3 : 0);
-    assert.equal((html.match(/role="tabpanel"/g) || []).length, assetSlug === 'ios-ota' ? 3 : 0);
-    assert.equal((html.match(/<article>/g) || []).length, assetSlug === 'ios-ota' ? 4 : 0);
+    assert.equal((html.match(/role="tab"/g) || []).length, 0);
+    assert.equal((html.match(/role="tabpanel"/g) || []).length, 0);
+    assert.equal((html.match(/<article>/g) || []).length, 0);
     for (const weight of ['medium','semibold']) assert.ok(html.includes('rel="preload" href="/project-homepage/openai-sans-v2-' + weight));
     if (assetSlug === 'student-archives') {
       assert.deepEqual([...architecture.matchAll(/<h3[^>]*>([^<]+)<\/h3>/g)].map(m => m[1]), ['Black Hole','Microfiche','Saved Paper Files']);
@@ -1102,15 +1106,15 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
   });
 }
 
-for (const [slug, sectionCount] of [['cartofolio',3], ['swiftui-ios',3], ['cards',3], ['rag',5]]) {
-  test(`Wave 2 ${slug} serves the editorial architecture, scoped specifications and admitted assets`, async () => {
+for (const slug of ['cartofolio','swiftui-ios','cards','rag']) {
+  test(`Wave 2 ${slug} serves the editorial architecture, demonstrations and admitted assets`, async () => {
     const response = await fetchPage('/projects/' + slug + '/');
     const html = await response.text();
     assert.equal(response.status, 200);
     assert.match(response.headers.get('content-security-policy'), /img-src 'self' data:/);
-    assert.equal((html.match(/role="tab"/g) || []).length, sectionCount);
-    assert.equal((html.match(/role="tabpanel"/g) || []).length, sectionCount);
-    assert.equal((html.match(/<article>/g) || []).length, 4);
+    assert.doesNotMatch(html, /role="tab"/);
+    assert.doesNotMatch(html, /role="tabpanel"/);
+    assert.equal((html.match(/<article>/g) || []).length, slug === 'cartofolio' ? 0 : 4);
     assert.match(html, /01 · Motivation[\s\S]*02 · System Architecture[\s\S]*My Insight/);
     const diagramPath = slug === 'rag' ? ragDiagram : `/project-homepage/project-${slug}-architecture.svg`;
     assert.ok(html.includes(diagramPath + '?v=' + mediaVersions.get(diagramPath)));
@@ -1120,7 +1124,7 @@ for (const [slug, sectionCount] of [['cartofolio',3], ['swiftui-ios',3], ['cards
     assert.match(svg, slug === 'rag' ? /viewBox="0 0 2480 960"/ : /viewBox="0 0 2120 860"/);
     assert.doesNotMatch(svg, /<script|foreignObject|<filter|<pattern/i);
     const captions = {
-      cartofolio: ['snapshot','WGS84 / GCJ-02','projected coords','viewport query','camera cmd'],
+      cartofolio: ['media','same datum','matched','conflict','cross-list match','WGS84','GCJ-02'],
       'swiftui-ios': ['symbol graph','manifests','snapshot','example ID','live render','captures'],
       cards: ['official refs','optional gen','selected bytes','bg token','elements + z-order','QA gate','card-face ID','rework'],
     };
@@ -1135,9 +1139,20 @@ for (const [slug, sectionCount] of [['cartofolio',3], ['swiftui-ios',3], ['cards
       assert.doesNotMatch(html, /<video/);
       assert.match(html, /Archived/);
     } else {
-      const video = html.match(/<video\b[^>]*>/)[0];
-      assert.match(video, /muted loop playsinline preload="none"/);
-      assert.doesNotMatch(video, /\s(?:src|controls|autoplay)\b/);
+      if (slug === 'cartofolio') {
+        const overview = html.match(/id="overview"[\s\S]*?<\/section>/)[0];
+        assert.match(overview, /Authentic Hotels and Restaurants in one App/);
+        assert.equal((overview.match(/<li>/g) || []).length, 2);
+        assert.match(overview, /<strong>I want to condense the useful information onto one map/);
+        assert.doesNotMatch(html, /id="systems"|role="tablist"/);
+        for (const [from, to] of [['sort','property'],['sort','room'],['sort','bath'],['sort','suite'],['sort','suitebath'],['local','datum'],['official','datum'],['third','datum'],['datum','verify'],['verify','review'],['pin','records'],['resorts','tiers'],['records','app'],['fix','project'],['project','app']]) {
+          assert.ok(svg.includes(`id="edge-${from}-${to}"`));
+        }
+      } else {
+        const video = html.match(/<video\b[^>]*>/)[0];
+        assert.match(video, /muted loop playsinline preload="none"/);
+        assert.doesNotMatch(video, /\s(?:src|controls|autoplay)\b/);
+      }
       const path = `/project-homepage/${slug}/app-icon.png`;
       const png = Buffer.from(await (await fetchPage(path)).arrayBuffer());
       assert.deepEqual([png.readUInt32BE(16),png.readUInt32BE(20)],[512,512]);

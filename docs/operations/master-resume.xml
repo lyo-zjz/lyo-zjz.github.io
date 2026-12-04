@@ -61,6 +61,9 @@
     <role>Nodus | Mobile Control Plane for Distributed Agent Workloads</role>
     <text>Swift · Python · Go · SQLite · MCP</text>
     <details project="nodus"/>
+    <bullet>Designed an iPhone control plane for agent jobs running on Mac, Windows and Linux. A job keeps running on its host when the phone disconnects; the user can rejoin the same thread.</bullet>
+    <bullet>Built <b>per-turn synchronization</b> that opens the latest exchange first. Live replies take priority over older history so long threads stay usable on a slow connection.</bullet>
+    <bullet>Verified incoming history against <b>SHA-256 digests of canonical JSON</b>. SQLite commits each block and its cursor together so interrupted transfers resume from verified data.</bullet>
     <bullet>Designed an iPhone <b>event stream</b> around daily engineering work. It threads each user request with agent replies and subagent updates so a tap opens the conversation at the turn that produced the event.</bullet>
     <bullet>Broke projects into modules, components and <b>atoms</b> that each define one testable requirement. Recorded acceptance evidence for each atom, from source lines at a fixed Git revision to physical device checks.</bullet>
     <bullet>Tracked Codex, Claude, Gemini and API usage by request, account and device. Reconciled input, cache, output and reasoning tokens, flagged missing measurements and estimated cost at the applicable model rates.</bullet>
@@ -79,12 +82,13 @@
     <bullet>Built a native encrypted vault that connects accounts, credentials, wallets, cards and recurring bills. Agents request a provider action using a credential reference.</bullet>
     <bullet>Separated the worker that decrypts approved fields from the worker that calls the provider. The outbound worker has no access to the vault database or master key.</bullet>
     <bullet>Integrated a catalogue of <b>1,500 providers and 17,000 actions</b>. At dispatch, rechecked the grant, credential revision, approved destination, HTTP method and path.</bullet>
-    <bullet>Applied two-pass response redaction and recorded a receipt by operation ID. Agents can look up an uncertain outcome without repeating a payment or other external action.</bullet>
-    <bullet>Used AES-256-GCM for vault records and the device Keychain to protect local keys. Scoped Face ID approvals to the credential, action and destination for a limited window.</bullet>
-    <bullet>Built an experimental expense tracker with category and class breakdowns, spending ratings and a separate dining analysis.</bullet>
   </page>
   <page>
     <heading>ENGINEERING PROJECTS (CONTINUED)</heading>
+    <role>Auvren | Encrypted Credential Vault (continued)</role>
+    <bullet>Applied two-pass response redaction and recorded a receipt by operation ID. Agents can look up an uncertain outcome without repeating a payment or other external action.</bullet>
+    <bullet>Used AES-256-GCM for vault records and the device Keychain to protect local keys. Scoped Face ID approvals to the credential, action and destination for a limited window.</bullet>
+    <bullet>Built an experimental expense tracker with category and class breakdowns, spending ratings and a separate dining analysis.</bullet>
     <role>Viarc | Private Networking, Remote Control &amp; Location</role>
     <text>Swift · Go · Tailscale · Headscale · Network Extension</text>
     <details project="viarc"/>
@@ -105,15 +109,15 @@
     <bullet>Kept each venue’s source datum. Converted WGS84 coordinates for domestic GCJ-02 maps before placing the pin.</bullet>
     <bullet>Filtered hotels by chain and brand, preserved guide distinctions for dining, and ranked cultural sites by tier and score.</bullet>
     <bullet>Indexed venues by viewport and applied only the latest camera command. Published <b>Cartofolio Chinois</b>, a web explorer for all three collections.</bullet>
+  </page>
+  <page>
+    <heading>ENGINEERING PROJECTS (CONTINUED)</heading>
     <role>SwiftUI iOS | Native SDK Handbook for Humans &amp; Agents</role>
     <text>SwiftUI · UIKit · MapKit · Swift Charts · Xcode 27</text>
     <details project="swiftui-ios"/>
     <bullet>Linked SDK declarations to compiled native examples and device captures. Indexed <b>8,358 SwiftUI and SwiftUICore declarations</b> for framework, design and agent lookup.</bullet>
     <bullet>Linked design and framework indexes to the same example IDs so agents can locate the renderer running on the phone.</bullet>
     <bullet>Published evidence for <b>231 examples and 517 states</b> from a visible inventory of 475 examples and 1,101 states.</bullet>
-  </page>
-  <page>
-    <heading>ENGINEERING PROJECTS (CONTINUED)</heading>
     <role>Cards | Issuer-Sourced Card Atlas &amp; Tokenized Artwork</role>
     <text>PostgreSQL · SVG · Object storage · Artwork QA</text>
     <details project="cards"/>

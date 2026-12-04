@@ -1,3 +1,4 @@
+import { liveProjectDemo } from './live-project-demo.mjs';
 import { recording } from './editorial-recording.mjs';
 import { renderViarcSystems, viarcMediaPaths } from './viarc-systems.mjs';
 import { projectFlowchart } from './project-flowchart.mjs';
@@ -24,7 +25,7 @@ export const editorialMediaPaths = Object.values(content)
 
 export function renderEditorialDetail(project, video) {
   const entry = content[project.slug];
-  const specifications = entry.remoteControlDemos ? renderRemoteControl : renderSpecs;
+  const hasDemoSection = Boolean(entry.demo || entry.remoteControlDemos);
   const width = entry.diagramWidth ?? 2120;
   const height = entry.diagramHeight ?? 860;
   const figures = entry.diagrams ?? [{
@@ -48,7 +49,7 @@ export function renderEditorialDetail(project, video) {
 </head>
 <body class="editorial-page wave-one-page">
   <a class="skip-link" href="#main">Skip to content</a>
-  ${topBarNav()}
+  ${topBarNav(hasDemoSection)}
   <main id="main">
     <section class="editorial-hero editorial-surface" aria-labelledby="project-name">
       <div class="editorial-container">
@@ -64,7 +65,7 @@ export function renderEditorialDetail(project, video) {
         <p class="editorial-hero-lead">${entry.lead}</p>
         <div class="editorial-hero-actions">
           <a class="editorial-btn editorial-btn-primary" href="#architecture">Inspect architecture <span aria-hidden="true">↓</span></a>
-          <a class="editorial-btn editorial-btn-secondary" href="#systems">Explore systems <span aria-hidden="true">↓</span></a>
+          <a class="editorial-btn editorial-btn-secondary" href="${hasDemoSection ? '#demo' : '#systems'}">${hasDemoSection ? 'View demo' : 'Explore systems'} <span aria-hidden="true">↓</span></a>
         </div>
       </div>
     </section>
@@ -88,14 +89,19 @@ export function renderEditorialDetail(project, video) {
         ${entry.notes.map(([name, body]) => `<div><strong>${name}</strong><p>${body}</p></div>`).join('')}
       </div></div>` : ''}
     </section>
-    <div id="systems" class="editorial-parts-root">
+    ${entry.demo ? `<section id="demo" class="editorial-section editorial-band-tinted editorial-surface" aria-labelledby="demo-title">
+      <div class="editorial-container editorial-section-header">
+        <div><p class="editorial-eyebrow">03 · Demo</p><h2 class="editorial-section-title" id="demo-title">${entry.demo.title}</h2></div>
+      </div>
+      <div class="live-demo-gutters">${liveProjectDemo(entry.demo)}</div>
+    </section>` : `<div id="${hasDemoSection ? 'demo' : 'systems'}" class="editorial-parts-root">
       ${project.slug === 'manitoba-student-archives' ? renderStudentArchiveSystems(project, video)
         : project.slug === 'viarc' ? renderViarcSystems(project, video)
+        : entry.remoteControlDemos ? renderOTADemos(entry, project, video)
         : entry.systems.map(([label, title, copy], index) => {
         const hasDemo = index === 0 && Boolean(video);
-        const hasSpecs = index === 1;
         const hasHighlights = index === entry.systems.length - 1;
-        const hasWidget = hasDemo || hasSpecs || hasHighlights;
+        const hasWidget = hasDemo || hasHighlights;
         return `
       <section class="editorial-section editorial-surface${index % 2 === 0 ? ' editorial-band-tinted' : ''}" aria-labelledby="system-${index}">
         <div class="editorial-container${hasWidget ? '' : ' editorial-editorial-grid'}">
@@ -106,7 +112,6 @@ export function renderEditorialDetail(project, video) {
             </div>
           </div>
           ${hasWidget ? '' : `<div class="editorial-editorial-body"><p class="editorial-section-desc">${copy}</p></div>`}
-          ${hasSpecs ? specifications(entry) : ''}
           ${hasHighlights ? `<div class="editorial-highlights">${entry.highlights.map(([name, body]) =>
             `<article><h3>${name}</h3><p>${body}</p></article>`).join('')}</div>` : ''}
         </div>
@@ -114,7 +119,7 @@ export function renderEditorialDetail(project, video) {
           project.systemsVideo?.label ?? project.name + ' recorded demo', project.systemsVideo?.loop !== false) : ''}
       </section>`;
       }).join('')}
-    </div>
+    </div>`}
     ${projectPhilosophy(entry.closing, 'editorial-surface')}
   </main>
   <footer class="footer editorial-footer">
@@ -125,25 +130,20 @@ export function renderEditorialDetail(project, video) {
 </html>`;
 }
 
-function renderRemoteControl(entry) {
-  return `<div class="ota-control-spread" data-video-sequence>
-    ${entry.remoteControlDemos.map(demo => {
-      const { src, av1, poster } = controlMedia(demo.file);
-      return `<figure>
-        <div class="phone-demo"><video data-src="${src}" data-av1="${av1}" poster="${poster}" width="${demo.width}" height="${demo.height}" muted playsinline preload="none" aria-label="${demo.label} on a paired iPhone"></video></div>
-        <figcaption><strong>${demo.label}</strong>${demo.caption}</figcaption>
-      </figure>`;
-    }).join('')}
-  </div>${renderSpecs(entry, 1)}`;
-}
-
-function renderSpecs(entry, selected = 0) {
-  return `<div class="editorial-specs">
-    <div role="tablist" aria-label="Technical specifications" class="editorial-tablist">
-      ${entry.systems.map(([name], i) => `<button role="tab" type="button" id="spec-tab-${i}" aria-selected="${i === selected}" tabindex="${i === selected ? 0 : -1}" aria-controls="spec-panel-${i}">${name}</button>`).join('')}
+function renderOTADemos(entry, project, video) {
+  return `<section class="editorial-section editorial-surface editorial-band-tinted" aria-labelledby="system-0">
+    <div class="editorial-container editorial-section-header"><div><p class="editorial-eyebrow">01 · Demo</p><h2 class="editorial-section-title" id="system-0">Remote installation</h2></div></div>
+    ${recording(video, project.systemsVideo.poster, project.systemsVideo.label, true)}
+  </section>
+  <section class="editorial-section editorial-surface" aria-labelledby="system-1">
+    <div class="editorial-container editorial-section-header"><div><p class="editorial-eyebrow">02 · Demo</p><h2 class="editorial-section-title" id="system-1">Remote control</h2></div></div>
+    <div class="editorial-container ota-control-spread" data-video-sequence>
+      ${entry.remoteControlDemos.map(demo => {
+        const { src, av1, poster } = controlMedia(demo.file);
+        return `<figure><div class="ota-camera-stage"><div class="phone-demo"><video data-src="${src}" data-av1="${av1}" poster="${poster}" width="${demo.width}" height="${demo.height}" muted playsinline preload="none" aria-label="${demo.label} on a paired iPhone"${demo.camera ? ' data-calculator-camera' : ''}></video></div></div>
+        <figcaption><h3>${demo.label}</h3><p>${demo.caption}</p></figcaption></figure>`;
+      }).join('')}
     </div>
-    ${entry.specs.map((rows, i) => `<div role="tabpanel" tabindex="0" class="editorial-tabpanel" id="spec-panel-${i}" aria-labelledby="spec-tab-${i}" ${i === selected ? '' : 'hidden'}>
-      <dl>${rows.map(([key, value]) => `<div><dt>${key}</dt><dd>${value}</dd></div>`).join('')}</dl>
-    </div>`).join('')}
-  </div>`;
+    <p class="editorial-container ota-demo-summary">These are just two examples. The same approach can extend to a much wider range of tasks.</p>
+  </section>`;
 }

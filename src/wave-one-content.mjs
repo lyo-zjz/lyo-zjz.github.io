@@ -55,8 +55,8 @@ export const waveOneContent = {
     media: 'ios-ota',
     diagramHeight: 940,
     remoteControlDemos: [
-      { file: 'instagram-remote-control', width: 1100, height: 2390, label: 'App Store', caption: 'A signed test searches for Instagram, confirms the cellular download and waits for Open.' },
-      { file: 'calculator', width: 1100, height: 2390, label: 'Calculator', caption: 'An operator opens Calculator from Control Center and chooses each key from the latest screen to calculate a cone’s volume.' },
+      { file: 'instagram-remote-control', width: 1100, height: 2390, label: 'Install an app', caption: 'An agent uses iOS OTA to control the iPhone, find Instagram in the App Store and install it over cellular.' },
+      { file: 'calculator', width: 1100, height: 2390, label: 'Solve a problem', camera: true, caption: 'An agent opens Calculator from Control Center and works out the volume of a cone, choosing each key from the screen it just received.' },
     ],
     motives: [
       'A phone on cellular still needs to receive development builds. The Mac needs to know which build the phone installed.',
@@ -73,22 +73,6 @@ export const waveOneContent = {
       ['Observe, then act', 'The bridge starts a signed runner. In the interactive experiment, full-screen PNGs and individual commands pass between the runner and the operator during that session.'],
       ['Bring evidence back', 'InstallationProxy returns installed identity. A separate signed tool uses the system Photos picker to export one selected recording as an XCTest attachment.'],
     ],
-    systems: [
-      ['Remote installation', 'Verify the build on the phone', 'The bridge stages a signed app with AFC, installs it through InstallationProxy and reads back the bundle ID, version and build.'],
-      ['Remote control', 'Choose the next gesture from the current screen', 'The first recording follows a scripted download. In the second, the operator sees the current iPhone screen and chooses each action during the same signed session.'],
-      ['Live debugging', 'Measure the process and the device separately', 'Instruments reports process CPU and memory by PID. Frame and network events describe the whole device.'],
-    ],
-    specs: [
-      [['Transport', 'The paired Mac reaches the iPhone over Tailscale, including on cellular.'], ['Install', 'Validate and stage the signed bundle, then invoke InstallationProxy.'], ['Readback', 'Match the installed identifier, version and build against the requested bundle.']],
-      [['Observe', 'A generic signed runner returns the whole screen as a PNG.'], ['Act', 'The operator chooses one input at runtime. The runner uses the current app or SpringBoard as its coordinate reference, then returns a fresh observation.'], ['Export', 'Select the native MOV using the system Photos picker and return it to the Mac through a signed XCTest attachment.']],
-      [['Process scope', 'Resolve the running app to a PID to sample its CPU and physical memory.'], ['Device scope', 'Frame and network events cover the device.'], ['Coverage', 'A bounded trace reports observed samples, elapsed coverage and dropped events.']],
-    ],
-    highlights: [
-      ['Identity after install', 'The receipt identifies the build the phone actually installed.'],
-      ['Visible control outcomes', 'Fresh screen captures show what each gesture changed during an interactive session.'],
-      ['Process attribution', 'Memory and CPU samples belong to the selected process. System-wide counters retain their device scope.'],
-      ['Recording return', 'The iPhone’s native screen recording can be selected on the device and inspected on the Mac at its original resolution.'],
-    ],
-    closing: 'An install receipt proves installed identity, a test report records what ran, and a trace records what the device actually reported.',
+    closing: 'I want my work to be fully mobile and computation to be fully distributed. I want to use my phone as the control center while other devices do the computing. I also want control to work in reverse, so those devices can operate my phone remotely. For a closed system like iOS, that opens up a much wider range of possibilities.',
   },
 };

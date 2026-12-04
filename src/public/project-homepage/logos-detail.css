@@ -272,25 +272,7 @@ html:has(.logos-page) {
 .logos-metric-ratios { display: flex; flex-wrap: wrap; gap: .15em .85em; }
 .logos-page math { white-space: nowrap; }
 
-/* Leave page-scroll gutters alongside the interactive catalog. */
-.logos-demo { padding: 0 clamp(.875rem, 4vw, 5rem) clamp(4rem, 7vw, 6.5rem); }
-.logos-demo-shell { width: min(100%, 150svh); margin: 0 auto; }
-.logos-demo-frame { width: 100%; border: 1px solid var(--hairline); border-radius: .75rem; corner-shape: round; }
-@media (max-width: 42rem) and (orientation: portrait) {
-  .logos-demo-frame { aspect-ratio: auto; height: min(80svh, 34rem); }
-}
-.logos-demo-caption {
-  margin-top: 0.9rem;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-  font-size: 0.875rem;
-  color: var(--muted);
-}
-.logos-demo-caption a { font-weight: 500; color: var(--ink); }
-.logos-demo-caption a:hover { opacity: 0.6; }
+.logos-demo { padding-bottom: clamp(4rem, 7vw, 6.5rem); }
 
 /* Sections */
 .logos-section {

@@ -1,4 +1,4 @@
-export function topBarNav() {
+export function topBarNav(hasDemo = false) {
   const link = (href, label) =>
     `<a href="${href}"><span class="top-bar-label"><span>${label}</span><span aria-hidden="true">${label}</span></span></a>`;
   return `<nav class="top-bar" aria-label="Sections">
@@ -8,7 +8,7 @@ export function topBarNav() {
       ${link('#architecture', 'Architecture')}
     </div>
     <div class="top-bar-group">
-      ${link('#systems', 'Systems')}
+      ${hasDemo ? link('#demo', 'Demo') : link('#systems', 'Systems')}
       ${link('#philosophy', 'Insight')}
     </div>
   </nav>`;

@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.55.0
+Document version: 3.56.0
 
 ## GitHub Pages mirror
 
@@ -8,9 +8,13 @@ The public delivery repository `lyo-zjz/lyo-zjz.github.io` serves the homepage, 
 
 VueLibre Logos is mirrored at `/vuelibre/logos/`, including all published catalogue rows, search, product SVGs and the embedded showcase. Mirror links and iframes stay on the Pages origin. External project and brand destinations remain external. The public repository contains the static delivery tree and its refresh workflow. GitHub Actions checks the public origins hourly and supports manual refresh; a failed build leaves the last deployment available. Publishing the mirror does not require access to the private homepage repository.
 
+## Cartofolio detail and live explorer
+
+The China edition explains how the map brings hotel groups and restaurant guides together. Its architecture follows the evidence for coordinate cross-checks and conversion, hotel media classification and resort tiers. The Systems tab is replaced by Demo with access to the full Hotels, Dining and Culture explorer. The GitHub Pages edition links to the explorer under `/vuelibre/cartofolio/chinois/` on its own origin.
+
 ## iOS OTA paired-device workflows
 
-The homepage and Projects directory share a muted 16:9 studio loop. The original signed-build installation demo moves first while Calculator holds its opening frame. At the end of installation, the left phone holds its final frame while Calculator runs. Both screens use the silver iPhone housing. One composed video keeps the handoff frame-accurate in the card, enlarged viewer and detail page. The original install film retains all 288 frames at 30 fps. Static waits are cut only from the calculator capture; each calculator input and the final result remain readable. The 9.4-second portrait edit preserves the calculator result at 1320 × 2868. The directory loop is 19.0 seconds. Renditions and posters are listed in `ios-ota-remote-control.sha256`. Regenerate from the native calculator MOV with `uv run --script docs/operations/render-ios-ota-demo.py CAPTURE.mov OUTPUT.mp4`. Remote Installation retains the original film. The Remote Control section shows two separate portrait recordings in phone frames, Instagram followed by Calculator. The viewport-aware player advances on the active clip’s ended event and freezes the inactive phone. The existing Instagram recording keeps its original 22.8-second edit.
+The homepage and Projects directory share a muted 16:9 studio loop. The original signed-build installation demo moves first while Calculator holds its opening frame. At the end of installation, the left phone holds its final frame while the camera moves into Calculator, follows the entry and settles on the result. Both screens use the silver iPhone housing. One composed video keeps the handoff frame-accurate in the card, enlarged viewer and detail page. The original install film retains all 288 frames at 30 fps. Static waits are cut only from the calculator capture; each calculator input and the final result remain readable. The 9.4-second portrait edit preserves the calculator result at 1320 × 2868. The directory loop is 19.0 seconds. Renditions and posters are listed in `ios-ota-remote-control.sha256`. Regenerate from the native calculator MOV with `uv run --script docs/operations/render-ios-ota-demo.py CAPTURE.mov OUTPUT.mp4`. Remote Installation retains the original film. Detail pages omit text-only technical-specification tabs. The iOS OTA Demo shows only demonstrated workflows, with alternating media/text rows, a separate closing statement and the author’s mobile-first, bidirectional distributed-computing insight. Live debugging remains an underlying capability in the architecture. The Remote Control section shows two large portrait recordings in alternating left/right rows, Instagram followed by Calculator. A clip plays when it is in view, and the calculator camera follows its playhead. The viewport-aware player advances on the active clip’s ended event and freezes the inactive phone. The existing Instagram recording keeps its original 22.8-second edit.
 
 The architecture and résumé distinguish the shipped macOS bridge and native device services from the additional signed tools used in the demonstrations. An installed build is verified from the phone. The experimental runner returns screenshots and accepts the next operator-selected gesture in one live session. The recording export uses a system-selected Photos item and an XCTest attachment. The diagram also shows signed installation with identity readback and the different scopes of Instruments samples.
 
@@ -20,7 +24,7 @@ Both spellings of `/master-resume/` serve one selectable HTML transcription of t
 
 The versioned content lives in `docs/operations/master-resume.xml`. Its five Letter pages use OpenAI Sans with distinct sizes for the name, section headings, roles, supporting metadata and body text. Body lines, bullet groups, roles and sections have independent spacing. Bullets use hanging indents aligned to their first word. Neutral ink carries document text; all links use Auvren’s Trip Green (#00EB5B), including web navigation, contact destinations and project links. PDF link text and underlines use the same sRGB color. Mobile reflows the same semantic paragraphs with the corresponding hierarchy.
 
-Résumé dates follow the homepage Story’s year-level chronology. The PIXI role is dated 2022, AVIS spans 2023–2024, weekend IELTS teaching falls in 2023, and STEP and the independent AI infrastructure work begin in 2025. PIXI’s campaign budget is 800K; the source does not specify a currency. Skills distinguish languages, retrieval, infrastructure, application delivery, data and business automation. Engineering Projects is a single ordered list across the remaining pages. It follows the Projects directory, with Manitoba Student Archives already covered under Experience and Cloudflare iOS last. Nodus describes the event stream, project decomposition, usage accounting, write-ahead journals and archived sessions with canonical items for replay and analysis. iOS OTA immediately follows Nodus on the homepage, in the directory and in the résumé. Cloudflare iOS closes the projects section and has no portfolio link. Roven is in progress; the memory experiment is archived and Cards’ formal artwork releases are pending.
+Résumé dates follow the homepage Story’s year-level chronology. The PIXI role is dated 2022, AVIS spans 2023–2024, weekend IELTS teaching falls in 2023, and STEP and the independent AI infrastructure work begin in 2025. PIXI’s campaign budget is 800K; the source does not specify a currency. Skills distinguish languages, retrieval, infrastructure, application delivery, data and business automation. Engineering Projects is a single ordered list across the remaining pages. It follows the Projects directory, with Manitoba Student Archives already covered under Experience and Cloudflare iOS last. Nodus retains its first three bullets on host continuity, latest-turn-first synchronization and canonical JSON verification with atomic cache cursors. Five further bullets describe the event stream, project decomposition, usage accounting, write-ahead journals and archived sessions with canonical items for replay and analysis. iOS OTA immediately follows Nodus on the homepage, in the directory and in the résumé. Cloudflare iOS closes the projects section and has no portfolio link. Roven is in progress; the memory experiment is archived and Cards’ formal artwork releases are pending.
 
 Run `uv run --script docs/operations/render-master-resume.py` to typeset the source into a downloadable PDF and matching HTML and CSS. Validate margins, five-page pagination, the eleven project destinations and the release digest. Hydrate the release PDF from its public asset URL and verify `docs/operations/master-resume.sha256` when testing a fresh checkout. Both the homepage origin and GitHub mirror serve the same edition.
 
@@ -138,8 +142,7 @@ stack on narrow screens. The homepage and directory retain the combined reel.
 ## Wave 2 project details
 
 Cartofolio, SwiftUI iOS, Cards and Agentic Memory System share the editorial
-detail renderer, accessible specification tabs and diagram dialog with Wave 1.
-The first three reuse their directory video renditions. Agentic Memory System
+detail renderer and horizontally pannable diagrams with Wave 1. Cartofolio embeds its live map; SwiftUI iOS and Cards reuse their directory video renditions. Agentic Memory System
 uses the same horizontal, animated SVG in its directory preview and detail
 page. The Mermaid file remains the authority for its nodes and edges.
 The archive conclusion and historical recall figure come from the project
@@ -189,7 +192,7 @@ Manitoba Student Archives opens with Background and three dated accounts in the 
 Black Hole (1989–1994), Microfiche (1955–1969), Saved Paper Files (1969–1989).
 The introductory paragraph and dated accounts share the Motivation body type and
 color; the format names use the same semibold ink as emphasized Motivation text.
-The other Wave 1 pages open with three motivations and a thesis. Both have diagram notes, numbered systems and a closing philosophy paragraph. iOS OTA also includes a specification tablist and engineering highlights. Demo playback uses the viewport-aware media loader and a rounded frame.
+The other Wave 1 pages open with three motivations and a thesis. Both have diagram notes, numbered systems and a closing philosophy paragraph. iOS OTA uses a Demo anchor with the installation recording and two alternating remote-control demonstrations. Demo playback uses the viewport-aware media loader and a rounded frame.
 Regenerate the Wave 1 diagrams with
 `node docs/operations/render-wave-one-diagrams.mjs`. Each has independently
 routed edges. Manitoba Student Archives presents three separate full-width figures: Black
