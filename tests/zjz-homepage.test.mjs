@@ -780,7 +780,7 @@ test('Nodus closes Systems with My Philosophy and serves the standalone app map'
     const endOfUsage = html.indexOf('</section>', html.indexOf('id="part-usage"'));
     assert.match(html.slice(endOfUsage), /^<\/section>\s*<\/div>\s*<section[^>]* id="philosophy"/);
     const paragraph = html.match(/<h2 id="philosophy-title">My Philosophy<\/h2>\s*<p>([^<]+)<\/p>/)[1];
-    assert.match(paragraph, /my core project[\s\S]*80%[\s\S]*systems design[\s\S]*vibe coding[\s\S]*backend[\s\S]*focus/);
+    assert.match(paragraph, /my core project[\s\S]*80% of my phone time[\s\S]*similar apps[\s\S]*Microsoft[\s\S]*Power Platform and Azure[\s\S]*CLI, an agent[\s\S]*a tangent[\s\S]*attention/);
   }
   const viewer = await fetchPage(mapRoot + '.html');
   assert.equal(viewer.status, 200);

@@ -336,7 +336,7 @@ export function renderNodusDetail(project) {
     </div>
 
     ${projectPhilosophy(
-      `Nodus is my core project. I spend about 80% of my phone time in it. The individual parts are fairly simple. Putting them together draws on my strengths in systems design and engineering across the stack. Plenty of people are building tools for vibe coding. My approach is to let the backend handle everything it can, so the app stays simple and I can focus on what I’m building.`,
+      `Nodus is my core project. Since I built it, I’ve spent 80% of my phone time using it. There are plenty of similar apps, but I don’t share their design philosophy. I find that many of them make things more complicated than they need to be. I feel the same way about Microsoft’s platforms. Maybe it’s meant to make them feel more professional, but to me, the engineering mindset dominates. In Power Platform and Azure, even setting things up and figuring out how the services work gets too complicated. Once there’s a CLI, an agent can simplify most of those steps. That’s a bit of a tangent, but it comes back to how I design Nodus. A flashy UI shouldn’t compete for your attention. You should be able to concentrate on what actually needs it, whether that’s developing software or doing something else.`,
       'nodus-surface'
     )}
   </main>
