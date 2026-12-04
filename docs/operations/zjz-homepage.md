@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.44.0
+Document version: 3.45.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and project-specific prose. This section has no eyebrow or tag list. On Nodus it follows Systems. On Logos it follows the live catalog link.
@@ -10,6 +10,15 @@ The shared floating bar links to Overview, Architecture, Systems and Philosophy.
 The homepage’s Projects tab scrolls to its local section. Logos has its own
 section links and a Live catalog link. The public project name on the homepage,
 in the directory and on the detail page is Manitoba Student Archives.
+
+Phone screenshots and portrait iOS recordings on project details use the same
+silver iPhone 18 Pro Max housing as the Projects directory. Share one
+transparent bezel, aligned to the full 1320 × 2868 screen aperture. The
+bezel leaves the Dynamic Island area clear. Existing studio compositions
+already include their hardware. Desktop captures, artwork, and diagrams retain
+their native presentation. The bezel and aperture mask are derived from the Silver portrait PNG
+in Apple’s iPhone 18 Product Bezels package. Keep the screen media at native
+resolution and deliver the bezel as a shared, cached overlay.
 
 All project flowcharts embed subsets of the site's OpenAI Sans fonts. SVG images
 load independently of page fonts. Keep labels at natural width and size their
@@ -173,9 +182,9 @@ The motivation note distinguishes Headscale coordination for enrolled remote dev
 from the official Tailscale network in the Tailnet tab. The remote-control branch
 of the diagram describes the streaming host, encrypted media and input without
 naming its streaming components. Systems has two sections: Private Mesh shows
-two full-resolution lossless WebP screenshots, IMG_1442.PNG (mesh and devices)
-and IMG_1583.PNG (device details); Remote Control plays the existing
-full-screen and single-window demo. Location stays in the architecture diagram.
+one static figure with IMG_1442.PNG (mesh) on the left, IMG_1583.PNG (device
+details) on the right and one caption. Remote Control shows only the moving
+phone with full-screen and single-window control. Location stays in the architecture diagram.
 My Philosophy connects the four use cases, explains screen control as a backup
 for Nodus, and describes Viarc as the network foundation for the other projects.
 
@@ -279,7 +288,7 @@ reduced motion. The poster and three MP4 renditions are published together.
 Viarc plays an 18.2-second two-device iPhone 18 Pro Max Silver studio demo
 (`/project-homepage/project-viarc.mp4`, `-1080p.mp4`, `-1080p-av1.mp4`, and
 poster `/project-homepage/project-viarc.webp`) on the homepage, Projects
-directory, and the Remote Control section of `/projects/viarc/`. The left phone presents LyoNet’s
+directory. The Viarc detail page separates the static pair from the remote-control recording. In the directory composition the left phone presents LyoNet’s
 sovereign Tailscale mesh with all five devices online, while the right hero
 phone demonstrates the Remote device list (all four computers active in black
 ink), tapping MacBook Air, full-screen remote control (with a brief ~0.5 s
@@ -297,8 +306,8 @@ release digests in Git:
 (
   set -eu
   cd src/public/project-homepage
-  mkdir -p student-archives
-  for manifest in ../../../docs/operations/auvren-demo.sha256 ../../../docs/operations/black-hole-demo.sha256 ../../../docs/operations/student-archives-systems.sha256 ../../../docs/operations/nodus-recordings.sha256 ../../../docs/operations/viarc-systems.sha256; do
+  mkdir -p student-archives viarc
+  for manifest in ../../../docs/operations/auvren-demo.sha256 ../../../docs/operations/black-hole-demo.sha256 ../../../docs/operations/student-archives-systems.sha256 ../../../docs/operations/nodus-recordings.sha256 ../../../docs/operations/viarc-systems.sha256 ../../../docs/operations/framed-demos.sha256; do
     while read -r digest file; do
       version=$(printf '%.12s' "$digest")
       curl -fsSL "https://zjz.one/project-homepage/$file?v=$version" -o "$file"
@@ -539,11 +548,11 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
 - **Five Vertical Systems with Horizontal Multi-Demo Stages (`#systems`)**: Stack
   five vertical core system walkthroughs where multi-demo sections glide horizontally:
   Every Systems phone uses the opening sync screenshot’s frame: at most 23rem wide,
-  82vw and the available viewport height, with a 660:1434 aspect ratio.
+  82vw and the available viewport height, with the shared iPhone housing aspect ratio.
   Its five technical notes are set in reading-size type beside the capture. The
   diagram follows the notes with a single gutter. The UI gallery and paired Hub figures use the shared scroll track when their
   content overflows, with wheel, swipe and keyboard panning. Display complete captures at their
-  native aspect with one proportional corner mask. The UI and Event clips use
+  native aspect inside the shared device housing. The UI and Event clips use
   fixed-camera captures (828 × 1800 at 30 fps). Remove the Dynamic Island from
   the encoded frames, matching the background through transitions. Files and Usage
   retain their 660 × 1434 frames at 30 fps. All four recordings use silent,
@@ -556,8 +565,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   file size is a measurement, not a target. Rebuild the UI and Event captures
   and refresh all four AV1 renditions with
   `uv run docs/operations/prepare-nodus-recordings.py <raw-directory>`. Each WebP poster
-  is taken from its opening frame. Apply one normalized continuous-corner clip
-  to the media and cast the shadow from that clipped outline. The Files and Usage
+  is taken from its opening frame. Align the screen to the photographic bezel aperture. The Files and Usage
   split layouts reserve exactly the shared phone width.
 
   1. **Part 01 — Thread Runtime Sync & Per-Turn Block Caching**: A pinned, scroll-driven horizontal glide with direct horizontal swipe starting on the live Thread operations UI capture

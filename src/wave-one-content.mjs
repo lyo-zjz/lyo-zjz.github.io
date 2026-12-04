@@ -49,7 +49,7 @@ export const waveOneContent = {
     overview: 'One app for my private network, VPS proxy, remote control, and location',
     intro: 'The network extension carries the private mesh. The remote controller has its own identity and admission, and the location interface delegates system changes to a paired host.',
     architecture: 'Private networking, desktop streaming and location',
-    closing: 'I use a private network, a VPS proxy, remote control, and virtual location in many of the same situations. I could find separate apps for each, but I wanted one app that brought all four together. That’s why I built Viarc. My projects fit together. When I can’t get something done through Nodus, I can fall back on Viarc to control the machine directly. Viarc is the network foundation for all of my projects.',
+    closing: 'I see a lot of overlap in when I use a private network, a VPS, remote control, and virtual location. I couldn’t find a single app that brought all four together. The functions were scattered across different apps, and I wanted to build one that combined them. My projects fit together, too. Viarc’s remote control is my backup for Nodus. Together, my projects form a complete system, and Viarc is the network foundation for all of them.',
   },
   'ios-ota': {
     media: 'ios-ota',

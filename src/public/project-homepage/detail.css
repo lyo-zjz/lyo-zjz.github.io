@@ -51,6 +51,30 @@ html { scroll-behavior: smooth; }
 .site-header {
   padding: 0 2rem;
 }
+/* The screen aperture is 1320 × 2868 at (75, 66) in the 1470 × 3000 Silver housing. */
+.phone-demo {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1470 / 3000;
+  filter: drop-shadow(0 .25rem .5rem rgb(0 0 0 / 10%));
+}
+.phone-demo > :is(img, video) {
+  position: absolute;
+  display: block;
+  left: calc(100% * 75 / 1470);
+  top: calc(100% * 66 / 3000);
+  width: calc(100% * 1320 / 1470);
+  height: calc(100% * 2868 / 3000);
+  object-fit: contain;
+  mask: url("/project-homepage/iphone-18-pro-max-aperture.webp") center / 100% 100% no-repeat;
+}
+.phone-demo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("/project-homepage/iphone-18-pro-max-silver.webp") center / 100% 100% no-repeat;
+  pointer-events: none;
+}
 .project-philosophy {
   padding: clamp(4.5rem, 8vw, 6.5rem) clamp(1.25rem, 4vw, 2.5rem);
   scroll-margin-top: var(--bar-clearance, 2rem);

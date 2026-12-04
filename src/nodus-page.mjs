@@ -146,11 +146,6 @@ export function renderNodusDetail(project) {
     </section>
 
     <div id="systems" class="nodus-parts-root">
-      <svg class="nodus-screen-geometry" width="0" height="0" aria-hidden="true" focusable="false">
-        <defs><clipPath id="nodus-screen-outline" clipPathUnits="objectBoundingBox">
-          <path d="M .20 0 H .80 C .948 0 1 .024 1 .092 V .908 C 1 .976 .948 1 .80 1 H .20 C .052 1 0 .976 0 .908 V .092 C 0 .024 .052 0 .20 0 Z"/>
-        </clipPath></defs>
-      </svg>
       <!-- 01: Thread Runtime Sync & Per-Turn Block Caching (Scroll-driven Horizontal Glide) -->
       <section class="nodus-section nodus-band-tinted nodus-surface nodus-part nodus-part-sync" id="part-sync" aria-labelledby="part-1-title">
         <div class="nodus-container">
@@ -169,7 +164,7 @@ export function renderNodusDetail(project) {
                 <!-- Slide 1: Static Live Thread UI -->
                 <div class="nodus-sync-split">
                   <figure class="nodus-phone-card nodus-phone-card-lg">
-                    <div class="nodus-phone-bezel">
+                    <div class="phone-demo">
                       <img src="/project-homepage/nodus/ui-thread.webp" alt="Nodus live thread operations view displaying 31 reasoning, shell command, file read, and file edit operations inside a single active Turn" width="660" height="1434" loading="lazy" decoding="async">
                     </div>
                   </figure>
@@ -210,37 +205,37 @@ export function renderNodusDetail(project) {
           <div id="ui-rail" data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="Nodus UI static and dynamic showcase">
             <div class="nodus-h-rail">
               <figure class="nodus-ui-demo">
-                <div class="nodus-phone-bezel">
+                <div class="phone-demo">
                   <video data-src="/project-homepage/nodus/demo-ui-motion.mp4" data-av1="/project-homepage/nodus/demo-ui-motion-av1.mp4" poster="/project-homepage/nodus/demo-ui-motion.webp" width="828" height="1800" muted loop playsinline preload="none" aria-label="Live interaction demo of Nodus conversation and discrete model and reasoning slider"></video>
                 </div>
                 <figcaption>Fluid Liquid Glass transitions between transcript review and tactile effort controls.</figcaption>
               </figure>
               <figure class="nodus-ui-demo">
-                <div class="nodus-phone-bezel">
+                <div class="phone-demo">
                   <img src="/project-homepage/nodus/ui-sidebar.webp" alt="Nodus project sidebar showing Codex, Antigravity, and Claude threads grouped by project with active spinning orbs" width="660" height="1434" loading="lazy" decoding="async">
                 </div>
                 <figcaption>Codex, Antigravity, and Claude sessions grouped cleanly by project with live running orbs.</figcaption>
               </figure>
               <figure class="nodus-ui-demo">
-                <div class="nodus-phone-bezel">
+                <div class="phone-demo">
                   <img src="/project-homepage/nodus/ui-model-slider.webp" alt="Nodus Liquid Glass popover for selecting Gemini 4 Neon model tier and High reasoning effort" width="660" height="1434" loading="lazy" decoding="async">
                 </div>
                 <figcaption>Stepped tactile sliders for model family, reasoning depth, and speed tier right above the keyboard.</figcaption>
               </figure>
               <figure class="nodus-ui-demo">
-                <div class="nodus-phone-bezel">
+                <div class="phone-demo">
                   <img src="/project-homepage/nodus/ui-context-menu.webp" alt="Nodus native context menu on a thread offering Info, Copy Deep Link, Rename, Fork, Move to Project, and Archive" width="660" height="1434" loading="lazy" decoding="async">
                 </div>
                 <figcaption>Fork conversations natively, move across projects, or copy deep links straight from the sidebar.</figcaption>
               </figure>
               <figure class="nodus-ui-demo">
-                <div class="nodus-phone-bezel">
+                <div class="phone-demo">
                   <img src="/project-homepage/nodus/ui-devices.webp" alt="Nodus Devices sheet showing Mac mini, MacBook Air, Oracle Chicago, and Win Desktop with concentric CPU, Memory, and Storage rings" width="660" height="1434" loading="lazy" decoding="async">
                 </div>
                 <figcaption>Live CPU, Memory, and Storage rings alongside throughput, latency, and runtime versions across 4 nodes.</figcaption>
               </figure>
               <figure class="nodus-ui-demo">
-                <div class="nodus-phone-bezel">
+                <div class="phone-demo">
                   <img src="/project-homepage/nodus/ui-settings.webp" alt="Nodus Global Settings view showing Current Device, Lyo Account, Provider Settings, Provider Credentials, Events and Projects, Devices, Shared, Voice, and Module Health" width="660" height="1434" loading="lazy" decoding="async">
                 </div>
                 <figcaption>One control surface for auto-renewing credentials, Shared <code>AGENTS.md</code>, Voice, and Module Health.</figcaption>
@@ -265,7 +260,7 @@ export function renderNodusDetail(project) {
           <div id="hub-rail" data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="Event and Projects demonstrations">
             <div class="nodus-hub-demos">
               <figure class="nodus-hub-figure">
-                <div class="nodus-phone-bezel">
+                <div class="phone-demo">
                   <video data-src="/project-homepage/nodus/demo-events.mp4" data-av1="/project-homepage/nodus/demo-events-av1.mp4" poster="/project-homepage/nodus/demo-events.webp" width="828" height="1800" muted loop playsinline preload="none" aria-label="Live Nodus Event Hub stream showing 3-tier User, Agent, and Subagent progress across Auvren, Nodus, and Viarc with long-press Thread Focus"></video>
                 </div>
                 <figcaption>
@@ -274,7 +269,7 @@ export function renderNodusDetail(project) {
                 </figcaption>
               </figure>
               <figure class="nodus-hub-figure">
-                <div class="nodus-phone-bezel">
+                <div class="phone-demo">
                   <img src="/project-homepage/nodus/ui-projects.webp" width="1320" height="2868" loading="lazy" decoding="async" alt="Auvren’s Projects view with completion rings for modules, components and atoms, a Git Pulse commit calendar and recent activity">
                 </div>
                 <figcaption>
@@ -303,7 +298,7 @@ export function renderNodusDetail(project) {
               </dl>
             </div>
             <div class="nodus-split-media">
-              <div class="nodus-phone-bezel nodus-phone-bezel-feature">
+              <div class="phone-demo">
                 <video data-src="/project-homepage/nodus/demo-files.mp4" data-av1="/project-homepage/nodus/demo-files-av1.mp4" poster="/project-homepage/nodus/demo-files.webp" width="660" height="1434" muted loop playsinline preload="none" aria-label="Nodus Files recording navigating Oracle Chicago directories in Miller columns and rendering live WebP image thumbnails"></video>
               </div>
             </div>
@@ -316,7 +311,7 @@ export function renderNodusDetail(project) {
         <div class="nodus-container">
           <div class="nodus-split-demo nodus-split-demo-reverse">
             <div class="nodus-split-media">
-              <div class="nodus-phone-bezel nodus-phone-bezel-feature">
+              <div class="phone-demo">
                 <video data-src="/project-homepage/nodus/demo-usage.mp4" data-av1="/project-homepage/nodus/demo-usage-av1.mp4" poster="/project-homepage/nodus/demo-usage.webp" width="660" height="1434" muted loop playsinline preload="none" aria-label="Nodus Usage recording exploring activity bar charts, Pulse request heatmap, 25-model breakdown, and per-event financial cost log"></video>
               </div>
             </div>

@@ -48,6 +48,11 @@ const projects = [
   },
   {
     name: "Viarc", slug: "viarc", homepage: "featured",
+    systemsVideo: {
+      src: "/project-homepage/viarc/remote-control.mp4",
+      poster: "/project-homepage/viarc/remote-control.webp",
+      label: "Remote control from iPhone in full-screen and single-window modes",
+    },
     previewVideo: {
       src: "/project-homepage/project-viarc.mp4",
       poster: "/project-homepage/project-viarc.webp",
@@ -155,7 +160,10 @@ export const projectMediaPaths = [
     if (previewVideo) return [previewVideo.poster, ...Object.values(videoSources(previewVideo))];
     return previewImage ? [previewImage.src] : [];
   }),
-  ...projects.flatMap(({ systemsVideo }) => systemsVideo ? Object.values(videoSources(systemsVideo)) : []),
+  ...projects.flatMap(({ systemsVideo }) => systemsVideo
+    ? Object.values(videoSources(systemsVideo)).concat(systemsVideo.poster ?? []) : []),
+  '/project-homepage/iphone-18-pro-max-silver.webp',
+  '/project-homepage/iphone-18-pro-max-aperture.webp',
   logosWorkflowDiagram,
   ...logosCatalogMediaPaths,
   logosSystemMap,

@@ -83,7 +83,12 @@ const waveOne = [
   ['ios-ota', 'ios-ota', 860, /Remote Installation[\s\S]*Remote Control[\s\S]*Live Debugging/],
 ];
 const paperClassifierDiagram = '/project-homepage/project-paper-classifier-architecture.svg';
+const viarcRemoteMedia = ['.mp4', '-1080p.mp4', '-1080p-av1.mp4', '.webp'].map(ext =>
+  ['/project-homepage/viarc/remote-control' + ext, ext === '.webp' ? 'image/webp' : 'video/mp4']);
+const phoneFrameMedia = ['silver', 'aperture'].map(part =>
+  ['/project-homepage/iphone-18-pro-max-' + part + '.webp', 'image/webp']);
 const waveOneAssets = [
+  ...viarcRemoteMedia, ...phoneFrameMedia,
   ['/project-homepage/project-microfiche-architecture.svg', 'image/svg+xml'],
   ['/project-homepage/project-saved-paper-files-architecture.svg', 'image/svg+xml'],
   ...waveOne.map(([, name]) => [`/project-homepage/project-${name}-architecture.svg`, 'image/svg+xml']),
@@ -491,7 +496,7 @@ test('Nodus detail serves five Systems sections, the captioned UI gallery, the E
   assert.doesNotMatch(html, /class="nodus-hero-demo"/, 'hero omits redundant 4-device overview video');
   assert.doesNotMatch(html, /class="nodus-pillars"/, 'motivation omits system pillars grid');
   const ui = html.match(/<section[^>]+id="part-ui"[\s\S]*?<\/section>/)[0];
-  assert.equal((ui.match(/class="nodus-phone-bezel"/g) || []).length, 6);
+  assert.equal((ui.match(/class="phone-demo"/g) || []).length, 6);
   assert.equal((ui.match(/<img /g) || []).length, 5);
   assert.equal((ui.match(/<video /g) || []).length, 1);
   assert.doesNotMatch(ui, /nodus-sys-grid|nodus-sys-card|nodus-tile-meta|Distributed Compute/);
@@ -666,6 +671,14 @@ test('each project detail has both route prefixes, slash forms, and synced demo'
       const regions = [...expected.matchAll(new RegExp('<' + section + '\\b[^>]*>([\\s\\S]*?)</' + section + '>', 'g'))];
       assert.ok(regions.some(([, body]) => /<a(?: class="brand")? href="\/">Homepage<\/a>/.test(body)), slug + ' ' + section);
     }
+    const phones = [...expected.matchAll(/<div class="phone-demo">\s*<(?:img|video)\b[^>]*>/g)];
+    assert.equal(phones.length, ({ nodus: 11, auvren: 3, viarc: 2 })[slug] ?? 0, slug);
+    const portraitScreens = [...expected.matchAll(/<(?:img|video)\b[^>]*>/g)].filter(([tag]) => {
+      const w = Number(tag.match(/\bwidth="(\d+)"/)?.[1]);
+      const h = Number(tag.match(/\bheight="(\d+)"/)?.[1]);
+      return w > 0 && h / w > 2 && h / w < 2.3;
+    });
+    assert.equal(portraitScreens.length, phones.length, slug + ' standalone phone captures');
     const floatingBar = expected.match(/<nav class="top-bar"[^>]*>[\s\S]*?<\/nav>/)?.[0];
     if (floatingBar) assert.doesNotMatch(floatingBar, /href="\/projects?\/?"/, slug);
     const closing = expected.slice(expected.indexOf('id="philosophy"'), expected.indexOf('</main>'));
@@ -682,7 +695,7 @@ test('each project detail has both route prefixes, slash forms, and synced demo'
         assert.ok(expected.includes(path + '?v=' + mediaVersions.get(path)), 'Detail rendition ' + path);
       }
     }
-    if (['viarc', 'ios-ota', 'cartofolio', 'swiftui-ios', 'cards', 'roven'].includes(slug)) {
+    if (['ios-ota', 'cartofolio', 'swiftui-ios', 'cards', 'roven'].includes(slug)) {
       for (const [path] of demoMedia(slug)) {
         assert.ok(expected.includes(path + '?v=' + mediaVersions.get(path)), 'Detail rendition ' + path);
       }
@@ -901,7 +914,7 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
     }
     const expectedMedia = assetSlug === 'student-archives'
       ? [...blackHoleVideos, ['/project-homepage/project-student-archives.webp', 'image/webp']]
-      : demoMedia(assetSlug);
+      : assetSlug === 'viarc' ? viarcRemoteMedia : demoMedia(assetSlug);
     if (assetSlug === 'student-archives') {
       assert.doesNotMatch(video, /\bloop\b|project-student-archives[^"]*\.mp4/);
       assert.match(video, /Template 3 CSV/);
@@ -956,10 +969,13 @@ for (const [slug, assetSlug, height, expectedWorkflow] of waveOne) {
         assert.ok(mesh.includes(path + '?v=' + mediaVersions.get(path)));
         assert.equal((await fetchPage(path)).status, 200);
       }
+      assert.equal((mesh.match(/<figcaption>/g) ?? []).length, 1);
       assert.doesNotMatch(mesh, /<video/);
-      assert.match(remote, />Remote Control<\/h2>[\s\S]*<video data-src="\/project-homepage\/project-viarc\.mp4/);
+      assert.doesNotMatch(remote, /project-viarc[.\-]|private-mesh\.webp|device-details\.webp/);
+
+      assert.match(remote, />Remote Control<\/h2>[\s\S]*<video data-src="\/project-homepage\/viarc\/remote-control\.mp4/);
       assert.doesNotMatch(systems, /role="tab|Location/);
-      assert.match(html.slice(html.indexOf('id="philosophy"')), /private network[\s\S]*VPS proxy[\s\S]*virtual location[\s\S]*Nodus[\s\S]*network foundation/);
+      assert.match(html.slice(html.indexOf('id="philosophy"')), /private network[\s\S]*VPS[\s\S]*virtual location[\s\S]*Nodus[\s\S]*network foundation/);
       const iconPath = '/project-homepage/viarc/app-icon.png';
       assert.match(html, /class="editorial-hero-icon"[^>]* width="512" height="512"/);
       const icon = await fetchPage(iconPath);

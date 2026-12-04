@@ -4,12 +4,10 @@ const screens = [
   {
     src: '/project-homepage/viarc/private-mesh.webp',
     alt: 'Private mesh switched on, with five connected devices in the device list',
-    caption: 'Turn on the mesh to connect your devices to one private network.',
   },
   {
     src: '/project-homepage/viarc/device-details.webp',
     alt: 'iPhone device details showing the system version, CPU cores, memory, and storage',
-    caption: 'Manage device access and inspect each device’s system and hardware details.',
   },
 ];
 
@@ -21,18 +19,18 @@ export function renderViarcSystems(project, video) {
       <div class="editorial-section-header">
         <div><p class="editorial-eyebrow">01</p><h2 class="editorial-section-title" id="system-0">Private Mesh</h2></div>
       </div>
-      <div class="viarc-mesh-gallery">
-        ${screens.map(screen => `<figure>
+      <figure class="viarc-mesh-gallery">
+        ${screens.map(screen => `<div class="phone-demo">
           <img src="${screen.src}" alt="${screen.alt}" width="1320" height="2868" loading="lazy" decoding="async">
-          <figcaption>${screen.caption}</figcaption>
-        </figure>`).join('')}
-      </div>
+        </div>`).join('')}
+        <figcaption>Turn on your private mesh to connect devices, manage access, and view their system details.</figcaption>
+      </figure>
     </div>
   </section>
   <section id="remote-control" class="editorial-section editorial-surface" aria-labelledby="system-1">
     <div class="editorial-container editorial-section-header">
       <div><p class="editorial-eyebrow">02</p><h2 class="editorial-section-title" id="system-1">Remote Control</h2></div>
     </div>
-    ${recording(video, project.previewVideo.poster, 'Remote control from iPhone in full-screen and single-window modes', true)}
+    ${recording(video, project.systemsVideo.poster, project.systemsVideo.label, true)}
   </section>`;
 }

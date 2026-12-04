@@ -167,7 +167,7 @@ export function renderAuvrenDetail(project) {
               </dl>
             </div>
             <div class="auvren-split-media">
-              <div class="auvren-phone-bezel auvren-phone-bezel-feature">
+              <div class="phone-demo">
                 <video data-src="/project-homepage/auvren/demo-agent-access.mp4" poster="/project-homepage/auvren/demo-agent-access.webp" width="660" height="1434" muted loop playsinline preload="none" aria-label="Live Auvren Agent Access demo showing a Google OAuth Desktop Client request sheet opening on iPhone and confirming with Face ID"></video>
               </div>
             </div>
@@ -202,7 +202,7 @@ export function renderAuvrenDetail(project) {
 
         <div class="auvren-demo-pair">
           <article class="auvren-phone-tile">
-            <div class="auvren-phone-bezel">
+            <div class="phone-demo">
               <img src="/project-homepage/auvren/ui-logins.webp" alt="Login list with service icons and one-time verification codes" width="660" height="1434" loading="lazy" decoding="async">
             </div>
             <div class="auvren-tile-meta">
@@ -212,7 +212,7 @@ export function renderAuvrenDetail(project) {
           </article>
 
           <article class="auvren-phone-tile">
-            <div class="auvren-phone-bezel">
+            <div class="phone-demo">
               <img src="/project-homepage/auvren/ui-chexy.webp" alt="Login details for Chexy with username, password, and website controls" width="660" height="1434" loading="lazy" decoding="async">
             </div>
             <div class="auvren-tile-meta">

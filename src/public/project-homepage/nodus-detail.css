@@ -411,23 +411,8 @@ html:has(.nodus-page) {
 /* ==========================================================================
    Phone Bezel Framing & Horizontal Multi-Demo Rails (Part 02 & Part 03)
    ========================================================================== */
-.nodus-screen-geometry { position: absolute; pointer-events: none; }
-.nodus-phone-bezel {
-  flex: none;
-  width: var(--phone-width);
-  height: calc(var(--phone-width) * 1434 / 660);
-  filter: drop-shadow(0 0 .6px rgb(0 0 0 / 20%)) drop-shadow(0 .25rem .65rem rgb(0 0 0 / 7%));
-}
-.nodus-phone-bezel :is(img, video) {
-  clip-path: url(#nodus-screen-outline);
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-.nodus-phone-bezel-feature {
-  margin-inline: auto;
-}
+.nodus-parts-root .phone-demo { flex: none; width: var(--phone-width); }
+.nodus-split-media .phone-demo { margin-inline: auto; }
 .nodus-gallery-track [data-diagram-pan] { background: transparent; }
 .nodus-h-rail, .nodus-hub-demos {
   width: max-content;
