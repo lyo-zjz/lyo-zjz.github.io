@@ -8,6 +8,7 @@ export const publicFiles = new Set([
   '/project-homepage/projects.html',
   '/project-homepage/master-resume.html',
   '/project-homepage/master-resume.css',
+  '/project-homepage/master-resume-layout.css',
   '/project-homepage/resume/Lyo_Master_Resume.pdf',
   '/project-homepage/directory.mjs',
   '/project-homepage/media-loader.mjs',

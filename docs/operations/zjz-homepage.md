@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.51.0
+Document version: 3.52.0
 
 ## GitHub Pages mirror
 
@@ -10,9 +10,9 @@ VueLibre Logos is mirrored at `/vuelibre/logos/`, including all published catalo
 
 ## Master Resume
 
-Both spellings of `/master-resume/` serve the complete résumé as selectable, searchable HTML. Six anchored sections present the profile, skills, education, experience, research and engineering projects. On narrow screens the body starts at 18 CSS pixels and wraps to the viewport. Desktop uses a side index and a bounded reading column. The full page uses OpenAI Sans and the name Junze Zhou (Lyo).
+Both spellings of `/master-resume/` serve one selectable HTML transcription of the published five-page Letter PDF. The PDF defines the order and typography, including the centered three-line identification block, ruled uppercase sections, shaded job/project titles, leading bars, indented bullets, bold runs and blue underlined project links under each technology line. On wide screens and in print, native HTML text and CSS decorations use the PDF’s page positions. Smaller screens reflow the same paragraphs at readable sizes. The download link sits outside the document.
 
-Each published project has one direct GitHub Pages detail link in its entry. The Manitoba government role links to the Manitoba Student Archives case study. The downloadable PDF uses the same individual destinations, five US Letter pages and embedded OpenAI Sans. The PDF loads only on request through Download PDF. Its source edition is the December 4, 2026 upload (SHA-256 `023b5ee525338116221e93169acf53f231a9b1e059a90595fc804871617fd2b8`). Hydrate `src/public/project-homepage/resume/Lyo_Master_Resume.pdf` from its published asset URL and verify `docs/operations/master-resume.sha256` before testing. Maintain the web copy in `src/public/project-homepage/master-resume.html`. To rebuild the download, run `uv run --script docs/operations/render-master-resume.py /path/to/Lyo_Master_Resume.pdf`. The tunnel admits `^/master-resume/?$` to the homepage origin.
+To update the edition from the original December 4 PDF, run `uv run --script docs/operations/render-master-resume.py /path/to/Lyo_Master_Resume.pdf`. It builds the OpenAI Sans PDF, HTML and the geometry stylesheet together. Eleven published projects have one specific GitHub Pages detail link each. Cloudflare Native Management App and Additional personal software experiments are plain text. For a fresh checkout, hydrate the PDF from its public asset URL and verify `docs/operations/master-resume.sha256`. Both the homepage origin and GitHub mirror serve the full edition.
 
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 

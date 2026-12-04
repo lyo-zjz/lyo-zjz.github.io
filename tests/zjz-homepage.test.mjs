@@ -7,7 +7,7 @@ import { prepareUIAssets } from '../src/ui-assets.mjs';
 import { staticAssetResponse } from '../src/static-asset.mjs';
 
 const uiFiles = [
-  'master-resume.html', 'master-resume.css', 'index.html', 'projects.html', 'directory.mjs', 'media-loader.mjs', 'project-viewer.mjs', 'style.css',
+  'master-resume.html', 'master-resume.css', 'master-resume-layout.css', 'index.html', 'projects.html', 'directory.mjs', 'media-loader.mjs', 'project-viewer.mjs', 'style.css',
   'detail.css', 'logos-detail.css', 'diagram-scroll.mjs', 'nodus-detail.css', 'auvren-detail.css', 'auvren-detail.mjs', 'wave-one-detail.css', 'wave-one-detail.mjs', 'editorial-detail.mjs', 'app.mjs', 'lenis.mjs', 'top-bar.mjs', 'bar-backdrop.mjs',
   'glasswork/material.css', 'glasswork/lens.mjs', 'glasswork/refract.mjs',
 ];
@@ -179,16 +179,21 @@ test('homepage Index opens the readable master résumé and both route spellings
   assert.equal((await fetchPage('/master-resume/', 'HEAD')).status, 200);
   assert.match(html, /<title>Junze - Master Resume<\/title>/);
   assert.doesNotMatch(html, /<(?:img|svg|iframe|embed|object)\b/);
-  assert.match(html, /<h1>Junze Zhou <span>\(Lyo\)<\/span><\/h1>/);
-  assert.equal([...html.matchAll(/<li>/g)].length + [...html.matchAll(/<dt>/g)].length, 85);
+  assert.match(html, /<h1 class="name">.*Junze Zhou \(Lyo\)/);
+  assert.equal([...html.matchAll(/<section class="sheet"/g)].length, 5);
+  assert.equal([...html.matchAll(/class="bullet"/g)].length, 85);
+  assert.equal([...html.matchAll(/class="line"/g)].length, 222);
+  assert.ok(html.includes('PROFESSIONAL EXPERIENCE (CONTINUED)'));
+  assert.ok(html.includes('ENGINEERING PROJECTS — IDENTITY &amp; ACCESS'));
+  assert.doesNotMatch(html, /class="(?:contents|masthead)"/);
   for (const id of ['profile', 'skills', 'education', 'experience', 'research', 'projects']) {
-    assert.ok(html.includes(`href="#${id}"`) && html.includes(`<section id="${id}"`));
+    assert.ok(html.includes(`id="${id}"`));
   }
-  const projects = [...html.matchAll(/<article>([\s\S]*?)<\/article>/g)]
-    .map(match => [...match[1].matchAll(/<a [^>]*href="([^"]+)"/g)].map(link => link[1]))
-    .filter(links => links.length);
-  assert.deepEqual(projects.map(links => links.sort()).sort(), details.map(([slug]) =>
-    [`https://lyo-zjz.github.io/projects/${slug}/`]).sort());
+  const projectLinks = [...html.matchAll(/<a href="(https:\/\/lyo-zjz\.github\.io\/projects\/[^"]+)"/g)]
+    .map(match => match[1]).sort();
+  assert.deepEqual(projectLinks, details.map(([slug]) => `https://lyo-zjz.github.io/projects/${slug}/`).sort());
+  assert.match(html, /master-resume-layout\.css\?ui=[a-f0-9]{20}/);
+  assert.equal((await fetchPage('/project-homepage/master-resume-layout.css')).status, 200);
   assert.ok(html.includes(`href="${resumePDF}?v=${mediaVersions.get(resumePDF)}" download="Lyo_Master_Resume.pdf"`));
   const download = await fetchPage(resumePDF);
   assert.equal(download.headers.get('content-type'), 'application/pdf');
