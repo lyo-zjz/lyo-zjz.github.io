@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.42.0
+Document version: 3.42.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. On Nodus it follows Systems. On Logos it follows the live catalog link.
@@ -1031,8 +1031,8 @@ preview arrows link to these canonical detail URLs. Unknown slugs
 and additional path components return 404. Admit all eleven route spellings and
 the legacy redirect spelling in the existing tunnel, cache and no-RUM rules.
 
-Use the browser titles `ZJZ`, `ZJZ - Projects` and
-`ZJZ - Projects - {Name}` (for example `ZJZ - Projects - Nodus`) for the
+Use the browser titles `Junze`, `Junze - Projects` and
+`Junze - Projects - {Name}` (for example `Junze - Projects - Nodus`) for the
 homepage, directory and detail pages, respectively. Render all eleven detail
 documents from one shared template using the existing project records during UI
 asset preparation. The resulting static HTML remains readable with JavaScript

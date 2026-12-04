@@ -55,7 +55,7 @@ export function renderNodusDetail(project) {
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#ffffff">
   <meta name="description" content="${esc(project.subtitle)}">
-  <title>ZJZ - Projects - ${esc(project.name)}</title>
+  <title>Junze - Projects - ${esc(project.name)}</title>
   <link rel="canonical" href="https://zjz.one/projects/${esc(project.slug)}/">
   <link rel="icon" href="/project-homepage/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/project-homepage/openai-sans-v2-medium.woff2" as="font" type="font/woff2" crossorigin>

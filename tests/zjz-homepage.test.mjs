@@ -168,7 +168,7 @@ test('all Homepage paths serve the same document with synced project demos and s
     assert.match(csp, /frame-src 'self' https:\/\/vuelibre\.com;/);
     assert.match(csp, /frame-ancestors 'none'/);
     const html = await response.text();
-    assert.match(html, /<title>ZJZ<\/title>/);
+    assert.match(html, /<title>Junze<\/title>/);
     assert.match(html, /<h3 class="project-name">Manitoba <span>Student Archives<\/span><\/h3>/);
     assert.match(html, /<a href="#projects"><span class="top-bar-label">/);
     assert.match(html, new RegExp(`/project-homepage/style\\.css\\?ui=${revision}`));
@@ -215,7 +215,7 @@ test('Projects aliases deliver the full directory directly with synced demos', a
     assert.equal(await response.text(), canonical);
   }
   assert.match(canonical, /<link rel="canonical" href="https:\/\/zjz\.one\/projects\/">/);
-  assert.match(canonical, /<title>ZJZ - Projects<\/title>/);
+  assert.match(canonical, /<title>Junze - Projects<\/title>/);
   assert.match(canonical, /<h2 class="project-name">Manitoba <span>Student Archives<\/span><\/h2>/);
   assert.equal([...canonical.matchAll(/class="project-preview-embed"/g)].length, 1);
   assert.equal([...canonical.matchAll(/class="project-preview-video"/g)].length, 9);
@@ -433,7 +433,7 @@ test('Logos detail serves OpenAI-style taxonomy showcase, Liquid Glass bar, and 
   assert.doesNotMatch(html, /40-Segment|40-cubic/i);
   assert.doesNotMatch(html, /Parent Brand|Sub-brand/);
   assert.doesNotMatch(html, /\bAtlas\b/i);
-  assert.doesNotMatch(html, /7,?091/);
+  assert.doesNotMatch(html, /\b7,?091\b/, 'omit the retired catalog count');
   assert.doesNotMatch(html, /logos-scroll-hint/);
   assert.ok(html.includes('10,000+'));
   assert.ok(html.includes('Browse all verified brands live'));
@@ -643,7 +643,7 @@ test('the 1080p AV1 project demos fit within each existing 720p transfer budget'
 test('each project detail has both route prefixes, slash forms, and synced demo', async () => {
   for (const [slug, name] of details) {
     const expected = await (await fetchPage(`/projects/${slug}/`)).text();
-    assert.match(expected, new RegExp(`<title>ZJZ - Projects - ${name}<\\/title>`));
+    assert.match(expected, new RegExp(`<title>Junze - Projects - ${name}<\\/title>`));
     assert.ok(expected.includes(`<link rel="canonical" href="https://zjz.one/projects/${slug}/">`));
     for (const section of ['nav', 'footer']) {
       const regions = [...expected.matchAll(new RegExp('<' + section + '\\b[^>]*>([\\s\\S]*?)</' + section + '>', 'g'))];

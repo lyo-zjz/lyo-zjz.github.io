@@ -219,7 +219,7 @@ export function renderProjectDetail(html, slug) {
   const media = previewMedia(project, true);
   const demo = media ? `<section class="detail-demo" aria-label="${text(project.name)} demo"><div class="detail-demo-frame">${media}</div></section>` : '';
   return html
-    .replace('<!-- detail-title -->', `<title>ZJZ - Projects - ${text(project.name)}</title>`)
+    .replace('<!-- detail-title -->', `<title>Junze - Projects - ${text(project.name)}</title>`)
     .replace('<!-- detail-canonical -->', `<link rel="canonical" href="https://zjz.one/projects/${slug}/">`)
     .replace('<!-- detail-description -->', text(project.subtitle))
     .replace('<!-- detail-name -->', text(project.name))
