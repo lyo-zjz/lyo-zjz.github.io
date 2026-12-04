@@ -36,6 +36,7 @@ nav {
   font-size: 1rem;
 }
 a { color: var(--resume-link); text-underline-offset: .1em; }
+nav a { color: #000; }
 a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 .sheet { position: relative; background: #fff; }
 ul { list-style: none; padding: 0; }

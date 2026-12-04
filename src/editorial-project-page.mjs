@@ -62,7 +62,7 @@ export function renderEditorialDetail(project, video) {
           ${entry.icon ? `<img class="editorial-hero-icon" src="${entry.icon}" alt="" width="512" height="512">` : ''}
           <h1 id="project-name">${project.name}</h1>
         </div>
-        <p class="editorial-hero-lead">${entry.lead}</p>
+        <p class="editorial-hero-lead">${entry.lead}${project.previewVideo?.caption ? '<br>' + project.previewVideo.caption : ''}</p>
         <div class="editorial-hero-actions">
           <a class="editorial-btn editorial-btn-primary" href="#architecture">Inspect architecture <span aria-hidden="true">↓</span></a>
           <a class="editorial-btn editorial-btn-secondary" href="${hasDemoSection ? '#demo' : '#systems'}">${hasDemoSection ? 'View demo' : 'Explore systems'} <span aria-hidden="true">↓</span></a>

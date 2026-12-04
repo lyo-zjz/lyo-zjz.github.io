@@ -44,7 +44,7 @@ const projects = [
     previewVideo: {
       src: "/project-homepage/ios-ota/paired-control.mp4", poster: "/project-homepage/ios-ota/paired-control.webp",
       width: 1280, height: 720,
-      label: "A remote app installation followed by an agent calculating the volume of a cone on the iPhone"
+      caption: "The demo shows a build being installed remotely, followed by an agent using the iPhone’s Calculator app to find the volume of a cone."
     },
     subtitle: "A Remote Channel for iOS",
     detail: waveOneContent["ios-ota"].lead
@@ -183,7 +183,7 @@ function previewMedia(project, interactive = false) {
   if (project.previewVideo) {
     const v = project.previewVideo;
     const sources = videoSources(v);
-    return `<video class="project-preview-video" data-src="${text(sources.compact)}" data-hd="${text(sources.hd)}" data-av1="${text(sources.av1)}" poster="${text(v.poster)}" width="${v.width}" height="${v.height}" muted loop playsinline preload="none" aria-label="${text(v.label)}"></video>`;
+    return `<video class="project-preview-video" data-src="${text(sources.compact)}" data-hd="${text(sources.hd)}" data-av1="${text(sources.av1)}" poster="${text(v.poster)}" width="${v.width}" height="${v.height}" muted loop playsinline preload="none" aria-label="${text(v.caption ?? v.label)}"></video>`;
   }
   if (project.previewImage) {
     const { src, alt, width, height } = project.previewImage;
@@ -209,7 +209,7 @@ function projectRow(project, heading) {
         <${heading} class="project-name">${label}</${heading}>
         ${project.subtitle ? `<p class="project-subtitle">${text(project.subtitle)}</p>` : ''}
       </div>
-      ${project.detail ? `<p class="project-detail">${text(project.detail)}</p>` : ''}
+      ${project.detail ? `<p class="project-detail">${text(project.detail)}${project.previewVideo?.caption ? '<br>' + text(project.previewVideo.caption) : ''}</p>` : ''}
     </div>
     ${projectPreview(project)}
   </li>`;
