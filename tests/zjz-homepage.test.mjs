@@ -181,6 +181,15 @@ test('homepage Index opens the readable master résumé and both route spellings
   assert.equal((await fetchPage('/project-homepage/master-resume.css')).status, 200);
 });
 
+test('mirror transport preserves the original public HTML bytes for offline publication', async () => {
+  const page = '/project-homepage/master-resume.html';
+  const original = await (await fetchPage(page)).text();
+  const digest = createHash('sha256').update(original).digest('hex');
+  const exported = await fetchPage(page + '?mirror=' + digest);
+  assert.equal(exported.headers.get('content-type'), 'application/octet-stream');
+  assert.equal(await exported.text(), original);
+});
+
 test('all Homepage paths serve the same document with synced project demos and self-contained assets', async () => {
   for (const path of pages.flatMap((p) => [p, p + '?from=homepage'])) {
     const response = await fetchPage(path);

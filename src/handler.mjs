@@ -79,6 +79,10 @@ export function createHandler() {
         : isImmutableStatic(url.pathname)
           ? (url.searchParams.has('v') ? 'public, max-age=31536000, immutable' : 'public, max-age=3600')
           : 'no-cache';
+      if (url.pathname.endsWith('.html') && /^[0-9a-f]{64}$/.test(url.searchParams.get('mirror') ?? '')) {
+        response.headers.set('content-type', 'application/octet-stream');
+        response.headers.set('content-disposition', 'attachment');
+      }
       response.headers.set('cache-control', cacheControl);
       response.headers.set('x-content-type-options', 'nosniff');
       response.headers.set('referrer-policy', 'strict-origin-when-cross-origin');

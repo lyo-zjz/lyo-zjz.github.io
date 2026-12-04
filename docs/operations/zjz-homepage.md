@@ -1,10 +1,10 @@
 # ZJZ Homepage
 
-Document version: 3.48.0
+Document version: 3.48.1
 
 ## GitHub Pages mirror
 
-The public delivery repository `lyo-zjz/lyo-zjz.github.io` serves the homepage, résumé, Projects directory, canonical detail routes and singular aliases at the same paths on `https://lyo-zjz.github.io/`. The Pages exporter consumes `/project-homepage/mirror.json`, a list of the origin's admitted public assets, SHA-256 digests, page routes and redirects. Only the admitted delivery files appear in the manifest. A mirror build checks the fetched bytes against that edition before publishing.
+The public delivery repository `lyo-zjz/lyo-zjz.github.io` serves the homepage, résumé, Projects directory, canonical detail routes and singular aliases at the same paths on `https://lyo-zjz.github.io/`. The Pages exporter consumes `/project-homepage/mirror.json`, a list of the origin's admitted public assets, SHA-256 digests, page routes and redirects. The exporter requests digest-addressed HTML with `?mirror=<sha256>` as an octet stream to avoid intermediary HTML transformations such as email obfuscation. Only the admitted delivery files appear in the manifest. A mirror build checks the fetched bytes against that edition before publishing.
 
 VueLibre Logos is mirrored at `/vuelibre/logos/`, including all published catalogue rows, search, product SVGs and the embedded showcase. Mirror links and iframes stay on the Pages origin. External project and brand destinations remain external. The public repository contains the static delivery tree and its refresh workflow. GitHub Actions checks the public origins hourly and supports manual refresh; a failed build leaves the last deployment available. Publishing the mirror does not require access to the private homepage repository.
 
