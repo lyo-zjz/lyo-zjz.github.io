@@ -79,30 +79,25 @@ function treeLabel(name, angle, radius, parent) {
     font-size="${parent?14:12}" font-weight="${parent?600:400}" fill="#171717">${name}</text>`;
 }
 
-function taxonomy(focused) {
-  const full = focused === undefined;
-  const extent = full ? 308 : 181;
-  const visible = full ? groups : [focused];
-  const slots = groups.reduce((n,g) => n+g.classes.length+1,0);
-  const step = Math.PI*2/slots;
-  let start = -Math.PI/2;
-  const branches = visible.map(group => {
-    const mid = start + (group.classes.length-1)*step/2;
-    const parent = full ? polar(108,mid) : [0,0];
-    const trunk = full ? link(polar(12,mid),parent) + dot(parent,4) + treeLabel(group.name,mid,67,true) : '';
-    const twigs = group.classes.map((entry,index) => {
-      const angle = full ? start+index*step : index*2*Math.PI/group.classes.length-Math.PI/2;
-      const radius = full ? 177 : 72;
-      const leaf = polar(radius,angle);
-      return `<g data-ex-class="${entry.name}"><title>${group.name} · ${entry.name} · ${amount(entry.cents)}</title>
-        ${link(full?parent:polar(26,angle),leaf)}${dot(leaf,2.8)}${treeLabel(entry.name,angle,radius+6,false)}</g>`;
+function taxonomy() {
+  const slots = groups.reduce((n, group) => n + group.classes.length + 1, 0);
+  const step = 2 * Math.PI / slots;
+  let start = -Math.PI / 2;
+  const branches = groups.map(group => {
+    const mid = start + (group.classes.length - 1) * step / 2;
+    const parent = polar(108, mid);
+    const twigs = group.classes.map((entry, index) => {
+      const angle = start + index * step;
+      const leaf = polar(177, angle);
+      return `${link(parent, leaf)}<g class="ex-node" data-ex-class="${entry.name}">${dot(leaf, 2.8)}${treeLabel(entry.name, angle, 183, false)}</g>`;
     }).join('');
-    start += (group.classes.length+1)*step;
-    return `<g color="#${group.color}" data-ex-branch="${group.name}" ${full ? `role="button" tabindex="0" aria-label="Explore ${group.name}"` : ''}>${trunk}${twigs}</g>`;
+    start += (group.classes.length + 1) * step;
+    return `<g color="#${group.color}" data-ex-branch="${group.name}">${link(polar(12, mid), parent)}
+      <g class="ex-node">${dot(parent, 4)}${treeLabel(group.name, mid, 67, true)}</g>${twigs}</g>`;
   }).join('');
-  const description = visible.map(g => g.name + ': ' + g.classes.map(r=>r.name).join(', ')).join('. ');
-  return `<svg class="ex-tree" data-ex-group="${full?'all':focused.name}" ${full?'':'hidden'} viewBox="-${extent} -${extent} ${extent*2} ${extent*2}" role="${full ? 'group' : 'img'}" aria-label="${full ? 'Category and class tree' : description}">
-    ${branches}${full ? dot([0,0],6) : `<text text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="600">${focused.name}</text>`}</svg>`;
+  const description = groups.map(group => group.name + ': ' + group.classes.map(row => row.name).join(', ')).join('. ');
+  return `<svg class="ex-tree" viewBox="-296 -292 562 546" role="img" aria-labelledby="ex-taxonomy-title ex-taxonomy-desc">
+    <desc id="ex-taxonomy-desc">${description}</desc>${branches}${dot([0, 0], 6)}</svg>`;
 }
 
 export function expenditureTracker() {
@@ -112,9 +107,8 @@ export function expenditureTracker() {
       <h2 class="auvren-section-title" id="part-4-title">Expenditure Tracker</h2></header>
     <div class="ex-report" id="ex-report">
       <section class="ex-taxonomy" aria-labelledby="ex-taxonomy-title">
-        <div class="ex-tree-heading"><h3 id="ex-taxonomy-title">Category &amp; Class</h3>
-          <button type="button" class="ex-back" hidden>Back</button></div>
-        ${taxonomy()}${groups.map(taxonomy).join('')}
+        <h3 id="ex-taxonomy-title">Category &amp; Class</h3>
+        ${taxonomy()}
       </section>
       <p class="ex-sample">Sample amounts · ${report.currencySymbol}</p>
       <div class="ex-charts">${amountChart('Expenditure',groups,true)}${amountChart('Dining',mealRows,false)}</div>

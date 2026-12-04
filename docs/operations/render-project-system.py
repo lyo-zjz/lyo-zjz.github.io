@@ -1,12 +1,12 @@
 # /// script
 # dependencies = ["pillow==13.0.0", "fonttools[woff]==4.69.1"]
 # ///
-"""Prepare the inline system map and its viewer from the Archify render of the Nodus spec."""
+"""Prepare a project’s inline system map and standalone viewer from an Archify HTML render."""
+import argparse
 import base64
 import io
 import math
 import re
-import sys
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
@@ -14,7 +14,11 @@ from PIL import Image, ImageFont
 from fontTools.ttLib import TTFont
 
 public = Path(__file__).resolve().parents[2] / "src/public/project-homepage"
-viewer = Path(sys.argv[1]).read_text()
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("project", choices=["nodus", "auvren"])
+parser.add_argument("html", type=Path)
+args = parser.parse_args()
+viewer = args.html.read_text()
 chart = re.search(r'<svg viewBox="[^"]+" role="img" lang="en" aria-labelledby="archify-diagram-title[^>]*>[\s\S]*?</svg>', viewer)
 graph = ET.fromstring(chart.group())
 _, _, width, height = graph.get("viewBox").split()
@@ -24,8 +28,8 @@ for caption in graph.findall('g[@data-graph-role="structural-frame-label"]'):
     caption.remove(caption.find('rect'))
 for frame, title in zip(frames, titles, strict=True):
     x, y, w, h = [float(frame.get(a)) for a in ("x", "y", "width", "height")]
-    if frame.get("data-composition-frame-id") == "0":
-        # Leave a separate corridor beneath the host title for the turn-block return.
+    if args.project == "auvren" or frame.get("data-composition-frame-id") == "0":
+        # Keep frame headings above the return path crossing the top of the group.
         frame.set("height", str(h + 42))
         y -= 42
         frame.set("y", str(y))
@@ -40,7 +44,7 @@ for node in graph.findall('g[@data-node-id]'):
         level = label.get("data-detail")
         label.set("font-size", "13" if level == "fine" else "14" if level == "context" else "18")
     key = node.get("data-node-id")
-    if len(node.findall("text")) == 3:
+    if args.project == "auvren" or len(node.findall("text")) == 3:
         # Center the complete caption by its visible glyphs, including the smaller tag.
         lines = []
         for label in node.findall("text"):
@@ -52,20 +56,20 @@ for node in graph.findall('g[@data-node-id]'):
             face = ImageFont.truetype(io.BytesIO(buf.getvalue()), int(label.get("font-size")) * 4)
             _, top, _, bottom = face.getbbox(label.text, anchor="ls")
             lines.append((label, top / 4, bottom / 4))
-        gap = 4
+        gap = 10 if len(lines) == 2 else 4
         height_used = sum(bottom-top for _, top, bottom in lines) + gap * (len(lines)-1)
         y = float(rect.get("y")) + (float(rect.get("height")) - height_used) / 2
         for label, top, bottom in lines:
             label.set("y", str(y - top))
             y += bottom - top + gap
-    if key in ("ios_app", "viarc_net"):
-        product = "nodus" if key == "ios_app" else "viarc"
+    if key in ("ios_app", "viarc_net", "owner_app"):
+        product = {"ios_app": "nodus", "viarc_net": "viarc", "owner_app": "auvren"}[key]
         with Image.open(public / product / "app-icon.png") as icon:
             icon.thumbnail((80, 80))
             encoded = io.BytesIO()
             icon.save(encoded, format="PNG")
         label = node.find("text")
-        cx = float(label.get("x")) - (38 if key == "ios_app" else 70)
+        cx = float(label.get("x")) - {"ios_app": 38, "viarc_net": 70, "owner_app": 35}[key]
         cy = float(label.get("y")) - 6
         points = []
         for i in range(80):
@@ -103,7 +107,7 @@ light_rules = re.sub(r'(?m)^([^\s{}][^{}]*?) \{', r'html[data-theme="light"] svg
 viewer = viewer[:chart.start()] + ET.tostring(graph, encoding='unicode') + viewer[chart.end():]
 viewer = viewer.replace('<html lang="en" data-theme="dark"', '<html lang="en" data-theme="light"', 1)
 viewer = viewer.replace('</head>', '<style>'+light_rules+'</style></head>',1)
-(public/'nodus/system-architecture.html').write_text(viewer)
+(public/args.project/'system-architecture.html').write_text(viewer)
 graph.attrib.update(xmlns="http://www.w3.org/2000/svg", width=width, height=height)
 graph.attrib.pop('data-animation', None)
 for style in graph.findall("style"):
@@ -112,4 +116,4 @@ ET.SubElement(graph, "style").text = colors
 background = graph.find("rect")
 background.set("fill", "#ffffff")
 ET.indent(graph)
-(public/'project-nodus-arch.svg').write_text(ET.tostring(graph, encoding="unicode")+'\n')
+(public/f'project-{args.project}-arch.svg').write_text(ET.tostring(graph, encoding="unicode")+'\n')

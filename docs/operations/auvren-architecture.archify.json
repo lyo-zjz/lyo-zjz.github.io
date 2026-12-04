@@ -9,218 +9,278 @@
     "feedback_links": false,
     "legend": {
       "mode": "hidden"
-    },
-    "repository": {
-      "url": "https://github.com/lyo-zjz/Auvren.git",
-      "provider": "github",
-      "link_mode": "local-only",
-      "revision": "eba3784fcb6ca7a76d1d1479de2b26e7ea4d54b6"
     }
   },
   "components": [
     {
       "id": "agent_client",
       "type": "frontend",
-      "label": "AI Agent / MCP Client",
-      "sublabel": "MCP 2026-07-28 · OAuth 2.1",
-      "tag": "Reference-only · Zero plaintext",
+      "label": "AI Agent · MCP Client",
+      "sublabel": "Requests an action",
       "icon": "none",
       "pos": [36, 196],
-      "size": [236, 82],
-      "sources": [
-        { "path": "modules/agent-access/src/cli.mjs", "line": 1, "end_line": 150 },
-        { "path": "modules/backend/src/mcp.js", "line": 10, "end_line": 131 }
-      ]
+      "size": [236, 82]
     },
     {
       "id": "owner_app",
       "type": "frontend",
       "label": "Auvren",
-      "sublabel": "iOS & macOS App · Face ID",
-      "tag": "15-min window · Vault gate",
+      "sublabel": "Approve with Face ID",
       "icon": "none",
       "emphasis": true,
       "pos": [36, 604],
-      "size": [236, 82],
-      "sources": [
-        { "path": "modules/app/features/Settings/AuvrenAgentApprovalViews.swift", "line": 39, "end_line": 221 },
-        { "path": "modules/app/shared/State/AuvrenAgentApprovalModel.swift", "line": 109, "end_line": 188 }
-      ]
+      "size": [236, 82]
     },
     {
       "id": "mcp_gateway",
       "type": "backend",
-      "label": "API & MCP Gateway",
-      "sublabel": "discover · catalog · execute",
-      "tag": "Input leak guard · Idempotent",
+      "label": "MCP Gateway",
+      "sublabel": "Lists and receives actions",
       "icon": "none",
       "pos": [392, 196],
-      "size": [244, 82],
-      "sources": [
-        { "path": "modules/backend/src/worker.js", "line": 1, "end_line": 315 },
-        { "path": "modules/backend/src/mcp.js", "line": 10, "end_line": 156 }
-      ]
+      "size": [244, 82]
     },
     {
       "id": "vault_decrypt",
       "type": "security",
-      "label": "Vault Decrypt & Admission",
-      "sublabel": "KEK unwrap · AES-256-GCM",
-      "tag": "Referenced fields only",
+      "label": "Vault Access",
+      "sublabel": "Releases approved fields",
       "icon": "none",
       "emphasis": true,
       "pos": [740, 196],
-      "size": [244, 82],
-      "sources": [
-        { "path": "modules/backend/src/vault-key.js", "line": 10, "end_line": 75 },
-        { "path": "modules/backend/src/agent-service.js", "line": 336, "end_line": 416 },
-        { "path": "modules/backend/src/agent-inject-client.js", "line": 9, "end_line": 68 }
-      ]
+      "size": [244, 82]
     },
     {
       "id": "response_scrubber",
       "type": "security",
-      "label": "Response Scrubber & Audit",
-      "sublabel": "Second-pass redaction",
-      "tag": "JSONPath cap · Redacted log",
+      "label": "Receipt",
+      "sublabel": "Removes sensitive data",
       "icon": "none",
       "pos": [392, 404],
-      "size": [244, 82],
-      "sources": [
-        { "path": "modules/backend/src/agent-service.js", "line": 395, "end_line": 451 },
-        { "path": "modules/backend/src/agent-http.js", "line": 124, "end_line": 219 }
-      ]
+      "size": [244, 82]
     },
     {
       "id": "approval_queue",
       "type": "messagebus",
-      "label": "Approval & Push Queue",
-      "sublabel": "60-120s TTL · APNs wakeup",
-      "tag": "Opaque refs · Zero secrets",
+      "label": "Owner Approval",
+      "sublabel": "Checks permission",
       "icon": "none",
       "pos": [392, 604],
-      "size": [244, 82],
-      "sources": [
-        { "path": "modules/backend/src/agent-approvals.js", "line": 1, "end_line": 213 },
-        { "path": "modules/backend/src/apns.js", "line": 1, "end_line": 86 }
-      ]
+      "size": [244, 82]
     },
     {
       "id": "vault_stores",
       "type": "database",
-      "label": "Encrypted Vault & Stores",
-      "sublabel": "D1 first-primary · R2 bodyFile",
-      "tag": "Ciphertext · Grants · Audit",
+      "label": "Database",
+      "sublabel": "Encrypted credentials",
       "icon": "none",
       "pos": [740, 604],
-      "size": [244, 82],
-      "sources": [
-        { "path": "modules/backend/src/agent-repository.js", "line": 190, "end_line": 260 },
-        { "path": "modules/backend/wrangler.toml", "line": 1, "end_line": 56 }
-      ]
+      "size": [244, 82]
     },
     {
       "id": "auth_injector",
       "type": "security",
-      "label": "Auth & Header Injector",
-      "sublabel": "OpenConnector · Basic · Custom",
-      "tag": "AsyncLocalStorage isolation",
+      "label": "Authentication",
+      "sublabel": "Adds credentials to the request",
       "icon": "none",
       "emphasis": true,
       "pos": [1148, 196],
-      "size": [244, 82],
-      "sources": [
-        { "path": "modules/backend/src/agent-inject-worker.js", "line": 1, "end_line": 36 },
-        { "path": "modules/backend/src/agent-adapters.js", "line": 11, "end_line": 160 },
-        { "path": "modules/backend/src/agent-connector-egress.js", "line": 1, "end_line": 44 }
-      ]
+      "size": [244, 82]
     },
     {
       "id": "ssrf_guard",
       "type": "security",
-      "label": "Egress & SSRF Guard",
-      "sublabel": "DoH public-IP · No 3xx",
-      "tag": "Frozen origin / path match",
+      "label": "Destination Check",
+      "sublabel": "Verifies the approved service",
       "icon": "none",
       "pos": [1496, 196],
-      "size": [244, 82],
-      "sources": [
-        { "path": "modules/backend/src/agent-network-policy.js", "line": 1, "end_line": 191 },
-        { "path": "modules/backend/src/agent-http.js", "line": 220, "end_line": 326 },
-        { "path": "modules/backend/wrangler.inject.toml", "line": 1, "end_line": 21 }
-      ]
+      "size": [244, 82]
     },
     {
       "id": "provider_catalog",
       "type": "cloud",
-      "label": "Provider & Header Catalog",
-      "sublabel": "1,499 providers · 16,921 actions",
-      "tag": "1,518 fingerprinted ES modules",
+      "label": "Provider Catalog",
+      "sublabel": "1,500 providers · 17,000 actions",
       "icon": "none",
       "pos": [1148, 604],
-      "size": [244, 82],
-      "sources": [
-        { "path": "modules/backend/src/agent-connector-catalog.js", "line": 1, "end_line": 123 },
-        { "path": "modules/backend/src/agent-connector-runtime.js", "line": 1, "end_line": 183 }
-      ]
+      "size": [244, 82]
     },
     {
       "id": "first_pass_redactor",
       "type": "security",
-      "label": "First-Pass Redactor",
-      "sublabel": "Scrubs vault & derived tokens",
-      "tag": "Receipt default · JSONPath",
+      "label": "Response Filter",
+      "sublabel": "Removes credentials",
       "icon": "none",
       "pos": [1496, 404],
-      "size": [244, 82],
-      "sources": [
-        { "path": "modules/backend/src/agent-connector-runtime.js", "line": 17, "end_line": 153 },
-        { "path": "modules/backend/src/agent-http.js", "line": 124, "end_line": 219 }
-      ]
+      "size": [244, 82]
     },
     {
       "id": "upstream_apis",
       "type": "external",
-      "label": "Upstream HTTPS APIs",
-      "sublabel": "Target third-party services",
-      "tag": "Strict TLS · Zero raw secrets",
+      "label": "Provider API",
+      "sublabel": "Runs the action",
       "icon": "none",
       "pos": [1848, 300],
-      "size": [204, 82],
-      "sources": [
-        { "path": "modules/backend/src/agent-http.js", "line": 220, "end_line": 351 }
-      ]
+      "size": [204, 82]
     }
   ],
   "boundaries": [
     {
       "kind": "region",
-      "label": "Worker 1 · Decrypt Worker (Public HTTPS · Vault Custody · Zero API Egress)",
-      "wraps": ["mcp_gateway", "vault_decrypt", "response_scrubber", "approval_queue", "vault_stores"],
+      "label": "Decrypt Worker",
+      "wraps": [
+        "mcp_gateway",
+        "vault_decrypt",
+        "response_scrubber",
+        "approval_queue",
+        "vault_stores"
+      ],
       "pad": 34
     },
     {
       "kind": "region",
-      "label": "Worker 2 · Inject Worker (Private RPC Only · Zero Public Route · Zero Vault)",
-      "wraps": ["auth_injector", "ssrf_guard", "provider_catalog", "first_pass_redactor"],
+      "label": "Inject Worker",
+      "wraps": [
+        "auth_injector",
+        "ssrf_guard",
+        "provider_catalog",
+        "first_pass_redactor"
+      ],
       "pad": 34
     }
   ],
   "connections": [
-    { "id": "agent-gw", "from": "agent_client", "to": "mcp_gateway", "label": "MCP / HTTPS", "variant": "emphasis", "route": "straight" },
-    { "id": "gw-decrypt", "from": "mcp_gateway", "to": "vault_decrypt", "label": "Frozen Plan", "variant": "emphasis", "route": "straight" },
-    { "id": "decrypt-stores", "from": "vault_decrypt", "to": "vault_stores", "label": "First-Primary", "variant": "default", "route": "straight", "labelAt": [862, 336] },
-    { "id": "stores-approval", "from": "vault_stores", "to": "approval_queue", "label": "Pending / Window", "variant": "dashed", "route": "straight" },
-    { "id": "approval-owner", "from": "approval_queue", "to": "owner_app", "label": "APNs Wakeup", "variant": "dashed", "fromSide": "left", "toSide": "right", "labelDy": -12 },
-    { "id": "owner-approval", "from": "owner_app", "to": "approval_queue", "label": "Face ID Confirm", "variant": "emphasis", "fromSide": "right", "toSide": "left", "labelDy": 15 },
-    { "id": "decrypt-inject", "from": "vault_decrypt", "to": "auth_injector", "label": "Service Binding RPC", "variant": "emphasis", "route": "straight" },
-    { "id": "catalog-inject", "from": "provider_catalog", "to": "auth_injector", "label": "Lazy ES Module", "variant": "dashed", "route": "straight" },
-    { "id": "inject-ssrf", "from": "auth_injector", "to": "ssrf_guard", "label": "Auth Injected", "variant": "emphasis", "route": "straight" },
-    { "id": "ssrf-admission", "from": "ssrf_guard", "to": "vault_decrypt", "label": "Admission Check", "variant": "security", "fromSide": "top", "toSide": "top", "labelAt": [1066, 152] },
-    { "id": "ssrf-upstream", "from": "ssrf_guard", "to": "upstream_apis", "label": "Injected HTTPS", "variant": "emphasis", "fromSide": "right", "toSide": "top" },
-    { "id": "upstream-redactor", "from": "upstream_apis", "to": "first_pass_redactor", "label": "Upstream Response", "variant": "default", "fromSide": "bottom", "toSide": "right" },
-    { "id": "redactor-scrubber", "from": "first_pass_redactor", "to": "response_scrubber", "label": "Sanitized Receipt", "variant": "emphasis", "route": "straight" },
-    { "id": "scrubber-stores", "from": "response_scrubber", "to": "vault_stores", "label": "Audit Ledger", "variant": "dashed", "fromSide": "bottom", "toSide": "top" },
-    { "id": "scrubber-agent", "from": "response_scrubber", "to": "agent_client", "label": "2x Scrubbed Receipt", "variant": "emphasis", "fromSide": "left", "toSide": "bottom", "labelAt": [154, 362] }
+    {
+      "id": "agent-gw",
+      "from": "agent_client",
+      "to": "mcp_gateway",
+      "label": "Request",
+      "variant": "emphasis",
+      "route": "straight"
+    },
+    {
+      "id": "gw-decrypt",
+      "from": "mcp_gateway",
+      "to": "vault_decrypt",
+      "label": "Action",
+      "variant": "emphasis",
+      "route": "straight"
+    },
+    {
+      "id": "decrypt-stores",
+      "from": "vault_decrypt",
+      "to": "vault_stores",
+      "label": "Read",
+      "variant": "default",
+      "route": "straight",
+      "labelAt": [862, 336]
+    },
+    {
+      "id": "stores-approval",
+      "from": "vault_stores",
+      "to": "approval_queue",
+      "label": "Permission",
+      "variant": "dashed",
+      "route": "straight"
+    },
+    {
+      "id": "approval-owner",
+      "from": "approval_queue",
+      "to": "owner_app",
+      "label": "Review",
+      "variant": "dashed",
+      "fromSide": "left",
+      "toSide": "right",
+      "labelDy": -12
+    },
+    {
+      "id": "owner-approval",
+      "from": "owner_app",
+      "to": "approval_queue",
+      "label": "Approve",
+      "variant": "emphasis",
+      "fromSide": "right",
+      "toSide": "left",
+      "labelDy": 15
+    },
+    {
+      "id": "decrypt-inject",
+      "from": "vault_decrypt",
+      "to": "auth_injector",
+      "label": "Fields",
+      "variant": "emphasis",
+      "route": "straight"
+    },
+    {
+      "id": "catalog-inject",
+      "from": "provider_catalog",
+      "to": "auth_injector",
+      "label": "Action format",
+      "variant": "dashed",
+      "route": "straight"
+    },
+    {
+      "id": "inject-ssrf",
+      "from": "auth_injector",
+      "to": "ssrf_guard",
+      "label": "Request",
+      "variant": "emphasis",
+      "route": "straight"
+    },
+    {
+      "id": "ssrf-admission",
+      "from": "ssrf_guard",
+      "to": "vault_decrypt",
+      "label": "Check access",
+      "variant": "security",
+      "fromSide": "top",
+      "toSide": "top",
+      "labelAt": [1066, 152]
+    },
+    {
+      "id": "ssrf-upstream",
+      "from": "ssrf_guard",
+      "to": "upstream_apis",
+      "label": "HTTPS",
+      "variant": "emphasis",
+      "fromSide": "right",
+      "toSide": "top"
+    },
+    {
+      "id": "upstream-redactor",
+      "from": "upstream_apis",
+      "to": "first_pass_redactor",
+      "label": "Result",
+      "variant": "default",
+      "fromSide": "bottom",
+      "toSide": "right"
+    },
+    {
+      "id": "redactor-scrubber",
+      "from": "first_pass_redactor",
+      "to": "response_scrubber",
+      "label": "Filtered result",
+      "variant": "emphasis",
+      "route": "straight"
+    },
+    {
+      "id": "scrubber-stores",
+      "from": "response_scrubber",
+      "to": "vault_stores",
+      "label": "Record outcome",
+      "variant": "dashed",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "scrubber-agent",
+      "from": "response_scrubber",
+      "to": "agent_client",
+      "label": "Receipt",
+      "variant": "emphasis",
+      "fromSide": "left",
+      "toSide": "bottom",
+      "labelAt": [154, 362]
+    }
   ]
 }

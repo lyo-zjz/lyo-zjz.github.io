@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.42.3
+Document version: 3.43.0
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and project-specific prose. This section has no eyebrow or tag list. On Nodus it follows Systems. On Logos it follows the live catalog link.
@@ -528,7 +528,7 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   present diagrams inline, without interactive-map buttons. The standalone
   Archify documents retain their direct URLs. To rebuild the system map, render
   the source spec with Archify against its pinned Nodus checkout, run
-  `uv run docs/operations/render-nodus-system.py <rendered-html>`, then apply
+  `uv run docs/operations/render-project-system.py nodus <rendered-html>`, then apply
   the shared diagram typography pass described above.
 - **Five Vertical Systems with Horizontal Multi-Demo Stages (`#systems`)**: Stack
   five vertical core system walkthroughs where multi-demo sections glide horizontally:
@@ -618,52 +618,35 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   (the direct motivation behind sibling project `/projects/logos/`); and no
   existing consumer vault combines zero-plaintext agent access with a unified
   relationship graph across accounts, keys, wallets, bank cards, and bills.
-- **Full-Bleed Horizontal Notion-Style Agent Access Architecture (`#architecture`)**:
-  Render the source-backed **Archify 3.3.4** Agent Access architecture
-  (`docs/operations/auvren-architecture.archify.json`, pinned to Auvren commit
-  `eba3784fcb6ca7a76d1d1479de2b26e7ea4d54b6` with 25 verified source ranges) in
-  the exact panoramic left-to-right **pure Notion Mermaid monochrome** style
-  (`viewBox="0 0 2092 774"`, `#ffffff` canvas, sharp `rx="0"` `#eeeeee / #999999`
-  vertically centered nodes, bare top-centered Worker titles, and authentic
-  Apple iOS superellipse squircle icon on `Auvren`). Present the dual-worker
-  privilege separation (`Worker 1 · Decrypt Worker` holding KEK/D1/R2 custody
-  with zero third-party API egress vs `Worker 2 · Inject Worker` reachable only
-  over private Service Binding RPC with zero public routes and zero vault
-  access, executing `1,499` pre-configured providers / `16,921` actions across
-  `1,518` fingerprinted lazy ES modules with `AsyncLocalStorage` isolation, DoH
-  public-IP SSRF checks, and double-boundary secret scrubbing). Expand the baked
-  SVG (`/project-homepage/project-auvren-arch.svg`) full-bleed across `100vw`
-  with zero outer container card (clickable for full-screen lightbox zoom with
-  `Close` button and no boxed expand icon), alongside the matching interactive
-  Archify HTML viewer at `/project-homepage/auvren/system-architecture.html`
-  (`?theme=light`, strict two-script SHA-256 CSP, hydrated via
-  `docs/operations/auvren-system-architecture.sha256`).
-- **Four Systems Walkthrough (`#systems`) Using the 3 Existing Demo Assets**:
-  1. **Part 01 — Agent Access Live Flow (`#part-access`)**: Split showcase pairing
-     the looping iPhone recording (`/project-homepage/auvren/demo-agent-access.mp4`
-     + `.webp`) of an agent request triggering an iOS confirmation sheet and
-     fresh Face ID approval alongside key Agent Access invariants (`4 MCP Tools`,
-     `15-min Non-Sliding Window`, `Per-Op Vault Gate`, `Idempotent opID`,
-     `2× Secret Scrubbing`).
-  2. **Part 02 — Unified Credential Graph (`#part-graph`)**: Interactive
-     5-entity graph explorer (`Logins`, `Keys`, `Wallet`, `Cards`, `Recurrings`)
-     documenting the real encrypted relationship edges (`linked_account`,
-     `connected_account` with Logos artwork inheritance and Agent Access email
-     binding, `connected_card`, and cycle-checked acyclic SSO auth chains).
-  3. **Part 03 — Native SwiftUI & Logos Visual Unity (`#part-ui`)**: Two-phone
-     gallery featuring the remaining two demo captures
-     (`/project-homepage/auvren/ui-logins.webp` with standardized Logos vectors
-     and inline TOTP capsules, and `/project-homepage/auvren/ui-chexy.webp` with
-     artwork-matched vivid-diffusion native iOS 27 detail chrome), paired with
-     calm native design principles ("it is just a credential manager").
-  4. **Expenditure Tracker (`#part-spending`)**. Open with the complete radial
-     tree of 12 categories and 41 classes. Pressing a branch focuses it; Back
-     restores the overview. Below the tree, “Sample amounts · $” introduces the
-     expenditure doughnut and seven-class dining pie in workbook colors. The
-     two charts sit side by side on desktop and stack in that order on phones.
-     The dining pie diameter is 61.8% of the expenditure ring’s outer diameter
-     at both sizes, with full-size labels anchored to the smaller pie.
-     Coffee and Beverage contribute to Food only.
+- **Agent Access architecture**. The full-width, horizontally scrollable drawing
+  and the standalone viewer present the same public model. An agent requests an
+  action, the owner authorizes access, the Decrypt Worker releases approved
+  fields, and the Inject Worker authenticates the provider request. Both workers
+  filter the result before the agent receives a receipt. Use **1,500 providers**
+  and **17,000 actions** consistently on the homepage, directory and detail page.
+  Render the public spec `docs/operations/auvren-architecture.archify.json` with Archify,
+  then run `uv run docs/operations/render-project-system.py auvren <rendered-html>`
+  and `uv run docs/operations/style-project-diagrams.py auvren`.
+  Public labels describe responsibilities, not deployment vendors, database products,
+  internal settings, source paths or protocol versions. Render short labels in
+  embedded OpenAI Sans at natural width. The 15-unit edge labels follow the same
+  scale on both axes. Use a 112rem desktop reading width and the shared mobile
+  width adjustment. Allow room for the return path and size
+  white label masks to the text. The interactive viewer lives at
+  `/project-homepage/auvren/system-architecture.html`, with a release digest in
+  `docs/operations/auvren-system-architecture.sha256`.
+- **Systems**.
+  1. Agent Access in Practice pairs the approval recording with MCP tools,
+     a limited approval window, confirmation for protected credentials, fresh
+     database admission, and an operation receipt.
+  2. The credential graph uses the five ordinary record names. Selecting a
+     record type explains its relationships in plain language.
+  3. User Interface presents the login list and login detail captures.
+  4. Expenditure Tracker opens with one large radial Category & Class chart
+     showing all 12 categories and 41 classes. It is a static graphic. A fine
+     pointer can hover to enlarge an individual node. The sample expenditure
+     doughnut and dining pie follow in their original workbook colors. Their
+     diameter ratio is 1 to 0.618; Coffee and Beverage contribute to Food only.
 - **My Philosophy (`#philosophy`)** closes the page with the author’s reasons for
   building Auvren: everyday credential and expense management, automating manual
   bookkeeping, access for authorized agents, and the value of a useful tool even

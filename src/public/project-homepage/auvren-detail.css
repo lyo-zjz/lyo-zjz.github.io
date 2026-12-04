@@ -266,16 +266,14 @@ html:has(.auvren-page) {
   color: var(--muted);
 }
 .auvren-section-desc a,
-.auvren-bullets a,
-.auvren-sys-card a {
+.auvren-bullets a {
   color: var(--ink);
   text-decoration: underline;
   text-decoration-color: rgba(22, 22, 22, 0.3);
   text-underline-offset: 0.18em;
 }
 .auvren-section-desc a:hover,
-.auvren-bullets a:hover,
-.auvren-sys-card a:hover {
+.auvren-bullets a:hover {
   text-decoration-color: var(--ink);
 }
 .auvren-section-header {
@@ -342,6 +340,9 @@ html:has(.auvren-page) {
 }
 
 /* Full-Bleed Agent Access Architecture (#architecture) */
+.auvren-arch-section [data-diagram-track] {
+  --diagram-reading-width: calc(112rem - 2 * var(--diagram-mobile-inset));
+}
 .auvren-arch-footnotes {
   margin-top: 2.25rem;
   padding-top: 1.75rem;
@@ -415,149 +416,32 @@ html:has(.auvren-page) {
   max-width: 20rem;
 }
 
-/* Part 02: Interactive 5-Entity Credential Graph Explorer */
-.graph-shell {
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
-}
-.graph-visual-strip {
-  width: 100%;
-  overflow-x: auto;
-  scrollbar-width: none;
-  padding-block: 0.5rem;
-}
-.graph-visual-strip::-webkit-scrollbar { display: none; }
-.graph-visual-strip svg {
-  display: block;
-  width: 100%;
-  min-width: 48rem;
-  height: auto;
-  font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-}
-.graph-visual-strip [data-graph-svg-node] {
-  cursor: pointer;
-}
-.graph-visual-strip [data-graph-svg-node].is-selected rect {
-  stroke: #161616;
-  stroke-width: 1.6px;
-}
-
-.graph-tabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-.graph-tab {
-  appearance: none;
-  border: 1px solid var(--hairline-strong);
-  background: #ffffff;
-  color: var(--ink);
-  font: 500 0.88rem/1.2 "OpenAI Sans", sans-serif;
-  padding: 0.52rem 1rem;
-  border-radius: 999px;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  cursor: pointer;
-  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
-}
-.graph-tab:hover { border-color: var(--ink); }
-.graph-tab.is-active { background: #161616; color: #ffffff; border-color: #161616; }
-.graph-tab-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--auvren-green);
-}
-
-.graph-panel {
-  padding: clamp(1.35rem, 2.8vw, 2rem);
-  border-radius: 1.125rem;
-  background: var(--surface-tint);
-  border: 1px solid var(--hairline);
-  display: flex;
-  flex-direction: column;
-  gap: 1.15rem;
-}
-.graph-panel[hidden] { display: none; }
-.graph-panel-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 1rem 2rem;
-  padding-bottom: 1rem;
-  border-bottom: 1px solid var(--hairline);
-}
-.graph-panel-badge {
-  display: inline-block;
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.74rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
-  color: var(--auvren-green);
-  margin-bottom: 0.25rem;
-}
-.graph-panel-head h3 {
-  margin: 0;
-  font-size: 1.45rem;
-  font-weight: 600;
-  letter-spacing: -0.025em;
-}
-.graph-panel-meta {
-  display: flex;
-  flex-direction: column;
-  gap: 0.3rem;
-  font-size: 0.83rem;
-  color: var(--muted);
-}
-.graph-panel-meta strong { color: var(--ink); font-weight: 600; margin-right: 0.35rem; }
-.graph-panel-summary {
-  margin: 0;
-  font-size: 0.98rem;
-  line-height: 1.56;
-  color: #2b2b29;
-  max-width: 56rem;
-}
-.graph-edge-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
+/* Part 02: Credential relationships */
+.graph-scroll { overflow-x: auto; scrollbar-width: none; }
+.graph-map { position: relative; min-width: 52rem; height: 7.5rem; }
+.graph-map svg { display: block; width: 100%; height: 100%; }
+.graph-map path { fill: none; stroke: var(--subtle); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+.graph-nodes {
+  position: absolute;
+  inset: 3.125rem 0 auto;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(16.5rem, 1fr));
-  gap: 0.9rem;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  justify-items: center;
 }
-.graph-edge-item {
-  padding: 0.95rem 1.05rem;
-  border-radius: 0.875rem;
-  background: #ffffff;
-  border: 1px solid var(--hairline);
-  display: flex;
-  flex-direction: column;
-  gap: 0.45rem;
+.graph-nodes button {
+  min-height: 2.5rem;
+  padding-inline: .8rem;
+  background: var(--surface);
+  border: 1px solid var(--hairline-strong);
+  font: inherit;
+  color: var(--ink);
+  cursor: pointer;
 }
-.graph-edge-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.35rem 0.65rem;
-}
-.graph-edge-dir {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.72rem;
-  color: var(--subtle);
-}
-.graph-edge-item p {
-  margin: 0;
-  font-size: 0.86rem;
-  line-height: 1.5;
-  color: var(--muted);
-}
+.graph-nodes button[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
+.graph-nodes button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+#auvren-graph-explorer p { margin: 1rem 0 0; max-width: 60ch; line-height: 1.55; color: var(--muted); }
 
-/* Part 03: Two-Phone Native Craft Pair + 2x2 Design Highlights */
+/* Part 03: User Interface */
 .auvren-demo-pair {
   width: 100%;
   box-sizing: border-box;
@@ -600,33 +484,6 @@ html:has(.auvren-page) {
 }
 .auvren-tile-meta p { margin: 0; font-size: 0.9rem; line-height: 1.52; color: var(--muted); }
 
-.auvren-sys-grid {
-  margin-top: clamp(2.5rem, 5vw, 3.5rem);
-  padding-top: clamp(2rem, 4vw, 2.5rem);
-  border-top: 1px solid var(--hairline);
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2rem 2.5rem;
-}
-.auvren-sys-index {
-  display: inline-block;
-  margin-bottom: 0.45rem;
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.76rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
-  color: var(--subtle);
-}
-.auvren-sys-card h3 {
-  margin: 0 0 0.45rem;
-  font-size: 1.075rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  color: var(--ink);
-}
-.auvren-sys-card p { margin: 0; font-size: 0.93rem; line-height: 1.56; color: var(--muted); }
-
 /* Expenditure Tracker */
 .ex-heading { margin-bottom: 2rem; }
 .ex-report {
@@ -639,15 +496,16 @@ html:has(.auvren-page) {
 .ex-amount figcaption { display: grid; gap: .35rem; }
 .ex-amount figcaption span { font-variant-numeric: tabular-nums; color: #555; font-size: .9rem; }
 .ex-amount svg { display: block; width: 100%; font: 9px "Helvetica Neue",Arial,sans-serif; }
-.ex-taxonomy { width: min(100%,46rem); margin: 0 auto clamp(2rem,4vw,4rem); }
-.ex-tree-heading { display: flex; justify-content: space-between; align-items: center; gap: .75rem; }
-.ex-tree-heading h3 { font-size: 1.1rem; margin: 0; }
-.ex-back { font: inherit; color: inherit; background: none; border: 0; text-decoration: underline; cursor: pointer; }
-.ex-tree { display: block; width: 100%; margin: auto; }
-.ex-tree:not([data-ex-group="all"]) { max-width: 30rem; }
-.ex-tree[hidden] { display: none; }
-.ex-tree [role="button"] { cursor: pointer; }
-.ex-tree [role="button"]:focus-visible { outline: 2px solid currentColor; }
+.ex-taxonomy { width: min(100%, 90rem); margin: 0 auto clamp(2rem,4vw,4rem); }
+.ex-taxonomy h3 { font-size: 1.1rem; margin: 0; }
+.ex-tree { display: block; width: 100%; height: auto; }
+@media (hover: hover) and (pointer: fine) {
+  .ex-node circle { transform-box: fill-box; transform-origin: center; }
+  .ex-node:hover circle { transform: scale(1.5); }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .ex-node circle { transition: transform 150ms ease-out; }
+}
 @media (max-width: 52rem) { .ex-charts { grid-template-columns: minmax(0,1fr); } }
 
 /* Footer */
@@ -666,9 +524,6 @@ html:has(.auvren-page) {
   .auvren-split-demo,
   .auvren-demo-pair { grid-template-columns: 1fr; gap: 1.75rem; }
   .auvren-spec-list > div { grid-template-columns: 1fr; gap: 0.15rem; }
-}
-@media (max-width: 640px) {
-  .auvren-sys-grid { grid-template-columns: 1fr; gap: 1.5rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   .auvren-btn { transition: none; }

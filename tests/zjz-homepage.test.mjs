@@ -575,11 +575,12 @@ test('Auvren detail serves full-bleed Agent Access dual-worker architecture, 3 d
   assert.match(html, new RegExp(`/project-homepage/auvren-detail\\.mjs\\?ui=${revision}`));
   assert.match(html, /<nav class="top-bar" aria-label="Sections">/);
   assert.ok(html.includes('class="auvren-hero-icon"'), 'hero includes Auvren app icon PNG');
-  assert.ok(html.includes('1,499'), 'documents 1,499 pre-configured providers');
+  assert.match(html, /1,500 providers and 17,000 actions/);
+  assert.match(html, /Limited Window[\s\S]*Fresh Database Admission/);
   assert.ok(html.includes('Decrypt Worker') && html.includes('Inject Worker'), 'documents dual-worker Decrypt & Inject separation');
   assert.ok(html.includes('id="auvren-graph-explorer"'), 'includes interactive 5-entity credential graph explorer');
   const report = html.slice(html.indexOf('<div class="ex-report"'), html.indexOf('id="philosophy"'));
-  assert.match(report, /^<div class="ex-report" id="ex-report">\s*<section class="ex-taxonomy"[\s\S]*?data-ex-group="all"[\s\S]*?<\/section>\s*<p class="ex-sample">[\s\S]*?data-ex-chart="doughnut"[\s\S]*?data-ex-chart="pie"/);
+  assert.match(report, /^<div class="ex-report" id="ex-report">\s*<section class="ex-taxonomy"[\s\S]*?class="ex-tree"[\s\S]*?<\/section>\s*<p class="ex-sample">[\s\S]*?data-ex-chart="doughnut"[\s\S]*?data-ex-chart="pie"/);
   assert.doesNotMatch(html, /Open Expenditure Tracker|All categories|ex-sheet|ex-open|ex-category|\bCNY\b/);
   assert.doesNotMatch(report, /<table\b|<select\b/);
   assert.match(report, /data-ex-chart="doughnut"[\s\S]*?Expenditure<\/strong><span>\$3,454\.00/);
@@ -589,13 +590,18 @@ test('Auvren detail serves full-bleed Agent Access dual-worker architecture, 3 d
     .map(match => Number(match[1]));
   assert.equal(radii.length, 2);
   assert.ok(Math.abs(radii[1] / radii[0] - 0.618) < 1e-6, 'Dining diameter relative to Expenditure');
-  const overview = report.match(/data-ex-group="all"[\s\S]*?<\/svg>/)[0];
+  const overview = report.match(/class="ex-tree"[\s\S]*?<\/svg>/)[0];
   assert.equal((overview.match(/data-ex-branch=/g) || []).length, 12);
   assert.equal((overview.match(/data-ex-class=/g) || []).length, 41);
-  const food = report.match(/data-ex-group="Food"[\s\S]*?<\/svg>/)[0];
-  assert.equal((food.match(/data-ex-class=/g) || []).length, 9);
-  assert.match(food, /data-ex-class="Coffee"/);
-  assert.match(food, /data-ex-class="Beverage"/);
+  assert.equal((report.match(/class="ex-tree"/g) || []).length, 1);
+  assert.doesNotMatch(overview, /role="button"|tabindex|<button|<a /);
+  assert.doesNotMatch(report, /ex-back|data-ex-group/);
+  assert.match(overview, /data-ex-class="Coffee"/);
+  assert.match(overview, /data-ex-class="Beverage"/);
+  const ui = html.match(/id="part-ui"[\s\S]*?<\/section>/)[0];
+  assert.match(ui, />User Interface<\/h2>/);
+  assert.equal((ui.match(/<img /g) || []).length, 2);
+  assert.doesNotMatch(ui, /auvren-sys-card|Brand Unity|Read-Only Assets/);
   assert.match(overview, /data-ex-class="Mortgage"/);
   assert.match(html, /#52D6FC/);
   assert.match(html, /#FFF056/);
@@ -620,6 +626,11 @@ test('Auvren detail serves full-bleed Agent Access dual-worker architecture, 3 d
   const systemViewerHtml = await systemViewer.text();
   assert.equal(systemViewerHtml, source.get(auvrenSystemMapPath).body.toString());
   assert.match(systemViewerHtml, /data-theme="light"/, 'interactive Auvren architecture defaults to light theme');
+  for (const surface of [html, archSvg, systemViewerHtml]) {
+    assert.doesNotMatch(surface, /OpenConnector|Cloudflare|1,499|16,921|1,518|first-primary|15[- ]min|2026-07-28|modules\/backend|SSO DAG/i);
+    assert.match(surface, /1,500 providers/i);
+    assert.match(surface, /17,000 actions/i);
+  }
   const systemScriptHashes = [...systemViewerHtml.matchAll(/<script>([\s\S]*?)<\/script>/g)]
     .map(([, body]) => "'sha256-" + createHash('sha256').update(body).digest('base64') + "'");
   assert.equal(systemScriptHashes.length, 2);

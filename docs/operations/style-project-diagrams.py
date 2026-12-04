@@ -7,6 +7,7 @@ import hashlib
 import html
 import io
 import re
+import argparse
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
@@ -82,10 +83,16 @@ def update(path, value):
         path.write_text(value)
 
 
-for path in sorted(public.glob('project-*.svg')) + [public/'nodus/app-architecture.svg']:
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('project', choices=['all', 'auvren'], nargs='?', default='all')
+project = parser.parse_args().project
+svgs = [public/'project-auvren-arch.svg'] if project == 'auvren' else [*sorted(public.glob('project-*.svg')), public/'nodus/app-architecture.svg']
+viewers = [public/'auvren/system-architecture.html'] if project == 'auvren' else [public/'nodus/app-architecture.html', *public.glob('*/system-architecture.html')]
+
+for path in svgs:
     update(path, style_chart(path.read_text()))
 
-for path in [public/'nodus/app-architecture.html', *public.glob('*/system-architecture.html')]:
+for path in viewers:
     source = path.read_text()
     chart = re.search(r'<svg viewBox="[^"]+" role="img" lang="en" aria-labelledby="archify-diagram-title[^>]*>[\s\S]*?</svg>', source)
     if not chart:
@@ -94,6 +101,8 @@ for path in [public/'nodus/app-architecture.html', *public.glob('*/system-archit
 
 for stem, root in [('nodus-system', here.parents[1]), ('nodus-app', public/'nodus'),
                    ('logos-system', public/'logos'), ('auvren-system', public/'auvren')]:
+    if project != 'all' and stem != project+'-system':
+        continue
     manifest = here/(stem+'-architecture.sha256')
     files = [line.split('  ',1)[1] for line in manifest.read_text().splitlines()]
     update(manifest, ''.join(hashlib.sha256((root/name).read_bytes()).hexdigest()+'  '+name+'\n' for name in files))

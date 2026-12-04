@@ -15,69 +15,12 @@ export const auvrenMediaPaths = [
   '/project-homepage/auvren/ui-chexy.webp',
 ];
 
-const GRAPH_ENTITIES = [
-  {
-    id: 'login',
-    name: 'Logins',
-    badge: 'Primary Identity · Icon Owner',
-    summary: 'Root identity nodes storing usernames, passwords, passkeys, inline TOTP authenticators, and SSO chains—owning the canonical Logos brand artwork inherited across connected assets.',
-    encryption: 'AES-256-GCM · AAD entity=record · kind=login',
-    agentAccess: 'Eligible (http-basic & reviewed OpenConnector Login)',
-    edges: [
-      { rel: 'linked_account', direction: 'Login ↔ Login', detail: 'Symmetric canonicalized association linking related personal or service accounts.' },
-      { rel: 'ssoLoginID', direction: 'Login → Login (DAG)', detail: 'Acyclic SSO, Email SSO, and SMS SSO dependency chain with DFS cycle rejection and transitive account-name resolution.' },
-      { rel: 'connected_account', direction: 'Keys · Wallet · Cards · Recurrings → Login', detail: 'Incoming 1-to-many links inheriting canonical Logos brand artwork and binding linked email fields for Agent Access.' },
-    ],
-  },
-  {
-    id: 'key',
-    name: 'API Keys',
-    badge: 'Agent Access Core · 1,499 Providers',
-    summary: 'Structured developer credentials with a primary secret, up to 100 stable-UUID custom fields (public text or secret), lifecycle status, and expiry metadata.',
-    encryption: 'AES-256-GCM · Per-field reference binding',
-    agentAccess: 'Eligible (1,499 OpenConnector providers · Cloudflare · Custom API Key)',
-    edges: [
-      { rel: 'connected_account', direction: 'Key → Login (0..1)', detail: 'Binds the owning account so Inject Worker can automatically supply linked account headers (e.g. account email) without exposing secrets.' },
-      { rel: 'vault_policy', direction: 'Key → Approval Gate', detail: 'Ordinary keys open a pinned 15-minute window after Face ID; Vault-protected keys require fresh biometric confirmation on every operation.' },
-      { rel: 'provider_catalog', direction: 'Key → 1,518 Lazy ES Modules', detail: 'Maps stable field references directly into pre-configured request header, query, or signature formats inside Inject Worker.' },
-    ],
-  },
-  {
-    id: 'wallet',
-    name: 'Digital Wallets',
-    badge: '15 Mainnets · Watch-Only',
-    summary: 'Read-only public watch addresses spanning 7 EVM chains (Ethereum, Base, Polygon, BSC, Arbitrum, Optimism, Avalanche) plus Bitcoin, Solana, Sui, TRON, XRP, TON, Cardano, and Dogecoin.',
-    encryption: 'AES-256-GCM · Zero signing keys stored',
-    agentAccess: 'Excluded by design (no signing or transfer authority)',
-    edges: [
-      { rel: 'connected_account', direction: 'Wallet → Login (0..1)', detail: 'Links each on-chain watch address back to its exchange, custodian, or identity account for unified asset context.' },
-      { rel: 'chain_balance', direction: 'Wallet → Public RPC', detail: 'Live native and token balance reads across 15 mainnets without ever exposing private seed phrases or signing keys.' },
-    ],
-  },
-  {
-    id: 'card',
-    name: 'Bank Cards',
-    badge: 'Encrypted Payment Instrument',
-    summary: 'Credit, debit, prepaid, and virtual cards storing encrypted PAN, CVV, PIN, issuer, network, credit limit, currency, and billing statement dates.',
-    encryption: 'AES-256-GCM · Result body always forced null',
-    agentAccess: 'Metadata discovery only (strict no-exfiltration guard)',
-    edges: [
-      { rel: 'connected_account', direction: 'Card → Login (0..1)', detail: 'Connects each card to its issuing bank login while inheriting clean brand identity artwork.' },
-      { rel: 'connected_card', direction: 'Recurrings → Card (incoming)', detail: 'Reveals every subscription and recurring bill charging this card—making card replacement and cash-flow audits instant.' },
-    ],
-  },
-  {
-    id: 'recurring',
-    name: 'Subscriptions & Bills',
-    badge: 'Cash-Flow Schedule · Dual Edges',
-    summary: 'Subscriptions, rent, loans, utilities, and insurance with billing cycles, anchor dates, auto-renew flags, trial tracking, and local renewal reminders.',
-    encryption: 'AES-256-GCM · Exact per-currency display',
-    agentAccess: 'Excluded from agent execution',
-    edges: [
-      { rel: 'connected_account', direction: 'Recurring → Login (0..1)', detail: 'Links each subscription or bill directly to the account where billing and cancellation are managed.' },
-      { rel: 'connected_card', direction: 'Recurring → Card (0..1)', detail: 'Links directly to the active paying bank card, completing the Account ↔ Subscription ↔ Card triangle.' },
-    ],
-  },
+const recordTypes = [
+  ['Logins', 'A login connects the credentials, wallets, cards, and bills that belong to an account. Accounts can also share a sign-in.'],
+  ['API Keys', 'A key can link to its account. An agent can use it for an approved provider action without seeing the key.'],
+  ['Digital Wallets', 'A wallet links a public address to an account so you can check its balance. Signing keys stay outside Auvren.'],
+  ['Bank Cards', 'A card links to its issuing account and shows which subscriptions and bills it pays.'],
+  ['Subscriptions & Bills', 'A recurring payment links the account where you manage it to the card that pays for it.'],
 ];
 
 function esc(value) {
@@ -90,92 +33,22 @@ function esc(value) {
 }
 
 function renderGraphExplorer() {
-  const tabs = GRAPH_ENTITIES.map((ent, idx) =>
-    `<button type="button" class="graph-tab${idx === 0 ? ' is-active' : ''}" data-graph-tab="${ent.id}" aria-pressed="${idx === 0 ? 'true' : 'false'}">
-      <span class="graph-tab-dot"></span>
-      <span>${esc(ent.name)}</span>
-    </button>`
-  ).join('\n');
-
-  const panels = GRAPH_ENTITIES.map((ent, idx) => {
-    const edgeItems = ent.edges.map((edge) =>
-      `<li class="graph-edge-item">
-        <div class="graph-edge-head">
-          <code>${esc(edge.rel)}</code>
-          <span class="graph-edge-dir">${esc(edge.direction)}</span>
-        </div>
-        <p>${esc(edge.detail)}</p>
-      </li>`
-    ).join('\n');
-
-    return `<div class="graph-panel${idx === 0 ? ' is-active' : ''}" data-graph-panel="${ent.id}"${idx === 0 ? '' : ' hidden'}>
-      <div class="graph-panel-head">
-        <div>
-          <span class="graph-panel-badge">${esc(ent.badge)}</span>
-          <h3>${esc(ent.name)}</h3>
-        </div>
-        <div class="graph-panel-meta">
-          <span><strong>Storage</strong> ${esc(ent.encryption)}</span>
-          <span><strong>Agent Access</strong> ${esc(ent.agentAccess)}</span>
-        </div>
+  const nodes = recordTypes.map(([name], index) =>
+    `<button type="button" aria-controls="record-description-${index}" aria-pressed="${index === 0}">${esc(name)}</button>`
+  ).join('');
+  const descriptions = recordTypes.map(([, description], index) =>
+    `<p id="record-description-${index}"${index ? ' hidden' : ''}>${esc(description)}</p>`
+  ).join('');
+  return `<div id="auvren-graph-explorer">
+    <div class="graph-scroll">
+      <div class="graph-map" role="group" aria-label="Credential relationships">
+        <svg viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path d="M100 60 V38 H300 V60 M100 38 V25 H500 V60 M100 25 V12 H700 V60 M100 12 V1 H900 V60 M700 87 V108 H900 V87"/>
+        </svg>
+        <div class="graph-nodes">${nodes}</div>
       </div>
-      <p class="graph-panel-summary">${esc(ent.summary)}</p>
-      <ul class="graph-edge-list">
-        ${edgeItems}
-      </ul>
-    </div>`;
-  }).join('\n');
-
-  return `<div class="graph-shell" id="auvren-graph-explorer">
-    <div class="graph-visual-strip" aria-hidden="true">
-      <svg viewBox="0 0 1140 196" width="1140" height="196" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <!-- Edges connecting the 5 entity nodes into a crisp personal credential graph -->
-        <path d="M172 96 H274" stroke="#666666" stroke-width="1.2"/>
-        <path d="M116 62 V24 H570 V62" stroke="#888888" stroke-width="1" stroke-dasharray="4 3"/>
-        <path d="M84 130 V152 H804 V130" stroke="#888888" stroke-width="1" stroke-dasharray="4 3"/>
-        <path d="M140 130 V180 H1038 V130" stroke="#888888" stroke-width="1" stroke-dasharray="4 3"/>
-        <path d="M880 96 H962" stroke="#444444" stroke-width="1.3"/>
-        <!-- White-backed edge labels with zero overlap -->
-        <rect x="272" y="13" width="224" height="20" fill="#FFFFFF"/>
-        <text x="384" y="27" text-anchor="middle" font-size="11" fill="#444444">connected_account · Artwork &amp; Identity</text>
-        <text x="223" y="88" text-anchor="middle" font-size="10.5" fill="#444444">account</text>
-        <text x="921" y="88" text-anchor="middle" font-size="10.5" fill="#333333">card</text>
-        <rect x="378" y="142" width="144" height="18" fill="#FFFFFF"/>
-        <text x="450" y="155" text-anchor="middle" font-size="10.5" fill="#555555">connected_account (Card)</text>
-        <rect x="504" y="170" width="204" height="18" fill="#FFFFFF"/>
-        <text x="606" y="183" text-anchor="middle" font-size="10.5" fill="#555555">connected_account (Subscription / Bill)</text>
-        <!-- 5 Sharp Notion-aligned Entity Boxes -->
-        <g data-graph-svg-node="login">
-          <rect x="20" y="62" width="152" height="68" rx="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-          <text x="96" y="92" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Logins</text>
-          <text x="96" y="110" text-anchor="middle" font-size="11" fill="#444444">SSO DAG · Artwork</text>
-        </g>
-        <g data-graph-svg-node="key">
-          <rect x="274" y="62" width="152" height="68" rx="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-          <text x="350" y="92" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">API Keys</text>
-          <text x="350" y="110" text-anchor="middle" font-size="11" fill="#444444">1,499 Providers</text>
-        </g>
-        <g data-graph-svg-node="wallet">
-          <rect x="494" y="62" width="152" height="68" rx="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-          <text x="570" y="92" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Wallets</text>
-          <text x="570" y="110" text-anchor="middle" font-size="11" fill="#444444">15 Chains · Watch</text>
-        </g>
-        <g data-graph-svg-node="card">
-          <rect x="728" y="62" width="152" height="68" rx="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-          <text x="804" y="92" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Cards</text>
-          <text x="804" y="110" text-anchor="middle" font-size="11" fill="#444444">Bank Cards</text>
-        </g>
-        <g data-graph-svg-node="recurring">
-          <rect x="962" y="62" width="152" height="68" rx="0" fill="#EEEEEE" stroke="#999999" stroke-width="1"/>
-          <text x="1038" y="92" text-anchor="middle" font-size="14" font-weight="600" fill="#000000">Recurrings</text>
-          <text x="1038" y="110" text-anchor="middle" font-size="11" fill="#444444">Bills &amp; Subs</text>
-        </g>
-      </svg>
     </div>
-    <div class="graph-tabs" role="tablist" aria-label="Inspect credential graph entity types">
-      ${tabs}
-    </div>
-    ${panels}
+    ${descriptions}
   </div>`;
 }
 
@@ -216,7 +89,7 @@ export function renderAuvrenDetail(project) {
           <img class="auvren-hero-icon" src="/project-homepage/auvren/app-icon.png" alt="Auvren app icon" width="512" height="512" decoding="async">
           <h1 id="project-name">${esc(project.name)}</h1>
         </div>
-        <p class="auvren-hero-lead">A native personal credential vault and zero-exposure agent access layer—linking logins, API keys, digital wallets, bank cards, and recurring bills into one encrypted graph, mediated for AI agents by dual-worker Decrypt &amp; Inject isolation across 1,499 pre-configured API providers.</p>
+        <p class="auvren-hero-lead">A personal vault for credentials and everyday spending. Give an agent permission to use a saved credential for a specific action. The secret stays out of the conversation.</p>
 
         <div class="auvren-hero-actions">
           <a class="auvren-btn auvren-btn-primary" href="#architecture">Inspect architecture <span aria-hidden="true">↓</span></a>
@@ -238,7 +111,7 @@ export function renderAuvrenDetail(project) {
               <li><strong>Dated UI and broken brand favicons.</strong> Existing consumer vaults lag behind native platform craft and render blurry, stale, mismatched icons—the exact frustration that led me to build <a href="/projects/logos/">Logos</a> as a unified vector brand system.</li>
               <li><strong>Unready for the agentic era—and blind to relationships.</strong> Consumer vaults offer unsafe or clunky agent integration, and no app connects <code>accounts</code>, <code>keys</code>, <code>wallets</code>, <code>cards</code>, and <code>bills</code> into a coherent personal graph.</li>
             </ul>
-            <p class="auvren-thesis"><strong>It is just a credential manager—it shouldn’t be flashy, noisy, or blind to how your accounts connect.</strong> So I built Auvren from first principles: calm native SwiftUI on the surface, an encrypted relationship graph inside, and dual-worker zero-plaintext agent access underneath.</p>
+            <p class="auvren-thesis"><strong>It is just a credential manager—it shouldn’t be flashy, noisy, or blind to how your accounts connect.</strong> I built Auvren to connect those records and let me decide when an agent can use them.</p>
           </div>
         </div>
       </div>
@@ -249,29 +122,29 @@ export function renderAuvrenDetail(project) {
         <div class="auvren-section-header">
           <div>
             <p class="auvren-eyebrow">02 · Agent Access Architecture</p>
-            <h2 id="arch-title" class="auvren-section-title">Dual-worker Decrypt &amp; Inject isolation across 1,499 pre-configured API providers</h2>
+            <h2 id="arch-title" class="auvren-section-title">How an agent uses a credential</h2>
           </div>
         </div>
       </div>
 
       ${projectFlowchart({
         title: 'Auvren system architecture', src: auvrenSystemArchDiagram, width: 2092, height: 774,
-        alt: 'Auvren Agent Access Architecture: AI Agent MCP Client sends reference-only requests to Worker 1 Decrypt Worker (API &amp; MCP Gateway, Vault Decrypt &amp; Admission, Response Scrubber &amp; Audit, Approval &amp; Push Queue, Encrypted Vault &amp; Stores) which triggers Face ID confirmation on the Auvren app and calls Worker 2 Inject Worker over private Service Binding RPC (Auth &amp; Header Injector, 1,499-provider / 16,921-action Provider &amp; Header Catalog across 1,518 lazy ES modules, Egress &amp; SSRF Guard, and First-Pass Redactor) before dispatching HTTPS to Upstream APIs and returning a double-scrubbed receipt.',
+        alt: 'An agent asks for an action. The owner approves it, the Decrypt Worker releases the required fields, and the Inject Worker authenticates the request to the provider. The agent receives a receipt with sensitive data removed.',
       })}
 
       <div class="auvren-container">
         <div class="auvren-arch-footnotes">
           <div>
-            <strong>Dual-Worker Privilege Separation</strong>
-            <p><code>Decrypt Worker</code> owns owner KEK/D1/R2 custody and never makes third-party API calls; <code>Inject Worker</code> has zero public routes and zero vault bindings, receiving only referenced fields over private Service Binding RPC.</p>
+            <strong>Decrypt Worker</strong>
+            <p>Checks the owner’s approval and unlocks only the fields the action needs.</p>
           </div>
           <div>
-            <strong>1,499 Pre-Configured API Providers</strong>
-            <p><code>1,518</code> build-fingerprinted lazy ES modules cover <code>1,499</code> providers and <code>16,921</code> actions with <code>AsyncLocalStorage</code> per-operation isolation, pre-dispatch DoH public-IP SSRF checks, and strict <code>3xx</code> redirect denial.</p>
+            <strong>Inject Worker</strong>
+            <p>Uses those fields to authenticate the request to the approved provider. The catalog covers 1,500 providers and 17,000 actions.</p>
           </div>
           <div>
-            <strong>Biometric Gates &amp; 2× Secret Scrubbing</strong>
-            <p>Fresh Face ID opens a pinned 15-minute access window (or per-operation Vault gate). Responses default to receipt-only and pass through two independent redaction passes—inside Inject and again inside Decrypt.</p>
+            <strong>What the agent sees</strong>
+            <p>The agent receives a receipt. Both workers filter sensitive values before returning a result.</p>
           </div>
         </div>
       </div>
@@ -284,13 +157,13 @@ export function renderAuvrenDetail(project) {
           <div class="auvren-split-demo">
             <div class="auvren-split-copy">
               <p class="auvren-eyebrow">01 · Agent Access in Practice</p>
-              <h2 id="part-1-title" class="auvren-section-title">Approve an agent in one glance—without ever handing it a secret</h2>
+              <h2 id="part-1-title" class="auvren-section-title">Approve an agent’s request</h2>
               <dl class="auvren-spec-list">
-                <div><dt>Four MCP Tools</dt><dd><code>discover</code> · <code>catalog</code> · <code>execute</code> · <code>operation</code> — strictly reference-only</dd></div>
-                <div><dt>Pinned 15-Min Window</dt><dd>Non-sliding window bound to grant, record revision, policy, and auth hash</dd></div>
-                <div><dt>Per-Op Vault Gate</dt><dd>Protected credentials never open a window—fresh Face ID per call</dd></div>
-                <div><dt>Pre-Dispatch Primary</dt><dd>Fresh D1 <code>first-primary</code> admission check before every outbound fetch</dd></div>
-                <div><dt>At-Most-Once Safety</dt><dd>Idempotent <code>operationID</code> + durable <code>unknown</code> state prevents blind replay</dd></div>
+                <div><dt>MCP Tools</dt><dd>Find a credential, browse actions, send a request, and check its result.</dd></div>
+                <div><dt>Limited Window</dt><dd>Face ID can approve a credential for a limited time.</dd></div>
+                <div><dt>Protected Credentials</dt><dd>Each use needs a new approval.</dd></div>
+                <div><dt>Fresh Database Admission</dt><dd>Before sending a request, Auvren checks that permission still holds.</dd></div>
+                <div><dt>Operation Receipt</dt><dd>Check the outcome without repeating the action.</dd></div>
               </dl>
             </div>
             <div class="auvren-split-media">
@@ -307,8 +180,8 @@ export function renderAuvrenDetail(project) {
         <div class="auvren-container">
           <div class="auvren-section-header">
             <div>
-              <p class="auvren-eyebrow">02 · Unified Credential Graph</p>
-              <h2 id="part-2-title" class="auvren-section-title">Logins, keys, wallets, cards, and subscriptions modeled as one encrypted graph</h2>
+              <p class="auvren-eyebrow">02 · Credential Graph</p>
+              <h2 id="part-2-title" class="auvren-section-title">How your records connect</h2>
             </div>
           </div>
 
@@ -316,13 +189,13 @@ export function renderAuvrenDetail(project) {
         </div>
       </section>
 
-      <!-- 03: Native SwiftUI & Logos Visual Unity (Demo Assets 2 & 3: Logins List + Chexy Detail) -->
+      <!-- 03: User Interface -->
       <section class="auvren-section auvren-band-tinted auvren-surface auvren-part" id="part-ui" aria-labelledby="part-3-title">
         <div class="auvren-container">
           <div class="auvren-section-header">
             <div>
-              <p class="auvren-eyebrow">03 · Native SwiftUI &amp; Logos Unity</p>
-              <h2 id="part-3-title" class="auvren-section-title">System-native calm powered by standardized vector brand identity</h2>
+              <p class="auvren-eyebrow">03</p>
+              <h2 id="part-3-title" class="auvren-section-title">User Interface</h2>
             </div>
           </div>
         </div>
@@ -330,49 +203,25 @@ export function renderAuvrenDetail(project) {
         <div class="auvren-demo-pair">
           <article class="auvren-phone-tile">
             <div class="auvren-phone-bezel">
-              <img src="/project-homepage/auvren/ui-logins.webp" alt="Auvren Logins list displaying crisp unified Logos vector icons for Figma, GitHub, Google, and Hugging Face alongside live green inline TOTP capsules and the five-tab Liquid Glass bar" width="660" height="1434" loading="lazy" decoding="async">
+              <img src="/project-homepage/auvren/ui-logins.webp" alt="Login list with service icons and one-time verification codes" width="660" height="1434" loading="lazy" decoding="async">
             </div>
             <div class="auvren-tile-meta">
-              <h3>Consistent Identity &amp; Inline TOTP</h3>
-              <p>Standardized Logos SVGs with live green 2FA countdown capsules and a calm native Liquid Glass bar.</p>
+              <h3>Logins</h3>
+              <p>See each account and its verification code at a glance.</p>
             </div>
           </article>
 
           <article class="auvren-phone-tile">
             <div class="auvren-phone-bezel">
-              <img src="/project-homepage/auvren/ui-chexy.webp" alt="Auvren Chexy login detail screen featuring artwork-matched vivid diffusion MeshGradient, circular Logos mark, and one-tap Username, Password, and Website Liquid Glass controls" width="660" height="1434" loading="lazy" decoding="async">
+              <img src="/project-homepage/auvren/ui-chexy.webp" alt="Login details for Chexy with username, password, and website controls" width="660" height="1434" loading="lazy" decoding="async">
             </div>
             <div class="auvren-tile-meta">
-              <h3>Restrained, Artwork-Led Detail</h3>
-              <p>Artwork-derived diffusion grounds native grouped forms and one-tap copy controls.</p>
+              <h3>Login Detail</h3>
+              <p>Open an account to copy a username or password, or visit its website.</p>
             </div>
           </article>
         </div>
 
-        <div class="auvren-container">
-          <div class="auvren-sys-grid" aria-label="Native craft highlights">
-            <article class="auvren-sys-card">
-              <span class="auvren-sys-index">Brand Unity</span>
-              <h3>Standardized Logos Pipeline</h3>
-              <p>Replaces blurry, inconsistent favicons with optically centered vector Circle, Squircle, and Brand SVGs shared directly from <a href="/projects/logos/">Logos</a>.</p>
-            </article>
-            <article class="auvren-sys-card">
-              <span class="auvren-sys-index">Native Discipline</span>
-              <h3>Zero Custom Chrome Bloat</h3>
-              <p>Built natively in Swift 6 and SwiftUI for iOS 27 and macOS 27—honoring system typography, Dynamic Type, Liquid Glass sheets, and native biometric prompts.</p>
-            </article>
-            <article class="auvren-sys-card">
-              <span class="auvren-sys-index">Zero-Knowledge Sync</span>
-              <h3>Per-Record AES-256-GCM AAD</h3>
-              <p>Every record and relationship edge is encrypted individually with versioned associated data and biometric-gated Keychain keys before leaving the device.</p>
-            </article>
-            <article class="auvren-sys-card">
-              <span class="auvren-sys-index">Read-Only Assets</span>
-              <h3>15-Chain Watch Wallet</h3>
-              <p>Tracks native and token balances across 15 blockchains inside the same vault graph—with zero private seed phrases or signing authority exposed.</p>
-            </article>
-          </div>
-        </div>
       </section>
 
       ${expenditureTracker()}
