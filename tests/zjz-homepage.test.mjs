@@ -486,7 +486,11 @@ test('Nodus detail serves scroll-zoom architecture, 5 parts, simulated 80%/83% P
   assert.doesNotMatch(html, /class="nodus-metrics"/, 'hero omits metrics strip');
   assert.doesNotMatch(html, /class="nodus-hero-demo"/, 'hero omits redundant 4-device overview video');
   assert.doesNotMatch(html, /class="nodus-pillars"/, 'motivation omits system pillars grid');
-  assert.ok(html.includes('class="nodus-sys-grid"'), 'systems section incorporates distributed fleet, mesh, credentials, and shared cards');
+  const ui = html.match(/<section[^>]+id="part-ui"[\s\S]*?<\/section>/)[0];
+  assert.equal((ui.match(/class="nodus-phone-bezel"/g) || []).length, 6);
+  assert.equal((ui.match(/<img /g) || []).length, 5);
+  assert.equal((ui.match(/<video /g) || []).length, 1);
+  assert.doesNotMatch(ui, /nodus-sys-grid|nodus-sys-card|nodus-tile-meta|Distributed Compute/);
   assert.doesNotMatch(html, /id="nodus-neural-svg"/, 'superseded radial neural graph is removed');
   const archSpec = JSON.parse(await readFile(new URL('../docs/operations/nodus-architecture.archify.json', import.meta.url), 'utf8'));
   const archSvg = mediaBytes.get(nodusSystemArchDiagram).body.toString();

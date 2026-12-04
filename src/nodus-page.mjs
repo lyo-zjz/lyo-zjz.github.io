@@ -566,13 +566,13 @@ export function renderNodusDetail(project) {
         </div>
       </section>
 
-      <!-- 02: UI Design, Distributed Fleet, Shared & Credentials -->
+      <!-- 02: User Interface -->
       <section class="nodus-section nodus-surface nodus-part" id="part-ui" aria-labelledby="part-2-title">
         <div class="nodus-container">
           <div class="nodus-section-header">
             <div>
-              <p class="nodus-eyebrow">02 · Mobile UI, Fleet &amp; Control Plane</p>
-              <h2 id="part-2-title" class="nodus-section-title">Calm iOS 27 ergonomics backed by private distributed systems</h2>
+              <p class="nodus-eyebrow">02</p>
+              <h2 id="part-2-title" class="nodus-section-title">User Interface</h2>
             </div>
           </div>
         </div>
@@ -580,97 +580,25 @@ export function renderNodusDetail(project) {
         <div class="nodus-gallery-track" data-diagram-track>
           <div id="ui-rail" data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="Nodus UI static and dynamic showcase">
             <div class="nodus-h-rail">
-            <article class="nodus-phone-tile nodus-phone-tile-live">
               <div class="nodus-phone-bezel">
                 <video data-src="/project-homepage/nodus/demo-ui-motion.mp4" poster="/project-homepage/nodus/demo-ui-motion.webp" width="828" height="1800" muted loop playsinline preload="none" aria-label="Live interaction demo of Nodus conversation and discrete model and reasoning slider"></video>
               </div>
-              <div class="nodus-tile-meta">
-                <span class="nodus-tile-badge">Live Motion</span>
-                <h3>Conversation &amp; Model Control</h3>
-                <p>Fluid Liquid Glass transitions between transcript review and tactile effort controls.</p>
-              </div>
-            </article>
-
-            <article class="nodus-phone-tile">
               <div class="nodus-phone-bezel">
                 <img src="/project-homepage/nodus/ui-sidebar.webp" alt="Nodus project sidebar showing Codex, Antigravity, and Claude threads grouped by project with active spinning orbs" width="660" height="1434" loading="lazy" decoding="async">
               </div>
-              <div class="nodus-tile-meta">
-                <span class="nodus-tile-badge">Static UI</span>
-                <h3>Multi-Harness Sidebar</h3>
-                <p>Codex, Antigravity, and Claude sessions grouped cleanly by project with live running orbs.</p>
-              </div>
-            </article>
-
-            <article class="nodus-phone-tile">
               <div class="nodus-phone-bezel">
                 <img src="/project-homepage/nodus/ui-model-slider.webp" alt="Nodus Liquid Glass popover for selecting Gemini 4 Neon model tier and High reasoning effort" width="660" height="1434" loading="lazy" decoding="async">
               </div>
-              <div class="nodus-tile-meta">
-                <span class="nodus-tile-badge">Static UI</span>
-                <h3>Model &amp; Reasoning Sliders</h3>
-                <p>Stepped tactile sliders for model family, reasoning depth, and speed tier right above the keyboard.</p>
-              </div>
-            </article>
-
-            <article class="nodus-phone-tile">
               <div class="nodus-phone-bezel">
                 <img src="/project-homepage/nodus/ui-context-menu.webp" alt="Nodus native context menu on a thread offering Info, Copy Deep Link, Rename, Fork, Move to Project, and Archive" width="660" height="1434" loading="lazy" decoding="async">
               </div>
-              <div class="nodus-tile-meta">
-                <span class="nodus-tile-badge">Static UI</span>
-                <h3>Native Thread Actions</h3>
-                <p>Fork conversations natively, move across projects, or copy deep links straight from the sidebar.</p>
-              </div>
-            </article>
-
-            <article class="nodus-phone-tile">
               <div class="nodus-phone-bezel">
                 <img src="/project-homepage/nodus/ui-devices.webp" alt="Nodus Devices sheet showing Mac mini, MacBook Air, Oracle Chicago, and Win Desktop with concentric CPU, Memory, and Storage rings" width="660" height="1434" loading="lazy" decoding="async">
               </div>
-              <div class="nodus-tile-meta">
-                <span class="nodus-tile-badge">Static UI</span>
-                <h3>Fleet Telemetry</h3>
-                <p>Live CPU, Memory, and Storage rings alongside throughput, latency, and runtime versions across 4 nodes.</p>
-              </div>
-            </article>
-
-            <article class="nodus-phone-tile">
               <div class="nodus-phone-bezel">
                 <img src="/project-homepage/nodus/ui-settings.webp" alt="Nodus Global Settings view showing Current Device, Lyo Account, Provider Settings, Provider Credentials, Events and Projects, Devices, Shared, Voice, and Module Health" width="660" height="1434" loading="lazy" decoding="async">
               </div>
-              <div class="nodus-tile-meta">
-                <span class="nodus-tile-badge">Static UI</span>
-                <h3>Global Settings</h3>
-                <p>One control surface for auto-renewing credentials, Shared <code>AGENTS.md</code>, Voice, and Module Health.</p>
-              </div>
-            </article>
             </div>
-          </div>
-        </div>
-
-        <div class="nodus-container">
-          <div class="nodus-sys-grid" aria-label="Control plane systems">
-            <article class="nodus-sys-card">
-              <span class="nodus-sys-index">Distributed Compute</span>
-              <h3>User-Directed Fleet Dispatch</h3>
-              <p>After evaluating autonomous master-agent orchestrators in real work, I chose deliberate human dispatch: route multi-subagent runs to high-RAM rigs, ML workloads to GPUs, and iOS builds to Macs.</p>
-            </article>
-            <article class="nodus-sys-card">
-              <span class="nodus-sys-index">Private Networking</span>
-              <h3>Zero-Exposure Tailscale Mesh</h3>
-              <p>Runs strictly inside a private Tailscale network (<strong>Viarc</strong>) with short-lived Ed25519/mTLS device certificates and zero public ingress—unreachable unless a physical device is stolen.</p>
-            </article>
-            <article class="nodus-sys-card">
-              <span class="nodus-sys-index">Credentials Lifecycle</span>
-              <h3>Auto-Renew &amp; One-Tap Device Swap</h3>
-              <p>Chicago owns silent OAuth renewal (&lt;24h) and weekly 7-day allowance activation. Switch accounts across any enrolled machine in one tap while reusable tokens never touch the phone.</p>
-            </article>
-            <article class="nodus-sys-card">
-              <span class="nodus-sys-index">Shared Hub</span>
-              <h3>Unified AGENTS.md &amp; Skills Sync</h3>
-              <p>Edit global instructions or pinned skills once on iPhone; <code>lyo-nodus-shared-sync</code> delivers changes every 10 seconds to Codex, Claude (via <code>@import</code>), and Antigravity across every host.</p>
-            </article>
           </div>
         </div>
       </section>
@@ -712,7 +640,7 @@ export function renderNodusDetail(project) {
             </article>
 
             <!-- Panel 3: Tokenized Modules -> Components -> Atoms Decomposition Model -->
-            <article class="nodus-hub-card nodus-hub-card-wide">
+            <article class="nodus-hub-card nodus-hub-card-model">
               ${renderTokenModulePanels()}
             </article>
             </div>

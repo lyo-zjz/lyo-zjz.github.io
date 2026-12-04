@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.38.0
+Document version: 3.38.1
 Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Philosophy” heading and a project-specific paragraph. This section has no eyebrow or tag list. It follows the Archify overview on Nodus and the live catalog link on Logos.
@@ -529,16 +529,17 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   the shared diagram typography pass described above.
 - **Five Vertical Systems with Horizontal Multi-Demo Stages (`#systems`)**: Stack
   five vertical core system walkthroughs where multi-demo sections glide horizontally:
-  The opening sync screenshot has a 23rem desktop target with a viewport-height cap.
+  Every Systems phone uses the opening sync screenshot’s frame: at most 23rem wide,
+  82vw and the available viewport height, with a 660:1434 aspect ratio.
   Its five technical notes are set in reading-size type beside the capture. The
   diagram follows the notes with a single gutter. The UI and Hub galleries use
   the Story-style scroll track in both directions with direct swipe and keyboard
-  panning. Keep the normal gallery phone scale. Display complete captures at their
+  panning. Give the interactive Project Hub screen and the module explorer the same frame dimensions as the recordings. Display complete captures at their
   native aspect with one proportional corner mask. The UI and Event clips use
   fixed-camera captures (828 × 1800 at 30 fps), and each recording's WebP poster
   is taken from its opening frame. Apply one normalized continuous-corner clip
-  to the media and cast the shadow from that clipped outline. Single Files and
-  Usage recordings keep their 20rem display limit.
+  to the media and cast the shadow from that clipped outline. The Files and Usage
+  split layouts reserve exactly the shared phone width.
 
   1. **Part 01 — Thread Runtime Sync & Per-Turn Block Caching**: A pinned, scroll-driven horizontal glide with direct horizontal swipe starting on the live Thread operations UI capture
      (`/project-homepage/nodus/ui-thread.webp`) and sliding left to reveal the
@@ -550,7 +551,8 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
      `P1 live`, `P2/P3 backfill`, 4-slot preemption), `Codex 1-item quantum`,
      `64–512 KiB` RTT-paced bulk window, and RFC 8785 JCS SHA-256 SQLite v20
      stop-and-wait commits.
-  2. **Part 02 — Mobile-First UI Design**: Horizontal multi-demo gallery
+  2. **Part 02 — User Interface**: A media-only gallery with five equal gaps
+     (2.5–5rem) between its six screens,
      pairing a looping dynamic iPhone motion clip (`/project-homepage/nodus/demo-ui-motion.mp4`
      + `.webp`) with five crisp static iOS 27 captures (`/project-homepage/nodus/ui-sidebar.webp`,
      `ui-model-slider.webp`, `ui-context-menu.webp`, `ui-devices.webp`,
