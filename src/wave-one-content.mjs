@@ -65,7 +65,7 @@ export const waveOneContent = {
       'A screenshot can confirm a UI change. Diagnosing a slow app also requires samples from the right process or device service.',
     ],
     thesis: 'Keep one paired connection and use the iPhone itself to verify each outcome.',
-    lead: 'iOS OTA provides a stable remote channel to a paired iPhone for installing builds, running tests and debugging apps. An agent can use the same channel to operate iOS autonomously, reading each screen and deciding what to do next.',
+    lead: 'A persistent remote-control channel between a Mac and a paired iPhone over a private network. Agents can directly operate the phone, read its screen, tap and swipe, and choose each next action. The same channel supports signed installs, native tests and live diagnostics.',
     overview: 'Keep a roaming iPhone within reach of its build host',
     architecture: 'One paired bridge, four paths through the device',
     diagramGuide: 'The paired Mac starts installation, XCTest and Instruments services. Follow the screen and gesture loop in Remote Control or the selected recording back to the Mac.',
