@@ -1,8 +1,8 @@
-import Lenis from '/project-homepage/lenis.mjs?ui=47025fa4b88d8a63d660';
-import { nativeRim } from '/project-homepage/glasswork/refract.mjs?ui=47025fa4b88d8a63d660';
-import { mountTopBar } from '/project-homepage/top-bar.mjs?ui=47025fa4b88d8a63d660';
-import '/project-homepage/media-loader.mjs?ui=47025fa4b88d8a63d660';
-import '/project-homepage/project-viewer.mjs?ui=47025fa4b88d8a63d660';
+import Lenis from '/project-homepage/lenis.mjs?ui=925a79202ce77ac8f9c2';
+import { nativeRim } from '/project-homepage/glasswork/refract.mjs?ui=925a79202ce77ac8f9c2';
+import { mountTopBar } from '/project-homepage/top-bar.mjs?ui=925a79202ce77ac8f9c2';
+import '/project-homepage/media-loader.mjs?ui=925a79202ce77ac8f9c2';
+import '/project-homepage/project-viewer.mjs?ui=925a79202ce77ac8f9c2';
 
 const opening = document.querySelector('.opening');
 const aboutLetters = document.querySelector('#about-letters');

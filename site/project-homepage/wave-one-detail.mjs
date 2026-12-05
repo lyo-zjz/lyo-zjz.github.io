@@ -1,4 +1,4 @@
-import '/project-homepage/editorial-detail.mjs?ui=47025fa4b88d8a63d660';
+import '/project-homepage/editorial-detail.mjs?ui=925a79202ce77ac8f9c2';
 
 // Follow the real playhead, including pauses, seeks, and the return to the poster.
 function followPlayback(video, render) {
