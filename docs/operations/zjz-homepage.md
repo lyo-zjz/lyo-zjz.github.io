@@ -1,6 +1,6 @@
 # Junze Homepage
 
-Document version: 3.59.0
+Document version: 3.60.0
 
 ## Project detail phone demos
 
@@ -8,12 +8,9 @@ Nodus sets the common resting handset size for all project detail pages. Static 
 
 ## GitHub Pages mirror
 
-Junze Homepage owns the Pages exporter in `src/github-pages/`. The `github-pages` branch of this repository retains the imported public repository's original history, generated site, and deployment workflow. The import includes all 21 commits through `c4ff1ede7a9b4fb8faafbff0b303bc7d44d9d771`.
+The public repository `lyo-zjz/lyo-zjz.github.io` owns the homepage server, design sources, tests, Pages exporter and published edition. The `main` branch serves `https://lyo-zjz.github.io/` from the verified `site/` tree. The standalone production origin is `https://zjz.one/`. The Publish mirror workflow runs on schedule, on main-branch pushes, or manually. Build Pages mirror produces an artifact on demand.
 
-Run the **Build Pages mirror** workflow manually to seed the exporter from that branch, refresh and verify the public data, and produce a deployable site artifact. It uses the homepage repository alone. The independent public user-site repository continues to own its root-domain Pages deployment while it exists. Deleting it retires that root URL; a project repository has a different default Pages path. The production origin is `https://zjz.one/`.
-
-
-The public delivery repository `lyo-zjz/lyo-zjz.github.io` serves the homepage, résumé, Projects directory, canonical detail routes and singular aliases at the same paths on `https://lyo-zjz.github.io/`. The Pages exporter consumes `/project-homepage/mirror.json`, a list of the origin's admitted public assets, SHA-256 digests, page routes and redirects. The exporter requests digest-addressed HTML with `?mirror=<sha256>` as an octet stream to avoid intermediary HTML transformations such as email obfuscation. Only the admitted delivery files appear in the manifest. A mirror build checks the fetched bytes against that edition before publishing.
+The Pages exporter consumes `/project-homepage/mirror.json`, a list of the origin's admitted public assets, SHA-256 digests, page routes and redirects. The exporter requests digest-addressed HTML with `?mirror=<sha256>` as an octet stream to avoid intermediary HTML transformations such as email obfuscation. Only the admitted delivery files appear in the manifest. A mirror build checks the fetched bytes against that edition before publishing.
 
 VueLibre Logos is mirrored at `/vuelibre/logos/`, including all published catalogue rows, search, product SVGs and the embedded showcase. Mirror links and iframes stay on the Pages origin. External project and brand destinations remain external. The public repository contains the static delivery tree and its refresh workflow. GitHub Actions checks the public origins hourly and supports manual refresh; a failed build leaves the last deployment available. Publishing the mirror does not require access to the private homepage repository.
 
@@ -256,14 +253,14 @@ Wave 1 is subject to local browser acceptance before any remote publication.
 
 ## Source and delivery ownership
 
-Maintain this site in the standalone `Junze Homepage` repository
-(`https://github.com/lyo-zjz/Junze-Homepage.git`, NAS backup
-`win-desktop-codex:N:/Git/zjz-homepage.git`). Maintain the canonical Apple Icon
+Maintain Junze Homepage in its public user-site repository
+(`https://github.com/lyo-zjz/lyo-zjz.github.io.git`, NAS backup
+`win-desktop-codex:N:/Git/lyo-zjz.github.io.git`). Maintain the canonical Apple Icon
 Composer project icon pair at `design/zjz-homepage.icon` (Square `iOS`) and
 `design/zjz-homepage-circle.icon` (Circle `watchOS`) authored from the geometric
 white `zjz` monogram on `#000000` with Logos Standard 5.174 `1-3` lettermark
 sizing. Calibrate the monogram's group scale independently on each surface to
-the `0.7861514` foreground target using native Icon Composer mattes. The
+the `0.7861514` foreground target using native Icon Composer mattes. The three outlined letters match the bundled OpenAI Sans V2 Semibold (OS/2 weight 600). A native 1024 px design-generation 27 matte measured 0.786288 on Square and 0.786229 on Circle, both within the Logos tolerance of ±0.002. The web favicon uses the same 600-weight contours. The
 monogram uses `Assets/zjz.svg` and a layer-color shadow at 100% opacity on both
 surfaces.
 The Square uses inside specular lighting with refraction depth 0.64 and

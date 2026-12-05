@@ -1,9 +1,7 @@
 # Junze Homepage
 
-Read `PROJECT.md`, then `AGENTS.md`. `project.blueprint.json` contains the plan and resource declarations. `project.catalog.json` declares the modules, components, gates and atomic requirements.
+[Homepage](https://lyo-zjz.github.io/) · [Projects](https://lyo-zjz.github.io/projects/) · [Master Resume](https://lyo-zjz.github.io/master-resume/) · [VueLibre Logos](https://lyo-zjz.github.io/vuelibre/logos/) · [Cartofolio Chinois](https://lyo-zjz.github.io/vuelibre/cartofolio/chinois/)
 
-[Project structure](docs/project-structure.md) covers module and component ownership, gates and atomic acceptance conditions.
+This is the public source repository for Junze Homepage. The Node server and website sources are in [src](src/), the [Icon Composer masters](design/) contain the Square and Circle project icons, and the [Pages exporter](src/github-pages/) builds the static edition in [site](site/). The standalone origin is [zjz.one](https://zjz.one/).
 
-## GitHub Pages
-
-The [mirror exporter](src/github-pages/) builds the public site. The [imported Git history and complete static site](https://github.com/lyo-zjz/Junze-Homepage/tree/github-pages) are retained in this repository.
+Read [PROJECT.md](PROJECT.md) and [AGENTS.md](AGENTS.md) for repository ownership. The [project structure](docs/project-structure.md) documents its modules, components and gates. Run `npm test` to check the server and public routes.

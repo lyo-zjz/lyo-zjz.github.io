@@ -6,8 +6,8 @@ Personal homepage, projects directory, and project detail pages served at zjz.on
 
 ## Authorities
 
-- GitHub authority: `https://github.com/lyo-zjz/Junze-Homepage.git`
-- Sole NAS backup: `win-desktop-codex:N:/Git/zjz-homepage.git`
+- GitHub authority: `https://github.com/lyo-zjz/lyo-zjz.github.io.git`
+- Sole NAS backup: `win-desktop-codex:N:/Git/lyo-zjz.github.io.git`
 - S3: `s3://repos/zjz-homepage/`
 - Domain database: none
 
