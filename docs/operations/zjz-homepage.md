@@ -1,12 +1,17 @@
-# ZJZ Homepage
+# Junze Homepage
 
-Document version: 3.58.1
+Document version: 3.59.0
 
 ## Project detail phone demos
 
 Nodus sets the common resting handset size for all project detail pages. Static captures and live portrait recordings share a width limited by 23rem, 82vw and the height available beneath the floating bar, inside the same 1470 × 3000 housing. Auvren’s approval clip and two static screens use this size. Viarc’s private-mesh screens wrap when two full handsets cannot fit, and the iOS OTA caption moves below each handset on narrow screens. The individual iOS OTA, Viarc and SwiftUI iOS studio films use the photographed full-device width for calibration. Their close-ups and Viarc’s landscape rotation retain camera movement. The homepage and directory continue to use their existing multi-device films.
 
 ## GitHub Pages mirror
+
+Junze Homepage owns the Pages exporter in `src/github-pages/`. The `github-pages` branch of this repository retains the imported public repository's original history, generated site, and deployment workflow. The import includes all 21 commits through `c4ff1ede7a9b4fb8faafbff0b303bc7d44d9d771`.
+
+Run the **Build Pages mirror** workflow manually to seed the exporter from that branch, refresh and verify the public data, and produce a deployable site artifact. It uses the homepage repository alone. The independent public user-site repository continues to own its root-domain Pages deployment while it exists. Deleting it retires that root URL; a project repository has a different default Pages path. The production origin is `https://zjz.one/`.
+
 
 The public delivery repository `lyo-zjz/lyo-zjz.github.io` serves the homepage, résumé, Projects directory, canonical detail routes and singular aliases at the same paths on `https://lyo-zjz.github.io/`. The Pages exporter consumes `/project-homepage/mirror.json`, a list of the origin's admitted public assets, SHA-256 digests, page routes and redirects. The exporter requests digest-addressed HTML with `?mirror=<sha256>` as an octet stream to avoid intermediary HTML transformations such as email obfuscation. Only the admitted delivery files appear in the manifest. A mirror build checks the fetched bytes against that edition before publishing.
 
@@ -34,7 +39,7 @@ Résumé dates follow the homepage Story’s year-level chronology. The PIXI rol
 
 Run `uv run --script docs/operations/render-master-resume.py` to typeset the source into a downloadable PDF and matching HTML and CSS. Validate margins, five-page pagination, the eleven project destinations and the release digest. Hydrate the release PDF from its public asset URL and verify `docs/operations/master-resume.sha256` when testing a fresh checkout. Both the homepage origin and GitHub mirror serve the same edition.
 
-Canonical display name: ZJZ Homepage. Technical slug: `zjz-homepage`.
+Canonical display name: Junze Homepage. Technical slug: `zjz-homepage`.
 
 All project detail pages label the link to `/` as `Homepage` in the opening navigation and footer. Each of the 11 detail pages ends its main content with a single “My Insight” heading and project-specific prose. The existing section anchor is `#philosophy`. Personal notes in the Black Hole and Saved Paper Files sections retain their text and formatting without an inline label. On Nodus it follows Systems. On Logos it follows the live catalog link.
 
@@ -251,8 +256,8 @@ Wave 1 is subject to local browser acceptance before any remote publication.
 
 ## Source and delivery ownership
 
-Maintain this site in the standalone `ZJZ Homepage` repository
-(`https://github.com/lyo-zjz/ZJZ-Homepage.git`, NAS backup
+Maintain this site in the standalone `Junze Homepage` repository
+(`https://github.com/lyo-zjz/Junze-Homepage.git`, NAS backup
 `win-desktop-codex:N:/Git/zjz-homepage.git`). Maintain the canonical Apple Icon
 Composer project icon pair at `design/zjz-homepage.icon` (Square `iOS`) and
 `design/zjz-homepage-circle.icon` (Circle `watchOS`) authored from the geometric

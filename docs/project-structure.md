@@ -1,16 +1,16 @@
 ---
 name: Project Structure
-revision: 2.0.0
-revised_at: 2026-12-01
+revision: 2.1.0
+revised_at: 2026-12-05
 status: authoritative
 source_revision: 01e4af599ae957e22560b81c865af409026684e0
 analysis_model: gpt-6.2-sol
 reasoning_effort: xhigh
 ---
 
-# ZJZ Homepage — Project structure
+# Junze Homepage — Project structure
 
-Serve the ZJZ editorial homepage, projects directory, and project detail pages at zjz.one through the standalone ZJZ Homepage service.
+Serve the ZJZ editorial homepage, projects directory, and project detail pages at zjz.one through the standalone Junze Homepage service.
 
 ## Boundaries
 
@@ -23,7 +23,7 @@ Serve the ZJZ editorial homepage, projects directory, and project detail pages a
 
 Each module owns a product outcome or system invariant. A component owns a testable responsibility within its module. An atom records one acceptance condition. Gates organize those conditions by delivery stage.
 
-### ZJZ Homepage Web
+### Junze Homepage Web
 
 Owns the editorial homepage, including the About, Projects, Story, and Index sections and the documented Projects palette. Coordinates the shared document with navigation, scroll-driven scenes, and project previews. Readers lose the homepage's editorial structure and visual hierarchy. [Source](../src/public/project-homepage).
 
@@ -51,7 +51,7 @@ Owns the interactive projects directory and its handoff to project-specific deta
 
 Presents configured embeds and matching video and poster pairs, preserves the documented showcase formats, and follows the active homepage project. Coordinates embed or video loading and player placement with changes in project selection. Readers can see a blank, mismatched, or distorted demo. [Source](../src/public/project-homepage/project-viewer.mjs).
 
-### ZJZ Homepage Server
+### Junze Homepage Server
 
 Owns standalone Node HTTP delivery for zjz.one and records GitHub source authority and resource ownership without taking over NAS or S3 provisioning. Carries handler responses over Node HTTP and coordinates route admission, asset identity, and media delivery. Public pages and assets become unreachable or are served outside their HTTP contract. [Source](../src).
 
@@ -77,8 +77,8 @@ The project declarations identify source and backup ownership without assigning 
 
 | Owner | Atom | Acceptance condition |
 | --- | --- | --- |
-| ZJZ Homepage Server | [The source and delivery ownership documentation states the role of each repository resource](../project.catalog.json#L11) | Inspect the declarations for GitHub source authority, one NAS backup, and the S3 repository resource; verify that provisioning remains with the existing resource owners. [PROJECT.md](../PROJECT.md) |
-| ZJZ Homepage Server | [The source and delivery ownership documentation names the provisioning owner of each repository resource](../project.catalog.json#L23) | Inspect the declarations for GitHub source authority, one NAS backup, and the S3 repository resource; verify that provisioning remains with the existing resource owners. [PROJECT.md](../PROJECT.md) |
+| Junze Homepage Server | [The source and delivery ownership documentation states the role of each repository resource](../project.catalog.json#L11) | Inspect the declarations for GitHub source authority, one NAS backup, and the S3 repository resource; verify that provisioning remains with the existing resource owners. [PROJECT.md](../PROJECT.md) |
+| Junze Homepage Server | [The source and delivery ownership documentation names the provisioning owner of each repository resource](../project.catalog.json#L23) | Inspect the declarations for GitHub source authority, one NAS backup, and the S3 repository resource; verify that provisioning remains with the existing resource owners. [PROJECT.md](../PROJECT.md) |
 | Project Showcase | [Project content has no domain database dependency](../project.catalog.json#L35) | Verify that the blueprint marks the domain database as not required and that the preview definitions are supplied by repository records rather than a database. [project.blueprint.json](../project.blueprint.json) |
 
 ### Editorial Homepage and Scroll Review
@@ -89,8 +89,8 @@ The homepage presents its reader sections and Top Bar, preserves the Projects vi
 
 | Owner | Atom | Acceptance condition |
 | --- | --- | --- |
-| ZJZ Homepage Web | [The homepage presents About, Projects, Story, and Index](../project.catalog.json#L55) | Traverse the rendered homepage and locate reader-visible content for About, Projects, Story, and Index. [index.html](../src/public/project-homepage/index.html) |
-| ZJZ Homepage Web | [The Projects presentation uses the documented palette](../project.catalog.json#L67) | Inspect the rendered Projects treatment for #F0F1F4 and confirm that #091423 is used for the documented ink. [zjz-homepage.md](operations/zjz-homepage.md) |
+| Junze Homepage Web | [The homepage presents About, Projects, Story, and Index](../project.catalog.json#L55) | Traverse the rendered homepage and locate reader-visible content for About, Projects, Story, and Index. [index.html](../src/public/project-homepage/index.html) |
+| Junze Homepage Web | [The Projects presentation uses the documented palette](../project.catalog.json#L67) | Inspect the rendered Projects treatment for #F0F1F4 and confirm that #091423 is used for the documented ink. [zjz-homepage.md](operations/zjz-homepage.md) |
 | Top Bar | [The Top Bar exposes reader navigation controls that reach their corresponding destinations when activated](../project.catalog.json#L79) | Confirm the Top Bar renders and that each navigation control it exposes reaches its declared page or in-page target. [top-bar.mjs](../src/public/project-homepage/top-bar.mjs) |
 | Top Bar | [The glass surface refracts its backdrop](../project.catalog.json#L91) | Compare the glass treatment over two visibly different portions of the backdrop; the refracted content changes with the backdrop and stays within the authored glass surface. [refract.mjs](../src/public/project-homepage/glasswork/refract.mjs) |
 | Vision & Story Scroll Choreography | [Vision & Story scene changes follow scroll progress](../project.catalog.json#L103) | Observe the rendered scenes at the start, inside, and end of their authored scroll ranges; verify that the visible states follow the corresponding scroll positions. [app.mjs](../src/public/project-homepage/app.mjs) |
@@ -150,7 +150,7 @@ The Node service delivers the handler's responses, serves admitted documents as 
 
 | Owner | Atom | Acceptance condition |
 | --- | --- | --- |
-| ZJZ Homepage Server | [The standalone listener carries handler responses over HTTP](../project.catalog.json#L387) | Run the Node listener without another homepage process and compare a request through it with the equivalent direct handler request for status, content type, and body. [http.mjs](../src/http.mjs) |
+| Junze Homepage Server | [The standalone listener carries handler responses over HTTP](../project.catalog.json#L387) | Run the Node listener without another homepage process and compare a request through it with the equivalent direct handler request for status, content type, and body. [http.mjs](../src/http.mjs) |
 | Public Route Allowlist | [Admitted page routes return HTML documents](../project.catalog.json#L399) | Exercise the homepage, directory, and a known detail URL in the HTTP tests; each returns a successful response with a text/html media type. [zjz-homepage.test.mjs](../tests/zjz-homepage.test.mjs) |
 | Public Route Allowlist | [Unknown paths do not expose pages or files](../project.catalog.json#L411) | Request an unknown project detail, a missing asset, and a repository file outside the admitted route set; none returns site HTML as a fallback or exposes repository file content. [handler.mjs](../src/handler.mjs) |
 
@@ -187,5 +187,5 @@ The public HTTPS origin is backed by the standalone service and preserves both r
 
 | Owner | Atom | Acceptance condition |
 | --- | --- | --- |
-| ZJZ Homepage Server | [zjz.one serves the standalone ZJZ Homepage service](../project.catalog.json#L531) | Verify that the serving configuration for zjz.one targets the standalone Node service, then load the homepage, directory, and a declared detail page through the public HTTPS origin. [PROJECT.md](../PROJECT.md) |
-| ZJZ Homepage Server | [Public pages on zjz.one can load their published assets using the asset URLs those pages reference](../project.catalog.json#L543) | From the public origin, follow an emitted UI asset reference and the circle favicon link, and verify that a valid single-range request for a published demo returns 206 with the requested bytes. [zjz-homepage.md](operations/zjz-homepage.md) |
+| Junze Homepage Server | [zjz.one serves the standalone Junze Homepage service](../project.catalog.json#L531) | Verify that the serving configuration for zjz.one targets the standalone Node service, then load the homepage, directory, and a declared detail page through the public HTTPS origin. [PROJECT.md](../PROJECT.md) |
+| Junze Homepage Server | [Public pages on zjz.one can load their published assets using the asset URLs those pages reference](../project.catalog.json#L543) | From the public origin, follow an emitted UI asset reference and the circle favicon link, and verify that a valid single-range request for a published demo returns 206 with the requested bytes. [zjz-homepage.md](operations/zjz-homepage.md) |

@@ -530,7 +530,7 @@
         {
           "atom_key": "public-origin-standalone-target",
           "atom_order": 1,
-          "title": "zjz.one serves the standalone ZJZ Homepage service",
+          "title": "zjz.one serves the standalone Junze Homepage service",
           "weight": 6,
           "required": true,
           "module_key": "zjz-homepage-server",
@@ -561,7 +561,7 @@
       "group": "main",
       "kind": "module",
       "type": "web-app",
-      "display_name": "ZJZ Homepage Web",
+      "display_name": "Junze Homepage Web",
       "objective": "Owns the editorial homepage, including the About, Projects, Story, and Index sections and the documented Projects palette.",
       "source_path": "src/public/project-homepage"
     },
@@ -631,7 +631,7 @@
       "group": "main",
       "kind": "module",
       "type": "http-service",
-      "display_name": "ZJZ Homepage Server",
+      "display_name": "Junze Homepage Server",
       "objective": "Owns standalone Node HTTP delivery for zjz.one and records GitHub source authority and resource ownership without taking over NAS or S3 provisioning.",
       "source_path": "src"
     },
@@ -667,7 +667,7 @@
     }
   ],
   "project": {
-    "display_name": "ZJZ Homepage",
+    "display_name": "Junze Homepage",
     "objective": "Personal homepage, projects directory, and project detail pages served at zjz.one.",
     "project_key": "ZJZHOME",
     "slug": "zjz-homepage"

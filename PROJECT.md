@@ -1,4 +1,4 @@
-# ZJZ Homepage
+# Junze Homepage
 
 ## Objective
 
@@ -6,7 +6,7 @@ Personal homepage, projects directory, and project detail pages served at zjz.on
 
 ## Authorities
 
-- GitHub authority: `https://github.com/lyo-zjz/zjz-homepage.git`
+- GitHub authority: `https://github.com/lyo-zjz/Junze-Homepage.git`
 - Sole NAS backup: `win-desktop-codex:N:/Git/zjz-homepage.git`
 - S3: `s3://repos/zjz-homepage/`
 - Domain database: none
@@ -17,12 +17,12 @@ The [project structure](docs/project-structure.md) defines Gate and Atom ownersh
 
 ## Bootstrap modules and tasks
 
-### zjz-homepage-web — ZJZ Homepage Web
+### zjz-homepage-web — Junze Homepage Web
 
 Editorial homepage, Vision & Story scroll choreography, synchronized project demos, directory, and detail pages.
 
 
-### zjz-homepage-server — ZJZ Homepage Server
+### zjz-homepage-server — Junze Homepage Server
 
 Standalone Node HTTP server, route allowlist, content-hashed UI assets, CSP headers, and single-range MP4/WebP delivery.
 
