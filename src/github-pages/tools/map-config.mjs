@@ -4,7 +4,7 @@ import {setTimeout as delay} from 'node:timers/promises';
 
 // This is the public JS SDK configuration served to browsers by the map owner.
 const url='https://restaurant.zjz.world/michelin/amap-config.json';
-const output=new URL('../../site/vuelibre/cartofolio/chinois/amap-config.json',import.meta.url);
+const output=new URL('../../../site/vuelibre/cartofolio/chinois/amap-config.json',import.meta.url);
 for(let attempt=1; ; attempt++) {
   let response;
   try { response=await fetch(url,{signal:AbortSignal.timeout(20000),headers:{'User-Agent':'Junze-Pages-Mirror/1.0','Accept':'application/json'}}); }

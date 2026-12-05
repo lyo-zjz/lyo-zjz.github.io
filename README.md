@@ -1,9 +1,18 @@
-# Junze
+# Junze Homepage
 
 [Homepage](https://lyo-zjz.github.io/) · [Projects](https://lyo-zjz.github.io/projects/) · [Master Resume](https://lyo-zjz.github.io/master-resume/) · [VueLibre Logos](https://lyo-zjz.github.io/vuelibre/logos/) · [Cartofolio Chinois](https://lyo-zjz.github.io/vuelibre/cartofolio/chinois/)
 
-Edition 1.2.2. The site directory contains the published mirror. The refresh workflow checks the public homepage and catalogue hourly or on demand, verifies the snapshot, then hands the verified artifact to a separate GitHub Pages deployment job. Search, media, and the embedded catalogue are served from this site.
+This is the public source repository for Junze Homepage. The Node server and website sources are in [src](src/), the [Icon Composer masters](design/) contain the Square and Circle project icons, and the [Pages exporter](src/github-pages/) builds the static edition in [site](site/). The standalone origin is [zjz.one](https://zjz.one/).
 
-The Cartofolio project demo and its full-page link open the local Chinois mirror. It serves the explorer UI, versioned brand artwork, hotel room/gallery details, available dining photography and public China catalogue snapshots on Pages. A successful hotel archive keeps its original edition metadata. A missing first edition shows the same unavailable state as the origin; later refreshes preserve the last verified feed during upstream outages. The map SDK, tiles and original photography retain their external providers.
+Read [PROJECT.md](PROJECT.md) and [AGENTS.md](AGENTS.md) for repository ownership. The [project structure](docs/project-structure.md) documents its modules, components and gates.
 
-Deployment fetches the public browser SDK configuration directly from the Michelin map service used by Chinois. The build retries transient network errors before uploading the artifact.
+## Run locally
+
+A fresh checkout includes the released media in the Pages snapshot. From the repository root, restore the assets used by the Node server, then run its tests. This copies only missing, Git-ignored release files.
+
+```sh
+git ls-files -- site/project-homepage/ | sed 's|^site/|src/public/|' |
+  git check-ignore --stdin | sed 's|^src/public/||' |
+  rsync -a --ignore-existing --files-from=- site/ src/public/
+npm test
+```

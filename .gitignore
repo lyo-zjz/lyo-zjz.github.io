@@ -1,1 +1,32 @@
+.DS_Store
+node_modules/
+*.tmp
+*.log
+
+# Release media hydrated from project object storage
+/src/public/project-homepage/project-auvren*.mp4
+/src/public/project-homepage/project-auvren.webp
+/src/public/project-homepage/nodus/demo-*-av1.mp4
+/src/public/project-homepage/nodus/app-architecture.html
+/src/public/project-homepage/nodus/app-architecture.svg
+/src/public/project-homepage/nodus/system-architecture.html
+/src/public/project-homepage/auvren/system-architecture.html
+/src/public/project-homepage/project-black-hole*.mp4
+/src/public/project-homepage/student-archives/
+/src/public/project-homepage/logos/system-architecture.html
+
+/src/public/project-homepage/viarc/private-mesh.webp
+/src/public/project-homepage/viarc/device-details.webp
+
+/src/public/project-homepage/iphone-18-pro-max-*.webp
+/src/public/project-homepage/viarc/remote-control*.mp4
+/src/public/project-homepage/viarc/remote-control.webp
+/src/public/project-homepage/ios-ota/*.mp4
+/src/public/project-homepage/ios-ota/*.webp
+/src/public/project-homepage/resume/
+__pycache__/
+
+# Pages exporter scratch and deployment-only browser configuration
+/.mirror-*/
+/.pages-seed/
 /site/vuelibre/cartofolio/chinois/amap-config.json

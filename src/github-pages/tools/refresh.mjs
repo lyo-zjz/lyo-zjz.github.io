@@ -6,7 +6,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {execFileSync} from 'node:child_process';
 
-const root = fileURLToPath(new URL('../../', import.meta.url));
+const root = fileURLToPath(new URL('../../../', import.meta.url));
 const next = await mkdtemp(path.join(root, '.mirror-'));
 const current = path.join(root, 'site');
 const home = 'https://zjz.one';

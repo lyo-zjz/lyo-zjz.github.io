@@ -1,0 +1,14 @@
+{
+  "name": "zjz-homepage",
+  "version": "3.50.1",
+  "private": true,
+  "type": "module",
+  "description": "ZJZ Homepage — Personal homepage, projects directory, and project detail pages served at zjz.one.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

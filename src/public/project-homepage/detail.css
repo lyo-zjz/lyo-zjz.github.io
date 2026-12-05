@@ -1,0 +1,318 @@
+@font-face {
+  font-family: "OpenAI Sans";
+  src: url("/project-homepage/openai-sans-v2-regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "OpenAI Sans";
+  src: url("/project-homepage/openai-sans-v2-medium.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "OpenAI Sans";
+  src: url("/project-homepage/openai-sans-v2-semibold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+:root {
+  --phone-width: min(23rem, 82vw, calc((100svh - var(--bar-clearance, 0px) - 1rem) * .46));
+  color-scheme: light;
+  color: #161616;
+  background: #fff;
+  font-family: "OpenAI Sans", sans-serif;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+html { scroll-behavior: smooth; }
+
+.skip-link {
+  position: fixed;
+  z-index: 10;
+  top: 1rem;
+  left: 1rem;
+  padding: .75rem 1rem;
+  transform: translateY(-200%);
+  border-radius: 999px;
+  background: #161616;
+  color: white;
+}
+.skip-link:focus { transform: none; }
+
+.site-header {
+  padding: 0 2rem;
+}
+/* The screen aperture is 1320 × 2868 at (75, 66) in the 1470 × 3000 Silver housing. */
+.phone-demo {
+  position: relative;
+  flex: none;
+  width: var(--phone-width);
+  aspect-ratio: 1470 / 3000;
+  filter: drop-shadow(0 .25rem .5rem rgb(0 0 0 / 10%));
+}
+.phone-demo > :is(img, video) {
+  position: absolute;
+  display: block;
+  left: calc(100% * 75 / 1470);
+  top: calc(100% * 66 / 3000);
+  width: calc(100% * 1320 / 1470);
+  height: calc(100% * 2868 / 3000);
+  object-fit: contain;
+  mask: url("/project-homepage/iphone-18-pro-max-aperture.webp") center / 100% 100% no-repeat;
+}
+.phone-demo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("/project-homepage/iphone-18-pro-max-silver.webp") center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+.project-philosophy {
+  padding: clamp(4.5rem, 8vw, 6.5rem) clamp(1.25rem, 4vw, 2.5rem);
+  scroll-margin-top: var(--bar-clearance, 2rem);
+}
+.project-philosophy-inner { max-width: 47rem; margin-inline: auto; }
+.project-philosophy h2 {
+  margin: 0;
+  font-size: clamp(1.9rem, 3.5vw, 2.95rem);
+  font-weight: 500;
+  letter-spacing: -.032em;
+  line-height: 1.1;
+}
+.project-philosophy p {
+  margin: 1.25rem 0 0;
+  font-size: calc(clamp(1.06rem, 1.4vw, 1.24rem) * var(--philosophy-body-scale, 1));
+  line-height: 1.62;
+  color: #2b2b29;
+}
+
+.navigation, .footer {
+  width: min(100%, 86rem);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.navigation { height: 5rem; }
+.brand {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -.06em;
+  line-height: 1;
+}
+.nav-link {
+  font-size: .9375rem;
+  font-weight: 500;
+}
+.nav-link:hover { opacity: .6; }
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: clamp(6rem, 10vw, 9rem) 1.5rem clamp(7rem, 11vw, 10rem);
+  text-align: center;
+}
+.detail-demo {
+  padding: 0 2rem clamp(4rem, 7vw, 6rem);
+}
+.detail-demo-frame {
+  position: relative;
+  width: min(100%, 72rem);
+  margin: 0 auto;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  corner-shape: squircle;
+  background: #eceef2;
+}
+.detail-demo-frame .project-preview-embed,
+.detail-demo-frame .project-preview-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+.detail-demo-frame .project-preview-embed {
+  background: #f2f2f2;
+}
+.detail-demo-frame .project-preview-video {
+  object-fit: cover;
+}
+.detail-diagram, .detail-diagram img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.detail-diagram { cursor: zoom-in; }
+.detail-diagram img { object-fit: contain; }
+.detail-diagram:focus-visible { outline-offset: -3px; }
+.detail-diagram, .nodus-diagram-trigger, .logos-workflow-trigger, .diagram-close {
+  -webkit-tap-highlight-color: transparent;
+}
+.diagram-close {
+  appearance: none;
+  min-height: 44px;
+  padding: 0 .25rem;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.diagram-close:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: .2em; }
+.hero h1 {
+  max-width: 48rem;
+  margin: 0;
+  font-size: 5rem;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -.03em;
+  text-wrap: balance;
+}
+.hero-subtitle {
+  max-width: 46rem;
+  margin: 1rem 0 0;
+  color: #686868;
+  font-size: 2.25rem;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+.explore {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .75rem;
+  min-height: 3rem;
+  margin-top: 2rem;
+  padding: .75rem 1.4rem;
+  border-radius: 999px;
+  background: #161616;
+  color: #fff;
+  font-size: .9375rem;
+  font-weight: 500;
+  transition: background-color .2s ease;
+}
+.explore:hover { background: #3b3b3b; }
+
+.overview {
+  scroll-margin-top: 2rem;
+  padding: clamp(5rem, 8vw, 8rem) 2rem;
+  background: #f7f7f5;
+}
+.overview-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+  gap: clamp(3rem, 8vw, 9rem);
+  width: min(100%, 72rem);
+  margin: 0 auto;
+}
+.overview h2 {
+  margin: 0;
+  font-size: clamp(2rem, 3.3vw, 3rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -.03em;
+}
+.overview p {
+  max-width: 42rem;
+  margin: 0;
+  font-size: clamp(1.125rem, 1.4vw, 1.25rem);
+  line-height: 1.55;
+  letter-spacing: -.01em;
+}
+.footer {
+  min-height: 10rem;
+  padding: 2rem;
+}
+
+@media (max-width: 600px) {
+  .site-header { padding: 0 1rem; }
+  .navigation { height: 4rem; }
+  .hero { padding: 5rem 1rem 6rem; }
+  .hero h1 { font-size: 2.25rem; line-height: 1.14; }
+  .hero-subtitle { max-width: 22rem; font-size: 1.5rem; }
+  .overview { padding: 4rem 1rem; }
+  .overview-inner { grid-template-columns: 1fr; gap: 1.75rem; }
+  .footer { min-height: 8rem; padding-inline: 1rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .explore { transition: none; }
+}
+
+/* Scroll distance equals the drawing's horizontal overflow. */
+[data-diagram-track] {
+  --diagram-viewport-span: 100vw;
+  --diagram-mobile-inset: clamp(0rem, 10rem - .2 * var(--diagram-viewport-span), 5.5rem);
+  --diagram-reading-width: calc(90rem - 2 * var(--diagram-mobile-inset));
+  --diagram-height-inset: min(9svh, var(--diagram-mobile-inset));
+  --diagram-available-height: calc(100svh - var(--bar-clearance) - 1rem - var(--diagram-height-inset));
+  min-width: 0;
+}
+@media (orientation: landscape) and (pointer: coarse) {
+  [data-diagram-track] { --diagram-viewport-span: 100svh; }
+}
+[data-diagram-track]::after {
+  content: "";
+  display: block;
+  height: var(--diagram-travel, 0px);
+}
+[data-diagram-pin] {
+  position: sticky;
+  top: min(var(--bar-clearance), calc(100svh - var(--diagram-pin-height, 0px) - .5rem));
+}
+[data-diagram-pan] {
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  background: #fff;
+}
+[data-diagram-pan]::-webkit-scrollbar { display: none; }
+[data-diagram-pan]:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+[data-diagram-pan] img { -webkit-user-drag: none; user-select: none; }
+.flowchart-image {
+  display: block;
+  width: max(100%, var(--diagram-reading-width));
+  max-width: calc(var(--diagram-available-height) * var(--diagram-aspect));
+  height: auto;
+  margin-inline: auto;
+}
+
+/* Leave page-scroll gutters alongside the interactive catalog. */
+.live-demo-gutters { padding-inline: clamp(.875rem, 4vw, 5rem); }
+.live-demo-shell { width: min(100%, 150svh); margin: 0 auto; }
+.live-demo-frame { width: 100%; border: 1px solid var(--hairline); border-radius: .75rem; corner-shape: round; }
+@media (max-width: 42rem) and (orientation: portrait) {
+  .live-demo-frame { aspect-ratio: auto; height: min(80svh, 34rem); }
+}
+.live-demo-caption {
+  margin-top: 0.9rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+.live-demo-caption a { font-weight: 500; color: var(--ink); }
+.live-demo-caption a:hover { opacity: 0.6; }

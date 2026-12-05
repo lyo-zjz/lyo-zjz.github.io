@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Auvren Agent Access Architecture",
+    "output": "auvren-notion.html",
+    "quality_profile": "standard",
+    "locale": "en",
+    "feedback_links": false,
+    "legend": {
+      "mode": "hidden"
+    }
+  },
+  "components": [
+    {
+      "id": "agent_client",
+      "type": "frontend",
+      "label": "AI Agent / MCP Client",
+      "sublabel": "Requests a provider action",
+      "icon": "none",
+      "pos": [36, 196],
+      "size": [236, 82]
+    },
+    {
+      "id": "owner_app",
+      "type": "frontend",
+      "label": "Auvren",
+      "sublabel": "iOS & macOS · Face ID",
+      "icon": "none",
+      "emphasis": true,
+      "pos": [36, 604],
+      "size": [236, 82],
+      "tag": "Limited window or per-use approval"
+    },
+    {
+      "id": "mcp_gateway",
+      "type": "backend",
+      "label": "API & MCP Gateway",
+      "sublabel": "Credential discovery · Action catalog",
+      "icon": "none",
+      "pos": [392, 196],
+      "size": [244, 82],
+      "tag": "Idempotent requests · Operation status"
+    },
+    {
+      "id": "vault_decrypt",
+      "type": "security",
+      "label": "Vault Decrypt & Admission",
+      "sublabel": "Key unwrap · AES-256-GCM",
+      "icon": "none",
+      "emphasis": true,
+      "pos": [740, 196],
+      "size": [244, 82],
+      "tag": "Releases only approved fields"
+    },
+    {
+      "id": "response_scrubber",
+      "type": "security",
+      "label": "Response Scrubber & Audit",
+      "sublabel": "Second-pass redaction",
+      "icon": "none",
+      "pos": [392, 404],
+      "size": [244, 82],
+      "tag": "Filtered receipt and audit record"
+    },
+    {
+      "id": "approval_queue",
+      "type": "messagebus",
+      "label": "Approval & Push Queue",
+      "sublabel": "Notifies the owner",
+      "icon": "none",
+      "pos": [392, 604],
+      "size": [244, 82],
+      "tag": "Tracks approval against the request"
+    },
+    {
+      "id": "vault_stores",
+      "type": "database",
+      "label": "Database",
+      "sublabel": "Encrypted credentials",
+      "icon": "none",
+      "pos": [740, 604],
+      "size": [244, 82],
+      "tag": "Grants · Approvals · Audit records"
+    },
+    {
+      "id": "auth_injector",
+      "type": "security",
+      "label": "Auth & Header Injector",
+      "sublabel": "Applies provider authentication",
+      "icon": "none",
+      "emphasis": true,
+      "pos": [1148, 196],
+      "size": [244, 82],
+      "tag": "Per-operation isolation"
+    },
+    {
+      "id": "ssrf_guard",
+      "type": "security",
+      "label": "Egress & SSRF Guard",
+      "sublabel": "Approved origin, method & path",
+      "icon": "none",
+      "pos": [1496, 196],
+      "size": [244, 82],
+      "tag": "Public IPs only · No redirects"
+    },
+    {
+      "id": "provider_catalog",
+      "type": "cloud",
+      "label": "Provider & Action Catalog",
+      "sublabel": "1,500 providers · 17,000 actions",
+      "icon": "none",
+      "pos": [1148, 604],
+      "size": [244, 82],
+      "tag": "Loads action templates on demand"
+    },
+    {
+      "id": "first_pass_redactor",
+      "type": "security",
+      "label": "First-Pass Redactor",
+      "sublabel": "Filters credentials and derived tokens",
+      "icon": "none",
+      "pos": [1496, 404],
+      "size": [244, 82],
+      "tag": "Receipt or JSONPath projection"
+    },
+    {
+      "id": "upstream_apis",
+      "type": "external",
+      "label": "Upstream HTTPS APIs",
+      "sublabel": "Approved third-party services",
+      "icon": "none",
+      "pos": [1848, 300],
+      "size": [204, 82],
+      "tag": "Authenticated HTTPS requests"
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Decrypt Worker",
+      "wraps": [
+        "mcp_gateway",
+        "vault_decrypt",
+        "response_scrubber",
+        "approval_queue",
+        "vault_stores"
+      ],
+      "pad": 34
+    },
+    {
+      "kind": "region",
+      "label": "Inject Worker",
+      "wraps": [
+        "auth_injector",
+        "ssrf_guard",
+        "provider_catalog",
+        "first_pass_redactor"
+      ],
+      "pad": 34
+    }
+  ],
+  "connections": [
+    {
+      "id": "agent-gw",
+      "from": "agent_client",
+      "to": "mcp_gateway",
+      "label": "MCP / HTTPS",
+      "variant": "emphasis",
+      "route": "straight"
+    },
+    {
+      "id": "gw-decrypt",
+      "from": "mcp_gateway",
+      "to": "vault_decrypt",
+      "label": "Frozen plan",
+      "variant": "emphasis",
+      "route": "straight"
+    },
+    {
+      "id": "decrypt-stores",
+      "from": "vault_decrypt",
+      "to": "vault_stores",
+      "label": "Admission check",
+      "variant": "default",
+      "route": "straight",
+      "labelAt": [862, 336]
+    },
+    {
+      "id": "stores-approval",
+      "from": "vault_stores",
+      "to": "approval_queue",
+      "label": "Approval state",
+      "variant": "dashed",
+      "route": "straight"
+    },
+    {
+      "id": "approval-owner",
+      "from": "approval_queue",
+      "to": "owner_app",
+      "label": "Push notification",
+      "variant": "dashed",
+      "fromSide": "left",
+      "toSide": "right",
+      "labelDy": -12
+    },
+    {
+      "id": "owner-approval",
+      "from": "owner_app",
+      "to": "approval_queue",
+      "label": "Face ID approval",
+      "variant": "emphasis",
+      "fromSide": "right",
+      "toSide": "left",
+      "labelDy": 15
+    },
+    {
+      "id": "decrypt-inject",
+      "from": "vault_decrypt",
+      "to": "auth_injector",
+      "label": "Approved fields",
+      "variant": "emphasis",
+      "route": "straight"
+    },
+    {
+      "id": "catalog-inject",
+      "from": "provider_catalog",
+      "to": "auth_injector",
+      "label": "Action template",
+      "variant": "dashed",
+      "route": "straight"
+    },
+    {
+      "id": "inject-ssrf",
+      "from": "auth_injector",
+      "to": "ssrf_guard",
+      "label": "Auth applied",
+      "variant": "emphasis",
+      "route": "straight"
+    },
+    {
+      "id": "ssrf-admission",
+      "from": "ssrf_guard",
+      "to": "vault_decrypt",
+      "label": "Recheck permission",
+      "variant": "security",
+      "fromSide": "top",
+      "toSide": "top",
+      "labelAt": [1066, 152]
+    },
+    {
+      "id": "ssrf-upstream",
+      "from": "ssrf_guard",
+      "to": "upstream_apis",
+      "label": "HTTPS request",
+      "variant": "emphasis",
+      "fromSide": "right",
+      "toSide": "top"
+    },
+    {
+      "id": "upstream-redactor",
+      "from": "upstream_apis",
+      "to": "first_pass_redactor",
+      "label": "API response",
+      "variant": "default",
+      "fromSide": "bottom",
+      "toSide": "right"
+    },
+    {
+      "id": "redactor-scrubber",
+      "from": "first_pass_redactor",
+      "to": "response_scrubber",
+      "label": "Filtered result",
+      "variant": "emphasis",
+      "route": "straight"
+    },
+    {
+      "id": "scrubber-stores",
+      "from": "response_scrubber",
+      "to": "vault_stores",
+      "label": "Audit record",
+      "variant": "dashed",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "scrubber-agent",
+      "from": "response_scrubber",
+      "to": "agent_client",
+      "label": "Redacted receipt",
+      "variant": "emphasis",
+      "fromSide": "left",
+      "toSide": "bottom",
+      "labelAt": [154, 362]
+    }
+  ]
+}

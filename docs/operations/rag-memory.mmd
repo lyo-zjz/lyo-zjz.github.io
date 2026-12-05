@@ -1,0 +1,84 @@
+flowchart TD
+    subgraph GW["01 / Agent + Multi-Tenant Gateway"]
+        AG["Agent Runtime"]
+        MCP["MCP Gateway"]
+        PACK["Context Pack v3"]
+    end
+
+    subgraph RET["02 / OpenViking Three-Tier Retrieval + Tri-Domain Store"]
+        L0["L0 Abstract"]
+        L1["L1 Overview"]
+        L2["L2 Vector Index"]
+        MEM["Memory Plane"]
+        KNW["Knowledge Plane"]
+        SKL["Skill Plane"]
+    end
+
+    subgraph CAP["03 / Non-Blocking Capture + Archive"]
+        BUF["Async Write Buffer"]
+        BFL["Log Enrichment + Backfill"]
+        ARC["Runtime Archive"]
+    end
+
+    subgraph PIPE["04 / Autonomous Six-Worker Pipeline"]
+        W["write-worker"]
+        RV["review-worker"]
+        PR["promotion-worker"]
+        IN["ingest-worker"]
+        AU["audit-worker"]
+        LP["loop-worker"]
+        OPS["runtime-ops queue"]
+    end
+
+    subgraph GOV["05 / Telemetry + Closed-Loop Governance"]
+        TEL["Recall + Selection Telemetry"]
+        FALS["Audit + Falsification Rollups"]
+        RED["Adaptive Decay + Redecision"]
+    end
+
+    AG --> MCP
+    MCP --> L0
+    L0 --> L1
+    L1 --> L2
+    L2 -.-> MEM
+    L2 -.-> KNW
+    L2 -.-> SKL
+    MEM --> PACK
+    KNW --> PACK
+    SKL --> PACK
+    PACK --> AG
+    PACK -.-> TEL
+
+    MCP --> BUF
+    BFL -.-> BUF
+    BUF --> W
+    BFL --> ARC
+    W --> ARC
+    OPS -.-> W
+
+    ARC --> RV
+    RV --> PR
+    PR --> MEM
+    PR --> KNW
+    PR --> SKL
+    PR --> IN
+    IN --> L2
+
+    MEM -.-> AU
+    KNW -.-> AU
+    SKL -.-> AU
+    AU --> FALS
+
+    TEL --> LP
+    FALS --> LP
+    LP --> RED
+    RED -.-> PR
+    RED -.-> MEM
+    RED -.-> KNW
+    RED -.-> SKL
+
+    RV -.-> OPS
+    PR -.-> OPS
+    IN -.-> OPS
+    AU -.-> OPS
+    LP -.-> OPS

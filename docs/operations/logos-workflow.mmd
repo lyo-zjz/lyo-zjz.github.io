@@ -1,0 +1,60 @@
+flowchart LR
+    subgraph CAT["Catalog and dispatch"]
+        SW["Global Web Index"]
+        RID["Immutable Rank Registry"]
+        QUE["Acquisition Dispatch Queue"]
+    end
+
+    subgraph DISC["Discovery and cross-validation"]
+        KIT["Official Brand Kits"]
+        HTM["Official Site HTML Vectors"]
+        ARC["Logopedia + Wikimedia"]
+        IDX["Third-Party Indexes"]
+        XVAL["Multi-Surface Cross-Validator"]
+        CAND["Verified Source Bundle"]
+        SORT["Agentic Taxonomy Classifier"]
+    end
+
+    subgraph ENG["Optical calibration and proof"]
+        TREE["Class Decision Tree"]
+        PHI["Golden-Ratio Tier Engine"]
+        HULL["Chord + Hull Geometry"]
+        VCTR["Structural Consensus Visual Centre"]
+        PRF["Exact-Source Replay + Proof"]
+    end
+
+    subgraph HITL["Workspace, publication and review"]
+        PREV["Workspace Preview"]
+        PUB["VueLibre Live Catalog"]
+        REV["Agent Revision Trigger"]
+        SPEC["Normative Markdown Specs"]
+        META["Review catalog metadata"]
+        SITES["Screen all catalog domains"]
+    end
+
+    SW --> RID
+    RID --> QUE
+    QUE --> KIT
+    QUE -.-> HTM
+    QUE -.-> ARC
+    QUE -.-> IDX
+    KIT --> XVAL
+    HTM --> XVAL
+    ARC -.-> XVAL
+    IDX -.-> XVAL
+    XVAL --> CAND
+    CAND --> SORT
+    SORT --> TREE
+    TREE --> PHI
+    PHI --> HULL
+    HULL --> VCTR
+    VCTR --> PRF
+    PRF --> PREV
+    PREV --> PUB
+    PREV -.-> REV
+    REV --> SPEC
+    SPEC -.-> VCTR
+    SPEC -.-> TREE
+    REV -.-> QUE
+    PUB --> META
+    META --> SITES

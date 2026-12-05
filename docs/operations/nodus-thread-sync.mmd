@@ -1,0 +1,46 @@
+flowchart TD
+    subgraph LIVE["01 / Selected Live Lane (node-thread-timeline/v5)"]
+        OPEN["thread/sync/open"]
+        SNAP["Atomic Latest Turn (page_limit = 1)"]
+        RING["Replay Ring (512 Frames / 8 MiB)"]
+        COAL["100ms Delta Coalescer (32 KiB Chunks)"]
+        LEAS["Selected Writer Lease"]
+    end
+
+    subgraph PRIO["02 / Priority Block Scheduler (history-cache/v2)"]
+        P0["P0 Interactive + Newest 8 Turns"]
+        P1["P1 Running Thread Cohort"]
+        P2["P2/P3 Time-Series Backfill"]
+        PREM["4-Slot Cap + Preempt Backfill"]
+    end
+
+    subgraph COREQ["03 / Core Transport QoS + Provider Quanta"]
+        QOS["4 FIFO Lanes (Ordinary / Bulk / Catalog / Control)"]
+        QUAN["Codex 1-Item Quantum / Claude 100-Item Page"]
+        RTTW["RTT-Paced Bulk Window (64-512 KiB)"]
+    end
+
+    subgraph STORE["04 / Durable iOS SQLite v20 + Cryptographic Proof"]
+        JCS["RFC 8785 JCS SHA-256 Verify"]
+        STAG["Resumable Chunk + Turn Staging"]
+        WAL["Atomic WAL Commit (cached_turn / cached_item)"]
+        ACK["Stop-and-Wait thread/cache/continue"]
+    end
+
+    OPEN --> SNAP
+    SNAP --> RING
+    RING --> COAL
+    SNAP -.-> COAL
+    COAL --> LEAS
+    LEAS --> WAL
+    P0 --> PREM
+    P1 --> PREM
+    P2 --> PREM
+    PREM --> QOS
+    QOS --> QUAN
+    QUAN --> RTTW
+    RTTW --> JCS
+    JCS --> STAG
+    STAG --> WAL
+    WAL --> ACK
+    ACK -.-> PREM

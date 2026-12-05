@@ -1,0 +1,28 @@
+/* Kubai Glasswork (MIT), pinned 4f0b6744; full license in lens.mjs. */
+.glass-material {
+  --glass-tint: .22;
+  --glass-filter: blur(2px) saturate(180%) brightness(1.06);
+  --glass-rgb: 255 255 255;
+  background: rgb(var(--glass-rgb) / var(--glass-tint));
+  color: #111;
+  -webkit-backdrop-filter: var(--glass-filter);
+  backdrop-filter: var(--glass-filter) var(--glass-lens,);
+  /* Round on all engines: Safari/iOS cannot combine superellipse and blur reliably. */
+  corner-shape: round;
+  isolation: isolate;
+  box-shadow: inset 1.5px 1.5px 1px -1px #fff,
+    inset -1.5px -1.5px 1px -1px rgb(255 255 255 / .6),
+    inset 0 0 0 .5px rgb(255 255 255 / .3),
+    0 0 0 .5px rgb(0 0 0 / .12), 0 4px 16px rgb(0 0 0 / .1),
+    inset 0 6px 8px -6px rgb(255 255 255 / .5),
+    inset 4px 0 8px -6px rgb(255 255 255 / .22),
+    inset -4px 0 8px -6px rgb(255 255 255 / .12),
+    inset 0 -6px 8px -6px rgb(0 0 0 / .06);
+}
+.glass-lens-defs { position: absolute; width: 0; height: 0; overflow: hidden; pointer-events: none; }
+@media (prefers-reduced-transparency: reduce) {
+  .glass-material { background: #f8f8f8; color: #111; backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
+@media (forced-colors: active) {
+  .glass-material { background: Canvas; color: CanvasText; border: 1px solid ButtonText; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; }
+}

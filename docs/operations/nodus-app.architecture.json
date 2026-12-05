@@ -1,0 +1,407 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Nodus app architecture",
+    "subtitle": "Follow a conversation, a file request, or an account read from the iPhone to its destination.",
+    "visual_preset": "editorial",
+    "feedback_links": false,
+    "output": "app-architecture.html",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "https://github.com/lyo-zjz/Nodus.git",
+      "revision": "5abe9da9ed9e97e93290c120014cc6cb1801145f",
+      "link_mode": "local-only"
+    },
+    "views": [
+      {
+        "id": "device-path",
+        "label": "Selected device",
+        "focus": [
+          "client",
+          "device",
+          "core",
+          "runtimes",
+          "space",
+          "cache"
+        ]
+      },
+      {
+        "id": "account-path",
+        "label": "Account services",
+        "focus": [
+          "client",
+          "fleet",
+          "hub",
+          "feeds",
+          "orvia",
+          "settings"
+        ]
+      },
+      {
+        "id": "phone-path",
+        "label": "On the iPhone",
+        "focus": [
+          "client",
+          "device",
+          "hub",
+          "settings",
+          "cache",
+          "ios"
+        ]
+      }
+    ]
+  },
+  "layout": {
+    "mode": "auto"
+  },
+  "components": [
+    {
+      "id": "client",
+      "type": "frontend",
+      "label": "Nodus for iOS",
+      "sublabel": "SwiftUI · account session",
+      "explanation": "Signing in creates one session for the account. The shell presents Device, Hub, Files and Usage. The prominent Chat action opens the composer.",
+      "sources": [
+        {
+          "path": "modules/app/App/LyoNodusApp.swift",
+          "line": 5,
+          "end_line": 30
+        },
+        {
+          "path": "modules/app/App/LyoNodusRootView.swift",
+          "line": 215,
+          "end_line": 252
+        },
+        {
+          "path": "modules/app/App/LyoNodusRootView.swift",
+          "line": 406,
+          "end_line": 473
+        }
+      ]
+    },
+    {
+      "id": "fleet",
+      "type": "security",
+      "label": "Fleet bootstrap",
+      "sublabel": "Account and device access",
+      "explanation": "The account transport contacts Fleet for the signed device manifest. The client verifies it and obtains scoped credentials for the requested service.",
+      "sources": [
+        {
+          "path": "modules/app/App/LyoNodusRootView.swift",
+          "line": 223,
+          "end_line": 246
+        },
+        {
+          "path": "modules/app/Packages/LyoNodusClientCore/Sources/DeviceChatFeature/NodeFleet.swift",
+          "line": 982,
+          "end_line": 1048
+        },
+        {
+          "path": "modules/app/App/LyoNodusRootView.swift",
+          "line": 252,
+          "end_line": 285
+        }
+      ]
+    },
+    {
+      "id": "device",
+      "type": "frontend",
+      "label": "Device & Files",
+      "sublabel": "Private device clients",
+      "explanation": "Chat opens an authenticated WebSocket to the selected device. Files discovers devices that advertise file access and opens a private node session for the chosen device. Thread history can be read locally.",
+      "sources": [
+        {
+          "path": "modules/app/Packages/LyoNodusClientCore/Sources/DeviceChatFeature/DeviceChatLiveSession.swift",
+          "line": 226,
+          "end_line": 250
+        },
+        {
+          "path": "modules/app/Packages/LyoNodusClientCore/Sources/LyoNodusFilesFeature/URLSessionNodusFilesService.swift",
+          "line": 278,
+          "end_line": 305
+        },
+        {
+          "path": "modules/app/App/DeviceChatHistoryCacheOrchestrator.swift",
+          "line": 181,
+          "end_line": 215
+        }
+      ]
+    },
+    {
+      "id": "core",
+      "type": "backend",
+      "label": "Nodus Core",
+      "sublabel": "Selected machine",
+      "explanation": "The mobile endpoint on the selected host receives device requests. It provides access to the configured agent runtimes and the host’s Space file service.",
+      "sources": [
+        {
+          "path": "modules/lyo-nodus-core/src/lyo_nodus_core/service_factory.py",
+          "line": 328,
+          "end_line": 350
+        },
+        {
+          "path": "modules/lyo-nodus-core/src/lyo_nodus_core/mobile_endpoint_requests.py",
+          "line": 42,
+          "end_line": 65
+        }
+      ]
+    },
+    {
+      "id": "runtimes",
+      "type": "backend",
+      "label": "Agent runtimes",
+      "sublabel": "Host-side execution",
+      "explanation": "Core wires up the Codex gateway. Depending on the host configuration it can also connect a Claude runtime and an Antigravity runtime.",
+      "sources": [
+        {
+          "path": "modules/lyo-nodus-core/src/lyo_nodus_core/service_factory.py",
+          "line": 224,
+          "end_line": 243
+        },
+        {
+          "path": "modules/lyo-nodus-core/src/lyo_nodus_core/service_factory.py",
+          "line": 255,
+          "end_line": 273
+        },
+        {
+          "path": "modules/lyo-nodus-core/src/lyo_nodus_core/service_factory.py",
+          "line": 282,
+          "end_line": 301
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "type": "backend",
+      "label": "Space file service",
+      "sublabel": "Configured file sources",
+      "explanation": "Core constructs the file service from the host’s configured sources. The iPhone can list entries, request thumbnails, read content and save edits through the Files client.",
+      "sources": [
+        {
+          "path": "modules/lyo-nodus-core/src/lyo_nodus_core/service_factory.py",
+          "line": 72,
+          "end_line": 101
+        },
+        {
+          "path": "modules/app/Packages/LyoNodusClientCore/Sources/LyoNodusFilesFeature/URLSessionNodusFilesService.swift",
+          "line": 127,
+          "end_line": 157
+        },
+        {
+          "path": "modules/app/Packages/LyoNodusClientCore/Sources/LyoNodusFilesFeature/URLSessionNodusFilesService.swift",
+          "line": 159,
+          "end_line": 217
+        }
+      ]
+    },
+    {
+      "id": "cache",
+      "type": "database",
+      "label": "Thread history",
+      "sublabel": "SQLite · on iPhone",
+      "explanation": "The phone stores thread structure and accepts item batches from the history sync. The conversation view reads cached pages for the selected device and thread.",
+      "sources": [
+        {
+          "path": "modules/app/Packages/LyoNodusClientCore/Sources/DeviceChatFeature/DeviceHistoryCacheStore.swift",
+          "line": 1,
+          "end_line": 55
+        },
+        {
+          "path": "modules/app/Packages/LyoNodusClientCore/Sources/DeviceChatFeature/DeviceHistoryCacheStore.swift",
+          "line": 490,
+          "end_line": 527
+        },
+        {
+          "path": "modules/app/App/DeviceChatHistoryCacheOrchestrator.swift",
+          "line": 181,
+          "end_line": 215
+        }
+      ]
+    },
+    {
+      "id": "hub",
+      "type": "frontend",
+      "label": "Hub & Usage",
+      "sublabel": "Account views on iPhone",
+      "explanation": "Event Hub and Usage have separate read clients. Project Hub uses the signed-in account to load the project registry and review dashboards from Orvia.",
+      "sources": [
+        {
+          "path": "modules/app/App/LyoNodusRootView.swift",
+          "line": 252,
+          "end_line": 285
+        },
+        {
+          "path": "modules/app/App/LyoNodusRootView.swift",
+          "line": 422,
+          "end_line": 440
+        },
+        {
+          "path": "modules/app/App/ProjectBaselineView.swift",
+          "line": 323,
+          "end_line": 351
+        }
+      ]
+    },
+    {
+      "id": "feeds",
+      "type": "cloud",
+      "label": "Event & Usage APIs",
+      "sublabel": "Separate read services",
+      "explanation": "The Event API returns activity and the Usage API serves usage data. Each client has its own origin, ephemeral session and scoped read credential.",
+      "sources": [
+        {
+          "path": "modules/app/App/LyoNodusRootView.swift",
+          "line": 252,
+          "end_line": 285
+        }
+      ]
+    },
+    {
+      "id": "orvia",
+      "type": "cloud",
+      "label": "Orvia",
+      "sublabel": "Project registry and reviews",
+      "explanation": "Project Hub retrieves the registry and individual review dashboards through the account-bound Orvia client. It checks the owner and project before keeping a response.",
+      "sources": [
+        {
+          "path": "modules/app/App/ProjectBaselineView.swift",
+          "line": 323,
+          "end_line": 351
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "type": "frontend",
+      "label": "Settings & health",
+      "sublabel": "Shared configuration",
+      "explanation": "The session supplies account-scoped clients for shared credentials, rules and extensions. The health sweep checks modules in turn while the app is active and remembers completed readings.",
+      "sources": [
+        {
+          "path": "modules/app/App/LyoNodusRootView.swift",
+          "line": 240,
+          "end_line": 251
+        },
+        {
+          "path": "modules/app/App/LyoNodusRootView.swift",
+          "line": 605,
+          "end_line": 630
+        },
+        {
+          "path": "modules/app/App/ModuleHealthChecks.swift",
+          "line": 253,
+          "end_line": 298
+        }
+      ]
+    },
+    {
+      "id": "ios",
+      "type": "frontend",
+      "label": "iOS integrations",
+      "sublabel": "Voice and notifications",
+      "explanation": "The voice composer transcribes captured audio on the phone with WhisperKit. The notification content extension displays thread updates and a Live Activity intent handles answers to questions.",
+      "sources": [
+        {
+          "path": "modules/app/Packages/LyoNodusClientCore/Sources/LyoNodusVoiceFeature/LyoNodusVoiceFeature.swift",
+          "line": 84,
+          "end_line": 119
+        },
+        {
+          "path": "modules/app/ThreadNotifications/NotificationViewController.swift",
+          "line": 24,
+          "end_line": 33
+        },
+        {
+          "path": "modules/app/Questions/NodusQuestionAttributes.swift",
+          "line": 34,
+          "end_line": 47
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "client-fleet",
+      "from": "client",
+      "to": "fleet",
+      "label": "authenticates"
+    },
+    {
+      "id": "client-device",
+      "from": "client",
+      "to": "device",
+      "label": "opens"
+    },
+    {
+      "id": "device-core",
+      "from": "device",
+      "to": "core",
+      "label": "device RPC"
+    },
+    {
+      "id": "device-cache",
+      "from": "device",
+      "to": "cache",
+      "label": "reads / syncs"
+    },
+    {
+      "id": "core-runtimes",
+      "from": "core",
+      "to": "runtimes",
+      "label": "dispatches"
+    },
+    {
+      "id": "core-space",
+      "from": "core",
+      "to": "space",
+      "label": "file requests"
+    },
+    {
+      "id": "client-hub",
+      "from": "client",
+      "to": "hub",
+      "label": "presents"
+    },
+    {
+      "id": "hub-feeds",
+      "from": "hub",
+      "to": "feeds",
+      "label": "reads"
+    },
+    {
+      "id": "hub-orvia",
+      "from": "hub",
+      "to": "orvia",
+      "label": "loads projects"
+    },
+    {
+      "id": "client-settings",
+      "from": "client",
+      "to": "settings",
+      "label": "configures"
+    },
+    {
+      "id": "client-ios",
+      "from": "client",
+      "to": "ios",
+      "label": "integrates"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Where a turn runs",
+      "items": [
+        "A chat turn goes to the selected machine. Core connects it to the configured runtime. The iPhone keeps a local thread history."
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "Where a project comes from",
+      "items": [
+        "Project Hub fetches the registry and reviews from Orvia. Activity and usage follow their own account-scoped read paths."
+      ]
+    }
+  ]
+}

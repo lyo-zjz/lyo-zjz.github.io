@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="551.11108" height="1000" viewBox="0 0 551.11109 999.99998">
+  <defs>
+    <linearGradient id="leftFold" x1="78.23394" y1="423.76712" x2="221.66281" y2="365.09167" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b20710"/>
+      <stop offset="0.62500739" stop-color="#7b010c"/>
+      <stop offset="1" stop-color="#b20710" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightFold" x1="456.36462" y1="521.55957" x2="309.67599" y2="583.49475" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b20710"/>
+      <stop offset="0.54607224" stop-color="#7b010c"/>
+      <stop offset="1" stop-color="#e50914" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#leftFold)" d="M-1.1525-1.1525 2.305 1002.6704c73.2727-14.1114 130.8922-12.5694 195.9241-18.4399V0Z"/>
+  <path fill="url(#rightFold)" d="M353.8159 0h199.3815l2.305 1000.3654-202.839-33.4224Z"/>
+  <path fill="#e50914" d="M1.1525 0c4.61 11.5249 345.7484 981.9255 345.7484 981.9255 56.0558-.4004 131.2191 8.7531 205.1441 17.2874L197.0766 0Z"/>
+</svg>

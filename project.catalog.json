@@ -1,0 +1,676 @@
+{
+  "delivery_scope_baselined": false,
+  "gates": [
+    {
+      "gate_key": "resource-and-data-boundary",
+      "gate_order": 1,
+      "phase": "solution",
+      "title": "Repository Authority and Data Boundary",
+      "atoms": [
+        {
+          "atom_key": "repository-resource-roles",
+          "atom_order": 1,
+          "title": "The source and delivery ownership documentation states the role of each repository resource",
+          "weight": 3,
+          "required": true,
+          "module_key": "zjz-homepage-server",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/repository-resource-roles"
+          }
+        },
+        {
+          "atom_key": "repository-resource-roles-5099f2dc2",
+          "atom_order": 2,
+          "title": "The source and delivery ownership documentation names the provisioning owner of each repository resource",
+          "weight": 3,
+          "required": true,
+          "module_key": "zjz-homepage-server",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/repository-resource-roles"
+          }
+        },
+        {
+          "atom_key": "no-domain-database",
+          "atom_order": 3,
+          "title": "Project content has no domain database dependency",
+          "weight": 6,
+          "required": true,
+          "module_key": "project-showcase",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/no-domain-database"
+          }
+        }
+      ]
+    },
+    {
+      "gate_key": "editorial-homepage-review",
+      "gate_order": 1,
+      "phase": "review",
+      "title": "Editorial Homepage and Scroll Review",
+      "atoms": [
+        {
+          "atom_key": "homepage-editorial-sections",
+          "atom_order": 1,
+          "title": "The homepage presents About, Projects, Story, and Index",
+          "weight": 6,
+          "required": true,
+          "module_key": "zjz-homepage-web",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/homepage-editorial-sections"
+          }
+        },
+        {
+          "atom_key": "projects-editorial-palette",
+          "atom_order": 2,
+          "title": "The Projects presentation uses the documented palette",
+          "weight": 6,
+          "required": true,
+          "module_key": "zjz-homepage-web",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/projects-editorial-palette"
+          }
+        },
+        {
+          "atom_key": "top-bar-navigation",
+          "atom_order": 3,
+          "title": "The Top Bar exposes reader navigation controls that reach their corresponding destinations when activated",
+          "weight": 6,
+          "required": true,
+          "module_key": "top-bar",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/top-bar-navigation"
+          }
+        },
+        {
+          "atom_key": "glasswork-backdrop-response",
+          "atom_order": 4,
+          "title": "The glass surface refracts its backdrop",
+          "weight": 6,
+          "required": true,
+          "module_key": "top-bar",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/glasswork-backdrop-response"
+          }
+        },
+        {
+          "atom_key": "vision-story-scroll-states",
+          "atom_order": 5,
+          "title": "Vision & Story scene changes follow scroll progress",
+          "weight": 6,
+          "required": true,
+          "module_key": "vision-story-scroll",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/vision-story-scroll-states"
+          }
+        }
+      ]
+    },
+    {
+      "gate_key": "project-discovery-review",
+      "gate_order": 2,
+      "phase": "review",
+      "title": "Project Directory and Detail Review",
+      "atoms": [
+        {
+          "atom_key": "directory-to-project-detail",
+          "atom_order": 1,
+          "title": "Directory entries link to their corresponding details",
+          "weight": 6,
+          "required": true,
+          "module_key": "project-pages",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/directory-to-project-detail"
+          }
+        },
+        {
+          "atom_key": "direct-project-detail",
+          "atom_order": 2,
+          "title": "Opening a declared project detail URL directly loads its corresponding detail document without first visiting the homepage",
+          "weight": 6,
+          "required": true,
+          "module_key": "project-pages",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/direct-project-detail"
+          }
+        }
+      ]
+    },
+    {
+      "gate_key": "project-preview-review",
+      "gate_order": 3,
+      "phase": "review",
+      "title": "Project Preview Contract and Presentation",
+      "atoms": [
+        {
+          "atom_key": "logos-embed-record",
+          "atom_order": 1,
+          "title": "Logos declares an embedded preview",
+          "weight": 6,
+          "required": true,
+          "module_key": "project-showcase",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/logos-embed-record"
+          }
+        },
+        {
+          "atom_key": "video-poster-record-pairs",
+          "atom_order": 2,
+          "title": "Student Archives declares matching video and poster assets",
+          "weight": 3,
+          "required": true,
+          "module_key": "project-showcase",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/video-poster-record-pairs"
+          }
+        },
+        {
+          "atom_key": "video-poster-record-pairs-76fca4ce2",
+          "atom_order": 3,
+          "title": "Nodus declares matching video and poster assets",
+          "weight": 3,
+          "required": true,
+          "module_key": "project-showcase",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/video-poster-record-pairs"
+          }
+        },
+        {
+          "atom_key": "logos-embed-rendering",
+          "atom_order": 4,
+          "title": "The Logos viewer uses the configured embed target",
+          "weight": 6,
+          "required": true,
+          "module_key": "project-demo-viewer",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/logos-embed-rendering"
+          }
+        },
+        {
+          "atom_key": "video-poster-playback",
+          "atom_order": 5,
+          "title": "Each recorded preview shows the poster declared for that preview",
+          "weight": 3,
+          "required": true,
+          "module_key": "project-demo-viewer",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/video-poster-playback"
+          }
+        },
+        {
+          "atom_key": "video-poster-playback-48e4d1afd",
+          "atom_order": 6,
+          "title": "Each recorded preview shows the video declared for that preview",
+          "weight": 3,
+          "required": true,
+          "module_key": "project-demo-viewer",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/video-poster-playback"
+          }
+        },
+        {
+          "atom_key": "showcase-video-framing",
+          "atom_order": 7,
+          "title": "The Student Archives recorded showcase retains its 16:9 format",
+          "weight": 3,
+          "required": true,
+          "module_key": "project-demo-viewer",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/showcase-video-framing"
+          }
+        },
+        {
+          "atom_key": "showcase-video-framing-75611c578",
+          "atom_order": 8,
+          "title": "The Nodus recorded showcase retains its 16:9 format",
+          "weight": 3,
+          "required": true,
+          "module_key": "project-demo-viewer",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/showcase-video-framing"
+          }
+        },
+        {
+          "atom_key": "showcase-video-subjects",
+          "atom_order": 9,
+          "title": "The Student Archives recorded showcase shows its documented demo subject",
+          "weight": 3,
+          "required": true,
+          "module_key": "project-demo-viewer",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/showcase-video-subjects"
+          }
+        },
+        {
+          "atom_key": "showcase-video-subjects-9c62636ca",
+          "atom_order": 10,
+          "title": "The Nodus recorded showcase shows its documented demo subject",
+          "weight": 3,
+          "required": true,
+          "module_key": "project-demo-viewer",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/showcase-video-subjects"
+          }
+        },
+        {
+          "atom_key": "active-project-demo-sync",
+          "atom_order": 11,
+          "title": "The visible demo tracks the active homepage project",
+          "weight": 6,
+          "required": true,
+          "module_key": "project-demo-viewer",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/active-project-demo-sync"
+          }
+        }
+      ]
+    },
+    {
+      "gate_key": "platform-and-browser-identity",
+      "gate_order": 4,
+      "phase": "review",
+      "title": "Platform Icon and Browser Identity Review",
+      "atoms": [
+        {
+          "atom_key": "square-ios-icon-design",
+          "atom_order": 1,
+          "title": "The Square iOS icon matches its saved design contract",
+          "weight": 6,
+          "required": true,
+          "module_key": "brand-artwork",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/square-ios-icon-design"
+          }
+        },
+        {
+          "atom_key": "circle-watchos-icon-design",
+          "atom_order": 2,
+          "title": "The Circle watchOS icon retains its own artwork",
+          "weight": 3,
+          "required": true,
+          "module_key": "brand-artwork",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/circle-watchos-icon-design"
+          }
+        },
+        {
+          "atom_key": "circle-watchos-icon-design-5744ab6dc",
+          "atom_order": 3,
+          "title": "The Circle watchOS icon retains its own optical settings",
+          "weight": 3,
+          "required": true,
+          "module_key": "brand-artwork",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/circle-watchos-icon-design"
+          }
+        },
+        {
+          "atom_key": "favicon-document-links",
+          "atom_order": 4,
+          "title": "The homepage document links the circle favicon",
+          "weight": 2,
+          "required": true,
+          "module_key": "brand-artwork",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/favicon-document-links"
+          }
+        },
+        {
+          "atom_key": "favicon-document-links-8362539b5",
+          "atom_order": 5,
+          "title": "The projects directory document links the circle favicon",
+          "weight": 2,
+          "required": true,
+          "module_key": "brand-artwork",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/favicon-document-links"
+          }
+        },
+        {
+          "atom_key": "favicon-document-links-bcbd349cf",
+          "atom_order": 6,
+          "title": "Each project detail document links the circle favicon",
+          "weight": 2,
+          "required": true,
+          "module_key": "brand-artwork",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/favicon-document-links"
+          }
+        },
+        {
+          "atom_key": "favicon-public-aliases",
+          "atom_order": 7,
+          "title": "Both admitted favicon routes return the circle SVG",
+          "weight": 6,
+          "required": true,
+          "module_key": "public-route-allowlist",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/favicon-public-aliases"
+          }
+        }
+      ]
+    },
+    {
+      "gate_key": "standalone-http-routing",
+      "gate_order": 1,
+      "phase": "execution",
+      "title": "Standalone HTTP and Public Route Contract",
+      "atoms": [
+        {
+          "atom_key": "node-handler-response-handoff",
+          "atom_order": 1,
+          "title": "The standalone listener carries handler responses over HTTP",
+          "weight": 6,
+          "required": true,
+          "module_key": "zjz-homepage-server",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/node-handler-response-handoff"
+          }
+        },
+        {
+          "atom_key": "public-pages-return-html",
+          "atom_order": 2,
+          "title": "Admitted page routes return HTML documents",
+          "weight": 6,
+          "required": true,
+          "module_key": "public-route-allowlist",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/public-pages-return-html"
+          }
+        },
+        {
+          "atom_key": "unlisted-routes-stay-unserved",
+          "atom_order": 3,
+          "title": "Unknown paths do not expose pages or files",
+          "weight": 6,
+          "required": true,
+          "module_key": "public-route-allowlist",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/unlisted-routes-stay-unserved"
+          }
+        }
+      ]
+    },
+    {
+      "gate_key": "ui-assets-and-page-policy",
+      "gate_order": 2,
+      "phase": "execution",
+      "title": "UI Asset Identity and Page Policy",
+      "atoms": [
+        {
+          "atom_key": "ui-asset-content-identity",
+          "atom_order": 1,
+          "title": "A UI asset reference changes when its bytes change",
+          "weight": 6,
+          "required": true,
+          "module_key": "ui-asset-identity",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/ui-asset-content-identity"
+          }
+        },
+        {
+          "atom_key": "emitted-ui-assets-resolve",
+          "atom_order": 2,
+          "title": "Emitted UI references retrieve the matching asset bytes",
+          "weight": 6,
+          "required": true,
+          "module_key": "ui-asset-identity",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/emitted-ui-assets-resolve"
+          }
+        },
+        {
+          "atom_key": "html-content-security-policy",
+          "atom_order": 3,
+          "title": "Public HTML carries the configured CSP header",
+          "weight": 6,
+          "required": true,
+          "module_key": "public-route-allowlist",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/html-content-security-policy"
+          }
+        }
+      ]
+    },
+    {
+      "gate_key": "media-byte-range-contract",
+      "gate_order": 3,
+      "phase": "execution",
+      "title": "MP4 and WebP Representation Contract",
+      "atoms": [
+        {
+          "atom_key": "full-media-representations",
+          "atom_order": 1,
+          "title": "Ordinary GET returns the complete video or poster",
+          "weight": 6,
+          "required": true,
+          "module_key": "media-byte-delivery",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/full-media-representations"
+          }
+        },
+        {
+          "atom_key": "exact-single-media-range",
+          "atom_order": 2,
+          "title": "A satisfiable single range returns the requested inclusive slice",
+          "weight": 6,
+          "required": true,
+          "module_key": "media-byte-delivery",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/exact-single-media-range"
+          }
+        },
+        {
+          "atom_key": "unsatisfiable-media-range",
+          "atom_order": 3,
+          "title": "A media request for a byte range starting beyond the last byte receives a Range Not Satisfiable response",
+          "weight": 6,
+          "required": true,
+          "module_key": "media-byte-delivery",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/unsatisfiable-media-range"
+          }
+        },
+        {
+          "atom_key": "no-multipart-media-range",
+          "atom_order": 4,
+          "title": "A multi-range request does not receive a multipart representation",
+          "weight": 6,
+          "required": true,
+          "module_key": "media-byte-delivery",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/no-multipart-media-range"
+          }
+        }
+      ]
+    },
+    {
+      "gate_key": "zjz-one-standalone-cutover",
+      "gate_order": 1,
+      "phase": "delivery",
+      "title": "zjz.one Standalone Service Cutover",
+      "atoms": [
+        {
+          "atom_key": "public-origin-standalone-target",
+          "atom_order": 1,
+          "title": "zjz.one serves the standalone Junze Homepage service",
+          "weight": 6,
+          "required": true,
+          "module_key": "zjz-homepage-server",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/public-origin-standalone-target"
+          }
+        },
+        {
+          "atom_key": "published-asset-handoff",
+          "atom_order": 2,
+          "title": "Public pages on zjz.one can load their published assets using the asset URLs those pages reference",
+          "weight": 6,
+          "required": true,
+          "module_key": "zjz-homepage-server",
+          "evidence": {
+            "kind": "git_tag",
+            "ref": "acceptance/published-asset-handoff"
+          }
+        }
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "module_key": "zjz-homepage-web",
+      "module_order": 1,
+      "group": "main",
+      "kind": "module",
+      "type": "web-app",
+      "display_name": "Junze Homepage Web",
+      "objective": "Owns the editorial homepage, including the About, Projects, Story, and Index sections and the documented Projects palette.",
+      "source_path": "src/public/project-homepage"
+    },
+    {
+      "module_key": "top-bar",
+      "module_order": 2,
+      "group": "zjz-homepage-web",
+      "kind": "component",
+      "type": "component",
+      "display_name": "Top Bar",
+      "objective": "Owns reader navigation and the glass treatment of the bar, including backdrop sampling and lens refraction.",
+      "source_path": "src/public/project-homepage/top-bar.mjs"
+    },
+    {
+      "module_key": "vision-story-scroll",
+      "module_order": 3,
+      "group": "zjz-homepage-web",
+      "kind": "component",
+      "type": "component",
+      "display_name": "Vision & Story Scroll Choreography",
+      "objective": "Owns the Vision & Story scene state and its connection to homepage scrolling and scene jumps.",
+      "source_path": "src/public/project-homepage/app.mjs"
+    },
+    {
+      "module_key": "brand-artwork",
+      "module_order": 4,
+      "group": "zjz-homepage-web",
+      "kind": "component",
+      "type": "component",
+      "display_name": "Platform Icons and Browser Identity",
+      "objective": "Owns the Square iOS and Circle watchOS design assets and the public documents' references to the published circle favicon.",
+      "source_path": "docs/operations/zjz-homepage.md"
+    },
+    {
+      "module_key": "project-showcase",
+      "module_order": 5,
+      "group": "main",
+      "kind": "module",
+      "type": "capability",
+      "display_name": "Project Showcase",
+      "objective": "Owns repository-defined project and preview records, project discovery and detail pages, and demo presentation without owning external project runtimes.",
+      "source_path": "src/project-pages.mjs"
+    },
+    {
+      "module_key": "project-pages",
+      "module_order": 6,
+      "group": "project-showcase",
+      "kind": "component",
+      "type": "capability",
+      "display_name": "Project Pages",
+      "objective": "Owns the interactive projects directory and its handoff to project-specific detail documents at their declared URLs.",
+      "source_path": "src/project-pages.mjs"
+    },
+    {
+      "module_key": "project-demo-viewer",
+      "module_order": 7,
+      "group": "project-showcase",
+      "kind": "component",
+      "type": "component",
+      "display_name": "Project Demo Viewer",
+      "objective": "Presents configured embeds and matching video and poster pairs, preserves the documented showcase formats, and follows the active homepage project.",
+      "source_path": "src/public/project-homepage/project-viewer.mjs"
+    },
+    {
+      "module_key": "zjz-homepage-server",
+      "module_order": 8,
+      "group": "main",
+      "kind": "module",
+      "type": "http-service",
+      "display_name": "Junze Homepage Server",
+      "objective": "Owns standalone Node HTTP delivery for zjz.one and records GitHub source authority and resource ownership without taking over NAS or S3 provisioning.",
+      "source_path": "src"
+    },
+    {
+      "module_key": "public-route-allowlist",
+      "module_order": 9,
+      "group": "zjz-homepage-server",
+      "kind": "component",
+      "type": "component",
+      "display_name": "Public Route Allowlist",
+      "objective": "Admits only the declared pages, both circle favicon routes, and approved assets, and attaches the configured Content Security Policy to public HTML.",
+      "source_path": "src/handler.mjs"
+    },
+    {
+      "module_key": "ui-asset-identity",
+      "module_order": 10,
+      "group": "zjz-homepage-server",
+      "kind": "component",
+      "type": "component",
+      "display_name": "Content-Hashed UI Assets",
+      "objective": "Derives browser-facing UI asset references from content and resolves emitted references to the matching bytes.",
+      "source_path": "src/ui-assets.mjs"
+    },
+    {
+      "module_key": "media-byte-delivery",
+      "module_order": 11,
+      "group": "zjz-homepage-server",
+      "kind": "component",
+      "type": "component",
+      "display_name": "MP4 and WebP Byte Delivery",
+      "objective": "Serves complete MP4 and WebP responses and satisfiable single byte ranges, handles unsatisfiable ranges, and does not emit multipart ranges.",
+      "source_path": "src/static-asset.mjs"
+    }
+  ],
+  "project": {
+    "display_name": "Junze Homepage",
+    "objective": "Personal homepage, projects directory, and project detail pages served at zjz.one.",
+    "project_key": "ZJZHOME",
+    "slug": "zjz-homepage"
+  },
+  "schema_version": "2.0"
+}

@@ -1,0 +1,26 @@
+name: Build Pages mirror
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Build and verify the mirror
+        run: |
+          node src/github-pages/tools/refresh.mjs
+          node src/github-pages/tools/map-config.mjs
+          python3 src/github-pages/tools/verify.py site
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
