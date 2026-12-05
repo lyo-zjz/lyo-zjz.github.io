@@ -1,6 +1,6 @@
 # ZJZ Homepage
 
-Document version: 3.56.3
+Document version: 3.57.0
 
 ## GitHub Pages mirror
 
@@ -16,7 +16,7 @@ The China edition explains how the map brings hotel groups and restaurant guides
 
 The homepage, Projects directory and detail introduction describe one stable remote channel to a paired iPhone for installing, testing and debugging apps. A caption on a separate line identifies both scenes: remote build installation and an agent using the iPhone’s Calculator app to find the volume of a cone. Opening the demo from either project list also shows this caption directly beneath the enlarged video.
 
-The homepage and Projects directory share a muted 16:9 studio loop. The original signed-build installation demo moves first while Calculator holds its opening frame. At the end of installation, the left phone holds its final frame while the camera moves into Calculator, follows the entry and settles on the result. Both screens use the silver iPhone housing. One composed video keeps the handoff frame-accurate in the card, enlarged viewer and detail page. The original install film retains all 288 frames at 30 fps. Static waits are cut only from the calculator capture; each calculator input and the final result remain readable. The 9.4-second portrait edit preserves the calculator result at 1320 × 2868. The directory loop is 19.0 seconds. Renditions and posters are listed in `ios-ota-remote-control.sha256`. Regenerate from the native calculator MOV with `uv run --script docs/operations/render-ios-ota-demo.py CAPTURE.mov OUTPUT.mp4`. Remote Installation retains the original film. Detail pages omit text-only technical-specification tabs. The iOS OTA Demo shows only demonstrated workflows, with alternating media/text rows, a separate closing statement and the author’s mobile-first, bidirectional distributed-computing insight. Live debugging remains an underlying capability in the architecture. The Remote Control section shows two large portrait recordings in alternating left/right rows, Instagram followed by Calculator. A clip plays when it is in view, and the calculator camera follows its playhead. The viewport-aware player advances on the active clip’s ended event and freezes the inactive phone. The existing Instagram recording keeps its original 22.8-second edit.
+The homepage, Projects directory and enlarged player use one silent 16:9 studio shot. Both silver iPhones open as a centered pair against one continuous backdrop. As the installation camera moves in, the idle Calculator phone glides right. The installation phone then holds its final frame and slides left while the camera follows Calculator through the keys and result. The phones return together to the opening composition for the loop. The original installation contributes all 288 frames at 30 fps, the edited Calculator recording contributes 282, and the final camera return takes 42 frames (20.4 seconds total). The dedicated installation clip and portrait demonstrations have their own framing. Renditions and posters are listed in `ios-ota-remote-control.sha256`. Regenerate from the native calculator MOV with `uv run --script docs/operations/render-ios-ota-demo.py CAPTURE.mov OUTPUT.mp4`. Remote Installation retains the original film. Detail pages omit text-only technical-specification tabs. The iOS OTA Demo shows only demonstrated workflows, with alternating media/text rows, a separate closing statement and the author’s mobile-first, bidirectional distributed-computing insight. Live debugging remains an underlying capability in the architecture. The Remote Control section shows two large portrait recordings in alternating left/right rows, Instagram followed by Calculator. A clip plays when it is in view, and the calculator camera follows its playhead. The viewport-aware player advances on the active clip’s ended event and freezes the inactive phone. The existing Instagram recording keeps its original 22.8-second edit.
 
 The architecture and résumé distinguish the shipped macOS bridge and native device services from the additional signed tools used in the demonstrations. An installed build is verified from the phone. The experimental runner returns screenshots and accepts the next operator-selected gesture in one live session. The recording export uses a system-selected Photos item and an XCTest attachment. The diagram also shows signed installation with identity readback and the different scopes of Instruments samples.
 
@@ -270,9 +270,9 @@ defined in `src/project-pages.mjs` (`previewEmbed` such as Logos, and
 workflow showcase `/project-homepage/project-student-archives.mp4` with poster
 `/project-homepage/project-student-archives.webp`, Nodus's 16:9 4-device iPhone 18 Pro Max showcase
 `/project-homepage/project-nodus.mp4` with poster
-`/project-homepage/project-nodus.webp`, iOS OTA's 16:9 iPhone 18 Pro Max 5G
-remote installation recording `/project-homepage/project-ios-ota.mp4` with
-poster `/project-homepage/project-ios-ota.webp`, and Cartofolio's 16:9 zero-latency
+`/project-homepage/project-nodus.webp`, iOS OTA's two-phone installation and Calculator studio loop
+`/project-homepage/ios-ota/paired-control.mp4` with
+poster `/project-homepage/ios-ota/paired-control.webp`, and Cartofolio's 16:9 zero-latency
 desktop Shanghai atlas showcase `/project-homepage/project-cartofolio.mp4` with
 poster `/project-homepage/project-cartofolio.webp`) render from one shared helper
 across the homepage `#projects` section, the `/projects/` directory, and each
