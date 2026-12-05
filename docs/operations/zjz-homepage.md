@@ -1,6 +1,6 @@
 # Junze Homepage
 
-Document version: 3.61.1
+Document version: 3.62.0
 
 The fresh-checkout procedure in the [README](../../README.md#run-locally) restores the released server assets from the tracked Pages snapshot. Unpublished release assets remain in project object storage.
 
@@ -259,20 +259,24 @@ Maintain Junze Homepage in its public user-site repository
 (`https://github.com/lyo-zjz/lyo-zjz.github.io.git`, NAS backup
 `win-desktop-codex:N:/Git/lyo-zjz.github.io.git`). Maintain the canonical Apple Icon
 Composer project icon pair at `design/zjz-homepage.icon` (Square `iOS`) and
-`design/zjz-homepage-circle.icon` (Circle `watchOS`) authored from the geometric
-white `zjz` monogram on `#000000` with Logos Standard 5.174 `1-3` lettermark
-sizing. Use the approved Icon Composer settings from commit `01e4af59` for each
-surface, including the Square group scale of 1.002674 and the Circle group
-scale of 1.066594. Fit new lettering within each layer’s source SVG and verify
-the `0.7861514` foreground target with native Icon Composer mattes. The two project icons and the circular web favicon share the lowercase `zjz` outlines shaped from [Allo v1.2.3](https://github.com/joshpuckett/allo/tree/v1.2.3), with roundness `ROND=100`, weight `wght=700`, and optical size `opsz=12.5`. At 1024 px the native Square measures 0.786139, the native Circle 0.786118, and the web favicon 0.785985. Each fits the 0.7861514 target within ±0.002. The favicon contains its vector outlines and renders independently of installed fonts. The homepage footer retains the JUNZE split stencil. The
-monogram uses `Assets/zjz.svg` and a layer-color shadow at 100% opacity on both
-surfaces.
+`design/zjz-homepage-circle.icon` (Circle `watchOS`). Both use a white `Junze` wordmark on black.
+The Square, Circle and circular web favicon share vector outlines shaped from
+[Allo v1.2.3](https://github.com/joshpuckett/allo/tree/v1.2.3) at roundness
+`ROND=100`, weight `wght=700` and optical size `opsz=12.5`.
+
+Fit each SVG to the 0.886 tier (target 0.8866518, tolerance ±0.002).
+Use the approved Icon Composer settings from commit `01e4af59`, including
+group scales of 1.002674 for Square and 1.066594 for Circle. At 1024 px the
+native mattes measure 0.887695 for Square and 0.887261 for Circle. The web
+favicon measures 0.887163 and contains the outlines directly. The footer uses
+the JUNZE split stencil. Both Icon Composer bundles reference `Assets/zjz.svg`
+and use a layer-color shadow at 100% opacity.
 The Square uses inside specular lighting with refraction depth 0.64 and
 strength −0.14. Each bundle carries its own saved optical settings. Edit the shared document, styles,
 glasswork optics, fonts, media, and scroll modules in
 `src/public/project-homepage/`; admit the homepage, directory, project-detail,
 favicon, and `/project-homepage/` asset routes in `src/handler.mjs` and
-`src/server.mjs`. Serve the published ZJZ circle favicon at
+`src/server.mjs`. Serve the published Junze circle favicon at
 `/project-homepage/favicon.svg` (and on `zjz.one/favicon.svg`) and link it from
 the homepage, projects directory, and project detail pages. Project demos
 defined in `src/project-pages.mjs` (`previewEmbed` such as Logos, and
