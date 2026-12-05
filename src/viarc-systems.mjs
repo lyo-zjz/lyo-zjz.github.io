@@ -31,6 +31,6 @@ export function renderViarcSystems(project, video) {
     <div class="editorial-container editorial-section-header">
       <div><p class="editorial-eyebrow">02</p><h2 class="editorial-section-title" id="system-1">Remote Control</h2></div>
     </div>
-    ${recording(video, project.systemsVideo.poster, project.systemsVideo.label, true)}
+    ${recording(video, project.systemsVideo.poster, project.systemsVideo.label, true, 'viarc')}
   </section>`;
 }

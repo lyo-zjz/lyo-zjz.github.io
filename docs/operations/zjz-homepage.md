@@ -1,6 +1,10 @@
 # ZJZ Homepage
 
-Document version: 3.57.0
+Document version: 3.58.0
+
+## Project detail phone demos
+
+Nodus sets the common resting handset size for all project detail pages. Static captures and live portrait recordings share a width limited by 23rem, 82vw and the height available beneath the floating bar, inside the same 1470 × 3000 housing. Auvren’s approval clip and two static screens use this size. Viarc’s private-mesh screens wrap when two full handsets cannot fit, and the iOS OTA caption moves below each handset on narrow screens. The individual iOS OTA, Viarc and SwiftUI iOS studio films use the photographed full-device width for calibration. Their close-ups and Viarc’s landscape rotation retain camera movement. The homepage and directory continue to use their existing multi-device films.
 
 ## GitHub Pages mirror
 

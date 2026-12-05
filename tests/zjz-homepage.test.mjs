@@ -765,6 +765,9 @@ test('each project detail has both route prefixes, slash forms, and synced demo'
     }
     const phones = [...expected.matchAll(/<div class="phone-demo">\s*<(?:img|video)\b[^>]*>/g)];
     assert.equal(phones.length, ({ nodus: 11, auvren: 3, viarc: 2, 'ios-ota': 2 })[slug] ?? 0, slug);
+    const handsetFilms = [...expected.matchAll(/data-handset-film="([^"]+)"/g)].map(match => match[1]);
+    assert.deepEqual(handsetFilms, ['ios-ota', 'viarc', 'swiftui-ios'].includes(slug) ? [slug] : [],
+      slug + ' single-device studio framing');
     const portraitScreens = [...expected.matchAll(/<(?:img|video)\b[^>]*>/g)].filter(([tag]) => {
       const w = Number(tag.match(/\bwidth="(\d+)"/)?.[1]);
       const h = Number(tag.match(/\bheight="(\d+)"/)?.[1]);

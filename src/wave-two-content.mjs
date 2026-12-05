@@ -19,6 +19,7 @@ export const waveTwoContent = {
     closing: 'This app is one small part of a bigger problem. As the world gets harder to navigate and information platforms grow noisier, it takes more effort to find something good enough to act on. One of my beliefs is that good information is worth the work it takes to extract it. I judge data by its quality and usefulness. Collecting more, or trying to collect everything, matters much less to me.',
   },
   'swiftui-ios': {
+    handsetFilm: 'swiftui-ios',
     media:'swiftui-ios',icon:'/project-homepage/swiftui-ios/app-icon.png',
     lead:'A native SDK handbook where a declaration, a compiled example and its observed iPhone states can be inspected together.',
     overview:'Finding an API is only the first step',

@@ -52,6 +52,7 @@ export const waveOneContent = {
     closing: 'I see a lot of overlap in when I use a private network, a VPS, remote control, and virtual location. I couldn’t find a single app that brought all four together. The functions were scattered across different apps, and I wanted to build one that combined them. My projects fit together, too. Viarc’s remote control is my backup for Nodus. Together, my projects form a complete system, and Viarc is the network foundation for all of them.',
   },
   'ios-ota': {
+    handsetFilm: 'ios-ota',
     media: 'ios-ota',
     diagramHeight: 940,
     remoteControlDemos: [

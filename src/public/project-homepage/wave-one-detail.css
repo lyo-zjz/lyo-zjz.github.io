@@ -390,19 +390,50 @@ html:has(.editorial-page) {
   background: #eeeeee;
 }
 
+/* The resting silver bezel occupies this fraction of each original studio frame. */
+[data-handset-film="ios-ota"] { --studio-rest: .2111; --studio-wall: #eaebf1; }
+[data-handset-film="viarc"] { --studio-rest: .2156; --studio-wall: #f1f0f6; }
+[data-handset-film="swiftui-ios"] { --studio-rest: .22; --studio-wall: #ebedf2; }
+[data-handset-film] {
+  --studio-width: calc(var(--phone-width) / var(--studio-rest));
+  position: relative;
+  container-type: inline-size;
+  width: min(100%, var(--studio-width));
+  height: min(calc(var(--phone-width) * 2.42), calc(100svh - var(--bar-clearance)));
+  margin-inline: auto;
+  background: var(--studio-wall);
+}
+[data-handset-film] video {
+  position: absolute; top: 50%; left: 50%;
+  width: min(var(--studio-width), calc(100cqw / var(--shot-span, var(--studio-rest))));
+  --pan-limit: max(0px, (100% - 100cqw) / 2);
+  transform: translate(calc(-50% + clamp(-1 * var(--pan-limit), (0.5 - var(--shot-x, .5)) * 100%, var(--pan-limit))), -50%);
+}
+/* Blend the empty studio margins when the landscape handset fits across a narrow stage. */
+[data-handset-film="viarc"] video {
+  mask-image: linear-gradient(transparent, black 3%, black 97%, transparent);
+}
+
 .editorial-highlights { grid-column: 1 / -1; }
 .ota-control-spread { display: grid; gap: clamp(3rem, 8vw, 8rem); }
-.ota-control-spread figure { margin: 0; display: grid; align-items: center; grid-template-columns: 1.2fr 1fr; gap: clamp(.8rem, 5vw, 5rem); }
-.ota-control-spread figure:nth-child(even) { grid-template-columns: 1fr 1.2fr; }
+.ota-control-spread figure { margin: 0; display: grid; align-items: center; grid-template-columns: minmax(var(--phone-width),1.2fr) minmax(0,1fr); gap: clamp(.8rem, 5vw, 5rem); }
+.ota-control-spread figure:nth-child(even) { grid-template-columns: minmax(0,1fr) minmax(var(--phone-width),1.2fr); }
 .ota-control-spread figure:nth-child(even) .ota-camera-stage { grid-column: 2; grid-row: 1; }
 .ota-control-spread figure:nth-child(even) figcaption { grid-column: 1; grid-row: 1; justify-self: end; }
 .ota-camera-stage { display: grid; place-items: center; overflow: clip; min-width: 0; }
-.ota-control-spread .phone-demo { width: min(95%, 42svh, 27rem); margin: 1.5% 0; }
+.ota-control-spread .phone-demo { margin: 1.5% 0; }
 .ota-control-spread figcaption { max-width: 30ch; }
 .ota-control-spread h3 { margin: 0 0 .45em; font-size: clamp(1.25rem, 2.5vw, 2.3rem); line-height: 1.08; font-weight: 550; letter-spacing: -.035em; }
 .ota-control-spread figcaption p, .ota-demo-summary { font-size: clamp(1rem, 1.6vw, 1.35rem); line-height: 1.5; }
 .ota-control-spread figcaption p { margin: 0; color: var(--muted); }
 .ota-demo-summary { margin-block: clamp(3rem, 6vw, 6rem) 0; text-align: center; text-wrap: balance; }
+@media (max-width: 44rem) {
+  .ota-control-spread figure, .ota-control-spread figure:nth-child(even) { grid-template-columns: minmax(0,1fr); }
+  .ota-control-spread figure:nth-child(even) :is(.ota-camera-stage, figcaption) { grid-area: auto; }
+  .ota-control-spread figure figcaption, .ota-control-spread figure:nth-child(even) figcaption {
+    width: var(--phone-width); max-width: 100%; justify-self: center;
+  }
+}
 .editorial-highlights h3 { font-weight: 600; }
 .editorial-highlights { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.5rem 3rem; }
 .editorial-highlights article { border-top:1px solid var(--hairline); padding-top:1rem; }
@@ -478,11 +509,11 @@ html:has(.editorial-page) {
 }
 
 .viarc-mesh-gallery {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 23rem));
+  display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   align-items: start;
   gap: .9rem clamp(.5rem, 4vw, 5rem);
   margin: 0;
 }
-.viarc-mesh-gallery figcaption { grid-column: 1 / -1; color: var(--muted); line-height: 1.5; }
+.viarc-mesh-gallery figcaption { flex-basis: 100%; text-align: center; color: var(--muted); line-height: 1.5; }

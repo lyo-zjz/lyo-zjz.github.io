@@ -116,7 +116,7 @@ export function renderEditorialDetail(project, video) {
             `<article><h3>${name}</h3><p>${body}</p></article>`).join('')}</div>` : ''}
         </div>
         ${hasDemo ? recording(video, project.systemsVideo?.poster ?? project.previewVideo.poster,
-          project.systemsVideo?.label ?? project.name + ' recorded demo', project.systemsVideo?.loop !== false) : ''}
+          project.systemsVideo?.label ?? project.name + ' recorded demo', project.systemsVideo?.loop !== false, entry.handsetFilm) : ''}
       </section>`;
       }).join('')}
     </div>`}
@@ -133,7 +133,7 @@ export function renderEditorialDetail(project, video) {
 function renderOTADemos(entry, project, video) {
   return `<section class="editorial-section editorial-surface editorial-band-tinted" aria-labelledby="system-0">
     <div class="editorial-container editorial-section-header"><div><p class="editorial-eyebrow">01 · Demo</p><h2 class="editorial-section-title" id="system-0">Remote installation</h2></div></div>
-    ${recording(video, project.systemsVideo.poster, project.systemsVideo.label, true)}
+    ${recording(video, project.systemsVideo.poster, project.systemsVideo.label, true, entry.handsetFilm)}
   </section>
   <section class="editorial-section editorial-surface" aria-labelledby="system-1">
     <div class="editorial-container editorial-section-header"><div><p class="editorial-eyebrow">02 · Demo</p><h2 class="editorial-section-title" id="system-1">Remote control</h2></div></div>
