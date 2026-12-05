@@ -21,6 +21,7 @@
 }
 
 :root {
+  --phone-width: min(23rem, 82vw, calc((100svh - var(--bar-clearance, 0px) - 1rem) * .46));
   color-scheme: light;
   color: #161616;
   background: #fff;
@@ -54,7 +55,8 @@ html { scroll-behavior: smooth; }
 /* The screen aperture is 1320 × 2868 at (75, 66) in the 1470 × 3000 Silver housing. */
 .phone-demo {
   position: relative;
-  width: 100%;
+  flex: none;
+  width: var(--phone-width);
   aspect-ratio: 1470 / 3000;
   filter: drop-shadow(0 .25rem .5rem rgb(0 0 0 / 10%));
 }
