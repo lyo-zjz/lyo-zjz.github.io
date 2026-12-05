@@ -1,9 +1,9 @@
-import { mountDiagramTracks, pageWheel } from '/project-homepage/diagram-scroll.mjs?ui=925a79202ce77ac8f9c2';
-import Lenis from '/project-homepage/lenis.mjs?ui=925a79202ce77ac8f9c2';
-import '/project-homepage/media-loader.mjs?ui=925a79202ce77ac8f9c2';
-import { isLensSupported, liquidGlass } from '/project-homepage/glasswork/lens.mjs?ui=925a79202ce77ac8f9c2';
-import { nativeMaterial, materialOptics, cssBackdrop, surfaceShadow, nativeRim } from '/project-homepage/glasswork/refract.mjs?ui=925a79202ce77ac8f9c2';
-import { createBarBackdrop } from '/project-homepage/bar-backdrop.mjs?ui=925a79202ce77ac8f9c2';
+import { mountDiagramTracks, pageWheel } from '/project-homepage/diagram-scroll.mjs?ui=b95949d36511de4c479a';
+import Lenis from '/project-homepage/lenis.mjs?ui=b95949d36511de4c479a';
+import '/project-homepage/media-loader.mjs?ui=b95949d36511de4c479a';
+import { isLensSupported, liquidGlass } from '/project-homepage/glasswork/lens.mjs?ui=b95949d36511de4c479a';
+import { nativeMaterial, materialOptics, cssBackdrop, surfaceShadow, nativeRim } from '/project-homepage/glasswork/refract.mjs?ui=b95949d36511de4c479a';
+import { createBarBackdrop } from '/project-homepage/bar-backdrop.mjs?ui=b95949d36511de4c479a';
 
 function mountPureLiquidBar(bar, onChange, rimLight) {
   const glass = bar.querySelector('.top-bar-glass');
