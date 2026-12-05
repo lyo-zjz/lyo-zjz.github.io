@@ -1,6 +1,6 @@
 # Junze Homepage
 
-Document version: 3.60.1
+Document version: 3.61.0
 
 The fresh-checkout procedure in the [README](../../README.md#run-locally) restores the released server assets from the tracked Pages snapshot. Unpublished release assets remain in project object storage.
 
@@ -262,7 +262,7 @@ Composer project icon pair at `design/zjz-homepage.icon` (Square `iOS`) and
 `design/zjz-homepage-circle.icon` (Circle `watchOS`) authored from the geometric
 white `zjz` monogram on `#000000` with Logos Standard 5.174 `1-3` lettermark
 sizing. Calibrate the monogram's group scale independently on each surface to
-the `0.7861514` foreground target using native Icon Composer mattes. The three outlined letters match the bundled OpenAI Sans V2 Semibold (OS/2 weight 600). A native 1024 px design-generation 27 matte measured 0.786288 on Square and 0.786229 on Circle, both within the Logos tolerance of ±0.002. The web favicon uses the same 600-weight contours. The
+the `0.7861514` foreground target using native Icon Composer mattes. The two project icons and the circular web favicon share the lowercase `zjz` outlines shaped from [Allo v1.2.3](https://github.com/joshpuckett/allo/tree/v1.2.3), with roundness `ROND=100`, weight `wght=700`, and optical size `opsz=12.5`. At 1024 px the native Square measures 0.786139, the native Circle 0.786118, and the web favicon 0.785985. Each fits the 0.7861514 target within ±0.002. The favicon contains its vector outlines and renders independently of installed fonts. The homepage footer retains the JUNZE split stencil. The
 monogram uses `Assets/zjz.svg` and a layer-color shadow at 100% opacity on both
 surfaces.
 The Square uses inside specular lighting with refraction depth 0.64 and
