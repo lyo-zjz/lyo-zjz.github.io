@@ -1,6 +1,6 @@
-import Lenis from '/project-homepage/lenis.mjs?ui=c6ea49f4a51746f19122';
-import '/project-homepage/media-loader.mjs?ui=c6ea49f4a51746f19122';
-import '/project-homepage/project-viewer.mjs?ui=c6ea49f4a51746f19122';
+import Lenis from '/project-homepage/lenis.mjs?ui=4b71e142ce9496b72875';
+import '/project-homepage/media-loader.mjs?ui=4b71e142ce9496b72875';
+import '/project-homepage/project-viewer.mjs?ui=4b71e142ce9496b72875';
 
 const rows = [...document.querySelectorAll('.project-directory .project-item')];
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');

@@ -17,10 +17,14 @@ function enableDirectPan(frame) {
     const delta = event.clientX - drag.x;
     if (Math.abs(delta) < 5 && !frame.hasPointerCapture(event.pointerId)) return;
     frame.setPointerCapture(event.pointerId);
+    frame.setAttribute('data-panning', '');
     frame.scrollLeft = drag.left - delta;
   });
   for (const type of ['pointerup', 'pointercancel', 'lostpointercapture']) {
-    frame.addEventListener(type, () => { drag = null; });
+    frame.addEventListener(type, () => {
+      drag = null;
+      frame.removeAttribute('data-panning');
+    });
   }
   frame.addEventListener('keydown', event => {
     if (event.target !== frame) return;
@@ -52,6 +56,13 @@ export function mountDiagramTracks(schedule, scrollPageTo) {
     let previous = -1;
     let rendered = frame.scrollLeft;
 
+    function updatePanEdges() {
+      const max = Math.max(0, frame.scrollWidth - frame.clientWidth);
+      pin.toggleAttribute('data-pan-overflow', max > 2);
+      pin.toggleAttribute('data-pan-left', max > 2 && frame.scrollLeft > 4);
+      pin.toggleAttribute('data-pan-right', max > 2 && frame.scrollLeft < max - 4);
+    }
+
     function measure() {
       travel = frame.scrollWidth - frame.clientWidth;
       track.style.setProperty('--diagram-travel', travel + 'px');
@@ -59,6 +70,7 @@ export function mountDiagramTracks(schedule, scrollPageTo) {
       inset = parseFloat(getComputedStyle(pin).top);
       previous = -1;
       needsMeasure = false;
+      updatePanEdges();
     }
     function render() {
       if (needsMeasure) measure();
@@ -68,9 +80,11 @@ export function mountDiagramTracks(schedule, scrollPageTo) {
       previous = next;
       frame.scrollLeft = next;
       rendered = frame.scrollLeft;
+      updatePanEdges();
     }
 
     frame.addEventListener('scroll', () => {
+      updatePanEdges();
       const left = frame.scrollLeft;
       if (!travel || Math.abs(left - rendered) < 1) return;
       rendered = left;

@@ -7,15 +7,15 @@
   <meta name="description" content="Turning four decades of student records into structured data for transcripts and an archive portal.">
   <title>Junze - Projects - Manitoba Student Archives</title>
   <link rel="canonical" href="https://lyo-zjz.github.io/projects/manitoba-student-archives/">
-  <link rel="icon" href="/project-homepage/favicon.svg?ui=c6ea49f4a51746f19122" type="image/svg+xml">
+  <link rel="icon" href="/project-homepage/favicon.svg?ui=4b71e142ce9496b72875" type="image/svg+xml">
   <link rel="preload" href="/project-homepage/openai-sans-v2-medium.woff2?v=eedca9d3e2e3" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/project-homepage/openai-sans-v2-semibold.woff2?v=fee91812b249" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/project-homepage/detail.css?ui=c6ea49f4a51746f19122">
-  <link rel="stylesheet" href="/project-homepage/wave-one-detail.css?ui=c6ea49f4a51746f19122">
-  <script type="module" src="/project-homepage/wave-one-detail.mjs?ui=c6ea49f4a51746f19122"></script>
-  <meta name="zjz-homepage-ui-revision" content="c6ea49f4a51746f19122">
+  <link rel="stylesheet" href="/project-homepage/detail.css?ui=4b71e142ce9496b72875">
+  <link rel="stylesheet" href="/project-homepage/wave-one-detail.css?ui=4b71e142ce9496b72875">
+  <script type="module" src="/project-homepage/wave-one-detail.mjs?ui=4b71e142ce9496b72875"></script>
+  <meta name="zjz-homepage-ui-revision" content="4b71e142ce9496b72875">
 </head>
-<body class="editorial-page wave-one-page">
+<body class="editorial-page wave-one-page archives-page">
   <a class="skip-link" href="#main">Skip to content</a>
   <nav class="top-bar" aria-label="Sections">
     <div class="top-bar-glass-mask" aria-hidden="true"><div class="top-bar-glass"></div></div>
@@ -41,18 +41,38 @@
           <h1 id="project-name">Manitoba Student Archives</h1>
         </div>
         <p class="editorial-hero-lead">Turning four decades of student records into structured data for transcripts and an archive portal.</p>
-        <div class="editorial-hero-actions">
-          <a class="editorial-btn editorial-btn-primary" href="#architecture">Inspect architecture <span aria-hidden="true">↓</span></a>
-          <a class="editorial-btn editorial-btn-secondary" href="#systems">Explore systems <span aria-hidden="true">↓</span></a>
-        </div>
+        <dl class="archives-meta" aria-label="Archive overview">
+          <div><dt>Span</dt><dd>1955–1994</dd></div>
+          <div><dt>Collections</dt><dd>3 legacy formats</dd></div>
+          <div><dt>Layouts</dt><dd>300+ paper forms</dd></div>
+          <div><dt>Delivery</dt><dd>Transcripts &amp; portal</dd></div>
+        </dl>
       </div>
     </section>
     <section class="editorial-section editorial-band-tinted editorial-surface" id="overview" aria-labelledby="overview-title">
       <div class="editorial-container editorial-editorial-grid">
-        <div><p class="editorial-eyebrow">01 · Background</p><h2 class="editorial-section-title" id="overview-title">Three formats across four decades</h2></div>
+        <div class="editorial-sticky-head"><p class="editorial-eyebrow">01 · Background</p><h2 class="editorial-section-title" id="overview-title">Three formats across four decades</h2></div>
         <div class="editorial-editorial-body">
-          <p class="editorial-overview-copy">I decoded Black Hole records directly and preprocessed the two scanned collections for OCR. Since the data platform and portal both ran on Power Platform, I used Power Automate to send classified scans to Document Intelligence and deliver the extracted records to the portal.</p>
-            <p class="editorial-overview-copy"><strong>Black Hole (1989–1994)</strong> · Most records were DAT files, and layouts varied by school. I identified the recurring field patterns and wrote decoders to extract the student and course data needed for transcripts.</p><p class="editorial-overview-copy"><strong>Microfiche (1955–1969)</strong> · When the film was scanned again, some frames overlapped, obscuring grades and making OCR unreliable. I isolated the affected pages and cropped them before extraction.</p><p class="editorial-overview-copy"><strong>Saved Paper Files (1969–1989)</strong> · Paper forms varied by school and district, and Document Intelligence struggled to read them consistently. I proposed using a local OCR model. When that proposal went no further, I built a rule-based classifier and identified more than 300 distinct layouts.</p></div>
+          <p class="editorial-overview-copy archives-overview-lead">I decoded Black Hole records directly and preprocessed the two scanned collections for OCR. Since the data platform and portal both ran on Power Platform, I used Power Automate to send classified scans to Document Intelligence and deliver the extracted records to the portal.</p>
+            <ol class="archives-eras"><li class="archives-era">
+              <span class="archives-era-index" aria-hidden="true">01</span>
+              <div class="archives-era-content">
+                <p class="archives-era-label"><strong>Black Hole (1989–1994)</strong></p>
+                <p class="archives-era-body">Most records were DAT files, and layouts varied by school. I identified the recurring field patterns and wrote decoders to extract the student and course data needed for transcripts.</p>
+              </div>
+            </li><li class="archives-era">
+              <span class="archives-era-index" aria-hidden="true">02</span>
+              <div class="archives-era-content">
+                <p class="archives-era-label"><strong>Microfiche (1955–1969)</strong></p>
+                <p class="archives-era-body">When the film was scanned again, some frames overlapped, obscuring grades and making OCR unreliable. I isolated the affected pages and cropped them before extraction.</p>
+              </div>
+            </li><li class="archives-era">
+              <span class="archives-era-index" aria-hidden="true">03</span>
+              <div class="archives-era-content">
+                <p class="archives-era-label"><strong>Saved Paper Files (1969–1989)</strong></p>
+                <p class="archives-era-body">Paper forms varied by school and district, and Document Intelligence struggled to read them consistently. I proposed using a local OCR model. When that proposal went no further, I built a rule-based classifier and identified more than 300 distinct layouts.</p>
+              </div>
+            </li></ol></div>
       </div>
     </section>
     <section class="editorial-section editorial-surface" id="architecture" aria-labelledby="architecture-title">
@@ -162,6 +182,16 @@
     </div>
   </section>
   </main>
+  <aside class="archives-next" aria-label="Next project">
+    <a class="archives-next-link editorial-container" href="/projects/nodus/">
+      <div class="archives-next-copy">
+        <p class="archives-next-eyebrow">Next project</p>
+        <p class="archives-next-title">Nodus</p>
+        <p class="archives-next-subtitle">Multi-Device Agent Control Plane</p>
+      </div>
+      <span class="archives-next-arrow" aria-hidden="true">→</span>
+    </a>
+  </aside>
   <footer class="footer editorial-footer">
     <a class="brand" href="/">Homepage</a>
     <div class="editorial-footer-links"><a class="nav-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a></div>

@@ -1,9 +1,9 @@
-import { mountDiagramTracks, pageWheel } from '/project-homepage/diagram-scroll.mjs?ui=c6ea49f4a51746f19122';
-import Lenis from '/project-homepage/lenis.mjs?ui=c6ea49f4a51746f19122';
-import '/project-homepage/media-loader.mjs?ui=c6ea49f4a51746f19122';
-import { isLensSupported, liquidGlass } from '/project-homepage/glasswork/lens.mjs?ui=c6ea49f4a51746f19122';
-import { nativeMaterial, materialOptics, cssBackdrop, surfaceShadow, nativeRim } from '/project-homepage/glasswork/refract.mjs?ui=c6ea49f4a51746f19122';
-import { createBarBackdrop } from '/project-homepage/bar-backdrop.mjs?ui=c6ea49f4a51746f19122';
+import { mountDiagramTracks, pageWheel } from '/project-homepage/diagram-scroll.mjs?ui=4b71e142ce9496b72875';
+import Lenis from '/project-homepage/lenis.mjs?ui=4b71e142ce9496b72875';
+import '/project-homepage/media-loader.mjs?ui=4b71e142ce9496b72875';
+import { isLensSupported, liquidGlass } from '/project-homepage/glasswork/lens.mjs?ui=4b71e142ce9496b72875';
+import { nativeMaterial, materialOptics, cssBackdrop, surfaceShadow, nativeRim } from '/project-homepage/glasswork/refract.mjs?ui=4b71e142ce9496b72875';
+import { createBarBackdrop } from '/project-homepage/bar-backdrop.mjs?ui=4b71e142ce9496b72875';
 
 function mountPureLiquidBar(bar, onChange, rimLight) {
   const glass = bar.querySelector('.top-bar-glass');
@@ -33,8 +33,12 @@ function mountPureLiquidBar(bar, onChange, rimLight) {
   return function update() {
     const page = document.scrollingElement;
     const distance = page.scrollHeight - page.clientHeight;
+    const progress = distance > 0 ? Math.min(1, Math.max(0, scrollY / distance)) : 0;
     const bounds = bar.getBoundingClientRect();
     const readingLine = bounds.bottom + 1;
+    bar.style.setProperty('--bar-fill', (bounds.width * progress).toFixed(1) + 'px');
+    bar.style.setProperty('--bar-progress', progress.toFixed(4));
+    bar.toggleAttribute('data-scrolled', scrollY > 12);
 
     let index;
     if (distance - scrollY <= 1) {
