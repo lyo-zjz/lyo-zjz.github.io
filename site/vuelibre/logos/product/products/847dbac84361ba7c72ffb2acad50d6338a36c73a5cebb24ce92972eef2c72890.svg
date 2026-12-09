@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1303" height="1303" viewBox="0 0 1303 1303"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.6","method":"native-brand-rectangle-svg-1","rankId":957,"sourceId":"3d8fce9254c1340b6a1153e7a9468a75329f51c56f5522779125e05b36523c12","sourceSha256":"2bc1f8d775b44f682c8e7294bc77391ec175c22a96c254662cf2447f2e490cce","sourceSlot":"symbol.pictorial","generationId":"0622a5c7f89475ea4547c63de4cf32ccd8095252540abc40839228f03384d356","generatedAt":"2026-12-08T19:16:12.936Z","paintFallback":null,"optionsSha256":"8994d05a713ab1ffa5b6f3e3eafebce3b8f932eae477c4ad79f1476e01c01407","surface":"rectangle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><g transform="matrix(16.516129032 0 0 16.516129032 122.483870968 122.483870968)"><svg x="0" y="0" width="64" height="64" viewBox="0 0 64 64" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="native-brand-g3" cx="30%" cy="25%" r="80%">
+      <stop offset="0%" stop-color="#7888a3" />
+      <stop offset="45%" stop-color="#2c3647" />
+      <stop offset="100%" stop-color="#05070a" />
+    </radialGradient>
+    <filter id="native-brand-s3"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#000000" flood-opacity="0.7" /></filter>
+  </defs>
+  <circle cx="32" cy="32" r="31" fill="url(#native-brand-g3)" />
+  <path d="M 21 15 C 21 13.8 21.8 13 23 13 L 34 13 C 42.5 13 47 17.5 47 25 C 47 32.5 42.5 37 34 37 L 27.5 37 L 27.5 48 C 27.5 49.2 26.7 50 25.5 50 L 23 50 C 21.8 50 21 49.2 21 48 Z M 27.5 30.5 L 33.5 30.5 C 37.5 30.5 40.5 28.5 40.5 25 C 40.5 21.5 37.5 19.5 33.5 19.5 L 27.5 19.5 Z" fill="#ffffff" filter="url(#native-brand-s3)" />
+</svg></g></svg>

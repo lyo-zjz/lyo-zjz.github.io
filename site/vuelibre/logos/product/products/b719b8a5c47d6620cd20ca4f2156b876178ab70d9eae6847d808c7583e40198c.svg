@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-08T06:37:24.080Z","generationId":"501af83b29d76e21b160c52274b457711f3bfcd07812bc443693d4631d450762","method":"native-pictorial-svg-1","optionsSha256":"682024b487689a543b98f0a7e3e6e7db0a66951601d401c6c2ccb060d0a201c1","protocol":"workspace-svg-only-v1","rankId":2054,"sourceId":"34f6f2d8139ba01b60768278c65398e68766ed14d7bf5c9a87a19f4b47fc9842","sourceSha256":"77a1366446f38f4fedd046756aed810484fcf11a8b6fc335441291784946f7b3","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(1.891859375 0 0 1.891859375 133.625 133.625)"><svg x="0" y="0" width="400" height="400" viewBox="0 0 400 400" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" enable-background="new 0 0 400 400">
+<style type="text/css">
+	.st0{fill:url(#native-fit-a);}
+</style>
+		<radialGradient id="native-fit-a" cx="151.42" cy="265.89" r="265.33" gradientTransform="matrix(1 0 0 -1 0 401.28)" gradientUnits="userSpaceOnUse">
+		<stop stop-color="#E8E01A" offset="0" />
+		<stop stop-color="#E8E01A" offset=".33" />
+		<stop stop-color="#EDD216" offset=".6294" />
+		<stop stop-color="#F2C412" offset="1" />
+	</radialGradient>
+	<circle class="st0" cx="200" cy="200" r="184.2" />
+	<path d="M200,0C89.7,0,0,89.7,0,200s89.7,200,200,200s200-89.7,200-200C400,89.7,310.3,0,200,0z M368.3,200   c0,92.8-75.5,168.3-168.3,168.3S31.7,292.8,31.7,200S107.2,31.7,200,31.7S368.3,107.2,368.3,200z" />
+	<path d="m299.9 206.5c-8.8 0-15.8 7.1-15.8 15.8 0 36.4-33 66-73.5 66s-73.5-29.6-73.5-66c0-8.7-7.1-15.8-15.8-15.8s-15.8 7.1-15.8 15.8c0 53.9 47.2 97.7 105.2 97.7s105.2-43.8 105.2-97.7c-0.2-8.7-7.3-15.8-16-15.8z" />
+	<path d="m156.5 170.9c14.7 0 26.6-12.5 26.6-28s-11.9-28-26.6-28-26.6 12.5-26.6 28c0.1 15.5 12 28 26.6 28z" />
+	<path d="m264.3 170.9c14.7 0 26.6-12.5 26.6-28s-11.9-28-26.6-28-26.6 12.5-26.6 28 11.9 28 26.6 28z" />
+</svg></g></g></svg>
