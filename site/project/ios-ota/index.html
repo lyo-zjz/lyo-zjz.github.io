@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="A persistent remote-control channel between a Mac and a paired iPhone over a private network. Agents can directly operate the phone, read its screen, tap and swipe, and choose each next action. The same channel supports signed installs, native tests and live diagnostics.">
+  <meta name="description" content="A persistent remote-control channel between a Mac and a paired iPhone over a private network. Agents directly operate the phone through live screen-point visual recognition and semantic control targeting—reading untouched screens, locating targets, tapping, swiping and typing in a closed loop—over the same channel that carries signed installs, native tests and live diagnostics.">
   <title>Junze - Projects - iOS OTA</title>
   <link rel="canonical" href="https://lyo-zjz.github.io/projects/ios-ota/">
-  <link rel="icon" href="/project-homepage/favicon.svg?ui=ab8bb77922a0e1c2fef1" type="image/svg+xml">
+  <link rel="icon" href="/project-homepage/favicon.svg?ui=b5ab26ebf2e3ccf82b91" type="image/svg+xml">
   <link rel="preload" href="/project-homepage/openai-sans-v2-medium.woff2?v=eedca9d3e2e3" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/project-homepage/openai-sans-v2-semibold.woff2?v=fee91812b249" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/project-homepage/detail.css?ui=ab8bb77922a0e1c2fef1">
-  <link rel="stylesheet" href="/project-homepage/wave-one-detail.css?ui=ab8bb77922a0e1c2fef1">
-  <script type="module" src="/project-homepage/wave-one-detail.mjs?ui=ab8bb77922a0e1c2fef1"></script>
-  <meta name="zjz-homepage-ui-revision" content="ab8bb77922a0e1c2fef1">
+  <link rel="stylesheet" href="/project-homepage/detail.css?ui=b5ab26ebf2e3ccf82b91">
+  <link rel="stylesheet" href="/project-homepage/wave-one-detail.css?ui=b5ab26ebf2e3ccf82b91">
+  <script type="module" src="/project-homepage/wave-one-detail.mjs?ui=b5ab26ebf2e3ccf82b91"></script>
+  <meta name="zjz-homepage-ui-revision" content="b5ab26ebf2e3ccf82b91">
 </head>
 <body class="editorial-page wave-one-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -40,7 +40,7 @@
           
           <h1 id="project-name">iOS OTA</h1>
         </div>
-        <p class="editorial-hero-lead">A persistent remote-control channel between a Mac and a paired iPhone over a private network. Agents can directly operate the phone, read its screen, tap and swipe, and choose each next action. The same channel supports signed installs, native tests and live diagnostics.<br>The demo shows a build being installed remotely, followed by an agent using the iPhone’s Calculator app to find the volume of a cone.</p>
+        <p class="editorial-hero-lead">A persistent remote-control channel between a Mac and a paired iPhone over a private network. Agents directly operate the phone through live screen-point visual recognition and semantic control targeting—reading untouched screens, locating targets, tapping, swiping and typing in a closed loop—over the same channel that carries signed installs, native tests and live diagnostics.<br>The demo shows a build being installed remotely, followed by an agent using the iPhone’s Calculator app to find the volume of a cone.</p>
         <div class="editorial-hero-actions">
           <a class="editorial-btn editorial-btn-primary" href="#architecture">Inspect architecture <span aria-hidden="true">↓</span></a>
           <a class="editorial-btn editorial-btn-secondary" href="#demo">View demo <span aria-hidden="true">↓</span></a>
@@ -62,12 +62,12 @@
       
       <div data-diagram-track>
     <div data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="iOS OTA architecture">
-      <img class="flowchart-image" src="/project-homepage/project-ios-ota-architecture.svg?v=3fcb68984ea4" width="2120" height="940"
-        alt="The paired Mac starts installation, XCTest and Instruments services. Follow the screen and gesture loop in Remote Control or the selected recording back to the Mac." draggable="false" decoding="async">
+      <img class="flowchart-image" src="/project-homepage/project-ios-ota-architecture.svg?v=ba2a247d040b" width="2120" height="940"
+        alt="The paired Mac starts installation, direct screen/control sessions and Instruments services. Follow the closed-loop screen-recognition and input cycle in Remote Control or the selected recording back to the Mac." draggable="false" decoding="async">
     </div>
   </div>
       <div class="editorial-container"><div class="editorial-arch-footnotes">
-        <div><strong>Pair once</strong><p>The Mac owns the authenticated RemotePairing tunnel over Tailscale. Local clients share its owner-only socket.</p></div><div><strong>Observe, then act</strong><p>The bridge starts a signed runner. In the interactive experiment, full-screen PNGs and individual commands pass between the runner and the operator during that session.</p></div><div><strong>Bring evidence back</strong><p>InstallationProxy returns installed identity. A separate signed tool uses the system Photos picker to export one selected recording as an XCTest attachment.</p></div>
+        <div><strong>Pair once</strong><p>The Mac owns the authenticated RemotePairing tunnel over Tailscale. Local clients share its owner-only socket.</p></div><div><strong>Recognize, then act</strong><p>Direct remote control supports both visual screen-point recognition (untouched 1320×2868 PNGs at 1.84 s median driving live normalized-coordinate taps, swipes and typing) and standalone semantic control targeting (inspecting accessibility IDs and screen-point frames without rebuilding target apps).</p></div><div><strong>Bring evidence back</strong><p>InstallationProxy returns installed identity. A separate signed tool uses the system Photos picker to export one selected recording as an XCTest attachment.</p></div>
       </div></div>
     </section>
     <div id="demo" class="editorial-parts-root">

@@ -7,13 +7,13 @@
   <meta name="description" content="Multi-Device Agent Control Plane">
   <title>Junze - Projects - Nodus</title>
   <link rel="canonical" href="https://lyo-zjz.github.io/projects/nodus/">
-  <link rel="icon" href="/project-homepage/favicon.svg?ui=ab8bb77922a0e1c2fef1" type="image/svg+xml">
+  <link rel="icon" href="/project-homepage/favicon.svg?ui=b5ab26ebf2e3ccf82b91" type="image/svg+xml">
   <link rel="preload" href="/project-homepage/openai-sans-v2-medium.woff2?v=eedca9d3e2e3" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/project-homepage/openai-sans-v2-semibold.woff2?v=fee91812b249" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/project-homepage/detail.css?ui=ab8bb77922a0e1c2fef1">
-  <link rel="stylesheet" href="/project-homepage/nodus-detail.css?ui=ab8bb77922a0e1c2fef1">
-  <script type="module" src="/project-homepage/editorial-detail.mjs?ui=ab8bb77922a0e1c2fef1"></script>
-  <meta name="zjz-homepage-ui-revision" content="ab8bb77922a0e1c2fef1">
+  <link rel="stylesheet" href="/project-homepage/detail.css?ui=b5ab26ebf2e3ccf82b91">
+  <link rel="stylesheet" href="/project-homepage/nodus-detail.css?ui=b5ab26ebf2e3ccf82b91">
+  <script type="module" src="/project-homepage/editorial-detail.mjs?ui=b5ab26ebf2e3ccf82b91"></script>
+  <meta name="zjz-homepage-ui-revision" content="b5ab26ebf2e3ccf82b91">
 </head>
 <body class="nodus-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -45,7 +45,7 @@
           <img class="nodus-hero-icon" src="/project-homepage/nodus/app-icon.png?v=730c40037e8a" alt="Nodus app icon" width="512" height="512" decoding="async">
           <h1 id="project-name">Nodus</h1>
         </div>
-        <p class="nodus-hero-lead">A desk-free mobile control plane for personal distributed compute—built on native Codex, Claude, and Antigravity harnesses, with per-turn block sync, a refined event stream, full-lifecycle usage tracking, and tokenized project management.</p>
+        <p class="nodus-hero-lead">A desk-free mobile control plane for personal distributed compute—built on native Claude, Codex, and Gemini (Antigravity) harnesses, with per-turn block sync, duplex WebRTC Live voice, a three-domain Event/Project/Collection Hub, and full-lifecycle usage and quota tracking.</p>
 
         <div class="nodus-hero-actions">
           <a class="nodus-btn nodus-btn-primary" href="#architecture">Inspect architecture <span aria-hidden="true">↓</span></a>
@@ -85,24 +85,24 @@
 
       <div data-diagram-track>
     <div data-diagram-pin data-diagram-pan role="region" tabindex="0" aria-label="Nodus system architecture">
-      <img class="flowchart-image" src="/project-homepage/project-nodus-arch.svg?v=073d6b978c92" width="2280" height="1470"
-        alt="Nodus connects to Core over a private network. Core routes commands to agent runtimes and returns verified turn blocks. Files System opens local volumes, S3 object storage and Cloud Drive. Separate action, event, usage and session journals retain different records. Session Archive verifies native session packages and sealed runtime segments on NAS. An API gateway connects clients and hosts to shared cloud services." draggable="false" decoding="async">
+      <img class="flowchart-image" src="/project-homepage/project-nodus-arch.svg?v=4967c3a0301b" width="2280" height="1470"
+        alt="Nodus connects to Core over a private network for chat, duplex Live WebRTC voice and direct file access across local volumes, S3 object storage and Cloud Drive. Core routes commands to Codex, Claude Code and Gemini (Antigravity) runtimes and returns verified turn blocks. Separate action, event, usage and session journals retain independent records. Session Archive stages and verifies native packages and sealed runtime segments on NAS before committing durable cold history to Google Drive and IDrive e2 shards. An API gateway connects clients and hosts to shared cloud services." draggable="false" decoding="async">
     </div>
   </div>
 
       <div class="nodus-container">
         <div class="nodus-arch-footnotes">
           <div>
-            <strong>Direct Private Control</strong>
-            <p>The mobile client connects directly to <code>Core</code> on the user-assigned compute host over an encrypted private network—zero central execution relay.</p>
+            <strong>Direct Private Control &amp; Live Voice</strong>
+            <p>The mobile client connects directly to <code>Core</code> on the user-assigned compute host over an encrypted private network—zero central execution relay—carrying both per-turn chat blocks and native duplex <code>WebRTC</code> Live voice.</p>
           </div>
           <div>
-            <strong>Independent Journals</strong>
-            <p>Core records command outcomes in its action journal. Event and Usage keep separate delivery logs. The Claude runtime seals session WAL segments for verified NAS storage.</p>
+            <strong>Independent Journals &amp; Cloud Archive</strong>
+            <p>Core records command outcomes in its action journal while Event, Usage and Claude Session keep isolated WALs. Native archived packages and canonical items stage and verify on NAS before durable commit to <code>Google Drive</code> and <code>IDrive e2</code> shards.</p>
           </div>
           <div>
             <strong>Centralized Cloud Services</strong>
-            <p>An authenticated <code>API Gateway</code> connects clients and compute hosts to Cloud Server services for <code>Device Management</code>, <code>Shared</code> sync, <code>iOS OTA</code>, <code>Event Stream</code>, <code>Project Tracker</code>, and <code>Usage Ledger</code>.</p>
+            <p>An authenticated <code>API Gateway</code> connects clients and compute hosts to Cloud Server services for <code>Device Management</code>, <code>Shared</code> sync, <code>iOS OTA</code>, <code>Event Stream</code>, <code>Project &amp; Collection</code>, and <code>Usage Ledger</code> (tokens, quotas and cost).</p>
           </div>
         </div>
       </div>

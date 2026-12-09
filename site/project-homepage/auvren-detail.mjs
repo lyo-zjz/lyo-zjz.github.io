@@ -1,4 +1,4 @@
-import '/project-homepage/editorial-detail.mjs?ui=ab8bb77922a0e1c2fef1';
+import '/project-homepage/editorial-detail.mjs?ui=b5ab26ebf2e3ccf82b91';
 
 const graph = document.querySelector('#auvren-graph-explorer');
 const records = graph.querySelectorAll('button[aria-controls]');
