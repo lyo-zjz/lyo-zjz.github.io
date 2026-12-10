@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-09T21:12:14.129Z","generationId":"3956ab52ff41c94fdad873a4600c1ae6e55eab98a1d4d7bdf3a5a33b8be2b382","method":"native-pictorial-svg-1","optionsSha256":"48e5b7846281151ab94aaf7c490c4708a6080cb94cc5641fd7f0818a503eea46","protocol":"workspace-svg-only-v1","rankId":10614,"sourceId":"0dee7a8b5a829bff5d767db49214b6232d27716cce13abaf23ded1e4c27e5092","sourceSha256":"6947b3f8ef5769d0a3a0cc6bf96da551b447e8b2292711cdb4b9c640b4216621","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(4.57382893 0 0 4.57382893 -174.114964454 52.127372111)"><svg x="62" y="47" width="176" height="104" viewBox="62 47 176 104" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-raccoon_sm_light" data-name="raccoon">
+  <defs>
+    <style>
+      .cls-1 {
+        fill:#fff;
+      }
+
+      .cls-2 {
+        fill:#192842;
+      }
+    </style>
+  </defs>
+  <g>
+    
+    <g>
+      <path class="cls-2" d="M161.65,110.58a4.23,4.23,0,0,0-2.79-7.41H141.14a4.23,4.23,0,0,0-2.79,7.41l6.12,5.36a8.38,8.38,0,0,0,11.06,0Z" />
+      <path class="cls-2" d="M211.33,70.49l2.52-18.59a3.49,3.49,0,0,0-3.46-4H197.21a3.49,3.49,0,0,0-2.47,6Z" />
+      <path class="cls-2" d="M88.61,70.49,105.2,53.9a3.49,3.49,0,0,0-2.47-6H89.55a3.5,3.5,0,0,0-3.46,4Z" />
+      <path class="cls-2" d="M234.77,108.45,192.36,66.12a14.93,14.93,0,0,0-10.56-4.37H164.55a13.25,13.25,0,0,0-8.13,2.79l-4.19,3.26a3.63,3.63,0,0,1-4.46,0l-4.19-3.26a13.25,13.25,0,0,0-8.13-2.79H118.2a14.93,14.93,0,0,0-10.56,4.37L65.23,108.45a8.32,8.32,0,0,0,0,11.75L94,148.94a6.61,6.61,0,0,0,4.68,1.94H121.8l-16.64-16.64a6.73,6.73,0,0,1,0-9.52l39.45-39.43a7.63,7.63,0,0,1,10.78,0l31.48,31.47-34.13,34.12h14.65l26.8-26.8.65.64a6.73,6.73,0,0,1,0,9.52L178.2,150.88h23.14a6.61,6.61,0,0,0,4.68-1.94l28.75-28.74A8.32,8.32,0,0,0,234.77,108.45ZM118.36,93.26a5.48,5.48,0,1,1,5.48-5.48A5.49,5.49,0,0,1,118.36,93.26Zm63.28,0a5.48,5.48,0,1,1,5.48-5.48A5.48,5.48,0,0,1,181.64,93.26Z" />
+    </g>
+  </g>
+</svg></g></g></svg>

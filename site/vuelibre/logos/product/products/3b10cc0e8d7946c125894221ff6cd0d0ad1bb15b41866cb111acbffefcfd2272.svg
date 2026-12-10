@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.6","method":"native-adaptive-lettermark-svg-1","rankId":1287,"sourceId":"367d949137dd65a06da0d4b66d673b5f0c4cb7e109ea1a6eb0e52d07f31b14c0","generationId":"da2d10d5e3ca8d5e45aa1a4890b4d9f82a9814c445b50c5a43e6d84e0ce68328","generatedAt":"2026-12-08T06:18:54.397Z","sourceSlot":"symbol.lettermark","surface":"circle","sourceSha256":"d0e2990af91c2e6933743c85ee10e7a4fa962095e2db9a4c1013a8405e758471","optionsSha256":"ba83d43c4f6a4d282b12faf38cfa8b2c4e753ce74d4ae9068d6409d27e228bc7","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(10.012263258 0 0 10.012263258 231.302359033 182.210022737)"><svg x="0" y="0" width="56" height="66" viewBox="0 0 56 66" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-Ebene_1" style="enable-background:new 0 0 56 66;">
+ <style type="text/css">
+  .st0{fill:#E20074;}
+ </style>
+ <g>
+  <path class="st0" d="M34,52.1V4.6h0.7C46,4.6,52,11.2,52,21.8v0.7h4V0H0v22.4h4v-0.7C4,11.2,10,4.6,21.3,4.6H22v47.5&#10;&#09;&#09;c0,6.6-2.7,9.2-9.3,9.2h-2V66h34.7v-4.6h-2C36.7,61.4,34,58.7,34,52.1z">
+  </path>
+  <rect y="30.4" class="st0" width="13.3" height="13.2">
+  </rect>
+  <rect x="42.7" y="30.4" class="st0" width="13.3" height="13.2">
+  </rect>
+ </g>
+</svg></g></g></svg>

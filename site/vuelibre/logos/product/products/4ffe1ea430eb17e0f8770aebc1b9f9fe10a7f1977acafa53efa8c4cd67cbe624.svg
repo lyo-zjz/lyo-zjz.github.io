@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.6","method":"native-adaptive-lettermark-svg-1","rankId":18628,"sourceId":"cbe87f21fab0899142eea42720b4e6eed72a6728ab2dea2e5b961d059053305e","generationId":"841c95a2496e43a908415fc0b3a5c07479f65871cb13a29f9106b9594909f2ed","generatedAt":"2026-12-09T10:45:19.049Z","sourceSlot":"symbol.lettermark","surface":"circle","sourceSha256":"38f9839bdf8e2bfa9429e0927c6eac6cdf818f9bac8957da97c2754083774bc8","optionsSha256":"c41d37c1b7bd07b86d9fc2eb5310c4ca7ec9e6e9336bffe02b56efeefa7f78a5","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(10.222488433 0 0 10.222488433 191.127972913 228.239311542)"><svg x="1" y="0" width="57" height="56" viewBox="1 0 57 56" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .svg-icon {
+        fill:#003894;
+      }
+    </style>
+  </defs>
+  <path class="svg-icon" d="M41.15,0A9.25,9.25,0,0,0,36.2,1.35a12.31,12.31,0,0,0-4,4.13L1.08,55.12H22.22L39.81,27.25s1.43-2.47,4-2.32L57.3,25c.05,0,0-24.93,0-24.93ZM57.26,27H43a1.85,1.85,0,0,0-1.5,1l-1.4,2.15,17.22,0ZM38.14,33.24s-1.37,2.14-1.37,2.14l20.53,0V32.22l-16.79,0A2.82,2.82,0,0,0,38.14,33.24Zm-3.2,5.21s-1.4,2.15-1.4,2.15l23.76,0V37.45h-20A2.81,2.81,0,0,0,34.94,38.45Zm-1.28,4a1.89,1.89,0,0,0-1.61.78s-7.52,11.91-7.52,11.91l32.77,0V42.43Z" />
+</svg></g></g></svg>

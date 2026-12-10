@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-09T10:51:12.329Z","generationId":"6b8f40f22eb439984286d4268a4aab9174511496177b4cb91ad639ca609998ea","method":"native-pictorial-svg-1","optionsSha256":"682024b487689a543b98f0a7e3e6e7db0a66951601d401c6c2ccb060d0a201c1","protocol":"workspace-svg-only-v1","rankId":14134,"sourceId":"c16a359805f4fea34d1ad9c7f0d97b6cf19837087f83bcbc94a16e3b4a25be3c","sourceSha256":"8d0da2e891a7847de4cb0072b935dbce91a707891a2b91220130cebf2bb07c19","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(15.984962834 0 0 15.984962834 247.07891666 148.207079395)"><svg x="0" y="0" width="33.5" height="48.1" viewBox="0 0 33.5 48.1" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="matrix(0.33807579,0,0,0.33807579,-33.117904,-33.121285)">
+    <g id="native-fit-g1179">
+      <g id="native-fit-g1171">
+        <path class="f" d="m 97.97,171.55 c 0,-27.05 21.93,-48.98 48.98,-48.98 27.05,0 48.98,21.93 48.98,48.98 z" id="native-fit-path1161" style="fill:#ff8c14" />
+        <path class="e" d="m 183.52,171.55 c 0,20.2 -16.37,36.57 -36.57,36.57 -20.2,0 -36.57,-16.37 -36.57,-36.57 h 73.13 z" id="native-fit-path1163" style="fill:#ffffff" />
+        <circle class="h" cx="163.53999" cy="139.92" r="2.6900001" id="native-fit-circle1165" style="fill:#8c3c00" />
+        <circle class="h" cx="176.66" cy="151.96001" r="2.6900001" id="native-fit-circle1167" style="fill:#8c3c00" />
+        <circle class="h" cx="161.82001" cy="154.91" r="2.6900001" id="native-fit-circle1169" style="fill:#8c3c00" />
+      </g>
+      <path d="m 123.2,214.37 -8.7,20.78 11.45,4.8 8.78,-20.96 c 3.91,1.01 8.01,1.55 12.23,1.55 27.01,0 48.98,-21.97 48.98,-48.98 h -12.42 c 0,20.16 -16.4,36.57 -36.57,36.57 -20.17,0 -36.57,-16.4 -36.57,-36.57 H 97.96 c 0,18.39 10.2,34.44 25.23,42.82 z" id="native-fit-path1173" />
+      <path class="c" d="m 167.21,97.97 c -9.63,0 -18,5.37 -22.31,13.27 3.32,3.08 5.81,7.03 7.11,11.5 11.21,-2.52 19.62,-12.42 19.82,-24.34 -1.5,-0.28 -3.04,-0.43 -4.62,-0.43 z" id="native-fit-path1175" style="fill:#00641e" />
+      <path class="d" d="m 127.62,104.43 c -1.91,0 -3.76,0.22 -5.55,0.61 3.07,10.59 12.83,18.33 24.4,18.33 1.91,0 3.76,-0.22 5.55,-0.61 -3.07,-10.59 -12.83,-18.33 -24.4,-18.33 z" id="native-fit-path1177" style="fill:#00961e" />
+    </g>
+  </g>
+</svg></g></g></svg>

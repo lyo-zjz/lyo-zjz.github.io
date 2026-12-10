@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-08T10:33:18.065Z","generationId":"066d14c0a425aa3ddd251dc0566ca9c1979703140c1af669e9262d0febda8f1b","method":"native-pictorial-svg-1","optionsSha256":"1d87a03246639f8692584e17fe5c0fab9d04c6a77cef55185d80a371d43a5316","protocol":"workspace-svg-only-v1","rankId":11310,"sourceId":"41184f6a77f825f395e2aba8e77e32d8f458ee5cd86340c1672f1078a82e1256","sourceSha256":"939ceb11d3b2019c913ed99c1dde5b63de90cd8b8a17bbf3a4d58f702ec64b1f","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(0.474013121 0 0 0.474013121 149.897266491 132.73612115)"><svg x="0" y="0" width="1547" height="1608" viewBox="0 0 1547 1608" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+	<defs>
+		<linearGradient id="native-fit-g1" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1546.863,0,0,1606.328,-0.148,804.134)">
+			<stop offset="0" stop-color="#24722c" />
+			<stop offset=".11" stop-color="#24722c" />
+			<stop offset=".96" stop-color="#6dc459" />
+			<stop offset="1" stop-color="#6dc459" />
+		</linearGradient>
+	</defs>
+	<style>
+		.s0 { fill:url(#native-fit-g1) } 
+	</style>
+	<path class="s0" d="m24.4 611.3c14.1-129.5 204.6-404 397.6-498.9-323.2 301.4-564.4 729.8-320.7 1131.2-39.1-41.7-73.1-85.9-101.3-130.8 284.7 665 1258.3 658.6 1493.6-14.7 36-93.7 53.3-191.1 53.3-291.2 0-107.1-19.9-211.6-60.3-310.4-39.8-95.5-96.2-181.4-170.6-255.2-74.4-74.4-162.3-132.1-259.7-173.8-95-40.4-196.3-60.2-298.9-63.4 434.2 137.2 683 600.8 515 1033-121.2 310.4-477.2 465-785 328.4q-14.7-6.4-28.2-13.5c-52.6-45.5-91.7-103.9-111.6-175.1-46.8-164.1 8.3-367.4 186.6-495-316.8 107.1-356.6 549.5-138.5 735.5-52.6-36.5-97.5-76.9-136.6-119.3-127-158.4-173.2-353.9-141.1-537.3 536.1-168.7 235.4-474.6 517.6-760q-9 0-18 0c-563.7 0-625.3 377.1-593.2 610.5zm322.6 802.3l-3.3 1.2q1.3-0.6 3.3-1.2z" />
+</svg></g></g></svg>

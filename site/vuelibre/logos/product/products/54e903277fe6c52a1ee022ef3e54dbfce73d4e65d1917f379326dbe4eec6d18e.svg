@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-08T10:33:38.584Z","generationId":"c454c0ece1ac83f30009b9de8a096b7ef4dd624c27ed6213c2986b33f6c3df4e","method":"native-pictorial-svg-1","optionsSha256":"682024b487689a543b98f0a7e3e6e7db0a66951601d401c6c2ccb060d0a201c1","protocol":"workspace-svg-only-v1","rankId":2376,"sourceId":"fcbe1fab542b70f47c41d9bc5b91d87d17733ef81f98b1931eb3a8621f633c56","sourceSha256":"45a210aab65a39f3f946bcaeb45863c9cc39b0be662f9370381d578c77bd1dd5","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(34.026396044 0 0 34.026396044 129.578061432 129.87666899)"><svg x="0" y="0" width="22.2647" height="22.2647" viewBox="0 0 22.2647 22.2647" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" overflow="visible" fill="none">
+<g id="native-fit-Group 6450">
+<path id="native-fit-Vector" fill-rule="evenodd" clip-rule="evenodd" d="M20.5059 5.34972L15.6204 8.17824L11.2395 5.63113L6.82828 8.17824L1.96869 5.3526L11.2402 0L20.5067 5.35044L20.5059 5.34972ZM1.48431 16.8956L10.7184 22.2258V16.5947L6.36118 14.0793V9.03831L1.48431 6.20188V16.8956ZM16.1163 9.01672V14.0793L11.6943 16.6329V22.2647L20.9939 16.8948V6.19252L16.1163 9.016V9.01672Z" fill="url(#native-fit-paint0_linear_0_104573)" />
+<g id="native-fit-Rectangle 2368">
+</g>
+</g>
+<defs>
+<linearGradient id="native-fit-paint0_linear_0_104573" x1="1.48431" y1="11.132" x2="20.9939" y2="11.132" gradientUnits="userSpaceOnUse">
+<stop stop-color="#3554D9" />
+<stop offset="1" stop-color="#6B80DD" />
+</linearGradient>
+</defs>
+</svg></g></g></svg>

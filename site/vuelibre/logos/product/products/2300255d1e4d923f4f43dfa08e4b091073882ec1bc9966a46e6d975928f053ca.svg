@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.6","method":"native-adaptive-lettermark-svg-1","rankId":14710,"sourceId":"a8a6340aac56ebf33da8ffac4e78b1dbff1bcbd7c7bf5fb83fa1595b438a8b5c","generationId":"e7849221f2c7f8fd3550c8dfbaa599cf129205d9c9ac539d7bd0ba73a2884b17","generatedAt":"2026-12-09T16:47:54.475Z","sourceSlot":"symbol.lettermark","surface":"circle","sourceSha256":"fda4683bf916b9abf758188bbe62f450841edf31521763fe2296e7325c37cb05","optionsSha256":"c41d37c1b7bd07b86d9fc2eb5310c4ca7ec9e6e9336bffe02b56efeefa7f78a5","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(3.64400923 0 0 3.64400923 176.394245448 290.089263722)"><svg x="0" y="0" width="185" height="123" viewBox="0 0 185 123" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    
+    <defs />
+    <g id="native-fit-Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="native-fit-Mashed_Logo" transform="translate(0.000000, -56.000000)" fill="#DC3505">
+            <path d="M76.6,178.6 L76.6,99.3 C76.6,93.9 74.1,90.7 68,90.7 C61.6,90.7 45.5,95.1 37.9,99.3 L38.9,178.3 L0.3,178.7 L0.3,56.5 L26.7,56.5 L34.7,67.7 C49.5,60.6 73,56.1 86.8,56.1 C97.4,56.1 104.5,60.3 108.7,67.7 C122.2,61 140.2,56.1 156.7,56.1 C177.1,56.1 184.3,71.4 184.3,94.5 L184.3,178.5 L146.7,178.5 L146.7,99.2 C146.7,93.8 144.2,90.6 138.1,90.6 C131.7,90.6 119.9,95 112.2,99.2 L112.2,178.5 L76.6,178.5 L76.6,178.6 Z" id="native-fit-Shape" />
+        </g>
+    </g>
+</svg></g></g></svg>

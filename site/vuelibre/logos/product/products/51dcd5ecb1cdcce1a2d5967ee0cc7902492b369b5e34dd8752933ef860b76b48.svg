@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-09T19:29:25.393Z","generationId":"f50a97912aa71c4f7caf793f691b61f6d79fad7e9bc3b8c17d338af082a2b420","method":"native-pictorial-svg-1","optionsSha256":"ca90585db93fe7d451810c6f0b06d696829d5657ddbdcd7653044bd54784a96a","protocol":"workspace-svg-only-v1","rankId":19041,"sourceId":"748abe9dfc69a430b4c164cf0aabb1127414490dcb10eeaec8630b790cca172a","sourceSha256":"e20bc029f8434745fcb482b34f383b9b56bab0810aac023e6cb3c5e848f4c137","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(8.623817967 0 0 8.623817967 147.25 200.625)"><svg x="0" y="0" width="84.6" height="72.2" viewBox="0 0 84.6 72.2" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <style type="text/css">
+    .st2{fill:#989898;}
+    .st3{fill:#1A9257;}
+  </style>
+  <polygon class="st2" points="28.2,24.1 0,24.1 28.2,72.2 56.3,72.2 " />
+  <polygon class="st3" points="56.3,72.2 28.2,72.2 56.3,0 84.6,0 " />
+</svg></g></g></svg>
