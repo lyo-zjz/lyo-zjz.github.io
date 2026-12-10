@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-09T19:57:09.415Z","generationId":"65615b65df5df1b078cb9d4533636a88306fc773212fd14e8b5bd795d0bbb3ad","method":"native-pictorial-svg-1","optionsSha256":"1d87a03246639f8692584e17fe5c0fab9d04c6a77cef55185d80a371d43a5316","protocol":"workspace-svg-only-v1","rankId":13907,"sourceId":"88c872eb036c54a2a59fe371ff8ad0908e9f893596f5d304a2a223db9f34fc9a","sourceSha256":"ae55be9940f0de187d282866004cff5a443b3c4bac0765507fa6857f58cfab24","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(20.407449393 0 0 20.407449393 -989.247758395 -343.057825395)"><svg x="58" y="23" width="31" height="38" viewBox="58 23 31 38" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .st0 {
+        fill:#ed1c24;
+      }
+    </style>
+  </defs>
+  <path class="st0" d="M88.37,31.74l-8.54-8.54h-12.42l-8.72,8.72v8.74l1.3,1.31-1.3,1.31v8.74l8.54,8.54h12.77l8.38-8.37v-9.09l-1.13-1.13,1.13-1.14v-9.09M73.61,57.95l-10.3-10.29,1.18-1.18,2.73,2.73h12.77l2.74-2.74,1.18,1.18-10.3,10.31ZM68.99,41.98l4.63-4.62,4.62,4.62-4.63,4.62-4.62-4.62ZM82.74,37.46l-2.91-2.9h-12.42l-2.92,2.92-1.18-1.18,10.31-10.31,10.3,10.3-1.18,1.18Z" />
+</svg></g></g></svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1304" height="1303" viewBox="0 0 1304 1303"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.6","method":"native-brand-rectangle-svg-1","rankId":7483,"sourceId":"eb745e640d380fd5bffa520bb83ab6e57edbc1c6dddf0d57eaee67fcde7ebfab","sourceSha256":"deb3d374808d131f13d88670247d5512f3e635a4ae35ecc60cc344e1c8f9180d","sourceSlot":"variant.contained","generationId":"83ab742cbd47fd37c2db993e59718ea0b87483ccb3ff6ccf5357d6bea1e7b3ed","generatedAt":"2026-12-09T10:08:02.740Z","paintFallback":null,"brandField":{"sourceSha256":"deb3d374808d131f13d88670247d5512f3e635a4ae35ecc60cc344e1c8f9180d","elementSha256":"751e99707a45f14fc2151a738a88f4ab22d11358e7bb79d034c28d319bed44f2","colour":"#F1F3F4","treatment":"extend","evidence":"The selected contained Brand has an independent full-viewport #F1F3F4 rectangle behind its foreground."},"optionsSha256":"96a466b68a16e9aa370841f132468058229d838978b554007f7a7362190ab2b7","surface":"rectangle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><g transform="matrix(1 0 0 1 0 0)"><svg x="0" y="0" width="1304" height="1303" viewBox="0 0 1304 1303" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="1304" height="1303" fill="#F1F3F4" /></svg></g><g transform="matrix(73.142857143 0 0 73.142857143 -373 -373)"><svg x="0" y="0" width="28" height="28" viewBox="0 0 28 28" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+
+<g clip-path="url(#native-brand-clip0_3262_19114)">
+<path d="M18.6757 20.2224C19.5348 20.2224 20.2313 19.5259 20.2313 18.6668C20.2313 17.8077 19.5348 17.1113 18.6757 17.1113C17.8166 17.1113 17.1201 17.8077 17.1201 18.6668C17.1201 19.5259 17.8166 20.2224 18.6757 20.2224Z" fill="#34A853" />
+<path d="M14.0092 17.1111C15.2978 17.1111 16.3425 16.0665 16.3425 14.7778C16.3425 13.4891 15.2978 12.4445 14.0092 12.4445C12.7205 12.4445 11.6758 13.4891 11.6758 14.7778C11.6758 16.0665 12.7205 17.1111 14.0092 17.1111Z" fill="#4285F4" />
+<path d="M7.00098 17.8112C7.00098 19.569 8.43211 21.0001 10.1899 21.0001H14.0011V19.4445H10.1044C9.2488 19.4367 8.55656 18.6356 8.55656 17.6945V15.9445H7.00098V17.8112Z" fill="#EA4335" />
+<path d="M21.001 11.7449C21.001 9.98714 19.5698 8.55603 17.812 8.55603H15.9453L17.8898 10.1116C18.7454 10.1116 19.4454 10.9205 19.4454 11.8616V14.7783H21.001V11.7449Z" fill="#FBBC05" />
+<path d="M15.5567 7.00012H12.4455L11.2788 8.55568H10.1899C8.43211 8.55568 7.00098 9.98679 7.00098 11.7446V13.6112H8.55656V11.8612C8.55656 10.9201 9.25657 10.1112 10.1121 10.1112H17.8901L15.5567 7.00012Z" fill="#4285F4" />
+</g>
+<defs>
+<clipPath id="native-brand-clip0_3262_19114">
+<rect width="14.0003" height="14" fill="white" transform="translate(7.00098 7.00012)" />
+</clipPath>
+</defs>
+</svg></g></svg>
