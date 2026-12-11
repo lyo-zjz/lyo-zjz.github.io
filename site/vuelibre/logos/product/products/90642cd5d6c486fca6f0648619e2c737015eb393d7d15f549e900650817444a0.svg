@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-11T10:15:30.502Z","generationId":"57f98f0adb45f439f32e018973e64803a90336293eba41923b4fa0c50b3ece9c","method":"native-pictorial-svg-1","optionsSha256":"892b8d3024daa768ce7ec963ac3b262f05c9197adae3028293f41f2c1290a034","protocol":"workspace-svg-only-v1","rankId":21205,"sourceId":"a92fe57b923352f46bc7df2371f1cceab8b2c20bc7c473420f7ec6952a5cb11c","sourceSha256":"99f76d73374333d063594ef2c27d3fd60b2294dcdac7ec676b5194e7a85ebfa6","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(1.155350302 0 0 1.155350302 17.211488847 180.8668493)"><svg x="126" y="-18" width="616" height="598" viewBox="126 -18 616 598" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="native-fit-shadow" x="108" y="-36" width="652" height="634" filterUnits="userSpaceOnUse">
+      <feOffset dx="3" dy="5" />
+      <feGaussianBlur result="blur" stdDeviation="5" />
+      <feFlood flood-color="#000" flood-opacity=".25" />
+      <feComposite in2="blur" operator="in" />
+      <feComposite in="SourceGraphic" />
+    </filter>
+  </defs>
+  <g filter="url(#native-fit-shadow)">
+    <path fill="#ffab05" d="M628.5,473.84c47.73-50.32,77.02-118.31,77.02-193.14C705.52,125.67,579.85,0,424.82,0S144.12,125.67,144.12,280.7s125.67,280.7,280.7,280.7c3.32,0,6.71.17,10.08.17,41.05-.67,85.05-1.45,126.89-1.45,53.65,0,107.31,0,160.96,0l-94.25-86.28ZM424.82,454.89c-96.21,0-174.19-77.99-174.19-174.19s77.99-174.19,174.19-174.19,174.19,77.99,174.19,174.19-77.99,174.19-174.19,174.19ZM540.58,280.7c0,63.93-51.83,115.76-115.76,115.76s-115.76-51.83-115.76-115.76,51.83-115.76,115.76-115.76c7.99,0,23.33,2.35,23.33,2.35,0,0-28.94,42.7,3.93,75.57,41.91,41.91,85.98,13.75,85.98,13.75,0,0,2.51,15.83,2.51,24.09Z" />
+  </g>
+</svg></g></g></svg>

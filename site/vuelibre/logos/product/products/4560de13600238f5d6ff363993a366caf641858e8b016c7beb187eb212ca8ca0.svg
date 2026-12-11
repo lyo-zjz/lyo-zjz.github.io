@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-11T11:08:52.482Z","generationId":"f5e5f81d5552f92ae666d826e2b8bcaebe456e510fed356db5a4918550278709","method":"native-pictorial-svg-1","optionsSha256":"ca90585db93fe7d451810c6f0b06d696829d5657ddbdcd7653044bd54784a96a","protocol":"workspace-svg-only-v1","rankId":15070,"sourceId":"de177bbf42d36bc259bcf69738e101b87fadfc7915ed100658dec59bebe8facc","sourceSha256":"ecd5200a8112b967b2ce4c34713ebbaee1405a717bd3da85776cda9a2b70ffe9","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(0.398214039 0 0 0.398214039 209.875 210)"><svg x="0" y="0" width="1518" height="1517" viewBox="0 0 1518 1517" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+	<style>
+		.s0 { fill:#4fc8ed } 
+	</style>
+	<g id="native-fit-Logo">
+		<g id="native-fit-logo_color-black">
+			<g id="native-fit-Group">
+				<g id="native-fit-Group-Copy">
+					<path id="native-fit-Fill-6" class="s0" d="m0 0.4h1517.1v1516.4h-1517.1z" />
+				</g>
+			</g>
+		</g>
+	</g>
+</svg></g></g></svg>

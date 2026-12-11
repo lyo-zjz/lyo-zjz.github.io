@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-11T09:24:11.021Z","generationId":"9a35f2fad7462ddea9681158c9887c7480bb8ea052d0f0271c3f191e27115479","method":"native-pictorial-svg-1","optionsSha256":"48e5b7846281151ab94aaf7c490c4708a6080cb94cc5641fd7f0818a503eea46","protocol":"workspace-svg-only-v1","rankId":7102,"sourceId":"a85ebda9a9a5c5e27980bb907f602b4906bdafc08a8661a2ffff1bf8933b68b0","sourceSha256":"389b2a0bfd5d3b4703cd6d6dfc4c201f572b24f02fe5db00dd191b43513c8199","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(15.655616386 0 0 15.655616386 152.553415953 260.711431965)"><svg x="0" y="0" width="45.73" height="32.03" viewBox="0 0 45.73 32.03" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+<defs>
+<clipPath id="native-fit-clip0_2730_916">
+<rect width="249.905" height="32" fill="white" />
+</clipPath>
+</defs>
+<g transform="translate(0.5 -0.16)"><g clip-path="url(#native-fit-clip0_2730_916)">
+<path d="M4.11515 8.76993L0 31.693C3.61411 31.693 27.424 31.693 27.3718 31.693H28.9224C37.4471 31.6488 42.3601 29.6129 43.2506 23.0606C43.8466 18.6401 40.1921 15.7962 37.2049 15.2019C40.2254 14.6174 43.8941 13.527 44.6587 8.92465C45.231 5.4717 42.2319 0.660645 34.0657 0.660645H13.7726C8.20892 0.660645 4.72541 4.70546 4.10802 8.78221" fill="#FDB913" />
+<path d="M21.3166 8.89026C20.2813 10.2189 14.1929 17.3041 9.76665 22.7929C10.7165 18.252 12.3787 8.5317 13.8628 6.53508C14.7341 5.3662 15.9819 4.55931 17.3795 4.26094C17.3795 4.26094 9.6408 1.9647 7.40632 11.6654C6.58709 15.2313 4.06291 27.8741 4.06291 27.8889C4.1104 27.9945 11.1154 28.6035 14.5111 24.5096C16.0284 22.6775 23.5511 13.0407 25.617 10.2655C29.9624 4.40093 32.6576 4.01536 32.6576 4.01536C32.6576 4.01536 25.7357 3.23193 21.3166 8.90254" fill="white" />
+</g>
+</g></svg></g></g></svg>

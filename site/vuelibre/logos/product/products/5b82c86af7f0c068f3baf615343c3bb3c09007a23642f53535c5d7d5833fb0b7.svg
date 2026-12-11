@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-11T06:33:31.230Z","generationId":"e0c0cc8a68099d0fbe94ed41e10c9710a909c60b0ea623d00cfef66b31a1fd0d","method":"native-pictorial-svg-1","optionsSha256":"1d87a03246639f8692584e17fe5c0fab9d04c6a77cef55185d80a371d43a5316","protocol":"workspace-svg-only-v1","rankId":18952,"sourceId":"9f9fcd64f2d814f9f64e2165bbe1e5ef28ae2d16c51e718216013027bc03cc2f","sourceSha256":"87d87ee7bb4e6fb868bf5ac1a873fb3669dc5c14cdf71ec8ded97f1869a12ce3","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(6.645959492 0 0 6.645959492 113.236180484 137.787273042)"><svg x="0" y="0" width="120" height="120" viewBox="0 0 120 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none"><defs>
+    <linearGradient id="native-fit-lobster-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff4d4d" />
+      <stop offset="100%" stop-color="#991b1b" />
+    </linearGradient>
+  </defs>
+  
+  <path d="M60 10 C30 10 15 35 15 55 C15 75 30 95 45 100 L45 110 L55 110 L55 100 C55 100 60 102 65 100 L65 110 L75 110 L75 100 C90 95 105 75 105 55 C105 35 90 10 60 10Z" fill="url(#native-fit-lobster-gradient)" />
+  
+  <path d="M20 45 C5 40 0 50 5 60 C10 70 20 65 25 55 C28 48 25 45 20 45Z" fill="url(#native-fit-lobster-gradient)" />
+  
+  <path d="M100 45 C115 40 120 50 115 60 C110 70 100 65 95 55 C92 48 95 45 100 45Z" fill="url(#native-fit-lobster-gradient)" />
+  
+  <path d="M45 15 Q35 5 30 8" stroke="#ff4d4d" stroke-width="3" stroke-linecap="round" />
+  <path d="M75 15 Q85 5 90 8" stroke="#ff4d4d" stroke-width="3" stroke-linecap="round" />
+  
+  <circle cx="45" cy="35" r="6" fill="#181A1F" />
+  <circle cx="75" cy="35" r="6" fill="#181A1F" />
+  <circle cx="46" cy="34" r="2.5" fill="#DDE2E9" opacity="0.82" />
+  <circle cx="76" cy="34" r="2.5" fill="#DDE2E9" opacity="0.82" />
+</svg></g></g></svg>

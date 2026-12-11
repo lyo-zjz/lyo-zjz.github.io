@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-11T09:03:56.737Z","generationId":"ed921d7546876273e20ea4a5bc4de881e0b930c6540c4736dc4c1fc6fcdf529e","method":"native-pictorial-svg-1","optionsSha256":"682024b487689a543b98f0a7e3e6e7db0a66951601d401c6c2ccb060d0a201c1","protocol":"workspace-svg-only-v1","rankId":32766,"sourceId":"b7cddd461ac16a4025da57ee14e5f11468ba072e6c6f3e9a2c46e19e9fff1694","sourceSha256":"7ef7cf208b11cd74376f643790a9bc6e821687e4747cdd019a1ee2b572947f50","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(32.329418826 0 0 32.329418826 114.137131235 156.054104809)"><svg x="-0.337305" y="0" width="25.290305" height="22" viewBox="-0.337305 0 25.290305 22" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+<path d="M1.00963 13.7494H9.56184L15.0539 8.2491C15.0539 8.2491 17.5279 5.77974 17.7787 0.817014C17.8013 0.372528 17.4462 0 17.001 0H8.82215C8.34171 0 7.94721 0.371115 7.90917 0.850879C7.80209 2.23655 7.1737 5.14052 4.06983 8.2491L0.296714 12.028C-0.337305 12.6629 0.112142 13.7494 1.00822 13.7494H1.00963Z" fill="url(#native-fit-paint0_linear_974_65198)" />
+<path d="M23.606 8.25049H15.0538L9.56183 13.7508C9.56183 13.7508 7.08774 16.2202 6.83695 21.1829C6.81441 21.6274 7.16946 21.9999 7.61468 21.9999H15.7935C16.274 21.9999 16.6685 21.6288 16.7065 21.1491C16.8136 19.7634 17.442 16.8594 20.5458 13.7508L24.319 9.97199C24.953 9.337 24.5035 8.25049 23.6075 8.25049H23.606Z" fill="url(#native-fit-paint1_linear_974_65198)" />
+<path d="M23.606 8.25049H15.0538L9.56183 13.7508C9.56183 13.7508 7.08774 16.2202 6.83695 21.1829C6.81441 21.6274 7.16946 21.9999 7.61468 21.9999H15.7935C16.2627 21.9999 16.6699 21.6175 16.7065 21.1491C16.8136 19.7634 17.442 16.8594 20.5458 13.7508L24.319 9.97199C24.953 9.337 24.5035 8.25049 23.6075 8.25049H23.606Z" fill="url(#native-fit-paint2_linear_974_65198)" />
+<defs>
+<linearGradient id="native-fit-paint0_linear_974_65198" x1="8.88978" y1="13.7128" x2="8.88978" y2="-0.0366879" gradientUnits="userSpaceOnUse">
+<stop offset="0.2" stop-color="#3393FF" />
+<stop offset="1" stop-color="#005AFF" />
+</linearGradient>
+<linearGradient id="native-fit-paint1_linear_974_65198" x1="15.7259" y1="21.9999" x2="15.7259" y2="8.25049" gradientUnits="userSpaceOnUse">
+<stop offset="0.2" stop-color="#3393FF" />
+<stop offset="1" stop-color="#005AFF" />
+</linearGradient>
+<linearGradient id="native-fit-paint2_linear_974_65198" x1="19.344" y1="18.8152" x2="11.9134" y2="11.3957" gradientUnits="userSpaceOnUse">
+<stop offset="0.6" stop-color="#3393FF" stop-opacity="0" />
+<stop offset="1" stop-color="#0041E6" />
+</linearGradient>
+</defs>
+</svg></g></g></svg>

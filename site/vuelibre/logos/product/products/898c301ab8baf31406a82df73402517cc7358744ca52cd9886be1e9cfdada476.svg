@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-11T09:24:58.087Z","generationId":"b6edda6437bef748c861f579f911bb5f8dc3d5f13f6662bec6e4e8d05e0e2875","method":"native-pictorial-svg-1","optionsSha256":"48e5b7846281151ab94aaf7c490c4708a6080cb94cc5641fd7f0818a503eea46","protocol":"workspace-svg-only-v1","rankId":12677,"sourceId":"4b7932900e98d9e75112655ba5ac216c0984144fb17b4adddae48c2746de40bb","sourceSha256":"e38ff6076eb54ef434d6968ac6977684f8204613f57443b6ed0ac9887f33f2d4","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(4.433176965 0 0 4.433176965 135.544277996 229.169300022)"><svg x="0" y="0" width="169.83" height="127.62" viewBox="0 0 169.83 127.62" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-Layer_2" data-name="Layer 2">
+  <defs>
+    <style>
+      .cls-1 {
+        fill:#b59cf5;
+      }
+
+      .cls-2 {
+        fill:#28205f;
+      }
+
+      .cls-3 {
+        fill:#926ff3;
+      }
+
+      .cls-4 {
+        fill:#4e29bb;
+      }
+    </style>
+  </defs>
+  <g transform="translate(0.5 0.5)"><g id="native-fit-Layer_1-2" data-name="Layer 1">
+    <g>
+      <g>
+        </g>
+      <g>
+        <path class="cls-4" d="M168.83,44.06v38.35c0,2.94-1.37,5.49-4.14,7.25-34.68,22-60.94,31.24-70.12,33.81-12.67,3.55-19.38,3.18-20.48,3.1-23.13-1.62-62.1-32.45-62.1-32.45,0,0,31.79,7.52,105.26-26.34,13.77-6.35,29.15-13.2,47.02-21.22,0,0,3.9-1.63,4.56-2.5Z" />
+        <path class="cls-3" d="M166.79,42.99c.44-.27,1.03-.64,1.23-1.37.18-.66.1-1.48-.27-2.07-.68-1.08-1.81-1.8-3.06-2.59C130.01,14.97,103.75,5.72,94.56,3.15,81.89-.4,75.18-.03,74.09.05,50.96,1.67,11.99,32.5,11.99,32.5c0,0,31.79-7.52,105.26,26.34,2.36,1.09,4.78,2.19,7.24,3.32l40.13-18.02s1.48-.71,2.17-1.14Z" />
+        <path class="cls-1" d="M49.22,63.28c.04-8.18,1.1-16.37,3.04-24.46,0,0,.26-1.01.26-1.01-14.47-3.3-25.13-3.99-31.54-3.99-5.29,0-8.09.46-9.05.66-1.72.37-2.94,1.69-3.81,2.81C2.96,43.94,0,53.41,0,63.28H0c0,9.87,2.96,19.34,8.13,25.98.87,1.11,2.08,2.44,3.81,2.81.96.2,3.76.66,9.05.66,6.4,0,17.07-.69,31.54-3.99,0,0-.26-1.01-.26-1.01-1.94-8.09-3-16.28-3.04-24.46Z" />
+      </g>
+    </g>
+  </g>
+</g></svg></g></g></svg>

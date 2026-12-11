@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-11T07:46:59.246Z","generationId":"4ff63a71afa60580ad087550096f0673c6485010ffc56c0009f128b22bbd8e0b","method":"native-pictorial-svg-1","optionsSha256":"682024b487689a543b98f0a7e3e6e7db0a66951601d401c6c2ccb060d0a201c1","protocol":"workspace-svg-only-v1","rankId":61116,"sourceId":"fb4ea7914c2c0c21cd4acef37ef921a8ac67d3eae69d7bb17ccb4bb7ba89dadc","sourceSha256":"43569cccf86eae5bb4f4b019ff8742fee6736e0f2d5c671e63216ecc0307562c","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(8.008183759 0 0 8.008183759 133.25 320.226733687)"><svg x="0" y="0" width="98.4" height="47" viewBox="0 0 98.4 47" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="native-fit-a" data-name="レイヤー 1">
+  <defs>
+    <style>
+      .d { fill:url(#native-fit-b); }
+      .d, .e { fill-rule: evenodd; }
+      .d, .e { stroke-width: 0px; }
+      .e { fill:url(#native-fit-c); }
+      
+    </style>
+    <linearGradient id="native-fit-b" data-name="新規グラデーションスウォッチ 1" x1="28.2997" y1="-2.0599" x2="67.2874" y2="51.2284" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e1a646" />
+      <stop offset="1" stop-color="#6e411d" />
+    </linearGradient>
+    <linearGradient id="native-fit-c" data-name="新規グラデーションスウォッチ 1" x1="42.6183" y1="-12.5359" x2="81.6061" y2="40.7523" xlink:href="#native-fit-b" />
+  </defs>
+  <g>
+    <path class="d" d="M67.552,9.9168c1.6643-1.6643,4.3877-1.6643,6.052,0l10.3884,10.3884h10.1103c-.6007-2.1081-1.729-4.0388-3.3192-5.6291l-7.2408-7.2408c-3.8637-3.8637-7.39-3.8625-10.8822-3.8625h-4.1649c-3.4924,0-8.4435,1.4238-10.9071,3.8875l-10.331,10.242-20.2054,20.2054c-1.6643,1.6643-4.3877,1.6643-6.052,0l-10.9693-10.9693c-1.6643-1.6643-1.6643-4.3877,0-6.052l10.9693-10.9693c1.6643-1.6643,4.3877-1.6643,6.052,0l12.1137,12.1137,6.2101-6.2101-8.3602-8.3602c-2.4636-2.4637-7.4147-3.8875-10.9071-3.8875h-4.1649c-3.4923,0-7.0185-.0012-10.8822,3.8625l-7.2408,7.2408c-2.4637,2.4637-3.8205,5.7438-3.8205,9.2361s1.3568,6.7724,3.8205,9.2361l7.2408,7.2408c3.8637,3.8637,7.39,3.8625,10.8822,3.8625h4.1649c3.4924,0,8.4435-1.4238,10.9071-3.8875l18.3148-18.3147,12.2217-12.1326Z" />
+    <path class="e" d="M94.5703,22.9662h-23.0513v2.661h13.9457c-.2069.4765-.5031.9227-.8912,1.3109l-10.9693,10.9693c-1.6643,1.6643-4.3877,1.6643-6.052,0l-12.1137-12.1137-6.2101,6.2101,8.3602,8.3602c2.4636,2.4637,7.4147,3.8875,10.9071,3.8875h4.1649c3.4923,0,7.0185.0012,10.8822-3.8625l7.2408-7.2408c2.4637-2.4637,3.8205-5.7438,3.8205-9.2361,0-.3172-.0115-.6327-.0337-.946Z" />
+  </g>
+</svg></g></g></svg>

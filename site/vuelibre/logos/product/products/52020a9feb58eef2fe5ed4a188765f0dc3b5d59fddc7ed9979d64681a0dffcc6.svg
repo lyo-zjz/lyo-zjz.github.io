@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-11-23T22:22:43.421Z","generationId":"ef856e43b68f8e20cf46a8b67f266b7139c23bc2de92e621b44e8d6fd4a0494b","method":"native-pictorial-svg-1","optionsSha256":"48e5b7846281151ab94aaf7c490c4708a6080cb94cc5641fd7f0818a503eea46","protocol":"workspace-svg-only-v1","rankId":4254,"sourceId":"33fd8ba42b821616d0753abeafc6bcad2c9f5b2d4c0ba063cfc4fe56b9d2a4de","sourceSha256":"c87d02125873c2a28acda48effc2a7f26b1d382dd23796c7ab2c10ea72cfb2ae","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(1.715350877 0 0 1.715350877 71.80120614 76.637669024)"><svg x="0" y="0" width="512" height="512" viewBox="0 0 512 512" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="native-fit-mark-gradient" x1="190" y1="397.7" x2="337.6" y2="125.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#005bac" />
+      <stop offset="1" stop-color="#5ec2c6" />
+    </linearGradient>
+  </defs>
+  <path fill="url(#native-fit-mark-gradient)" fill-rule="evenodd" d="M170.36 108.04 A26.91 26.91 0 0 1 208.41 108.04 L271.82 171.19 A28.41 28.41 0 0 1 231.65 211.36 L200.98 180.4 A16.46 16.46 0 0 0 177.71 180.4 L115.78 242.57 A15.875 15.875 0 0 0 115.78 265.02 L178.08 327.37 A15.93 15.93 0 0 0 200.62 327.37 L362.18 165.63 A27.62 27.62 0 0 1 401.24 165.63 L468.96 233.04 A29.19 29.19 0 0 1 468.96 274.32 L401.61 341.49 A28.16 28.16 0 0 1 361.79 341.49 L314 293.8 L208.75 399.16 A27.35 27.35 0 0 1 170.07 399.16 L44.04 273.31 A27.7 27.7 0 0 1 44.04 234.13 Z M415.78 253.94 A32.5 32.5 0 1 0 350.78 253.94 A32.5 32.5 0 1 0 415.78 253.94 Z" />
+</svg></g></g></svg>

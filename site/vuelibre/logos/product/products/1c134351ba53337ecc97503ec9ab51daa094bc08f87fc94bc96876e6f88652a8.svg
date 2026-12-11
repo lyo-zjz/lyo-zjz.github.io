@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-11T11:25:58.661Z","generationId":"db929604e6aae1d4efa6865c25c64241cd80ee7fb4f0c067c617b0559f7bf429","method":"native-pictorial-svg-1","optionsSha256":"1d87a03246639f8692584e17fe5c0fab9d04c6a77cef55185d80a371d43a5316","protocol":"workspace-svg-only-v1","rankId":15113,"sourceId":"9b8be4a92cd96d10119265b3ea99e74ef81a0a6ce60659a1178155d40d8dbeee","sourceSha256":"261ef430ef467165046627c5ea2b6d83584c736899c662112775d8d8aaf6fc18","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(0.765444936 0 0 0.765444936 117.041804141 311.917079159)"><svg x="0" y="0" width="1032" height="480" viewBox="0 0 1032 480" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-Layer_1" style="enable-background:new 0 0 1032 480;">
+<style type="text/css">
+	.st0{fill:#F2C994;}
+	.st1{fill:#ED4642;}
+	.st2{fill:#17BCB5;}
+	.st3{fill:#DF392F;}
+	.st4{fill:#16342F;}
+	.st5{fill:#15291A;}
+</style>
+<polygon class="st0" points="16,467 278.5,13.5 541.1,467 " />
+<polygon class="st1" points="253.5,467 516,13.5 778.5,467 " />
+<polygon class="st2" points="490.9,467 753.5,13.5 1016,467 " />
+<polygon class="st3" points="253.5,467 541.1,467 397.3,218.6 " />
+<polygon class="st4" points="490.9,467 778.5,467 634.7,218.6 " />
+<polygon class="st5" points="490.9,466.5 541.1,466.5 516,423.2 " />
+</svg></g></g></svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-11T08:50:01.120Z","generationId":"8c4962ada805c02f90a4ba40f60cd1c9e9e0f53bbb28d509c6c56acaf1dc433f","method":"native-pictorial-svg-1","optionsSha256":"48e5b7846281151ab94aaf7c490c4708a6080cb94cc5641fd7f0818a503eea46","protocol":"workspace-svg-only-v1","rankId":14369,"sourceId":"a63b11ba8e9b1c01ed27e13f935fe5a1b932ded2e3e9843030e0731315000974","sourceSha256":"bbefa3e8c37ce7e3a87ba78c6fe8a5c619ca05ad46ba70c52f8d20d71c77cc5a","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(4.582421781 0 0 4.582421781 171.292277615 171.375)"><svg x="0" y="0" width="148.53279" height="148.67957" viewBox="0 0 148.53279 148.67957" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-svg5">
+  
+  <defs id="native-fit-defs2" />
+  <g id="native-fit-layer1" transform="translate(69.885503,-54.53388)">
+    <g id="native-fit-g1058" transform="matrix(0.26458333,0,0,0.26458333,-152.92182,65.482346)">
+      <g id="native-fit-g1028" transform="matrix(3.453043,0,0,3.453043,45.589127,-129.64952)">
+        <g id="native-fit-g990" style="fill:#ff4c46;fill-opacity:1">
+          <path class="st1" d="m 238.4,48 -52.5,4.7 c -9.1,-5.3 -18.1,-7.4 -27.6,-7.4 -2.5,0 -5.1,0.2 -7.7,0.7 L 95.7,25.7 c -2.2,-0.8 -3.8,2.1 -1.9,3.5 l 33.7,26.1 c -7.1,4.4 -13.8,10.2 -19.7,16.8 -10,11.5 -22.6,43.3 -28.8,59.8 -2.6,7.1 -1.3,15 3.5,20.8 11.2,13.6 34.4,35.6 79,35.6 40.9,0 61.6,-18.4 71.3,-31.8 5.4,-7.5 7,-17 4.3,-25.8 -4.4,-14.9 -13.7,-40.7 -28.8,-58.4 -0.5,-0.6 -1.1,-1.2 -1.6,-1.8 l 32.7,-19.4 c 1.6,-0.8 0.8,-3.2 -1,-3.1 z" id="native-fit-path988" style="fill:#ff4c46;fill-opacity:1" />
+        </g>
+        <g id="native-fit-g998" style="fill:#ffffff;fill-opacity:1">
+          <path class="st2" d="m 183.6,143.8 c -3.9,1.4 -12.7,3.5 -22.5,-1.6 -0.5,-0.3 -1,0.4 -0.6,0.8 3.1,3.3 8.6,9.2 12,12 0.7,0.6 1.8,0.5 2.4,-0.2 l 9.3,-10.3 c 0.4,-0.2 0,-0.8 -0.6,-0.7 z" id="native-fit-path992" style="fill:#ffffff;fill-opacity:1" />
+          <path class="st2" d="m 219.9,101.1 c -5,-10.8 -12.4,-20.9 -23.7,-22.1 -2,-0.2 -4.1,0.2 -5.8,1.3 l -12.3,7.3 c -3.1,1.8 -6.9,1.6 -9.7,-0.6 l -10.7,-8.3 c -3.6,-2.8 -7.7,-4.8 -12.1,-5.8 -18.3,-4.3 -30.7,5.3 -40.1,23.3 -9,17.2 -4,42 18.1,47.8 23.3,6.2 38.7,-19.7 44.9,-28.3 1.2,-1.7 3.6,-1.7 4.8,0 9.6,13 22.4,26.9 36.2,24.1 18.2,-3.7 16,-26.5 10.4,-38.7 z m -67.5,13.7 c -4.5,3 -10.2,2.3 -13.6,-2.8 -3.4,-5.1 -1.9,-10.7 2.6,-13.7 4.5,-3 10.2,-2.3 13.6,2.8 3.4,5.1 1.9,10.7 -2.6,13.7 z m 47.7,0.9 c -4.5,3 -10.2,2.3 -13.6,-2.8 -3.4,-5.1 -1.9,-10.7 2.6,-13.7 4.5,-3 10.2,-2.3 13.6,2.8 3.4,5.1 1.9,10.7 -2.6,13.7 z" id="native-fit-path994" style="fill:#ffffff;fill-opacity:1" />
+          <path class="st2" d="m 173.1,122.3 c -0.9,-1 -2.6,-1 -3.5,0.1 l -9.8,11.6 c -0.5,0.5 -0.4,1.4 0.2,1.8 2.3,1.6 7.8,5.2 13.2,5.2 5,0 9.5,-1.9 11.7,-3 0.7,-0.4 0.9,-1.3 0.4,-1.9 z" id="native-fit-path996" style="fill:#ffffff;fill-opacity:1" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <style type="text/css" id="native-fit-style984">
+	.st0{fill:none;}
+	.st1{fill:#FF4C46;}
+	.st2{fill:#FFFFFF;}
+</style>
+</svg></g></g></svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.6","method":"native-adaptive-lettermark-svg-1","rankId":29270,"sourceId":"9aa038d5468009b347cc9b961f9e81e455123110e2d62b4d3b37e0ac75d0b8b9","generationId":"db89578d4b81b80839e241482d8c555c9193364e4e93a7cc79728185e94d072f","generatedAt":"2026-12-11T09:25:41.321Z","sourceSlot":"symbol.lettermark","surface":"circle","sourceSha256":"4af6bccbf02aa9df231d52f2ce39731a03a6ea4a9fc87a4c960c07ed54af3d03","optionsSha256":"49c58292a216903568b31aa63316ceced092fa8328c6355a1821abd81f0ecb7c","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(0.569481134 0 0 0.569481134 230.623891914 227.794564883)"><svg x="0" y="0" width="1000" height="1000" viewBox="0 0 1000 1000" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-svg2">
+  <defs id="native-fit-defs4" />
+  
+  
+  <g id="native-fit-layer1" transform="translate(40.5,7.625)">
+    <path style="fill:#000000;stroke:none" d="m -40,991.85834 0,-470.40448 470.41202,0 0,470.40448 -117.603,0 0,-352.80336 -58.80151,0 0,352.80336 -117.603,0 0,-352.80336 -58.801504,0 0,352.80336 z" id="native-fit-path2998" />
+    <path style="fill:#000000;stroke:none" d="m 488.58798,521.47053 0,117.60111 352.80901,0 0,58.80057 -352.80901,0 0,294.00279 470.41202,0 0,-470.40447 -470.41202,0 z m 118.22855,294.00279 235.20601,0 0,58.80056 -235.20601,0 0,-58.80056 z" id="native-fit-path3000" />
+    <path style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none" d="m -40,-7.1089613 0,117.6011213 352.80902,0 0,58.80056 -352.80902,0 0,294.00279 470.41202,0 0,-470.4044713 -470.41202,0 z M 77.603006,286.89383 l 235.206014,0 0,58.17502 -235.206014,0 0,-58.17502 z" id="native-fit-path3002" />
+    <path style="fill:#000000;stroke:none" d="m 488.58798,-7.125 118.22855,0 0,352.17781 352.18347,0 0,118.22666 -470.41202,0 z" id="native-fit-path3004" />
+  </g>
+</svg></g></g></svg>

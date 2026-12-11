@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-10T12:04:58.145Z","generationId":"8aadd7049918535a9411fedabff64c920e2f8b4e4f35f3ca3d6a74452bb50fed","method":"native-pictorial-svg-1","optionsSha256":"682024b487689a543b98f0a7e3e6e7db0a66951601d401c6c2ccb060d0a201c1","protocol":"workspace-svg-only-v1","rankId":17266,"sourceId":"29b73d5eeac390ecfa0de9a2280a387a51b082c779f8356521e3e8d3d25d27e4","sourceSha256":"1dd564778bc6f313dba323c5a8eb4d03a50ef6643f4caa6dc0921bd99c80a455","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(43.145505697 0 0 43.145505697 166.739045086 247.40996982)"><svg x="-1.21" y="-3.06" width="18.36" height="18.27" viewBox="-1.21 -3.06 18.36 18.27" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-Ebene_2" data-name="Ebene 2">
+  <g id="native-fit-Ebene_2-2" data-name="Ebene 2">
+    <g id="native-fit-logo_font_sw_Kopie_Kopie" data-name="logo font sw Kopie Kopie">
+      <g>
+        <path style="fill:#fff;stroke-width:0px;" d="M5.37,4.34l-.57,3.28v.07c0,.24.17.4.4.4h3.93l.73-4.22h-3.91c-.26,0-.54.21-.59.47Z" />
+        <path style="fill:#e4003c;stroke-width:0px;" d="M12.87,10.37L14.65,0H3.35c-.75,0-1.57.62-1.71,1.37L0,10.87v.2c0,.68.48,1.16,1.16,1.16h14.84s-3.13-1.86-3.13-1.86ZM9.14,8.1h-3.93c-.24,0-.4-.16-.4-.4v-.07l.57-3.28c.05-.26.33-.47.59-.47h3.91l-.73,4.22Z" />
+      </g>
+    </g>
+  </g>
+</svg></g></g></svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="5488" height="1303" viewBox="0 0 5488 1303"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.6","method":"native-brand-rectangle-svg-1","rankId":20447,"sourceId":"75d80deced7e16f127a591da10ddf444b88283f5161877a52d66e10ded7bc6f3","sourceSha256":"517f27f633b055ae2780930bdcfaf2d1b159b848fdee120275f1925149446acf","sourceSlot":"lockup.horizontal","generationId":"74a24d779f590b66b6f43cdedaf77804d181b4979c20668983ff80be5f0287b5","generatedAt":"2026-12-11T11:12:50.746Z","paintFallback":null,"optionsSha256":"8994d05a713ab1ffa5b6f3e3eafebce3b8f932eae477c4ad79f1476e01c01407","surface":"rectangle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><g transform="matrix(52.088425392 0 0 52.088425392 139 139)"><svg x="0" y="0" width="100" height="19.658878" viewBox="0 0 100 19.658878" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-brand-svg8">
+  <defs id="native-brand-defs2" />
+  
+  
+  <g id="native-brand-layer1" transform="translate(-5.7281729,-30.82887)">
+    <g style="fill:#314046;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g361">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 75.2,290.3 c -1,-0.4 -2.5,-0.7 -4.4,-0.7 -3.9,0 -10,2.4 -10,10.4 0,8.1 4.5,10.7 9.3,10.7 1.4,0 3,-0.3 3.5,-0.4 v -9.5 h 3.5 v 11.9 c -0.9,0.4 -3.9,1.1 -7.4,1.1 -7.3,0 -12.6,-4.2 -12.6,-12.8 0,-10.5 7.9,-14.2 13.9,-14.2 2.3,0 3.9,0.2 5,0.6 l -0.8,2.9" id="native-brand-path359" />
+    </g>
+    <g style="fill:#314046;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g367">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 85.2,287.2 v 25.9 h -3.5 v -25.9 h 3.5" id="native-brand-path365" />
+    </g>
+    <g style="fill:#314046;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g373">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 96.7,313.1 -8.6,-25.7 3.6,-0.6 3.6,11.2 c 1,3.1 2.3,7.1 3.3,10.5 h 0.2 l 7,-21.7 3.4,0.7 -9.1,25.7 h -3.4 v -0.1" id="native-brand-path371" />
+    </g>
+    <g style="fill:#314046;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g379">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 115.7,298.4 h 9 l -0.2,2.9 h -8.8 v 8.9 h 10.2 l -0.6,2.9 h -13.1 v -25.9 h 12.9 l -0.2,2.9 h -9.2 v 8.3" id="native-brand-path377" />
+    </g>
+    <g style="fill:#314046;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g385">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 148,312.9 -3.3,0.3 -3.3,-8.6 -8.9,0.9 -2.7,7.7 -3.3,-0.3 9.6,-25.5 2.2,-0.6 9.7,26.1 m -7.5,-10.9 -3.4,-9.3 -3.5,10 6.9,-0.7" id="native-brand-path383" />
+    </g>
+    <g style="fill:#314046;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g391">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 168.5,299.4 c 0.6,2 1.9,5.8 2.6,8.7 h 0.3 l 4.5,-21.3 3.6,0.6 -6.7,25.7 h -3.4 l -3,-9 c -0.8,-2.3 -2.4,-7.4 -3.1,-10.1 h -0.2 l -6.4,19.1 h -3.3 l -6.5,-25.7 3.5,-0.6 2.2,9.1 c 0.7,2.9 1.9,8.1 2.7,12.2 h 0.3 l 6.3,-19.5 2.7,-0.8 3.9,11.6" id="native-brand-path389" />
+    </g>
+    <g style="fill:#314046;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g397">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 199.8,312.9 -3.3,0.3 -3.3,-8.6 -8.9,0.9 -2.7,7.7 -3.3,-0.3 9.6,-25.5 2.2,-0.6 9.7,26.1 m -7.5,-10.9 -3.4,-9.3 -3.5,10 6.9,-0.7" id="native-brand-path395" />
+    </g>
+    <g style="fill:#314046;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g403">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 214.8,286.7 3.3,0.8 -8.8,15 v 10.6 h -3.5 v -10.6 l -8.3,-15 3.6,-0.7 7,12.4 6.7,-12.5" id="native-brand-path401" />
+    </g>
+    <g style="fill:#314046;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g409">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 229.2,313.5 c -3.8,0 -6,-2.9 -6,-7.1 0,-4.2 2.6,-7 6.5,-7 3.2,0 5.7,2.6 5.7,6.9 -0.1,4.6 -2.4,7.2 -6.2,7.2 m -0.1,-12.1 c -2.2,0 -3.6,2 -3.6,4.4 0,3.5 1.7,5.8 3.9,5.8 2.1,0 3.5,-1.5 3.5,-4.5 0.1,-3.5 -1.3,-5.7 -3.8,-5.7" id="native-brand-path407" />
+    </g>
+    <g style="fill:#314046;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g415">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 237.9,299.8 v -0.7 c 0,-4.9 2.2,-7.4 6.3,-7.4 l 0.3,1.9 c -2.7,0 -4.2,1.6 -4.2,5.6 v 0.7 h 4.2 l -0.7,1.8 h -3.5 v 11.5 H 238 v -11.5 h -2 l 0.8,-1.8 h 1.1 v -0.1" id="native-brand-path413" />
+    </g>
+    <g style="fill:#314046;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g421">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 257.6,299.8 -0.6,1.8 h -4.2 v 6.4 c 0,2.8 1,3.4 2.4,3.4 0.7,0 1.6,-0.2 2,-0.4 l 0.4,1.9 c -0.7,0.3 -2.3,0.6 -3.4,0.6 -2.8,0 -3.8,-1.7 -3.8,-5.6 v -6.3 h -1.8 l 0.6,-1.8 h 1.2 v -3.7 l 1.9,-0.6 0.4,0.3 v 4 h 4.9" id="native-brand-path419" />
+    </g>
+    <g style="fill:#314046;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g427">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 261.6,301.2 c 1.4,-1 3.1,-1.8 5.1,-1.8 2.7,0 3.3,2.2 3.3,4.5 v 9.2 h -2.3 v -8.7 c 0,-1.8 -0.5,-2.9 -2.3,-2.9 -1.4,0 -2.7,0.6 -3.8,1.5 v 10.1 h -2.3 v -20.6 l 2.3,-0.7 v 9.4" id="native-brand-path425" />
+    </g>
+    <g style="fill:#314046;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g433">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 279.3,311.5 c 1.3,0 2.9,-0.5 3.7,-1 l 0.6,1.8 c -1,0.6 -2.7,1.1 -4.5,1.1 -4.1,0 -6.5,-2.3 -6.5,-6.6 0,-4.5 2.5,-7.5 6,-7.5 3.8,0 5.1,3.1 5.1,6.6 l -0.3,0.3 H 275 c -0.1,3 1.1,5.3 4.3,5.3 m 1.9,-7 c 0,-2 -1.2,-3.2 -2.7,-3.2 -1.8,0 -3.1,1.2 -3.4,3.2 h 6.1" id="native-brand-path431" />
+    </g>
+    <g style="fill:#314046;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g439">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 291.7,294.2 c 0.9,-0.2 2.6,-0.4 4,-0.4 5,0 10.5,1.5 10.5,8.5 0,7.1 -4.3,10.7 -12.6,10.7 h -1.9 v -18.8 m 2.6,16.8 c 4.8,0 9.4,-1.7 9.4,-7.8 0,-5.5 -3.9,-7.5 -7.8,-7.5 -0.8,0 -1.3,0.1 -1.6,0.1 V 311" id="native-brand-path437" />
+    </g>
+    <g style="fill:#314046;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g445">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 316.1,313.5 c -0.5,-0.4 -1,-1.2 -1.2,-1.8 h -0.1 c -1.2,1 -3,1.8 -4.5,1.8 -1.8,0 -2.8,-1.3 -2.8,-3.1 0,-4 3.7,-5.1 7.3,-5.2 0,-2.2 -0.2,-3.7 -2.2,-3.7 -1.5,0 -2.7,0.6 -3.6,1.2 l -0.8,-1.5 c 1.3,-0.9 3.2,-1.7 5.5,-1.7 3.1,0 3.3,2.4 3.3,5.2 v 4.8 c 0,1.5 0.5,2.3 1,2.8 l -1.9,1.2 m -1.3,-6.5 c -0.4,0 -0.8,-0.1 -1.5,-0.1 -1.8,0 -3.6,0.9 -3.6,2.8 0,1.2 0.8,1.8 1.8,1.8 1,0 2.1,-0.4 3.3,-1.5 v -3" id="native-brand-path443" />
+    </g>
+    <g style="fill:#314046;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g451">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 328.8,299.4 2.3,0.6 -7.5,19.1 -2.3,-0.7 2.7,-5.4 h -1.2 l -4.3,-13 2.4,-0.7 3.8,11.9 h 0.1 l 4,-11.8" id="native-brand-path449" />
+    </g>
+    <g style="fill:#ffe000;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g461">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 33.7,275.6 -13.2,4 v 8.2 c 1.2,-0.8 2.7,-1.4 4.4,-1.7 2.8,-0.5 5.9,0.1 8.4,1.9 2.8,1.9 4.4,5 4.4,8.2 0,0.5 -0.1,1.1 -0.1,1.6 l 7.3,-0.2 v -16 c 0.1,-5.2 -5.3,-7.8 -11.2,-6" id="native-brand-path459" />
+    </g>
+    <g style="fill:#ff81a9;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g467">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 7.2,297.3 c 0,-4.3 2.9,-8.5 6.7,-9.2 1.3,-0.2 2.6,-0.1 3.7,0.2 v -7.9 L 9,283 c -2.5,0.7 -4.3,3.6 -4.3,6.5 v 8.9 l 2.6,-0.1 c -0.1,-0.3 -0.1,-0.6 -0.1,-1" id="native-brand-path465" />
+    </g>
+    <g style="fill:#03dbdb;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g473">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 7.7,300.8 -3.1,-0.1 v 7.8 c 0,2.9 1.8,5.7 4.3,6.4 l 8.7,2.5 v -4.3 c -1.9,-1.5 -8.1,-6.7 -9.9,-12.3" id="native-brand-path471" />
+    </g>
+    <g style="fill:#00d661;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g479">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 36.4,301.5 c -1.6,3.3 -4.5,6.3 -8.4,8.9 -3.7,2.5 -7,3.6 -7.2,3.7 l -0.3,0.1 v 4.1 l 13.2,3.7 c 5.8,1.6 11.2,-1 11.2,-6.2 v -14.1 l -8.5,-0.2" id="native-brand-path477" />
+    </g>
+    <g style="fill:#ff0042;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g487">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 24.9,289.3 c -3.7,0.5 -5.6,3.1 -5.7,4.4 0,-1.2 -2.4,-3.2 -5.3,-2.8 -2.5,0.4 -4.7,3.3 -4.7,6.4 0,6.5 10.2,13.9 10.2,13.9 0,0 13.7,-5.5 13.8,-14.9 0.1,-4.5 -4.4,-7.6 -8.3,-7" id="native-brand-path485" />
+    </g>
+    <g style="fill:#03dbdb;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g493">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 18.1,278.1 c 0,0 -0.6,0.3 -1.7,0.6 -1,0.4 -2.5,0.8 -4.1,1.1 -0.8,0.2 -1.6,0.3 -2.5,0.3 -0.8,0 -1.7,0 -2.5,-0.3 C 6.9,279.7 6.5,279.5 6.2,279.2 5.9,278.9 5.6,278.6 5.3,278.1 5.1,277.6 5,277 5,276.4 c 0,-0.6 0.1,-1.3 0.2,-1.9 v -0.1 -0.1 -0.1 l 0.1,-0.2 0.1,-0.3 c 0,-0.1 0.1,-0.2 0.1,-0.3 0.2,-0.4 0.4,-0.9 0.7,-1.2 0.3,-0.4 0.6,-0.7 0.9,-0.9 0.3,-0.2 0.6,-0.4 0.9,-0.5 0.6,-0.2 1.1,-0.3 1.6,-0.3 0.5,0 0.9,0 1.4,0.1 0.9,0.2 1.7,0.5 2.4,1 0.7,0.4 1.4,0.9 1.9,1.4 0.6,0.5 1.1,1.1 1.5,1.6 0.4,0.5 0.7,1.1 1,1.5 0.2,0.5 0.4,0.9 0.4,1.2 l 0.1,0.7 -0.2,0.1 m -0.3,-0.3 c 0,0 -0.1,-0.1 -0.1,-0.1 -0.2,-0.2 -0.4,-0.4 -0.8,-0.7 -0.4,-0.3 -0.8,-0.6 -1.3,-0.9 -0.5,-0.3 -1.1,-0.6 -1.7,-1 -0.6,-0.3 -1.3,-0.6 -2,-0.9 -0.7,-0.3 -1.4,-0.6 -2.1,-0.8 -0.7,-0.2 -1.4,-0.4 -2,-0.3 -0.3,0.1 -0.6,0.2 -0.7,0.3 -0.1,0.1 -0.1,0.2 -0.2,0.3 l -0.1,0.1 c 0,0 0,0.1 0,0.1 l -0.1,0.2 v 0.1 c -0.3,1 -0.3,1.9 -0.1,2.6 0.2,0.7 0.8,1.2 1.4,1.4 0.7,0.3 1.4,0.4 2.2,0.5 0.8,0.1 1.6,0 2.3,0 1.6,-0.1 3,-0.4 4,-0.7 0.6,0 1,-0.1 1.3,-0.2" id="native-brand-path491" />
+    </g>
+    <g style="fill:#03dbdb;fill-opacity:1;stroke:none" transform="matrix(0.30627872,0,0,0.30573577,4.3192908,-48.102515)" id="native-brand-g499">
+      <path style="vector-effect:none;fill-rule:nonzero" d="m 20.1,277.1 c 0.3,-0.1 0.8,-0.3 1.5,-0.7 1.1,-0.5 2.8,-1.3 4.9,-2.5 1.1,-0.6 2.3,-1.4 3.5,-2.2 1.3,-0.9 2.6,-2 3.7,-3.2 0.6,-0.6 1,-1.3 1.3,-1.9 0.3,-0.6 0.4,-1.2 0.4,-1.7 -0.1,-1.1 -0.8,-2 -1.8,-2.6 -0.1,-0.1 -0.2,-0.2 -0.4,-0.2 l -0.1,-0.1 -0.2,-0.1 c -0.1,0 -0.1,-0.1 -0.2,-0.1 -0.1,0 -0.1,0 -0.2,-0.1 -0.1,0 -0.2,-0.1 -0.4,-0.1 -0.5,-0.1 -1,0 -1.5,0.2 -0.9,0.4 -2,1.4 -3,2.5 -1,1.1 -1.8,2.3 -2.7,3.4 -0.8,1.1 -1.5,2.2 -2.1,3.2 -0.6,1 -1.1,1.9 -1.5,2.7 -0.4,0.8 -0.7,1.5 -1,2 -0.2,0.6 -0.4,1 -0.5,1.3 0.3,0 0.3,0.1 0.3,0.2 m -0.4,0.3 c 0,0 -0.1,-0.1 -0.1,-0.4 0,-0.3 -0.1,-0.7 0,-1.3 0,-0.6 0.2,-1.3 0.4,-2.2 0.2,-0.9 0.5,-1.9 1,-3 0.5,-1.1 1,-2.3 1.8,-3.6 0.8,-1.3 1.7,-2.8 3.1,-4.3 0.7,-0.8 1.5,-1.5 2.4,-2.3 1,-0.7 2.1,-1.4 3.3,-1.8 1.2,-0.4 2.3,-0.4 3.2,-0.2 0.2,0.1 0.4,0.1 0.6,0.2 0.1,0 0.2,0.1 0.3,0.1 0.1,0 0.2,0.1 0.3,0.1 l 0.2,0.1 h 0.1 0.1 l 0.1,0.1 c 0.1,0.1 0.3,0.2 0.4,0.3 0.6,0.5 1.1,1 1.5,1.7 0.4,0.7 0.7,1.5 0.6,2.5 0,0.5 -0.1,1.1 -0.3,1.6 -0.2,0.6 -0.5,1.1 -0.8,1.7 -0.6,1.1 -1.5,2 -2.3,2.8 -1.6,1.5 -3.2,2.6 -4.7,3.4 -1.4,0.8 -2.7,1.5 -3.9,2 -2.2,1 -4,1.6 -5.1,2 l -1.9,0.6 -0.3,-0.1" id="native-brand-path497" />
+    </g>
+  </g>
+</svg></g></svg>
