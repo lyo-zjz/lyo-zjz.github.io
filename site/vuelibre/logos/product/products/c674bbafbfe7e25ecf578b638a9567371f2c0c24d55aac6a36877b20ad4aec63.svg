@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.6","method":"native-adaptive-lettermark-svg-1","rankId":27425,"sourceId":"a9599d4ec4e6a68c410d42941704a4f03b55c1ede8cff4e56af9c4156a915e6c","generationId":"11d2a79f1bfac5a35563c8fc3da9cdef02f1485b7e402e828df9de7f256148d4","generatedAt":"2026-12-12T03:15:20.920Z","sourceSlot":"symbol.lettermark","surface":"circle","sourceSha256":"34590b6a78dfa2b517cc3272c3eda04ca237d8a67cf7e15563f0278a15b6ab19","optionsSha256":"ba83d43c4f6a4d282b12faf38cfa8b2c4e753ce74d4ae9068d6409d27e228bc7","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(0.461354647 0 0 0.461354647 266.487314089 174)"><svg x="0" y="0" width="1092" height="1517" viewBox="0 0 1092 1517" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" baseProfile="tiny-ps">
+	<style>
+		tspan { white-space:pre }
+		.shp0 { fill:#0279d4 } 
+	</style>
+	<g id="native-fit-logo-flywire-blue">
+		<path id="native-fit-Combined-Shape" fill-rule="evenodd" class="shp0" d="M584.32 521.55L40.23 521.55L62.91 379.84L607 379.84L618.31 311.82C649.49 113.4 779.84 0.05 981.04 0.05L1091.54 0.05L1068.87 138.92L966.86 138.92C856.36 138.92 794.02 192.76 774.17 317.49L765.67 379.84L975.37 379.84L952.69 521.55L742.99 521.55L626.81 1207.45C595.66 1405.87 462.47 1519.23 261.27 1516.42L249.93 1516.42L272.61 1366.18L281.12 1366.18C394.46 1366.18 453.97 1318 473.81 1196.14L547.46 751.13L0.57 751.13L23.22 609.42L570.14 609.42L584.32 521.55Z" />
+	</g>
+</svg></g></g></svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.6","method":"native-pictorial-svg-1","rankId":4694,"sourceId":"90e85677654f41ffd3aaa8b3bd00a49c8c04be655e1459297756c0dce7d72959","generationId":"cca71dd2ecedbbef9bf9983211ff87e8cc1ff73c74b3c2226f0f582d548b9948","generatedAt":"2026-12-12T18:08:36.094Z","sourceSlot":"symbol.pictorial","surface":"circle","sourceSha256":"533a44663ccf64b7f5c289faeb1d708cdf3bf3e931771ca6e27ff54cd45296a8","optionsSha256":"f387f63721a6dc49b5761fc1177c34d8e0a0d2ce16dbaf46a754a84b61511ea9","field":{"colour":"#fefeff","evidence":"Cell 1 is the controlling HTML and touch reference and has measured field #fefeff.","sourceSha256":"533a44663ccf64b7f5c289faeb1d708cdf3bf3e931771ca6e27ff54cd45296a8","foregroundSvgSha256":"f90b40094ce49be29c3dd8a71a240b8e1e417b7356c6e0766d93c7d717336dfb","foregroundReceiptSha256":"ade5a1c81a7e1321d35c5eb5f99fd251a511f57aeed3e14ac11293152e8369db","measurementLayer":"foreground"},"vectorGeometry":{"converted":[],"retained":[{"id":"reviewed-field-native-fit-mask-2","reason":"object-bounding-box mask"},{"id":"reviewed-field-native-fit-mask-4","reason":"object-bounding-box mask"}]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z" /></clipPath></defs><g clip-path="url(#delivery-surface)"><rect width="1024" height="1024" fill="#fefeff" /><g transform="matrix(1 0 0 1 0 0)"><svg x="0" y="0" width="1024" height="1024" viewBox="0 0 1024 1024" preserveAspectRatio="none"><defs><clipPath id="reviewed-field-delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z" /></clipPath></defs><g clip-path="url(#reviewed-field-delivery-surface)"><g transform="matrix(5.91309067 0 0 5.91309067 213.405191552 213.400463448)"><svg x="0" y="0" width="101.12305" height="101.12309" viewBox="0 0 101.12305 101.12309" preserveAspectRatio="none" id="reviewed-field-native-fit-svg5">
+  
+  <defs id="reviewed-field-native-fit-defs2">
+    <polygon id="reviewed-field-native-fit-path-1" points="0.11051847,0 0.11051847,62.336295 124.86605,62.336295 124.86605,0 " />
+    <path d="m 12.301522,62.391646 c -4.5657807,0 -8.7789756,-1.508324 -12.16842923,-4.052895 L 116.77751,0.05533277 V 42.125515 c 0,11.19266 -9.07936,20.266131 -20.279372,20.266131 z" id="reviewed-field-native-fit-path-3" />
+  </defs>
+  <g id="reviewed-field-native-fit-layer1" transform="translate(-150.61999,-26.501523)">
+    <g id="reviewed-field-native-fit-Group" style="fill:none;fill-rule:evenodd;stroke:none;stroke-width:1" transform="matrix(0.80967283,0,0,0.80967283,118.55015,-5.4788318)">
+      <g id="reviewed-field-native-fit-Oval" fill="#ffffff">
+        <g id="reviewed-field-native-fit-path-1-link" />
+      </g>
+      <g id="reviewed-field-native-fit-Page-1" transform="translate(39.497873,39.497873)">
+        <g id="reviewed-field-native-fit-Group-3">
+          <g id="reviewed-field-native-fit-Fill-1-Clipped">
+            <mask id="reviewed-field-native-fit-mask-2" fill="#ffffff">
+              <use xlink:href="#reviewed-field-native-fit-path-1" id="reviewed-field-native-fit-use836" x="0" y="0" width="100%" height="100%" />
+            </mask>
+            <g id="reviewed-field-native-fit-g839" />
+            <path d="M 124.86605,-1.8382979e-5 H 124.29452 89.193146 20.388966 C 9.1893202,-1.8382979e-5 0.11051847,9.0738199 0.11051847,20.265929 V 62.336295 L 94.650869,15.097554 Z" id="reviewed-field-native-fit-Fill-1" fill="#86baff" fill-rule="nonzero" mask="url(#reviewed-field-native-fit-mask-2)" />
+          </g>
+        </g>
+        <path d="m 121.42546,1.6666008 c 0.86565,-0.4325514 0.52318,-1.44563739 -0.44469,-1.44563739 H 89.19311 L 20.312456,0.10404766 C 8.6438604,0.20166128 0.33218043,9.2948017 0.33218043,20.487095 L 0.24614808,62.166638 94.650832,15.07441 Z" id="reviewed-field-native-fit-Fill-4" />
+        <path d="m 0.11053685,20.487021 v 84.140729 c 0,11.19266 9.07935325,20.26595 20.27955015,20.26595 H 62.488212 L 4.1660058,8.3266805 C 1.6197794,11.713928 0.11053685,15.924182 0.11053685,20.487021" id="reviewed-field-native-fit-Fill-6" fill="#5992ff" fill-rule="nonzero" />
+        <path d="m 0.33218043,20.487095 v 84.140545 c 0,11.19266 9.07935317,20.26613 20.27936657,20.26613 H 62.709855 L 4.3876494,8.3267541 C 1.841423,11.714002 0.33218043,15.924255 0.33218043,20.487095" id="reviewed-field-native-fit-Fill-8" />
+        <path d="m 0.11053685,20.487021 v 84.140729 c 0,11.19266 9.07935325,20.26595 20.27955015,20.26595 H 62.488212 L 4.1660058,8.3266805 C 1.6197794,11.713928 0.11053685,15.924182 0.11053685,20.487021 Z" id="reviewed-field-native-fit-Stroke-10" />
+        <path d="m 20.390014,124.89372 h 84.196616 c 11.20001,0 20.27937,-9.07347 20.27937,-20.26595 V 62.557405 L 8.221585,120.84082 c 3.389454,2.54458 7.602649,4.0529 12.168429,4.0529" id="reviewed-field-native-fit-Fill-12" fill="#1d5dff" fill-rule="nonzero" />
+        <g id="reviewed-field-native-fit-Group-16" transform="translate(8.088511,62.502127)">
+          <g id="reviewed-field-native-fit-Fill-14-Clipped">
+            <mask id="reviewed-field-native-fit-mask-4" fill="#ffffff">
+              <use xlink:href="#reviewed-field-native-fit-path-3" id="reviewed-field-native-fit-use849" x="0" y="0" width="100%" height="100%" />
+            </mask>
+            <g id="reviewed-field-native-fit-path-5" />
+            <path d="m 12.301522,62.391646 h 84.196616 c 11.200012,0 20.279372,-9.073471 20.279372,-20.266131 V 0.05533277 L 0.13309277,58.338751 C 3.5225464,60.883322 7.7357413,62.391646 12.301522,62.391646" id="reviewed-field-native-fit-Fill-14" mask="url(#reviewed-field-native-fit-mask-4)" />
+          </g>
+        </g>
+        <path d="M 125.00424,54.417771 H 89.733919 c 0.296333,0.574285 0.03125,0.04449 0.189896,0.361778 L 120.9473,116.78975 c 2.54714,-3.38762 4.05694,-7.59842 4.05694,-12.162 V 54.417771 c 0,0 -0.25847,0 0,0" id="reviewed-field-native-fit-Fill-19" fill="#002ab5" fill-rule="nonzero" />
+      </g>
+    </g>
+  </g>
+</svg></g></g></svg></g></g></svg>
