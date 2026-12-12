@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-10T02:00:26.694Z","generationId":"90651e71a6ed7185e59631130328a3dd21649bd24c351542270c7333dc844625","method":"native-pictorial-svg-1","optionsSha256":"1d87a03246639f8692584e17fe5c0fab9d04c6a77cef55185d80a371d43a5316","protocol":"workspace-svg-only-v1","rankId":4861,"sourceId":"1c8e91bd787e828cd47bd69b3aaef5179ef2bb7b2410114bfeb775a18db2cdb2","sourceSha256":"5ddb0c74d473428ec36677b7832af76068a1361616197576ba45f084a5206dcc","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(2.932004686 0 0 2.932004686 146.934982123 152.273961486)"><svg x="0" y="0" width="260" height="260" viewBox="0 0 260 260" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+    <style>
+        
+    </style>
+    <g clip-path="url(#native-fit-clip0_251_40)">
+        <path class="favicon-typo" d="M33.713 30H53.713V269.999H33.713V30Z" fill="black" />
+        <path class="favicon-typo" fill-rule="evenodd" clip-rule="evenodd" d="M100.213 32.3236C62.0832 41.349 33.713 75.6113 33.713 116.5C33.713 164.272 72.4404 203 120.213 203C161.102 203 195.364 174.63 204.389 136.5H183.653C175.164 163.454 149.971 183 120.213 183C83.4861 183 53.713 153.227 53.713 116.5C53.713 86.7419 73.2591 61.5492 100.213 53.0599V32.3236Z" fill="black" />
+        <circle class="favicon-circle" cx="119.051" cy="117.662" r="45" fill="#CCCCCC" />
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M195.094 41.1931C175.121 21.2205 148.033 10 119.787 10V50C156.514 50 186.287 79.7731 186.287 116.5L226.287 116.5C226.287 88.2544 215.066 61.1657 195.094 41.1931Z" fill="#F7C400" />
+    </g>
+    <defs>
+        <clipPath id="native-fit-clip0_251_40">
+            <rect width="260" height="260" fill="white" />
+        </clipPath>
+    </defs>
+</svg></g></g></svg>

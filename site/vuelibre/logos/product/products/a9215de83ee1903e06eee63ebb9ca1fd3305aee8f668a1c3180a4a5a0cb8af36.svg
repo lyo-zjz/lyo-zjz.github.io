@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.6","method":"native-adaptive-lettermark-svg-1","rankId":22849,"sourceId":"5584f9f92a813b943ed204c2b658b20161820bf2a7a0b20b14c13ef9c0faf2af","generationId":"1d950615a4747088f422d5f09b8268e26c779c80dd648f526f9ff8642661bc66","generatedAt":"2026-12-11T18:43:38.706Z","sourceSlot":"symbol.lettermark","surface":"circle","sourceSha256":"30a6f04d7865e59b4e29575f9c8a1e9e5d936a81f29ebbf8c60e207e41666c01","optionsSha256":"ba83d43c4f6a4d282b12faf38cfa8b2c4e753ce74d4ae9068d6409d27e228bc7","vectorGeometry":{"converted":[],"retained":[]}}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(3.834657623 0 0 3.834657623 254.84873455 193.23350021)"><svg x="0" y="2.32007" width="134.06" height="161.60993" viewBox="0 2.32007 134.06 161.60993" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <path d="M32.4 2.32007H0V65.6201H32.4V2.32007Z" fill="currentColor" />
+  <path d="M32.4 98.04H0V163.93H32.4V98.04Z" fill="currentColor" />
+  <path d="M134.06 2.32007H101.66V65.6201H134.06V2.32007Z" fill="currentColor" />
+  <path d="M134.06 65.6201H32.3999V98.0201H134.06V65.6201Z" fill="#FC5E20" />
+  <path d="M134.06 98.04H101.66V163.93H134.06V98.04Z" fill="currentColor" />
+</svg></g></g></svg>
