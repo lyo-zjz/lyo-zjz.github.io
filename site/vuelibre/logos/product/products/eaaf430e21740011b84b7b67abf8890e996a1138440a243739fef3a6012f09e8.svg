@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-12T05:17:04.114Z","generationId":"2893f54ba7f9cc0bbc194a9f1f255894aeae80ac65bfb35ff51ee1ddb9437e2e","method":"native-pictorial-svg-1","optionsSha256":"48e5b7846281151ab94aaf7c490c4708a6080cb94cc5641fd7f0818a503eea46","protocol":"workspace-svg-only-v1","rankId":35148,"sourceId":"a9bb83c3d92bdb7d9b4e6b8f2da061e50df1573c94c9b2ea75869184db4d21f0","sourceSha256":"6e2dbff4bee7e6e13db053de916a061a4db873249b2e638e929b4a4da88711e6","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(6.954748869 0 0 6.954748869 130.00491772 299.91771935)"><svg x="0" y="4" width="110" height="51" viewBox="0 4 110 51" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="native-fit-clip-path">
+      <rect id="native-fit-長方形_7557" data-name="長方形 7557" width="108.926" height="73.626" fill="none" />
+    </clipPath>
+  </defs>
+  <g id="native-fit-logo" transform="translate(-1144 -225.621)">
+    
+    <g id="native-fit-グループ_14529" data-name="グループ 14529" transform="translate(1144.459 230.584)">
+      <g id="native-fit-グループ_14528" data-name="グループ 14528" transform="translate(0 0)" clip-path="url(#native-fit-clip-path)">
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <path id="native-fit-パス_13082" data-name="パス 13082" d="M36.309,34.893H28.24a6.455,6.455,0,0,1,0-12.91H48.412a12.1,12.1,0,0,0,12.1-12.1V5.846H22.592a22.592,22.592,0,1,0,0,45.184H36.309a8.069,8.069,0,0,0,0-16.137" transform="translate(0 -1.812)" fill="#fcc800" />
+        <path id="native-fit-パス_13083" data-name="パス 13083" d="M34.963,4.034A4.034,4.034,0,1,1,30.928,0a4.035,4.035,0,0,1,4.035,4.034" transform="translate(-8.336 0)" fill="#fff" />
+        <path id="native-fit-パス_13084" data-name="パス 13084" d="M33.574,5.166a1.513,1.513,0,1,1-1.513-1.513,1.513,1.513,0,0,1,1.513,1.513" transform="translate(-9.469 -1.132)" fill="#3c3937" />
+        <path id="native-fit-パス_13085" data-name="パス 13085" d="M46.656,4.034A4.034,4.034,0,1,1,42.621,0a4.035,4.035,0,0,1,4.035,4.034" transform="translate(-11.961 0)" fill="#fff" />
+        <path id="native-fit-パス_13086" data-name="パス 13086" d="M45.267,5.166a1.513,1.513,0,1,1-1.513-1.513,1.513,1.513,0,0,1,1.513,1.513" transform="translate(-13.093 -1.132)" fill="#3c3937" />
+        <path id="native-fit-パス_13087" data-name="パス 13087" d="M94.364,21.983h8.069a6.455,6.455,0,0,1,0,12.91H82.261A12.1,12.1,0,0,0,70.158,47V51.03H108.08a22.592,22.592,0,1,0,0-45.184H94.364a8.069,8.069,0,0,0,0,16.137" transform="translate(-21.746 -1.812)" fill="#0097e0" />
+        <path id="native-fit-パス_13088" data-name="パス 13088" d="M127.338,4.034A4.034,4.034,0,1,1,123.3,0a4.035,4.035,0,0,1,4.035,4.034" transform="translate(-36.969 0)" fill="#fff" />
+        <path id="native-fit-パス_13089" data-name="パス 13089" d="M125.949,5.166a1.513,1.513,0,1,1-1.513-1.513,1.513,1.513,0,0,1,1.513,1.513" transform="translate(-38.102 -1.132)" fill="#3c3937" />
+        <path id="native-fit-パス_13090" data-name="パス 13090" d="M115.645,4.034A4.034,4.034,0,1,1,111.61,0a4.035,4.035,0,0,1,4.035,4.034" transform="translate(-33.345 0)" fill="#fff" />
+        <path id="native-fit-パス_13091" data-name="パス 13091" d="M114.256,5.166a1.513,1.513,0,1,1-1.513-1.513,1.513,1.513,0,0,1,1.513,1.513" transform="translate(-34.477 -1.132)" fill="#3c3937" />
+      </g>
+    </g>
+  </g>
+</svg></g></g></svg>
