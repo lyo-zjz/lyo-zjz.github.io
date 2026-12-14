@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4631" height="1303" viewBox="0 0 4631 1303"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.6","method":"native-brand-rectangle-svg-1","rankId":41394,"sourceId":"8328881baba16fe806999b4ba5e9789af9a68d5ccc4e45903f16eab3b9f2314e","sourceSha256":"b6f4fc4b4a56ae32d876bb4287b8be50879d74e8457741e543b0a8beb5cfd872","sourceSlot":"lockup.horizontal","generationId":"9e5ac183306eb787984a358b227c442a7c2b993ee29de2aba7c940911baa605d","generatedAt":"2026-12-12T05:02:23.117Z","paintFallback":null,"optionsSha256":"8994d05a713ab1ffa5b6f3e3eafebce3b8f932eae477c4ad79f1476e01c01407","surface":"rectangle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><g transform="matrix(4.352000141 0 0 4.352000141 139 139)"><svg x="0" y="0" width="1000" height="235.29411" viewBox="0 0 1000 235.29411" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-brand-svg24" style="fill:none">
+  
+  
+  <g clip-path="url(#native-brand-clip0_2776_6390)" id="native-brand-g6" transform="scale(4.9019608)">
+    <path d="m 21.2093,0 21.2092,12.234 v 24.6948 l -7.4687,3.858 V 17.5456 L 21.2093,9.5755 Z M 8.13306,17.1105 22.9863,25.6182 V 48 l 7.4303,-4.2858 V 20.1713 L 8.13306,7.57702 Z M 0,36.7003 l 13.2977,7.7599 5.2085,3.0041 V 28.3206 L 0,17.5877 Z" id="native-brand-path2" style="fill:url(#native-brand-paint0_linear_2776_6390)" />
+    <path d="m 76.8658,12.157 h 4.5149 v 19.5862 h 12.6425 v 4.0975 H 76.8658 Z m 40.9632,0 h 4.956 l 7.659,18.9097 7.674,-18.9097 h 4.72 l -10.024,23.6837 h -4.928 z m 21.618,23.6837 10.056,-23.6837 h 4.735 l 10.014,23.6837 h -4.846 l -2.547,-6.277 h -10.198 l -2.535,6.277 z m 15.905,-9.9247 -3.612,-8.8716 -3.613,8.8716 h 7.224 z m 14.899,-9.6614 h -8.579 V 12.157 h 21.672 v 4.0976 h -8.58 V 35.8407 H 170.25 V 16.2564 Z M 59.9353,32.0065 v -6.352 h 7.9995 l 2.8824,-3.8342 H 59.9353 V 15.9931 H 72.0892 V 12.1589 H 55.4204 v 23.6818 h 17.3459 v -3.8342 z m 42.7387,0 v -6.352 h 8.238 l 2.668,-3.8342 h -10.908 v -5.8272 h 12.154 V 12.1589 H 98.1574 v 23.6818 h 17.3456 v -3.8342 h -12.831 z m 88.496,0 v -6.352 h 8.25 l 2.663,-3.8251 v -0.0091 h -10.911 v -5.8272 h 12.153 v -3.8342 h -16.668 v 23.6818 h 17.346 v -3.8342 h -12.831 z" id="native-brand-path4" style="fill:#4f4f4f" />
+  </g>
+  <defs id="native-brand-defs22">
+    <linearGradient id="native-brand-paint0_linear_2776_6390" x1="21.209299" y1="0" x2="21.209299" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF1400" id="native-brand-stop8" />
+      <stop offset="0.29" stop-color="#FA1400" id="native-brand-stop10" />
+      <stop offset="0.59" stop-color="#ED1400" id="native-brand-stop12" />
+      <stop offset="0.91" stop-color="#D81400" id="native-brand-stop14" />
+      <stop offset="1" stop-color="#D11400" id="native-brand-stop16" />
+    </linearGradient>
+    <clipPath id="native-brand-clip0_2776_6390">
+      <rect width="204" height="48" id="native-brand-rect19" x="0" y="0" style="fill:#ffffff" />
+    </clipPath>
+  </defs>
+</svg></g></svg>

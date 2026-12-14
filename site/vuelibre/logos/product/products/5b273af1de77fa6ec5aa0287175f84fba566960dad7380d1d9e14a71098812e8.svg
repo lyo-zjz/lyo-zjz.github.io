@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-12T05:48:48.362Z","generationId":"278f4ccd23c5a3e888d56b5485f7cbd8d9b9b5628545d18dfb98280c58c8d2c0","method":"native-pictorial-svg-1","optionsSha256":"682024b487689a543b98f0a7e3e6e7db0a66951601d401c6c2ccb060d0a201c1","protocol":"workspace-svg-only-v1","rankId":24508,"sourceId":"36a74f57f81115371b475dd3d04e84569742692949bdcddacb4d7eef1f68aa89","sourceSha256":"9b5063e385bb2f9239328e37e7ecc353f2ef18d61bdb4d3ba36907995a7cf3a8","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(2.708287546 0 0 2.708287546 142.375 234.615341292)"><svg x="0" y="0" width="273" height="204.794" viewBox="0 0 273 204.794" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="native-fit-clip-path">
+      <rect id="native-fit-Rectángulo_225" data-name="Rectángulo 225" width="273" height="204.794" fill="none" />
+    </clipPath>
+  </defs>
+  <g id="native-fit-Grupo_289" data-name="Grupo 289" clip-path="url(#native-fit-clip-path)">
+    <path id="native-fit-Trazado_6035" data-name="Trazado 6035" d="M71.9,53.333C19.578,54.578,7.051,23.045,6.551,21.649a7.151,7.151,0,0,1,13.364-5.095c.442,1.1,10.1,23.484,51.643,22.5,42.338-1.012,50.492-24.612,50.55-24.891a7.147,7.147,0,1,1,13.6,4.408c-.407,1.407-11.422,33.51-63.81,34.766" transform="translate(64.784 97.88)" fill="#e75e1e" />
+    <path id="native-fit-Trazado_6036" data-name="Trazado 6036" d="M191.673,0H81.338C29.707,0,0,31.4,0,102.089c0,71.789,29.707,102.659,81.338,102.659H171.6c5.63-.163,10.619.14,20.076,0,51.6,0,81.327-30.87,81.327-102.659C273,31.4,243.27,0,191.673,0m39,172.97c.349,6.269-1.3,13.585-10.189,10.131-5.327-2.07-13.993-5.443-23.891-5.792-.442,0-25.368,0-26.659.058H83.3c-26.973,0-54.563-8.921-54.563-75.162,0-65.717,27.59-74.592,54.563-74.592H189.65c26.973,0,54.574,8.875,54.574,74.592,0,31.23-6.118,49.713-15.423,60.541a51.989,51.989,0,0,1,1.873,10.224" transform="translate(0 0.006)" fill="#e75e1e" />
+  </g>
+</svg></g></g></svg>

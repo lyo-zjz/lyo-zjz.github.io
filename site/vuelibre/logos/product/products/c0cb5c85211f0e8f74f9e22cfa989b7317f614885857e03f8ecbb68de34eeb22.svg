@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2496" height="1303" viewBox="0 0 2496 1303"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.6","method":"native-brand-rectangle-svg-1","rankId":2425,"sourceId":"918ff9abdc0a9579218f3101c04ad1c1a96271cb4895e5e8d3c6deeea7400c78","sourceSha256":"06aaed1c5e9f3bee7d110a430510dbf6b177721d545fdeb7ef512eb70896924f","sourceSlot":"symbol.pictorial","generationId":"f8348141a29b9217e6f62af98c72a37ded876a58022d2bb010bb8fcd0fdb32cf","generatedAt":"2026-12-12T08:36:30.248Z","paintFallback":null,"optionsSha256":"8994d05a713ab1ffa5b6f3e3eafebce3b8f932eae477c4ad79f1476e01c01407","surface":"rectangle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><g transform="matrix(6.481012658 0 0 6.481012658 139 139)"><svg x="0" y="0" width="342" height="158" viewBox="0 0 342 158" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<g stroke-width="9.5" stroke="#000" fill="none">
+<circle cx="54" cy="54" r="49.25" stroke="#0078D0" />
+<circle cx="171" cy="54" r="49.25" />
+<circle cx="288" cy="54" r="49.25" stroke="#F0282D" />
+<circle cx="112.5" cy="104" r="49.25" stroke="#FFB114" />
+<circle cx="229.5" cy="104" r="49.25" stroke="#00a651" />
+<path d="M93.4,24.45A49.25,49.25 0 0 1 93.4,83.55" stroke="#0078D0" />
+<path d="M210.4,24.45A49.25,49.25 0 0 1 210.4,83.55M171,103.25A49.25,49.25 0 0 1 141.45,93.4" />
+<path d="M288,103.25A49.25,49.25 0 0 1 258.45,93.4" stroke="#F0282D" /></g></svg></g></svg>

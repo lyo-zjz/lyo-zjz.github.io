@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-14T05:07:19.348Z","generationId":"bccb44c66a282048a1ce8e4dbeb70e088f9213ccf9e40363b4d6cc5e581ca563","method":"native-pictorial-svg-1","optionsSha256":"48e5b7846281151ab94aaf7c490c4708a6080cb94cc5641fd7f0818a503eea46","protocol":"workspace-svg-only-v1","rankId":6199,"sourceId":"93ca47f86e100c5e4b504b88da0b7c4ec1badea75467b5e5683b90ed4ccef47c","sourceSha256":"56b93c817d9386f80033ea037661f01194349d55241d9576b33f887d1d7e53c4","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(5.657977463 0 0 5.657977463 -172.622077687 -715.792437925)"><svg x="69.55" y="157.58" width="104.16" height="118.84" viewBox="69.55 157.58 104.16 118.84" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+<g clip-path="url(#native-fit-clip0_1_25)">
+<path d="M91.8684 275.42H162.191C167.994 275.304 172.674 270.61 172.674 264.791C172.674 261.572 171.63 259.399 169.038 256.723L129.235 217L169.038 177.277C171.668 174.639 172.674 172.428 172.674 169.209C172.674 163.39 167.994 158.696 162.191 158.58H91.8684C80.1093 158.58 70.5549 168.084 70.5549 179.838V254.162C70.5549 260.059 72.9532 265.412 76.86 269.252C80.7282 273.054 86.0275 275.42 91.8684 275.42Z" fill="#039CFD" />
+<path d="M169.038 256.723L129.235 217L76.8987 269.252C80.7668 273.054 86.0275 275.42 91.9071 275.42H162.23C168.032 275.304 172.713 270.61 172.713 264.791C172.674 261.572 171.668 259.399 169.038 256.723Z" fill="#282A31" />
+</g>
+<defs>
+<clipPath id="native-fit-clip0_1_25">
+<rect width="663" height="244" fill="white" transform="translate(0 95)" />
+</clipPath>
+</defs>
+</svg></g></g></svg>

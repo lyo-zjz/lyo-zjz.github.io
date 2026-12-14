@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3887" height="1303" viewBox="0 0 3887 1303"><metadata>{"protocol":"workspace-svg-only-v1","engine":"6.6","method":"native-brand-rectangle-svg-1","rankId":24182,"sourceId":"6bc51832c7d78aa72f38281cc005215d528e2db1f16af2edefccf6063ded2bd7","sourceSha256":"f53a72deb0d75884e81821b27936e93a54d92ed885ac31ce3e2d625678f85037","sourceSlot":"lockup.horizontal","generationId":"a066bd0facb389a97b4dbae3de111ff30b463cda690d1f4afb496ad9bc5533ed","generatedAt":"2026-12-12T00:39:00.224Z","paintFallback":null,"optionsSha256":"8994d05a713ab1ffa5b6f3e3eafebce3b8f932eae477c4ad79f1476e01c01407","surface":"rectangle","vectorGeometry":{"converted":[],"retained":[]}}</metadata><g transform="matrix(3.607318827 0 0 3.607318827 139 139)"><svg x="0" y="0" width="1000" height="283.86734" viewBox="0 0 1000 283.86734" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-brand-svg54">
+  
+  
+  <defs id="native-brand-defs4">
+    <style id="native-brand-style2">
+    .cls-1{fill:#fff;}</style>
+  </defs>
+  <g id="native-brand-Layer_2" data-name="Layer 2" style="fill:#3400f8;fill-opacity:1" transform="scale(2.5449826)">
+    <g id="native-brand-Layer_1-2" data-name="Layer 1" style="fill:#3400f8;fill-opacity:1">
+      <g id="native-brand-Layer_2-2" data-name="Layer 2" style="fill:#3400f8;fill-opacity:1">
+        <g id="native-brand-Layer_1-2-2" data-name="Layer 1-2" style="fill:#3400f8;fill-opacity:1">
+          <path class="cls-1" d="M 15.78,55.74 A 7.89,7.89 0 1 1 7.89,47.85 v 0 a 7.89,7.89 0 0 1 7.89,7.89" id="native-brand-path6" style="fill:#3400f8;fill-opacity:1" />
+          <path class="cls-1" d="M 63.63,5.52 A 5.53,5.53 0 1 1 58.09,0 v 0 a 5.53,5.53 0 0 1 5.52,5.52" id="native-brand-path8" style="fill:#3400f8;fill-opacity:1" />
+          <path class="cls-1" d="m 63.63,106 a 5.53,5.53 0 1 1 -5.54,-5.52 v 0 a 5.52,5.52 0 0 1 5.54,5.52" id="native-brand-path10" style="fill:#3400f8;fill-opacity:1" />
+          <path class="cls-1" d="m 27.34,86.5 a 6.71,6.71 0 1 1 -9.49,0 v 0 a 6.72,6.72 0 0 1 9.48,0" id="native-brand-path12" style="fill:#3400f8;fill-opacity:1" />
+          <path class="cls-1" d="m 96.68,17.16 a 4.34,4.34 0 1 1 -6.14,0 4.35,4.35 0 0 1 6.14,0" id="native-brand-path14" style="fill:#3400f8;fill-opacity:1" />
+          <path class="cls-1" d="m 96.68,88.17 a 4.34,4.34 0 1 1 -6.14,0 4.35,4.35 0 0 1 6.14,0" id="native-brand-path16" style="fill:#3400f8;fill-opacity:1" />
+          <path class="cls-1" d="M 19,75 A 7.3,7.3 0 1 1 11.7,67.7 7.3,7.3 0 0 1 19,75 v 0" id="native-brand-path18" style="fill:#3400f8;fill-opacity:1" />
+          <path class="cls-1" d="m 44.54,7 a 6.12,6.12 0 1 1 -8,-3.31 6.13,6.13 0 0 1 8,3.31 v 0" id="native-brand-path20" style="fill:#3400f8;fill-opacity:1" />
+          <path class="cls-1" d="m 81.88,100.24 a 4.93,4.93 0 1 1 -6.45,-2.67 4.93,4.93 0 0 1 6.45,2.67 v 0" id="native-brand-path22" style="fill:#3400f8;fill-opacity:1" />
+          <path class="cls-1" d="m 41.23,96.48 a 6.12,6.12 0 1 1 -8,3.31 6.13,6.13 0 0 1 8,-3.31 v 0" id="native-brand-path24" style="fill:#3400f8;fill-opacity:1" />
+          <path class="cls-1" d="M 79.21,4.79 A 4.93,4.93 0 1 1 72.76,7.46 4.94,4.94 0 0 1 79.21,4.79" id="native-brand-path26" style="fill:#3400f8;fill-opacity:1" />
+          <path class="cls-1" d="m 11.71,29.22 a 7.3,7.3 0 1 1 -7.3,7.3 7.3,7.3 0 0 1 7.3,-7.3" id="native-brand-path28" style="fill:#3400f8;fill-opacity:1" />
+          <path class="cls-1" d="m 27.34,15.49 a 6.7,6.7 0 1 1 -9.48,0 6.71,6.71 0 0 1 9.48,0 v 0" id="native-brand-path30" style="fill:#3400f8;fill-opacity:1" />
+          <path class="cls-1" d="m 130.51,56.44 c 0,-11.19 -8.39,-20.68 -20.25,-20.68 -12.8,0 -20.85,9.66 -20.85,20.93 0,11.78 9.33,20.85 21.44,20.85 6.87,0 13.31,-3.05 17,-8.22 l -7.12,-5.68 a 12.49,12.49 0 0 1 -9.91,4.41 c -6,0 -10,-3.48 -11.19,-8.31 h 30.68 a 21.43,21.43 0 0 0 0.2,-3.3 z m -30.59,-4 a 10.66,10.66 0 0 1 10.25,-7.21 c 5,0 9.24,3.14 9.83,7.21 z" id="native-brand-path32" style="fill:#3400f8;fill-opacity:1" />
+          <path class="cls-1" d="m 157.38,35.76 c -3.3,0 -8.9,0.94 -11.78,5.09 V 19.58 h -10.42 v 57.2 h 10.42 v -3.39 a 19,19 0 0 0 11.53,4.15 20.8,20.8 0 0 0 21,-20.51 c 0.01,-11.44 -8.89,-21.27 -20.75,-21.27 z m -0.59,31.78 c -6.19,0 -11.19,-4.41 -11.19,-10.51 a 11,11 0 0 1 10.72,-11.27 h 0.47 A 11.34,11.34 0 0 1 167.89,57 c 0,5.29 -4.83,10.54 -11.1,10.54 z" id="native-brand-path34" style="fill:#3400f8;fill-opacity:1" />
+          <path class="cls-1" d="m 205.38,35.76 c -4.58,0 -9,1.36 -11.78,5.68 V 19.58 h -10.51 v 57.2 h 10.76 v -22 c 0,-6 3.9,-9.07 8.47,-9.07 4.92,0 7.8,3.22 7.8,9 v 22 h 10.76 V 51.27 c 0,-9.83 -6.52,-15.51 -15.5,-15.51" id="native-brand-path36" style="fill:#3400f8;fill-opacity:1" />
+          <path class="cls-1" d="m 257.51,36.53 v 4.91 c -2.46,-3.73 -6.11,-5.68 -12.46,-5.68 -9.32,0 -19.57,8.56 -19.57,21.19 0,12.63 10.42,20.59 19.57,20.59 5.93,0 9.41,-1.86 12.2,-4.92 v 4.16 H 268 V 36.53 Z m -10.68,31 c -6.1,0 -11.1,-5 -11.1,-10.59 A 11.141146,11.141146 0 1 1 258,56.2 q 0,0.33 0,0.66 c 0,5.68 -5,10.68 -11.17,10.68 z" id="native-brand-path38" style="fill:#3400f8;fill-opacity:1" />
+          <rect class="cls-1" x="275.48999" y="19.58" width="10.76" height="57.200001" id="native-brand-rect40" style="fill:#3400f8;fill-opacity:1" />
+          <rect class="cls-1" x="293.64999" y="19.58" width="10.76" height="57.200001" id="native-brand-rect42" style="fill:#3400f8;fill-opacity:1" />
+          <path class="cls-1" d="m 350.47,56.44 c 0,-11.19 -8.39,-20.68 -20.25,-20.68 -12.8,0 -20.85,9.66 -20.85,20.93 0,11.78 9.32,20.85 21.44,20.85 6.86,0 13.3,-3.05 16.95,-8.22 l -7.12,-5.68 a 12.5,12.5 0 0 1 -9.92,4.41 c -6,0 -10,-3.48 -11.18,-8.31 h 30.67 a 21.39,21.39 0 0 0 0.26,-3.3 z m -30.59,-4 a 10.66,10.66 0 0 1 10.25,-7.21 c 5,0 9.24,3.14 9.83,7.21 z" id="native-brand-path44" style="fill:#3400f8;fill-opacity:1" />
+          <path class="cls-1" d="m 377.42,35.76 c -4.57,0 -9,1.36 -11.78,5.68 v -4.91 h -10.5 v 40.25 h 10.76 v -22 c 0,-6 3.9,-9.07 8.47,-9.07 4.92,0 7.8,3.22 7.8,9 v 22 h 10.76 V 51.27 c 0,-9.83 -6.53,-15.51 -15.51,-15.51" id="native-brand-path46" style="fill:#3400f8;fill-opacity:1" />
+          <polygon class="cls-1" points="67.17,76.78 77.43,76.78 89.22,36.53 77.44,36.53 71.92,60.94 62.68,36.53 53.53,36.53 44.04,60.94 38.6,36.53 26.91,36.53 38.53,76.78 49.38,76.78 58.1,51.1 " id="native-brand-polygon48" style="fill:#3400f8;fill-opacity:1" />
+        </g>
+      </g>
+    </g>
+  </g>
+</svg></g></svg>
