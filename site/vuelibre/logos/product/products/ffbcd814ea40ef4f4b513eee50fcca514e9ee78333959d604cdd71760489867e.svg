@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-19T22:39:30.913Z","generationId":"0360d2e1483103368c513d99baebba7e2dadbc253f5da9c0e8894c094f052ae0","method":"native-pictorial-svg-1","optionsSha256":"48e5b7846281151ab94aaf7c490c4708a6080cb94cc5641fd7f0818a503eea46","protocol":"workspace-svg-only-v1","rankId":104039,"sourceId":"d594fec140aa9ca02eeddaa0553e11d9f2f52db6eb98ac42b5c75194361c15ba","sourceSha256":"c7cdf1208a80f5dfb34f931c09dec000bb18ebf18a8015d9f04d9790e450dd24","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(0.477583491 0 0 0.477583491 187.129988597 133)"><svg x="0" y="0" width="1359" height="1587" viewBox="0 0 1359 1587" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+	<defs>
+		<clipPath clipPathUnits="userSpaceOnUse" id="native-fit-cp1">
+			<path d="m228.45 259.65c11.76-6.89 26.36 1.65 26.36 15.42v657.93c0 6.34 3.38 12.26 8.79 15.42l152.35 89.63c5.4 3.16 8.78 9.08 8.78 15.42v358.22c0 13.77-14.73 22.44-26.36 15.56l-380.8-224c-10.81-6.33-17.57-18.17-17.57-30.97v-757.61c0-12.81 6.76-24.65 17.57-30.98z" />
+		</clipPath>
+		<clipPath clipPathUnits="userSpaceOnUse" id="native-fit-cp2">
+			<path d="m551.96 0.07h806.89v1586.86h-806.89z" />
+		</clipPath>
+		<clipPath clipPathUnits="userSpaceOnUse" id="native-fit-cp3">
+			<path d="m661.86 4.82c10.82-6.34 24.2-6.34 35.15 0l644.26 378.87c10.82 6.33 17.58 18.17 17.58 30.98v757.61c0 12.8-6.76 24.64-17.58 30.97l-380.8 224c-11.62 6.88-26.36-1.79-26.36-15.56v-358.22c0-6.34 3.38-12.26 8.79-15.42l152.35-89.63c5.4-3.16 8.78-9.08 8.78-15.42v-378.87c0-6.33-3.38-12.25-8.78-15.56l-262.25-154.05c-11.63-6.89-26.22 1.65-26.22 15.42v1117.62l-109.77 64.57c-10.95 6.47-24.33 6.47-35.15 0l-109.9-64.57v-1448.18z" />
+		</clipPath>
+	</defs>
+	<style>
+		.s0 { fill:#000000 } 
+	</style>
+	<g clip-path="url(#native-fit-cp1)">
+		<g>
+			<path class="s0" d="m0 257.2h424.7v1172.5h-424.7z" />
+		</g>
+	</g>
+	<g clip-path="url(#native-fit-cp2)">
+		<g>
+			<g clip-path="url(#native-fit-cp3)">
+				<g>
+					<path class="s0" d="m552 0.1h806.8v1586.8h-806.8z" />
+				</g>
+			</g>
+		</g>
+	</g>
+</svg></g></g></svg>
