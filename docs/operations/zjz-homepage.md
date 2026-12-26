@@ -1,6 +1,6 @@
 # Junze Homepage
 
-Document version: 3.62.0
+Document version: 3.63.0
 
 The fresh-checkout procedure in the [README](../../README.md#run-locally) restores the released server assets from the tracked Pages snapshot. Unpublished release assets remain in project object storage.
 
@@ -666,14 +666,15 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   in `src/handler.mjs` and register `.auvren-surface` and `.auvren-arch-stage` in
   `bar-backdrop.mjs`.
 - **Hero, App Icon & Motivation (`#overview`)**: Pair the `Auvren` title with
-  the `512×512` Apple Icon Composer PNG (`/project-homepage/auvren/app-icon.png`)
+  the current `512×512` mint iOS rendition from Auvren’s Icon Composer
+  master (`/project-homepage/auvren/app-icon.png`)
   and two anchor CTAs (`Inspect architecture ↓`, `Explore systems ↓`). Present
   three direct motivation points: enterprise IAM products (`Okta`, cloud IAM)
   target To-B teams while personal credential managers lag behind; consumer
   vaults neglect modern native UI and ship inconsistent, low-resolution favicons
   (the direct motivation behind sibling project `/projects/logos/`); and no
   existing consumer vault combines zero-plaintext agent access with a unified
-  relationship graph across accounts, keys, wallets, bank cards, and bills.
+  relationship graph across accounts, keys, bank cards, and bills.
 - **Agent Access architecture**. The full-width, horizontally scrollable drawing
   and the standalone viewer present the same public model. An agent requests an
   action, the owner authorizes access, the Decrypt Worker releases approved
@@ -699,8 +700,10 @@ with the shared base stylesheet `/project-homepage/detail.css`, dedicated
   1. Agent Access in Practice pairs the approval recording with MCP tools,
      a limited approval window, confirmation for protected credentials, fresh
      database admission, and an operation receipt.
-  2. The credential graph uses the five ordinary record names. Selecting a
-     record type explains its relationships in plain language.
+  2. The homepage, directory and credential graph describe four record types.
+     The graph links Logins to API Keys, Bank Cards, and Subscriptions & Bills,
+     and links a card to the bills it pays. Each node selects its description.
+     Align connectors with the four button centers at every viewport size.
   3. User Interface presents the login list and login detail captures.
   4. Expenditure Tracker opens with one large radial Category & Class chart
      showing all 12 categories and 41 classes. It is a static graphic. A fine
