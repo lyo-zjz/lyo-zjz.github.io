@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-14T08:33:49.538Z","generationId":"3946d9b9d5fcaa4f3a4646cae3ff4a33af81af750e9f5fcdbab63a1f5552773b","method":"native-pictorial-svg-1","optionsSha256":"48e5b7846281151ab94aaf7c490c4708a6080cb94cc5641fd7f0818a503eea46","protocol":"workspace-svg-only-v1","rankId":34739,"sourceId":"cc61e9d3d52fe3cdd20871a1b41c9b28f59d3d5bd36e3c4b76a86e66442b2ab5","sourceSha256":"0a9778f68fc9bfd85d9389596e11eec583b5160206149cae3414d01c38520348","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(3.956371371 0 0 3.956371371 182.981181516 132.148538496)"><svg x="-1" y="-0.73" width="168.1" height="193.46" viewBox="-1 -0.73 168.1 193.46" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-    
-    <defs />
-    <g id="native-fit-Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
-        <g id="native-fit-SellerSprite_logo_EN" fill="#F28C00" fill-rule="nonzero">
-            <path d="M0,131.9 L0,59.2 C0,51.1 4.2,43.7 11.1,39.5 L71.2,3.5 C78.4,-0.8 87.5,-0.8 94.7,3.5 L154.8,39.5 C156.6,40.6 158.2,41.9 159.7,43.4 L75,43.4 C57.3,43.4 43,58.3 43,76.6 C43,92.9 54.3,106.4 69.2,109.2 L69.2,109.7 L101.1,109.7 C107,109.7 111.8,114.7 111.8,120.8 C111.8,126.9 107,131.9 101.1,131.9 L0,131.9 Z M13.8,154.1 L101.2,154.1 C118.9,154.1 133.2,139.2 133.2,120.9 C133.2,104.6 121.9,91.1 107,88.3 L107,87.8 L75,87.8 C69.1,87.8 64.3,82.8 64.3,76.7 C64.3,70.6 69.1,65.6 75,65.6 L166.1,65.6 L166.1,132.8 C166.1,140.9 161.9,148.3 155,152.5 L94.9,188.5 C87.7,192.8 78.6,192.8 71.4,188.5 L13.8,154.1 Z" />
-            </g>
-    </g>
-</svg></g></g></svg>

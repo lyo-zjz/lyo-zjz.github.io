@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-12T06:01:01.670Z","generationId":"54f5cffea798c1f2998bc2659ec316190dab283a1f1d35f9b3d895153041f751","method":"native-pictorial-svg-1","optionsSha256":"1d87a03246639f8692584e17fe5c0fab9d04c6a77cef55185d80a371d43a5316","protocol":"workspace-svg-only-v1","rankId":40513,"sourceId":"29acff04db3bcbd1d30c5a0b484a5ae8ae4a9d3b671399c5c204712cb0e59b8a","sourceSha256":"bb1172d818833481703e0f8239b606d6d517ed39f9324e06c3eda4a545ec950f","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(5.19583958 0 0 5.19583958 165.375 229.506664793)"><svg x="0" y="0" width="133.4" height="106.6" viewBox="0 0 133.4 106.6" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-<style type="text/css">.st0{fill:#005CA2;}</style>
-<g>
-<path class="st0" d="M125.8,0c-4.2,0-7.6,3.4-7.6,7.6c0,4.2,3.4,7.6,7.6,7.6c4.2,0,7.6-3.4,7.6-7.6C133.4,3.4,130,0,125.8,0z" />
-<path class="st0" d="M7.6,72.9c-4.2,0-7.6,3.4-7.6,7.6c0,4.2,3.4,7.6,7.6,7.6c4.2,0,7.6-3.4,7.6-7.6C15.2,76.3,11.8,72.9,7.6,72.9z" />
-<polygon class="st0" points="108.7,55.1 122.9,27 115.2,27 81.8,55.1" />
-<path class="st0" d="M43.9,78.8c-2.2-2.6-1.8-6.6,0.8-8.8l51.2-43H28.7l-14.3,28h13.4L54,33.2c2.6-2.2,6.6-1.9,8.8,0.8c2.2,2.6,1.8,6.6-0.8,8.7L45.5,56.5l-25.5,50h35.5l26.2-51.4L52.6,79.5C50,81.7,46.1,81.4,43.9,78.8z" />
-</g>
-</svg></g></g></svg>

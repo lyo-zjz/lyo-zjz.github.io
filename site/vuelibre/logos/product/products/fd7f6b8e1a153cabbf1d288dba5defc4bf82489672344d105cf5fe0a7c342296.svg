@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-11T16:23:38.737Z","generationId":"9b4626ace43a9c555f2e14c945a07b742a3cd94d2e366b07521597a5dc065c7c","method":"native-pictorial-svg-1","optionsSha256":"892b8d3024daa768ce7ec963ac3b262f05c9197adae3028293f41f2c1290a034","protocol":"workspace-svg-only-v1","rankId":38312,"sourceId":"0318f03f7bf2477b5d2d47f82e6144f385cc8a178986a40b8496ac69522e7407","sourceSha256":"e346305f89a6f47cf4172b5f3e01bae1551d616aa38bae195b15455a5aa9f5c5","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(0.706179433 0 0 0.706179433 212.579514769 208.716685111)"><svg x="0" y="0" width="847" height="865" viewBox="0 0 847 865" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd">
+ <defs>
+  <style type="text/css">
+   
+    .fil0 {fill:#2D3D5F;fill-rule:nonzero}
+   
+  </style>
+ </defs>
+ <g id="native-fit-Layer_x0020_1">
+  <polygon class="fil0" points="0,0 0,210 211,210 " />
+  <polygon class="fil0" points="217,427 425,218 630,426 " />
+  <polygon class="fil0" points="632,207 633,405 847,200 846,0 " />
+  <polygon class="fil0" points="630,426 847,426 847,222 " />
+  <polygon class="fil0" points="214,427 0,427 0,224 214,224 " />
+  <g id="native-fit-_243682416">
+   <polygon class="fil0" points="0,441 0,865 422,441 " />
+   <polygon class="fil0" points="847,441 847,865 425,441 " />
+  </g>
+ </g>
+</svg></g></g></svg>

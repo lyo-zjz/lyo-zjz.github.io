@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-12T11:46:21.585Z","generationId":"4554c5dfa232ed9008f2a630c0a5ac11cb4990b8ba0d877c9b865242dda1fb36","method":"native-pictorial-svg-1","optionsSha256":"682024b487689a543b98f0a7e3e6e7db0a66951601d401c6c2ccb060d0a201c1","protocol":"workspace-svg-only-v1","rankId":10332,"sourceId":"a89064f40e9723ee2eac8946c0a88701153797b4a0c0272a92289e566856f5af","sourceSha256":"5cfcd584a4dea1e144af8eb924451021b99354c82f56825d5bcaebe76e0fd719","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(0.456896791 0 0 0.456896791 153.600857051 153.602942855)"><svg x="0" y="0" width="1569" height="1569" viewBox="0 0 1569 1569" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+<path d="M127.778 1161.89C57.2083 1161.89 0 1104.68 0 1034.11V534.886C0 464.316 57.2083 407.107 127.778 407.107H1441.22C1511.79 407.107 1569 464.316 1569 534.886V1034.11C1569 1104.68 1511.79 1161.89 1441.22 1161.89H127.778Z" fill="url(#native-fit-paint0_linear_25_230)" />
+<rect x="407.108" width="754.784" height="1569" rx="127.534" fill="url(#native-fit-paint1_linear_25_230)" />
+<path d="M407.108 576.851V127.778C407.108 57.2083 464.316 0 534.886 0H984.812L407.108 576.851Z" fill="#3FC5D4" />
+<path d="M0 691.489V534.886C0 464.316 57.2083 407.107 127.778 407.107H284.803L0 691.489Z" fill="#3FC5D4" />
+<defs>
+<linearGradient id="native-fit-paint0_linear_25_230" x1="0" y1="784.499" x2="1569" y2="784.499" gradientUnits="userSpaceOnUse">
+<stop stop-color="#009A9F" />
+<stop offset="1" stop-color="#009A9F" />
+</linearGradient>
+<linearGradient id="native-fit-paint1_linear_25_230" x1="407.108" y1="0" x2="1161.89" y2="1569" gradientUnits="userSpaceOnUse">
+<stop stop-color="#02B5CB" />
+<stop offset="1" stop-color="#009F99" />
+</linearGradient>
+</defs>
+</svg></g></g></svg>

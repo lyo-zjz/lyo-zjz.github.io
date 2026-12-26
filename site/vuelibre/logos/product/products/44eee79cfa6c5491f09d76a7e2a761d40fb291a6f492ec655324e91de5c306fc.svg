@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-14T01:29:52.901Z","generationId":"73a03cebdc5952dc1ef976233dc9d724a97c63737f170454a63db2042ad3afea","method":"native-pictorial-svg-1","optionsSha256":"892b8d3024daa768ce7ec963ac3b262f05c9197adae3028293f41f2c1290a034","protocol":"workspace-svg-only-v1","rankId":8914,"sourceId":"02838d695e73bdd39b51c4ca031582357afc732680ce4440d55c4c8046756b1c","sourceSha256":"718b0fd5c4502c3b4b0c0aaaa216b1698e65ec2eadf432d10aa3fa8a8707e419","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(15.32540884 0 0 15.32540884 179.468297613 129.158108882)"><svg x="0" y="0" width="44.198" height="50" viewBox="0 0 44.198 50" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <path fill="url(#native-fit-b)" d="M22.873.417a2.36 2.36 0 0 0-2.348 0L1.151 11.669C.414 12.086 0 12.873 0 13.707v22.551c0 .834.46 1.621 1.15 2.038l19.375 11.253a2.36 2.36 0 0 0 2.348 0l19.374-11.253c.737-.417 1.15-1.204 1.15-2.038V13.707c0-.834-.46-1.62-1.15-2.038z" />
+  <path fill="url(#native-fit-c)" clip-path="url(#native-fit-d)" d="m21.699-1.047 21.506 12.995L21.7 51.073.153 38.055z" />
+  <path fill="url(#native-fit-e)" clip-path="url(#native-fit-d)" d="M21.699-1.047.153 11.948l21.546 39.125 21.506-13.018z" />
+  <defs>
+    <linearGradient id="native-fit-b" x1="30.33" y1="8.56" x2="14.9" y2="44.7" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3F8B3D" />
+      <stop offset=".64" stop-color="#3F873F" />
+      <stop offset=".93" stop-color="#3DA92E" />
+      <stop offset="1" stop-color="#3DAE2B" />
+    </linearGradient>
+    <linearGradient id="native-fit-c" x1="18.8" y1="26.8" x2="68" y2=".4" gradientUnits="userSpaceOnUse">
+      <stop offset=".14" stop-color="#3F873F" />
+      <stop offset=".4" stop-color="#52A044" />
+      <stop offset=".71" stop-color="#64B749" />
+      <stop offset=".91" stop-color="#6ABF4B" />
+    </linearGradient>
+    <linearGradient id="native-fit-e" x1=".25" y1="24.5" x2="44" y2="24.5" gradientUnits="userSpaceOnUse">
+      <stop offset=".09" stop-color="#6ABF4B" />
+      <stop offset=".29" stop-color="#64B749" />
+      <stop offset=".6" stop-color="#52A044" />
+      <stop offset=".86" stop-color="#3F873F" />
+    </linearGradient>
+    <clipPath id="native-fit-d">
+      <path d="M22.873.417a2.36 2.36 0 0 0-2.348 0L1.151 11.669C.414 12.086 0 12.873 0 13.707v22.551c0 .834.46 1.621 1.15 2.038l19.375 11.253a2.36 2.36 0 0 0 2.348 0l19.374-11.253c.737-.417 1.15-1.204 1.15-2.038V13.707c0-.834-.46-1.62-1.15-2.038z" />
+    </clipPath>
+  </defs>
+</svg></g></g></svg>

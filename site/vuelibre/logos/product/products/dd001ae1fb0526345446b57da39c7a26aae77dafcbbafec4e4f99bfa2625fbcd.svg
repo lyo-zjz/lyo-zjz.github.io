@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-12T00:27:01.814Z","generationId":"1f7cb2b4081ae81407228ae1a6f51f711674cbd448f40b5ff6f96c0535b8ac72","method":"native-pictorial-svg-1","optionsSha256":"ee57cf49249945d2b5ed123b33fa1abaabc9acfc3d50f48aa7ba6a5ebdb35a97","protocol":"workspace-svg-only-v1","rankId":69448,"sourceId":"48d88eb7c38b9054fccf8ca578134e09919b83caf8a40999262cb7077afc995c","sourceSha256":"5ce4ae2fe305bf28ec500801a8fb34269be5c32f1e96eb91cb55f370e659b264","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(41.573924035 0 0 41.573924035 171.255061675 170.388606267)"><svg x="0" y="0" width="16.226938" height="17.104931" viewBox="0 0 16.226938 17.104931" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" id="native-fit-svg15341">
+  <defs id="native-fit-defs15335">
+    <clipPath id="native-fit-clipPath3330" clipPathUnits="userSpaceOnUse">
+      <path id="native-fit-path3328" d="m 120.0001,110.1046 h 45.99762 v 26.88182 H 120.0001 Z" />
+    </clipPath>
+    <clipPath id="native-fit-clipPath3336" clipPathUnits="userSpaceOnUse">
+      <path id="native-fit-path3334" d="m 120,110 h 46 v 27 h -46 z" />
+    </clipPath>
+    <clipPath id="native-fit-clipPath3340" clipPathUnits="userSpaceOnUse">
+      <path style="clip-rule:evenodd" id="native-fit-path3338" d="m 162.4743,131.175 c 4.1771,-3.0913 2.1709,-11.733 -2.1896,-13.1129 -0.5675,-0.1791 -1.1741,-0.236 -1.8135,-0.1409 -0.7568,0.1123 -1.7343,2.7403 -2.9275,2.9848 1.3901,-1.778 2.3204,-2.9237 1.5767,-3.5889 -0.003,-0.003 -0.1513,0.0357 -0.163,0.0357 -0.001,0 -0.001,0 -0.001,0 -10.5607,2.699 -19.2332,-3.8206 -21.5582,-5.6484 -0.2719,0.5786 -0.5218,1.5479 -0.4732,2.3779 0.1587,2.7602 0.5966,2.9563 4.0871,4.5583 -1.2184,-0.3371 -3.1172,-0.671 -4.1885,-1.9061 -0.6364,-0.7334 -0.7658,-1.4172 -0.8612,-2.51 -0.0794,-0.9041 0.119,-1.3745 0.1131,-2.6179 -3.2009,-1.1841 -6.7943,0.068 -8.7488,1.667 -7.6614,6.2694 -3.8196,18.4046 5.2981,18.8282 3.1949,-0.2091 4.96,-0.2261 8.327,-2.668 -1.3226,8.7809 16.0146,8.3717 12.6199,-0.7873 4.2443,0.9495 8.0523,4.6377 10.9031,2.5285" />
+    </clipPath>
+    <clipPath id="native-fit-clipPath3344" clipPathUnits="userSpaceOnUse">
+      <path id="native-fit-path3342" d="m 120,110 h 46 v 27 h -46 z" />
+    </clipPath>
+    <clipPath id="native-fit-clipPath3348" clipPathUnits="userSpaceOnUse">
+      <path style="clip-rule:evenodd" id="native-fit-path3346" d="m 162.184,130.4832 c 3.9592,-2.8974 2.0577,-10.9965 -2.0749,-12.29 -0.5378,-0.1679 -1.1131,-0.2211 -1.7191,-0.132 -0.7173,0.1054 -1.6435,2.5684 -2.7749,2.7976 1.3178,-1.6665 2.1996,-2.7402 1.4947,-3.3637 -0.003,-0.003 -0.1436,0.0334 -0.1547,0.0334 -10e-4,0 -10e-4,0 -10e-4,0 -10.0096,2.5298 -18.2296,-3.5808 -20.4332,-5.2938 -0.2575,0.5421 -0.4945,1.4506 -0.4485,2.2284 0.1505,2.5871 0.5656,2.7708 3.8739,4.2723 -1.1548,-0.3159 -2.9545,-0.629 -3.9699,-1.7863 -0.6032,-0.6875 -0.7258,-1.3283 -0.8165,-2.3527 -0.0752,-0.8472 0.113,-1.2881 0.1074,-2.4536 -3.0338,-1.1098 -6.4397,0.0638 -8.2922,1.5625 -7.2615,5.8759 -3.6204,17.2495 5.0216,17.6465 3.0283,-0.1958 3.5172,0.6178 6.7084,-1.6708 -1.2535,8.2299 15.3833,7.5142 12.9579,-1.0001 4.0226,0.8899 7.8191,3.7792 10.5212,1.8023" />
+    </clipPath>
+    <clipPath id="native-fit-clipPath3352" clipPathUnits="userSpaceOnUse">
+      <path id="native-fit-path3350" d="m 120,110 h 46 v 27 h -46 z" />
+    </clipPath>
+    <clipPath id="native-fit-clipPath3356" clipPathUnits="userSpaceOnUse">
+      <path style="clip-rule:evenodd" id="native-fit-path3354" d="m 160.2847,118.0621 c -0.5675,-0.1791 -1.1741,-0.236 -1.8135,-0.1409 -0.7568,0.1123 -1.7343,2.7403 -2.9275,2.9848 1.3901,-1.778 2.3204,-2.8885 1.5767,-3.5537 -0.003,-0.003 -0.1513,0.0706 -0.163,0.0706 -0.001,0 -0.001,0 -0.001,0 -10.5607,2.658 -19.2332,-3.8555 -21.5582,-5.6833 -0.2719,0.5785 -0.5218,1.5302 -0.4732,2.3603 0.1587,2.7601 0.5966,2.9475 4.0871,4.5493 -1.2184,-0.337 -3.1172,-0.6752 -4.1885,-1.9103 -0.6364,-0.7334 -0.7658,-1.4193 -0.8612,-2.5122 -0.0794,-0.904 0.119,-1.3755 0.1131,-2.6192 -3.2009,-1.1839 -6.7943,0.0676 -8.7488,1.6665 -7.6614,6.2695 -3.8196,18.4045 5.2981,18.8279 3.1949,-0.209 4.96,-0.226 8.327,-2.6679 -1.3226,8.7809 16.0146,8.3715 12.6199,-0.7875 4.2443,0.9495 8.0523,4.6377 10.9031,2.5285 4.1771,-3.0914 2.1709,-11.733 -2.1896,-13.1129 z m -6.6855,12.1592 c 0.6555,9.6706 -14.7007,7.8215 -16.0749,1.6431 -2.0899,0.911 -4.0179,1.9131 -6.9,1.7865 -14.5187,-0.6353 -13.3606,-22.3928 -1.355,-23.4759 2.1838,-0.196 4.3633,-0.0267 6.0373,1.0732 0.009,0.008 0.1044,0.0881 0.2793,0.226 1.6738,1.3118 10.649,7.7987 21.2819,5.5005 0.3336,-0.0725 0.6685,-0.1536 1.0052,-0.243 0.7436,0.6962 0.5923,0.5628 0.8055,0.6025 0.6142,0.1151 1.1801,0.2331 1.7015,0.3668 3.2305,0.8201 4.7783,2.1888 5.5334,6.6531 1.2742,14.7105 -12.3142,5.8672 -12.3142,5.8672 z" />
+    </clipPath>
+    <clipPath id="native-fit-clipPath3360" clipPathUnits="userSpaceOnUse">
+      <path id="native-fit-path3358" d="m 120,110 h 46 v 27 h -46 z" />
+    </clipPath>
+    <clipPath id="native-fit-clipPath3318" clipPathUnits="userSpaceOnUse">
+      <path id="native-fit-path3316" d="M 0,0 H 1440 V 5204 H 0 Z" />
+    </clipPath>
+    <clipPath id="native-fit-clipPath3284" clipPathUnits="userSpaceOnUse">
+      <path style="clip-rule:evenodd" id="native-fit-path3282" d="m 143.0105,112.2533 c 0.8759,0 1.533,-0.3396 1.533,-1.4513 0,-0.8646 0,-1.7293 -0.0626,-2.6249 3.9734,0.8646 6.4762,3.7366 6.4762,5.7131 0,1.1116 -0.8134,1.9454 -2.6279,1.9454 -4.036,0 -11.2944,-3.8292 -11.2944,-8.1834 0,-0.1853 0,-0.3399 0.0312,-0.5251 -2.5029,0 -3.066,1.4824 -3.066,3.2425 0,5.4969 10.3245,12.6304 17.0823,12.6304 4.3176,0 6.445,-2.3778 6.445,-5.3424 0,-3.4278 -2.7844,-7.5968 -8.197,-9.8201 C 153.4915,104.0391 153.2723,93.66315 161,92.30437 158.6223,89.95729 156.8076,89 155.3372,89 c -6.1946,0 -5.475,17.2315 -9.6987,17.2624 -0.4693,0.031 -0.9073,0.278 -1.2514,0.5559 -0.0939,-1.5441 -0.1877,-3.0573 -0.1877,-4.4777 0,-2.9647 0.4379,-5.52767 2.2525,-6.94832 0,0 -3.9732,-1.17347 -5.7566,-1.17347 -1.1263,0 -1.4393,1.35878 -1.4393,3.3661 0,2.31621 0.4068,5.46599 0.4068,8.33789 0,1.8838 -0.1563,3.6747 -0.7509,5.0028 0,0 2.4403,1.3277 4.0986,1.3277 z" />
+    </clipPath>
+    <clipPath id="native-fit-clipPath3290" clipPathUnits="userSpaceOnUse">
+      <path id="native-fit-path3288" d="M 0,0 H 1440 V 5204 H 0 Z" />
+    </clipPath>
+    <linearGradient id="native-fit-linearGradient3298" gradientTransform="matrix(1,0,0,-1,134,123)" gradientUnits="userSpaceOnUse" y2="1024" x2="0" y1="0" x1="0">
+      <stop id="native-fit-stop3294" offset="0" style="stop-opacity:1;stop-color:#fad961" />
+      <stop id="native-fit-stop3296" offset="1" style="stop-opacity:1;stop-color:#f76b1c" />
+    </linearGradient>
+    <linearGradient id="native-fit-linearGradient3308" spreadMethod="pad" gradientTransform="matrix(1,0,0,-1,134,123)" gradientUnits="userSpaceOnUse" y2="34" x2="13.5" y1="0" x1="13.5">
+      <stop id="native-fit-stop3304" offset="0" style="stop-opacity:1;stop-color:#fad961" />
+      <stop id="native-fit-stop3306" offset="1" style="stop-opacity:1;stop-color:#f76b1c" />
+    </linearGradient>
+  </defs>
+  
+  <g transform="translate(-1.7139117,-206.04873)" id="native-fit-layer1">
+    <g id="native-fit-g3278" transform="matrix(0.35277777,0,0,-0.35277777,-40.619456,254.37449)">
+      <g clip-path="url(#native-fit-clipPath3284)" id="native-fit-g3280">
+        <g clip-path="url(#native-fit-clipPath3290)" id="native-fit-g3286">
+          <g id="native-fit-g3292">
+            <path id="native-fit-path3300" style="fill:url(#native-fit-linearGradient3298);stroke:none" d="M 0,0 H 1440 V 5204 H 0 Z" />
+          </g>
+          <g id="native-fit-g3302">
+            <path id="native-fit-path3310" style="fill:url(#native-fit-linearGradient3308);stroke:none" d="M 0,0 H 1440 V 5204 H 0 Z" />
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="native-fit-g3312" transform="matrix(0.35277777,0,0,-0.35277777,-40.619456,254.37449)">
+      <g clip-path="url(#native-fit-clipPath3318)" id="native-fit-g3314">
+        <g transform="matrix(1,0,0,-1,134,123)" id="native-fit-g3320">
+          <path id="native-fit-path3322" style="fill:none;stroke:#0b0c0a;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" d="m 9.010519,10.74667 c 0.875908,0 1.532951,0.33962 1.532951,1.45137 0,0.86456 0,1.72927 -0.06254,2.62484 3.97336,-0.86457 6.47616,-3.73659 6.47616,-5.713035 0,-1.111601 -0.81337,-1.945445 -2.62786,-1.945445 -4.03604,0 -11.294457,3.82917 -11.294457,8.18341 0,0.18532 0,0.33992 0.031267,0.52509 C 0.5630938,15.8729 0,14.39052 0,12.63039 0,7.133538 10.32445,0 17.08231,0 c 4.31758,0 6.44504,2.377798 6.44504,5.342402 0,3.427819 -2.7845,7.596748 -8.197,9.820098 C 19.49145,18.96095 19.27229,29.33685 27,30.69563 24.62227,33.04271 22.80763,34 21.33721,34 15.1426,34 15.86217,16.76846 11.63853,16.7376 c -0.46929,-0.031 -0.90732,-0.27804 -1.2514,-0.55594 -0.09394,1.5441 -0.18774,3.05733 -0.18774,4.47769 0,2.96475 0.43788,5.52772 2.25252,6.94837 0,0 -3.973218,1.17347 -5.756591,1.17347 -1.126333,0 -1.439292,-1.35878 -1.439292,-3.3661 0,-2.31621 0.40676,-5.46599 0.40676,-8.33786 0,-1.88387 -0.156334,-3.67472 -0.75084,-5.00278 0,0 2.440267,-1.32778 4.098572,-1.32778 z" />
+        </g>
+      </g>
+    </g>
+    <g id="native-fit-g3324" transform="matrix(0.35277777,0,0,-0.35277777,-40.619456,254.37449)">
+      <g clip-path="url(#native-fit-clipPath3330)" id="native-fit-g3326">
+        <g id="native-fit-g3332" />
+        <g id="native-fit-g3390">
+          <g id="native-fit-g3388" clip-path="url(#native-fit-clipPath3336)">
+            <g id="native-fit-g3362" />
+            <g id="native-fit-g3370">
+              <g id="native-fit-g3368" clip-path="url(#native-fit-clipPath3340)">
+                <g id="native-fit-g3366" clip-path="url(#native-fit-clipPath3344)">
+                  <path id="native-fit-path3364" style="fill:#e7e1d6;fill-opacity:1;fill-rule:nonzero;stroke:none" d="m 116.231,106.139 h 53.5368 v 34.6361 H 116.231 Z" />
+                </g>
+              </g>
+            </g>
+            <g id="native-fit-g3378">
+              <g id="native-fit-g3376" clip-path="url(#native-fit-clipPath3348)">
+                <g id="native-fit-g3374" clip-path="url(#native-fit-clipPath3352)">
+                  <path id="native-fit-path3372" style="fill:#fef7e6;fill-opacity:1;fill-rule:nonzero;stroke:none" d="m 118.0934,106.7045 h 51.2646 v 33.772 h -51.2646 z" />
+                </g>
+              </g>
+            </g>
+            <g id="native-fit-g3386">
+              <g id="native-fit-g3384" clip-path="url(#native-fit-clipPath3356)">
+                <g id="native-fit-g3382" clip-path="url(#native-fit-clipPath3360)">
+                  <path id="native-fit-path3380" style="fill:#0b0b09;fill-opacity:1;fill-rule:nonzero;stroke:none" d="m 115.0001,105.1046 h 55.9976 v 36.8819 h -55.9976 z" />
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg></g></g></svg>

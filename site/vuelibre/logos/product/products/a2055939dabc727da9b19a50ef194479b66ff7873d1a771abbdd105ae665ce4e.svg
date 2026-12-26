@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><metadata>{"engine":"6.6","generatedAt":"2026-12-14T00:20:28.732Z","generationId":"71af27742fd07262a2ad3a1d99958976df8d2d4d6bd237f7174f4a931b8a24e4","method":"native-pictorial-svg-1","optionsSha256":"5ef84e5a86b7dbede23cc271f128f2b1844a8588bb3de4ae295c62fcf17daa01","protocol":"workspace-svg-only-v1","rankId":38653,"sourceId":"67d5756c18802dd3aa61d215729c89663650c41177f931202645f171e79b652a","sourceSha256":"74236d79da24fab87465693df697dc62a35936b27e4f1a31a53c05b467e3e8f7","sourceSlot":"symbol.pictorial","surface":"circle"}</metadata><defs><clipPath id="delivery-surface"><path d="M1024 512A512 512 0 1 1 0 512A512 512 0 1 1 1024 512Z"/></clipPath></defs><g clip-path="url(#delivery-surface)"><g transform="matrix(7.028821621 0 0 7.028821621 -3336.798833459 180.449325214)"><svg x="490.9" y="2.2" width="109.1" height="95.2" viewBox="490.9 2.2 109.1 95.2" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<style type="text/css">
+.st1{fill:#DB65EA;}
+.st2{fill:#C053EF;}
+.st3{fill:#902BF8;}
+.st4{fill:#4F00CA;}
+</style>
+<g id="native-fit-Symbol_00000068651924747006451520000011134194152478345874_">
+<circle class="st1" cx="594.9" cy="7.3" r="5.1" />
+<circle class="st2" cx="573.6" cy="15.8" r="6.9" />
+<circle class="st2" cx="587.8" cy="27.2" r="5.9" />
+<circle class="st3" cx="545" cy="26.5" r="10.7" />
+<circle class="st3" cx="578.3" cy="51.4" r="9.1" />
+<circle class="st4" cx="506.1" cy="41.6" r="15.2" />
+<circle class="st4" cx="565.6" cy="85.3" r="12.1" />
+</g>
+</svg></g></g></svg>
