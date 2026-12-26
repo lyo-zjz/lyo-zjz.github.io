@@ -59,7 +59,7 @@ const projects = [
       label: "An Auvren access request opens from an iPhone notification and is approved with Face ID"
     },
     subtitle: "Zero-Exposure Credential Vault & Agent Access Layer",
-    detail: "A personal vault for credentials and everyday spending. Auvren connects logins, API keys, wallets, cards, and bills. With your approval, an agent can use a stored credential to request an action without seeing the secret. The catalog covers 1,500 providers and 17,000 actions."
+    detail: "A personal vault for credentials and everyday spending. Auvren connects logins, API keys, cards, and bills. With your approval, an agent can use a stored credential to request an action without seeing the secret. The catalog covers 1,500 providers and 17,000 actions."
   },
   {
     name: "Viarc", slug: "viarc", homepage: "additional",

@@ -671,7 +671,16 @@ test('Auvren detail serves full-bleed Agent Access dual-worker architecture, 3 d
   assert.match(html, /1,500 providers and 17,000 actions/);
   assert.match(html, /Limited Window[\s\S]*Fresh Database Admission/);
   assert.ok(html.includes('Decrypt Worker') && html.includes('Inject Worker'), 'documents dual-worker Decrypt & Inject separation');
-  assert.ok(html.includes('id="auvren-graph-explorer"'), 'includes interactive 5-entity credential graph explorer');
+  assert.doesNotMatch(html, /\bwallets?\b/i);
+  const graph = html.slice(html.indexOf('id="auvren-graph-explorer"'), html.indexOf('id="part-ui"'));
+  const buttons = [...graph.matchAll(/aria-controls="(record-description-\d+)" aria-pressed="(true|false)">([^<]+)<\/button>/g)];
+  assert.deepEqual(buttons.map(m => m[3]), ['Logins', 'API Keys', 'Bank Cards', 'Subscriptions &amp; Bills']);
+  assert.deepEqual(buttons.map(m => m[2]), ['true', 'false', 'false', 'false']);
+  assert.deepEqual(buttons.map(m => m[1]), [...graph.matchAll(/<p id="(record-description-\d+)"/g)].map(m => m[1]));
+  for (const route of ['/', '/projects/']) {
+    const listing = await (await fetchPage(route)).text();
+    assert.match(listing, /Auvren connects logins, API keys, cards, and bills\./);
+  }
   const closing = html.slice(html.indexOf('id="philosophy"'), html.indexOf('</main>'));
   const paragraphs = [...closing.matchAll(/<p>([^<]+)<\/p>/g)].map(match => match[1]);
   assert.equal(paragraphs.length, 2);

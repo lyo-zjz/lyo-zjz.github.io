@@ -16,9 +16,8 @@ export const auvrenMediaPaths = [
 ];
 
 const recordTypes = [
-  ['Logins', 'A login connects the credentials, wallets, cards, and bills that belong to an account. Accounts can also share a sign-in.'],
+  ['Logins', 'A login connects the API keys, cards, and bills that belong to an account. Accounts can also share a sign-in.'],
   ['API Keys', 'A key can link to its account. An agent can use it for an approved provider action without seeing the key.'],
-  ['Digital Wallets', 'A wallet links a public address to an account so you can check its balance. Signing keys stay outside Auvren.'],
   ['Bank Cards', 'A card links to its issuing account and shows which subscriptions and bills it pays.'],
   ['Subscriptions & Bills', 'A recurring payment links the account where you manage it to the card that pays for it.'],
 ];
@@ -43,7 +42,7 @@ function renderGraphExplorer() {
     <div class="graph-scroll">
       <div class="graph-map" role="group" aria-label="Credential relationships">
         <svg viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-          <path d="M100 60 V38 H300 V60 M100 38 V25 H500 V60 M100 25 V12 H700 V60 M100 12 V1 H900 V60 M700 87 V108 H900 V87"/>
+          <path d="M125 60 V38 H375 V60 M125 38 V25 H625 V60 M125 25 V12 H875 V60 M625 87 V108 H875 V87"/>
         </svg>
         <div class="graph-nodes">${nodes}</div>
       </div>
@@ -109,7 +108,7 @@ export function renderAuvrenDetail(project) {
             <ul class="auvren-bullets">
               <li><strong>Enterprise IAM ignores individuals.</strong> Okta, AWS IAM, and corporate secret managers are engineered for B2B IT teams. Consumer credential products that genuinely serve personal digital life remain underwhelming.</li>
               <li><strong>Dated UI and broken brand favicons.</strong> Existing consumer vaults lag behind native platform craft and render blurry, stale, mismatched icons—the exact frustration that led me to build <a href="/projects/logos/">Logos</a> as a unified vector brand system.</li>
-              <li><strong>Unready for the agentic era—and blind to relationships.</strong> Consumer vaults offer unsafe or clunky agent integration, and no app connects <code>accounts</code>, <code>keys</code>, <code>wallets</code>, <code>cards</code>, and <code>bills</code> into a coherent personal graph.</li>
+              <li><strong>Scattered records and broad permissions.</strong> I wanted to see which <code>keys</code>, <code>cards</code>, and <code>bills</code> belong to an <code>account</code> and approve a specific action when an agent needs access.</li>
             </ul>
             <p class="auvren-thesis"><strong>It is just a credential manager—it shouldn’t be flashy, noisy, or blind to how your accounts connect.</strong> I built Auvren to connect those records and let me decide when an agent can use them.</p>
           </div>
@@ -175,7 +174,7 @@ export function renderAuvrenDetail(project) {
         </div>
       </section>
 
-      <!-- 02: Unified 5-Entity Credential Graph -->
+      <!-- 02: Credential relationships -->
       <section class="auvren-section auvren-surface auvren-part" id="part-graph" aria-labelledby="part-2-title">
         <div class="auvren-container">
           <div class="auvren-section-header">
